@@ -2,7 +2,7 @@
 
 > Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 854 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-11-28T16:16:34.878Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-11-28T19:25:15.006Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -5892,11 +5892,11 @@ Ice melts by its exposed faces. A block with ice on all four sides keeps almost 
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
-### TAKEN AS READ: a short narrative text adventure, free in your browser
+### TAKEN AS READ: 15 Puzzle Rooms, Free in Your Browser
 
 Store: https://csaf.itch.io/taken-as-read · Our page: https://onefreeman1337.github.io/csaf-releases/free-browser-games/taken-as-read/ · Free
 
-He is not lying to you. He is legislating. A narrator describes the room you are standing in. His sentences lie on the floor where he said them, and they are not true yet.
+A free puzzle adventure in 15 rooms, where the narrator's sentences become true the moment you accept them. It plays in your browser, on a computer or a phone, free.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -6372,11 +6372,11 @@ Want the whole set? Triple Stack is three UI kits for casual and idle games, for
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### UI Kit Collection: All 39 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One
+### UI Kit Collection: All 40 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One
 
 Store: https://csaf.itch.io/ui-kit-collection · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/ui-kit-collection/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-Every CSAF UI kit in one download: 39 kits, 59 themes and 5,390 widgets for Godot 4, Unity and RPG Maker MZ. Royalty free in your games. Try 56 of the themes first in the free UI Kit Sampler.
+Every CSAF UI kit in one download: 40 kits, 60 themes and 5,517 widgets for Godot 4, Unity and RPG Maker MZ. Royalty free in your games. Try 56 of the themes first in the free UI Kit Sampler.
 
 AI disclosure: AI Assisted, Code, Graphics
 
