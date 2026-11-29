@@ -1,11 +1,12 @@
-# Arras — Documentation
+# Arras: the playthrough, woven, a Tapestry Plugin for RPG Maker MZ — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Arras  
+**Product:** Arras: the playthrough, woven, a Tapestry Plugin for RPG Maker MZ  
 **Engine:** RPG Maker MZ  
-**Docs published:** 2026-08-31
+**Store page:** https://csaf.itch.io/arras  
+**Docs published:** 2026-11-29
 
 
 ---
