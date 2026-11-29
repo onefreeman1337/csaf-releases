@@ -1,11 +1,12 @@
-# Frontispiece — Documentation
+# Frontispiece: Generated Title Screens for RPG Maker MZ — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Frontispiece  
+**Product:** Frontispiece: Generated Title Screens for RPG Maker MZ  
 **Engine:** RPG Maker MZ  
-**Docs published:** 2026-09-01
+**Store page:** https://csaf.itch.io/frontispiece  
+**Docs published:** 2026-11-29
 
 
 ---
@@ -62,8 +63,8 @@ appears. Nothing here calls `$gameSystem.mainFontFace()` either.
 This is the part that took the longest and it is the reason the title reads as an object rather
 than as text over a picture.
 
-**Seventy-nine hand-authored letterform skeletons**, drawn stroke by stroke in the order a hand
-would draw them, and rendered through **one broad-nib pen simulation** into **five hands**:
+**Seventy-nine authored letterform skeletons**, each a sequence of pen strokes in the order a
+scribe would write them, and rendered through **one broad-nib pen simulation** into **five hands**:
 
 | Hand | |
 | --- | --- |
