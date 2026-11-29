@@ -1,11 +1,12 @@
-# Stricken — Documentation
+# Stricken: 43 Map State Looks for RPG Maker MZ — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Stricken  
+**Product:** Stricken: 43 Map State Looks for RPG Maker MZ  
 **Engine:** RPG Maker MZ  
-**Docs published:** 2026-11-01
+**Store page:** https://csaf.itch.io/stricken  
+**Docs published:** 2026-11-29
 
 
 ---
