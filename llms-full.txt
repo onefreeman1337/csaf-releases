@@ -2,7 +2,7 @@
 
 > Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 855 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-11-29T17:02:53.203Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-11-29T17:25:43.827Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -6492,7 +6492,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/glimpse-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/glimpse-godot/ · Paid · Engines: Godot
 
-Glimpse is a Godot 4.7 addon with 48 styles for top down and 3/4 view 2D games. When a character walks behind a tree, a wall or a roof, the thing in front opens around them and the part still covered is drawn through it as a silhouette.
+Want the whole set? Glimpse is a Godot 4.7 addon with 48 styles for top down and 3/4 view 2D games.
 
 AI disclosure: AI Assisted, Code, Graphics
 
