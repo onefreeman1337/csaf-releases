@@ -1,11 +1,12 @@
-# Emaki — Documentation
+# Emaki: 10 Painted Scroll Scenes for RPG Maker MZ — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Emaki  
+**Product:** Emaki: 10 Painted Scroll Scenes for RPG Maker MZ  
 **Engine:** RPG Maker MZ  
-**Docs published:** 2026-10-30
+**Store page:** https://csaf.itch.io/emaki  
+**Docs published:** 2026-11-29
 
 
 ---
