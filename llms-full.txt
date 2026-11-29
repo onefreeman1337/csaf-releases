@@ -2,7 +2,7 @@
 
 > Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 855 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-11-29T10:03:47.259Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-11-29T14:09:51.835Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -820,7 +820,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/verdant-side-village · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-side-village/ · Paid · Engines: Tiled, Godot
 
-Verdant Side Village is a 16x16 side-view platformer tileset for Godot 4 and Tiled: three village biomes in one download, the Market Street (timber-framed houses with terracotta roofs you can run across), the Walk-In Homes (the inside of those same houses: cottage, tavern, shop and smithy) and...
+Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2884,7 +2884,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/epistolary · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/epistolary/ · Paid · Engines: RPG Maker
 
-Epistolary is a plugin for RPG Maker MZ that draws every letter as a physical document, with 12 hands and 240 wax seals, and lets the player catch forgeries.
+Want the whole set? Epistolary is a plugin for RPG Maker MZ that draws every letter as a physical document, with 12 hands and 240 wax seals, and lets the player catch forgeries.
 
 AI disclosure: AI Assisted, Code, Graphics
 
