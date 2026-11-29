@@ -1,11 +1,12 @@
-# Over the Shoulder — Documentation
+# Over the Shoulder: 3 Back-View Battles for RPG Maker MZ — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Over the Shoulder  
+**Product:** Over the Shoulder: 3 Back-View Battles for RPG Maker MZ  
 **Engine:** RPG Maker MZ  
-**Docs published:** 2026-10-31
+**Store page:** https://csaf.itch.io/over-the-shoulder  
+**Docs published:** 2026-11-29
 
 
 ---
