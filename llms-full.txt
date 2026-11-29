@@ -2,7 +2,7 @@
 
 > Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 855 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-11-29T06:45:48.221Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-11-29T09:31:32.100Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -5572,11 +5572,11 @@ Lay out the comb. Raise the brood. Keep the colony through the winter. A free be
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
-### CONTEMPT: a courtroom fighting roguelite, free in your browser
+### CONTEMPT: a 5-case courtroom brawler, on phone or desktop
 
 Store: https://csaf.itch.io/contempt · Our page: https://onefreeman1337.github.io/csaf-releases/free-browser-games/contempt/ · Free
 
-A courtroom where the trial is the fight. Opposing counsel raises an argument. You have a fraction of a second to name the objection that answers it, and only the right one works.
+A courtroom brawler in 5 cases: name the one objection of 4 that answers each argument, inside its window, and the jury moves your way. From the same studio: THE KEPT YEAR, a pixel art JRPG in development.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
