@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 854 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 855 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-11-28T20:44:34.885Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-11-28T21:42:47.146Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -4990,7 +4990,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Games
 
-Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 56 products.
+Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 57 products.
 
 ### ANATOMIST II: GRAFT, a Game Boy roguelike, free demo in your browser
 
@@ -5397,6 +5397,14 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 Store: https://csaf.itch.io/tinderbox · Our page: https://onefreeman1337.github.io/csaf-releases/games/tinderbox/ · Paid · free browser demo on the page
 
 Want the whole set? TINDERBOX is a top-down firefighting action game for Windows with a free browser demo: seven burning buildings, 40 people and 11 animals to get out.
+
+AI disclosure: AI Assisted, Code, Graphics, Text
+
+### TOOTHPICK: a cleaner fish in a shark's jaws
+
+Store: https://csaf.itch.io/toothpick · Our page: https://onefreeman1337.github.io/csaf-releases/games/toothpick/ · Free
+
+TOOTHPICK is a free browser game made in 72 hours for the 100$ StreamJam (theme "Shark Jaws", 26 to 29 November 2026).
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
