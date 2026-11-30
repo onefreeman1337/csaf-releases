@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 858 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 862 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-11-30T18:58:35.343Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-11-30T20:40:12.694Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -1024,7 +1024,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/hearthhands-collection · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/hearthhands-collection/ · Paid
 
-Royalty free in commercial games, no credit required. Buy once, keep every Hearthhands pack that joins. How the future packs work When a new Hearthhands pack comes out, its files are added to this page on launch day.
+Royalty free in commercial games, no credit required. Quick facts What it is: 9 Hearthhands villager sprite packs on one page: 98 animated villagers and townsfolk, and 38 portraits of 19 villagers with two expressions each.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1414,7 +1414,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 91 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 92 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -2056,6 +2056,14 @@ Want the whole set? Tally is 137 clicker and idle sound effects for Unity, Godot
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Tamer's Call: 360 Monster Taming Sound Effects
+
+Store: https://csaf.itch.io/tamers-call-monster-taming-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/tamers-call-monster-taming-sound-effects/ · Paid
+
+Want the whole set? Tamer's Call is 360 royalty free monster taming sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, in 3 packs.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Threshold: Metroidvania Ability Gate Sound Effects
 
 Store: https://csaf.itch.io/threshold-metroidvania-ability-gate-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/threshold-metroidvania-ability-gate-sound-effects/ · Paid
@@ -2582,7 +2590,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## RPG Maker MZ plugins
 
-Plugins for RPG Maker MZ, shipped as readable JavaScript source. 133 products.
+Plugins for RPG Maker MZ, shipped as readable JavaScript source. 136 products.
 
 ### Ajar - Searchable Furniture for RPG Maker MZ: Drawers, Lids, Sacks and Shelves in Your Own Tileset Open
 
@@ -2621,6 +2629,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/aperture-core · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/aperture-core/ · Free · pay what you want · Engines: RPG Maker
 
 Aperture Core is a 3 plugin photo mode for RPG Maker MZ: the player frames a shot, racks focus and presses the shutter, and the engine scores the print.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Arcade Nights: 3 Arcade Minigames for RPG Maker MZ
+
+Store: https://csaf.itch.io/mz-arcade-nights · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-arcade-nights/ · Paid · Engines: RPG Maker
+
+Also inside the MZ Plugin Library: every CSAF MZ plugin in one download, and every new one joins it. Arcade Nights adds 3 complete arcade minigames to RPG Maker MZ, cast from your own NPC faces, walking sprites and enemy battlers.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3288,6 +3304,14 @@ Refectory is an RPG Maker MZ plugin that draws each dish your cooking or craftin
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Remains: 6 Falls, 6 Grounds, 5 Stages for RPG Maker MZ
+
+Store: https://csaf.itch.io/mz-remains · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-remains/ · Paid · Engines: RPG Maker
+
+Also inside the MZ Plugin Library: every CSAF MZ plugin in one download, and every new one joins it.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Round-up - Herding Minigame for RPG Maker MZ: Drive a Generated Flock Into Your Pen
 
 Store: https://csaf.itch.io/round-up · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/round-up/ · Paid · Engines: RPG Maker
@@ -3365,6 +3389,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/sigil-core · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/sigil-core/ · Paid · Engines: RPG Maker
 
 Want the whole set? Sigil Core is a 3 file RPG Maker MZ and MV plugin that draws an animated magic circle for every skill, from that skill's own data.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Skyrun: arcade flight runs in 5 drawn lands for RPG Maker MZ
+
+Store: https://csaf.itch.io/skyrun · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/skyrun/ · Paid · Engines: RPG Maker
+
+Also inside the MZ Plugin Library: every CSAF MZ plugin in one download, and every new one joins it. Skyrun adds arcade flight runs over 5 drawn lands to RPG Maker MZ, where the enemies in your own database fly at the camera in waves.
 
 AI disclosure: AI Assisted, Code, Graphics
 
