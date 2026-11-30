@@ -1,11 +1,12 @@
-# Skyrun: arcade flight runs in 5 drawn lands for RPG Maker MZ — Documentation
+# Skyrun — pseudo-3D flight sequences where your own enemies come at the camera — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Skyrun: arcade flight runs in 5 drawn lands for RPG Maker MZ  
+**Product:** Skyrun — pseudo-3D flight sequences where your own enemies come at the camera  
 **Engine:** RPG Maker MZ  
-**Docs published:** 2026-11-28
+**Store page:** https://csaf.itch.io/skyrun  
+**Docs published:** 2026-11-30
 
 
 ---
