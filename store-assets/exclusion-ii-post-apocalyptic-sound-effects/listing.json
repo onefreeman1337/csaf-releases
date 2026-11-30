@@ -1,0 +1,69 @@
+{
+  "title": "Exclusion II: 308 Post Apocalyptic Sound Effects",
+  "slug": "exclusion-ii-post-apocalyptic-sound-effects",
+  "priceUSD": 14.99,
+  "priceTier": "premium",
+  "shortText": "308 post apocalyptic sound effects: anomaly fields, a detector, the emission and looting.",
+  "tags": [
+    "sound-effects",
+    "post-apocalyptic",
+    "survival",
+    "apocalypse",
+    "radiation",
+    "looting",
+    "asset-pack",
+    "royalty-free",
+    "wav",
+    "ogg"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 448,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $19.99.</p>\n<p>Exclusion II is 308 royalty free post apocalyptic sound effects for Godot, Unity, GameMaker and any engine, in 3 packs.</p>\n<p><img src=\"{{IMG:gif_1_exclusion2.gif}}\" alt=\"The three packs: Anomalies, Emission and Haul, then each pack's plates drawn from its own files\"></p>\n<p>An exclusion zone game needs more after the Geiger counter: hazards the player can hear before they see them, the storm that sends everyone underground, and the looting that fills the hours between. Each pack is built as structure a game wires to its systems: grids, ladders and lifecycles.</p>\n<h3>Anomalies: fields, the detector and artifacts (103 sounds)</h3>\n<p>Five anomaly fields (a gravity well, an electric field, a heat field, a chemical mist and a spatial rift), each a stackable bed and detail loop, in a 3 by 5 grid of what happens: at the edge, triggered and discharging. A detector ladder of eight loops from far away to right on top of a find, its power, idle and dying battery; the thrown bolt by what it lands on; five artifacts picked up and carried; a lead lined case.</p>\n<p><img src=\"{{IMG:anomalies_detector_ladder_and_field_grid.png}}\" alt=\"Anomalies plate drawn from the pack's own files\"></p>\n<h3>Emission: the storm, the siren and the shelter (102 sounds)</h3>\n<p>The emission as a lifecycle from the first warning to the aftermath, the sky as five loops from calm to the wave overhead, one siren heard near and far away with its motor, and a 3 by 3 grid of a boom, a crack and a long roll heard in the open, indoors and in a bunker. The pressure from a weight to a ringing, the shelter hatch, six alert tones, the shelter shaking and ash fall.</p>\n<p><img src=\"{{IMG:emission_storm_ladders_and_sky_grid.png}}\" alt=\"Emission plate drawn from the pack's own files\"></p>\n<h3>Haul: scavenging, containers and loot (103 sounds)</h3>\n<p>A 5 by 3 rummage grid: rubble, a scrap heap, a wrecked car, a rotten crate and a cloth heap, each searched by hand, with a crowbar and with a boot. Seven containers opened, searched and closed (an ammo can, a footlocker, a medicine cabinet, a car trunk, a fridge, a rucksack, a wall safe), loot by item class, a pack from light to overloaded and two search loops.</p>\n<p><img src=\"{{IMG:haul_pack_ladder_and_rummage_grid.png}}\" alt=\"Haul plate drawn from the pack's own files\"></p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 42 seamless loops with loop points in both formats, import notes for six engines. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code with no samples, recordings or generative audio model; the code and the cover were made with AI tools. There is no breathing or voice anywhere in the volume.</p>\n<h3>Try it free</h3>\n<p>The free demo holds under a tenth of each pack, the first take from its groups, free to use in your game.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "gif_1_exclusion2.gif",
+    "anomalies_detector_ladder_and_field_grid.png",
+    "emission_storm_ladders_and_sky_grid.png",
+    "haul_pack_ladder_and_rummage_grid.png"
+  ],
+  "builtFrom": {
+    "kits": 3,
+    "sounds": 308,
+    "loops": 42,
+    "checks": 2848,
+    "per": [
+      {
+        "dir": "Anomalies",
+        "short": "Anomalies",
+        "sounds": 103,
+        "loops": 24,
+        "title": "Exclusion II Anomalies: Anomaly Field, Detector and Artifact Sound Effects"
+      },
+      {
+        "dir": "Emission",
+        "short": "Emission",
+        "sounds": 102,
+        "loops": 16,
+        "title": "Exclusion II Emission: Emission Storm, Siren and Shelter Sound Effects"
+      },
+      {
+        "dir": "Haul",
+        "short": "Haul",
+        "sounds": 103,
+        "loops": 2,
+        "title": "Exclusion II Haul: Scavenging, Container and Loot Sound Effects"
+      }
+    ]
+  }
+}
