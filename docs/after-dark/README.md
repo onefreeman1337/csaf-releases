@@ -5,7 +5,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** After Dark  
 **Engine:** RPG Maker MZ  
-**Store page:** https://csaf.itch.io/mz-plugin-library  
+**Store page:** https://csaf.itch.io/after-dark  
 **Docs published:** 2026-11-30
 
 
