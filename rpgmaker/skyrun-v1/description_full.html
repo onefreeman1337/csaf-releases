@@ -1,0 +1,43 @@
+<p><em>Also inside the <a href="https://csaf.itch.io/mz-plugin-library">MZ Plugin Library</a>: every CSAF MZ plugin in one download, and every new one joins it.</em></p>
+<p>Skyrun adds arcade flight runs over 5 drawn lands to RPG Maker MZ, where the enemies in your own database fly at the camera in waves.</p>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTQ4NzA1Ni8zMzA4NjQ0NC5naWY=/original/nNiEHA.gif" alt="An airship flies low over a drawn land toward the horizon while enemy battlers fly out of the distance at the camera"></p>
+<p>Three raw JavaScript plugin files, no image files. Nothing is loaded but your own battler images: the sky, the sun, the far ridge, the ground rushing toward the camera, the scenery, the airship, the shots and the record are drawn by the plugin. Licence: use it in any commercial or free RPG Maker project, no royalty; the source may not be redistributed as a plugin pack.</p>
+<hr>
+<h3>Compatibility: the question you actually have</h3>
+<p><strong>Tested against RPG Maker MZ with the stock scripts unmodified</strong>, verified by running the plugin in the real engine rather than only in tests.</p>
+<p><strong>Plugin Manager order:</strong></p>
+<ol>
+<li><code>SkyrunCore.js</code>: Skyrun core: the rules of a flight run (no drawing): waves, shots, hits in depth, the boss.</li>
+<li><code>SkyrunDraw.js</code>: Skyrun drawing: the five lands, the sky, the ground's stripes and haze, all drawn from code.</li>
+<li><code>Skyrun.js</code>: Skyrun: flight sequences: your airship over a drawn land, your own enemies flying at the camera, a boss at the end.</li>
+</ol>
+<p>This order reads sensibly in the list and <strong>nothing depends on it</strong>: <code>Skyrun.js</code> finds the other two the first time a flight opens, so any order works, including <code>Skyrun.js</code> first (the order the in-engine tests load them in). The flight is its own scene, so it does not stand in the way of map, menu or battle plugins; it draws your enemies from their battler images and loads nothing else.</p>
+<p><strong>It patches no core RPG Maker method at all</strong>, so there is nothing of anyone else's for it to collide with.</p>
+
+<h2>The run</h2>
+<ul>
+<li>The party's airship flies low over a checkerboard ground that slides as you steer, with haze toward the horizon and a shadow under every flyer.</li>
+<li>Five lands: sea, plains, desert, snow and a cloud sea, each with its own scenery rushing past.</li>
+<li>Each enemy id in a wave flies as its battler image, swelling as it comes, and fires twice on its way in, aimed at the ship.</li>
+<li>Five flight paths per wave: straight, weave, swoop, spiral or ring.</li>
+<li>A boss closes the run, drawn large and held in front of the ship, firing five-shot volleys.</li>
+<li>A hit is decided where a shot's depth meets a target's depth, so a target is hit where it is, never where it appears.</li>
+</ul>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTQ4NzA1Ni8zMzA4NjQ5My5wbmc=/original/zdnYgG.png" alt="The five Skyrun lands: sea, plains, desert, snow and cloud sea"></p>
+<h2>In your game</h2>
+<ul>
+<li>One plugin command, Start Flight, from any event: title, land, waves, boss, how many hits the ship can take.</li>
+<li>The outcome, the score and a switch are written before your event continues.</li>
+<li>Arrow keys and OK, or hold the mouse or a finger and the ship steers toward it and fires.</li>
+<li>A seed replays the same run; blank gives a different run every time.</li>
+<li>A small versioned record in the save: runs, wins and the best score.</li>
+</ul>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTQ4NzA1Ni8zMzA4NjUwMy5wbmc=/original/bdjylZ.png" alt="A boss drawn large over the desert, firing a five-shot volley at the airship"></p>
+<h2>More from the same studio</h2>
+<ul>
+<li><a href="https://csaf.itch.io/mz-arcade-nights">Arcade Nights</a>: falling block duels, boulder caves and boxing.</li>
+<li><a href="https://csaf.itch.io/cloudshadow">Cloudshadow</a>: weather that throws a real shadow on your maps.</li>
+<li><a href="https://csaf.itch.io/vista">Vista</a>: generated battle backgrounds.</li>
+<li><a href="https://csaf.itch.io/voyage-core">Voyage Core</a>: sea travel, wind and cargo.</li>
+</ul>
+<p>Made by Core Systems Asset Factory. The code and drawing are AI-written and tested in the MZ engine; the battlers in the screenshots are our own Deepwarren demo set, a separate pack, not included.</p>
