@@ -1,0 +1,60 @@
+<p><em>Also inside the <a href="https://csaf.itch.io/mz-plugin-library">MZ Plugin Library</a>: every CSAF MZ plugin in one download, and every new one joins it.</em></p>
+<p>Arcade Nights adds 3 complete arcade minigames to RPG Maker MZ, cast from your own NPC faces, walking sprites and enemy battlers.</p>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTQ4NjkxNi8zMzA4NTYwOC5naWY=/original/8QdtU2.gif" alt="Scree, Rockfall and Southpaw running in RPG Maker MZ"></p>
+<p>Ten raw JavaScript plugin files, no image files. Every board, piece, cave, ring, glove and letter is drawn by the plugins. Each game is one plugin command from any event, and its result lands in your variables, a switch and a common event. Licence: use it in any commercial or free RPG Maker project, no royalty; the source may not be redistributed as a plugin pack.</p>
+<hr>
+<h3>Compatibility: the question you actually have</h3>
+<p><strong>Tested against RPG Maker MZ with the stock scripts unmodified</strong>, verified by running the plugin in the real engine rather than only in tests.</p>
+<p><strong>Plugin Manager order:</strong></p>
+<ol>
+<li><code>ArcadeNightsCore.js</code>: Arcade Nights shared core: drawn lettering, colour, results and wagers for the Arcade Nights minigames. Install first.</li>
+<li><code>ScreeCore.js</code>: Arcade Nights / Scree duel engine: the three falling-block rule sets, garbage and the computer opponent. Needed by Scree.js.</li>
+<li><code>ScreeDraw.js</code>: Arcade Nights / Scree art: the five piece sets, rubble, the carved boards and the duel room, all drawn in code. Needed by Scree.js.</li>
+<li><code>Scree.js</code>: Arcade Nights / Scree: falling-block duels against any NPC (colour chains, threes, lines), on two carved boards, where every clear buries the loser in...</li>
+<li><code>RockfallCore.js</code>: Arcade Nights / Rockfall cave engine: lays out six kinds of cave from a seed, runs the falling rocks, and proves every cave solvable.</li>
+<li><code>RockfallDraw.js</code>: Arcade Nights / Rockfall art: six caves of earth and stone, boulders, cut gems, the exit door and the cave things, all drawn in code.</li>
+<li><code>Rockfall.js</code>: Arcade Nights / Rockfall: dig-and-dodge caves for your own hero. Dig the dirt, take the gems, and the boulders fall when you undermine them.</li>
+<li><code>SouthpawCore.js</code>: Arcade Nights / Southpaw bout engine: tells, punches made from an enemy's own skills, counters, stars, knockdowns and rounds. Needed by Southpaw.js.</li>
+<li><code>SouthpawDraw.js</code>: Arcade Nights / Southpaw art: six rings in perspective, the crowd, ropes, gloves, hearts, stars and the bout's lettering, drawn in code.</li>
+<li><code>Southpaw.js</code>: Arcade Nights / Southpaw: Punch-Out!!-style boxing against any enemy of your database, posed from its own battler image, with your hero fighting from...</li>
+</ol>
+<p>This order reads sensibly in the list and <strong>nothing depends on it</strong>. Each game finds its other files the first time it is played, so any order works, including <code>Scree.js</code> before <code>ScreeCore.js</code> (the alphabetical order the in-engine and fresh-install tests load them in). Install only the games you want: <code>ArcadeNightsCore.js</code> plus that game's three files.</p>
+<p><strong>It patches no core RPG Maker method at all</strong>, so there is nothing of anyone else's for it to collide with.</p>
+
+<h2>Scree: falling-block duels</h2>
+<ul>
+<li>Two boards side by side against any NPC, the opponent's face lit between them.</li>
+<li>Three rule sets: colour chains, threes and lines. Five piece sets and three rooms.</li>
+<li>Every clear sends rubble that buries the other board.</li>
+<li>A computer opponent at four strengths with three temperaments: chainer, rusher, careful.</li>
+<li>Margin time speeds the fall after 90 seconds, so every duel ends.</li>
+</ul>
+<h2>Rockfall: dig-and-dodge caves</h2>
+<ul>
+<li>Your actor's own walking sprite digs. Boulders and gems fall and roll when undermined.</li>
+<li>Six caves of different structure: mine, ice, crypt, crystal, lava and flooded.</li>
+<li>Every cave is played by the plugin's own autopilot first, so the gem quota is always reachable.</li>
+</ul>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTQ4NjkxNi8zMzA4NTcwNi5wbmc=/original/o3n2fX.png" alt="The six Rockfall caves"></p>
+<h2>Southpaw: boxing</h2>
+<ul>
+<li>Any enemy of your database steps into the ring, posed from its own battler image as a bending mesh.</li>
+<li>Its punches come from its own skills. Read the tell, counter it, earn stars, throw a star punch.</li>
+<li>Your hero fights from behind with drawn gloves. Six rings, rounds, knockdowns, KO and TKO.</li>
+</ul>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTQ4NjkxNi8zMzA4NTc1OS5wbmc=/original/VQ3K6L.png" alt="The six Southpaw rings"></p>
+<h2>Results, wagers and saves</h2>
+<ul>
+<li>Won or lost, best chain, score, gems taken, knockdowns: written to the variables you choose.</li>
+<li>Gold wagers, prizes and items. A small versioned record of plays and bests in the save.</li>
+<li>Demo mode lets the computer play, for an attract screen or a tavern cabinet.</li>
+</ul>
+<h2>More minigames from the same studio</h2>
+<ul>
+<li><a href="https://csaf.itch.io/tilestack">Tilestack</a>: mahjong solitaire stacks.</li>
+<li><a href="https://csaf.itch.io/bout">Bout</a>: side-on fights from your battler sheets.</li>
+<li><a href="https://csaf.itch.io/ascent">Ascent</a>: climbing runs on a drawn wall.</li>
+<li><a href="https://csaf.itch.io/schuss">Schuss</a>: downhill ski runs.</li>
+<li><a href="https://csaf.itch.io/jigsaw">Jigsaw</a>: jigsaw puzzles cut from your pictures.</li>
+</ul>
+<p>Made by Core Systems Asset Factory. The code and drawing are AI-written and tested in the MZ engine; the art in the screenshots is our own.</p>
