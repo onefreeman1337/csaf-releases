@@ -1,0 +1,70 @@
+{
+  "title": "Tamer's Call: 360 Monster Taming Sound Effects",
+  "slug": "tamers-call-monster-taming-sound-effects",
+  "priceUSD": 14.99,
+  "priceTier": "premium",
+  "shortText": "360 monster taming sound effects: the catch, battle flow, 30 creature cries, evolution.",
+  "tags": [
+    "sound-effects",
+    "monster-taming",
+    "creature-collector",
+    "monsters",
+    "jrpg",
+    "turn-based",
+    "retro",
+    "asset-pack",
+    "royalty-free",
+    "ogg"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 450,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $19.99.</p>\n<p>Tamer's Call is 360 royalty free monster taming sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, in 3 packs.</p>\n<p><img src=\"{{IMG:gif_1_tamerscall.gif}}\" alt=\"The three packs: Capture, Battle and Cries, then each pack's plates drawn from its own files\"></p>\n<p>A creature collector needs a sound for everything the player does, outside the fight and inside it, and a voice for every creature. Every sound here is built in one handheld register (pulse waves, a triangle and clocked noise, volume stepped at 60 frames a second, band limited and on a 12 bit grid, measured on every file) and laid out as structure a game wires to its systems: grids, ladders and lifecycles.</p>\n<h3>Capture: the catch and the overworld (124 sounds)</h3>\n<p>The catch as a lifecycle (the throw, the orb opening, the draw in, the landing, the click or the break out) with four shakes as a ladder, each tenser and brighter, plus a critical spin and a miss. Companions sent out and recalled, the party, the storage box and the healing station with a loop each, ten items, nine field moves, tall grass, ledges, doors and a save.</p>\n<p><img src=\"{{IMG:capture_shake_ladder_and_lifecycles.png}}\" alt=\"Capture plate drawn from the pack's own files\"></p>\n<h3>Battle: the fight from flash to level up (127 sounds)</h3>\n<p>Encounter flashes for a wild creature, a rival and a boss. A 3 by 9 hit grid: nine elements, each resisted, normal and strong, so a game picks the file from the element and the effectiveness it already computes. Stat stages up and down as six rung ladders, six status conditions inflicted and cured, a low health alarm loop, an experience fill loop, level up, faint, switch, learning a move, fleeing and the battle menu.</p>\n<p><img src=\"{{IMG:battle_stat_ladders_and_hit_grid.png}}\" alt=\"Battle plate drawn from the pack's own files\"></p>\n<h3>Cries: 30 creatures and their evolution (109 sounds)</h3>\n<p>Ten creature lines in three stages each, from a first form chirp to a final form roar, two takes for every creature and a faint for each. The evolution as a lifecycle with a glow ladder of five loops that speed up to the change, an egg that wobbles, cracks and hatches, and a rare variant sparkle.</p>\n<p><img src=\"{{IMG:cries_glow_ladder_and_cry_grid.png}}\" alt=\"Cries plate drawn from the pack's own files\"></p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 10 seamless loops with loop points in both formats, import notes for six engines. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code with no samples, recordings or generative audio model; the code and the cover were made with AI tools. There is no music and no voice anywhere in the volume, and no sound copies an existing game.</p>\n<p>The documentation, with the full file list and import notes for each engine, is on <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/tamers-call-monster-taming-sound-effects/README.md\">GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds under a tenth of each pack, free to use in your game.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "gif_1_tamerscall.gif",
+    "capture_shake_ladder_and_lifecycles.png",
+    "battle_stat_ladders_and_hit_grid.png",
+    "cries_glow_ladder_and_cry_grid.png"
+  ],
+  "builtFrom": {
+    "kits": 3,
+    "sounds": 360,
+    "loops": 10,
+    "checks": 3285,
+    "per": [
+      {
+        "dir": "Capture",
+        "short": "Capture",
+        "sounds": 124,
+        "loops": 3,
+        "title": "Tamer's Call Capture: Capture, Companion and Field Sound Effects"
+      },
+      {
+        "dir": "Battle",
+        "short": "Battle",
+        "sounds": 127,
+        "loops": 2,
+        "title": "Tamer's Call Battle: Monster Battle Flow Sound Effects"
+      },
+      {
+        "dir": "Cries",
+        "short": "Cries",
+        "sounds": 109,
+        "loops": 5,
+        "title": "Tamer's Call Cries: Creature Cry and Evolution Sound Effects"
+      }
+    ]
+  },
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/tamers-call-monster-taming-sound-effects/README.md"
+}
