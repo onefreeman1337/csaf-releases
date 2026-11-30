@@ -5,7 +5,8 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Pocketful: 432 Modern-Day Item Icons  
 **Engine:** Cross-engine UI/GUI kits generated from ONE theme spec by Kernel/ui/uikit_gen.js: pixel (hard pixels, palette-closed) and HD (SVG via headless Chrome) atlases + per-cell PNGs + atlas.json, exported as a Godot 4 Theme + self-screenshotting demo, Unity .meta spriteBorder + USS, Unreal margin CSV, GameMaker nine-slice JSON, RPG Maker MZ 192x192 Window.png and a Ren'Py gui/ set; PROVEN by Wings/UIKits/Tools/uikit_gate.js (stretch test at five sizes with zero edge drift, native redraw match, the widget x state matrix counted, contrast >= 4.5:1, a headless Godot screenshot the agent then LOOKS at). See Wings/UIKits/CLAUDE.md.  
-**Docs published:** 2026-11-27
+**Store page:** https://csaf.itch.io/ui-glyphs-pixel-game-icons  
+**Docs published:** 2026-11-30
 
 
 ---
@@ -22,7 +23,7 @@ Every icon is drawn at 32 x 32. Its 16 x 16 version was reduced from that drawin
 
 ## Every icon is a different item
 
-All 432 icons were looked at one by one. Frames with defects were removed before packing: garbled lettering on packaging, objects that read as one named brand, and featureless frames. Some different items share an outline: pens, keys and screwdrivers all lie on the same diagonal, and many bottles share one shape. Our near-duplicate check (a 9 x 8 greyscale outline hash, the strictest one we run) finds 335 of the 432 icons with no outline twin anywhere in the pack; `atlas/atlas.json` marks those `"pairFree": true`. The other 97 are different items that share an outline with at least one sibling (a ballpoint pen and a screwdriver, a credit card and a train ticket).
+All 432 icons were looked at one by one. Frames with defects were removed before packing: garbled lettering on packaging, objects that read as one named brand, and featureless frames. Some different items share an outline: pens, keys and screwdrivers all lie on the same diagonal, and many bottles share one shape. Our near-duplicate check (a 9 x 8 greyscale outline hash, the strictest one we run) finds 239 of the 432 icons with no outline twin anywhere in the pack; `atlas/atlas.json` marks those `"noTwin": true`. The other 193 are different items that share an outline with at least one sibling (a ballpoint pen and a screwdriver, a credit card and a train ticket). If you want a ready-made pick with no two look-alikes, take the 335 of the 432 icons marked `"pairFree": true`: no two of them share an outline (some of them do share one with an icon outside that set).
 
 No icon carries a brand name, a logo or written words; the only marks are a clock face, keypad dots and small symbols.
 
@@ -33,7 +34,7 @@ No icon carries a brand name, a logo or written words; the only marks are a cloc
 | `png/32/<category>/<id>.png` | 432 icons at 32 x 32, one PNG each |
 | `png/16/<category>/<id>.png` | 378 icons at 16 x 16, one PNG each |
 | `atlas/atlas_32.png`, `atlas/atlas_16.png` | every icon on one sheet per size, 16 columns: 512 x 864 and 256 x 432 |
-| `atlas/atlas.json` | the index: id, name, category, PNG paths, both atlas rectangles, MZ icon index and `pairFree` of every icon |
+| `atlas/atlas.json` | the index: id, name, category, PNG paths, both atlas rectangles, MZ icon index, `pairFree` and `noTwin` of every icon |
 | `palette.json` | the 55 colours every opaque pixel uses, as 13 ramps |
 | `godot/` | a Godot 4 project: both atlases, one AtlasTexture `.tres` per icon per size, and a demo scene that shows all 432 and the 378 small ones |
 | `unity/` | both atlases with their `.meta`: Sprite (Multiple), one named sprite per icon, Point filter, 32 or 16 pixels per unit |
