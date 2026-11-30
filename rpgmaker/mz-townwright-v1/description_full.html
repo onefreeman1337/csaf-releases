@@ -1,0 +1,34 @@
+<p><em>Also inside the <a href="https://csaf.itch.io/mz-plugin-library">MZ Plugin Library</a>: every CSAF MZ plugin in one download, and every new one joins it.</em></p>
+<p>Townwright is an RPG Maker MZ plugin that lays out 6 kinds of town from a seed and draws them with your own tileset. Two plugin files, no tile art to install, commercial use with no royalty. <a href="https://github.com/onefreeman1337/csaf-releases/blob/main/docs/townwright/README.md">Read the documentation before you buy.</a></p>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTQ4NzUwMS8zMzA4OTM5MS5naWY=/original/TPMc9e.gif" alt="One blank map redrawn as town after town: three new market towns from the F6 key, then a fishing village, a hamlet, a walled burgh, a crossroads and a mining camp from Shift+F6"></p>
+<p><em>These pictures use our own Verdant tile packs, because MZ's stock art is not ours to show. In your game every tile comes from the tileset your map already uses, and the stock Outside sheets work on day one.</em></p>
+<p>A town is the map everyone has to draw and nobody wants to draw twenty times. The map generators we read either stop at the town gate or ask you to draw every house first. Townwright starts there: put one note on a blank map, walk onto it, and there is a place, with nothing drawn by hand first: no base map, no template, no building stamps.</p>
+<h2>What you get</h2>
+<ul>
+<li><strong>6 kinds of town, 6 different plans:</strong> a market town with a square and back streets, a fishing village on a quay with jetties, a hill hamlet round one lane and a pond, a walled burgh with terraces and a keep, a crossroads inn in open fields, and a mining camp under a rock face.</li>
+<li><strong>17 kinds of building:</strong> inns, shops, chapels, smithies, barns and more, with side wings and front gables, so a street does not read as a row of boxes.</li>
+<li><strong>Your events find their own places.</strong> Tag an event <code>&lt;Town Door: inn&gt;</code> and it stands on the inn's door in whatever town gets laid out. Also the next free door, the square, a lane, a garden, the mine, or where a road leaves the map.</li>
+<li><strong>The way back works.</strong> Leave a house and the player lands on the door they went in by, wherever the interior's exit points.</li>
+<li><strong>Keep it live or keep it forever.</strong> A live town is redrawn from its seed each time the map loads, and takes no space in a save. Or press F7 in playtest and it is written to the map file as an ordinary map you can open and edit.</li>
+<li><strong>Keep what you drew.</strong> Paint a region and the town is laid around that part of your map.</li>
+<li><strong>F6 for another town,</strong> Shift+F6 for another kind, until you like one.</li>
+</ul>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTQ4NzUwMS8zMzA4OTQwNi5wbmc=/original/3sgm%2FB.png" alt="Six whole town maps side by side on one tileset: a market town, a fishing village on a blue shore, a hamlet with a pond under a cliff, a burgh inside a stone wall, a crossroads in open country, and a mining camp under a rock face"></p>
+<h2>How it reads your tileset</h2>
+<p>MZ declares which pages hold roofs, walls and water, so those are found on any tileset, and ground and roads are read from the colours of the A2 page. Doors, windows, trees and barrels are small pictures on the B to E pages: on the stock Outside sheets and on our Verdant pages named in the guide they are known tile by tile, and on any other sheet they are a guess. F10 shows you what was found, and one line in the tileset's note corrects it. Passability stays your tileset's own: set its Passage in the database.</p>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTQ4NzUwMS8zMzA4OTQyMi5wbmc=/original/rp08zt.png" alt="A market town map with five places ringed and labelled with the note that puts an event there: the inn's door, the chapel's door, a shop's door, the square, and the road out to the south"></p>
+<h2>How it runs</h2>
+<p>A town is laid out while its map loads and is ordinary tile data after that. Measured in the real engine on a market town, in its square: 11 draw calls a frame against 10 on a plain map with the plugin installed, and no texture uploads. Every kind is swept over 40 seeds at four map sizes, and in those 960 towns every door can be walked to from the way in, by MZ's own passability.</p>
+<!--COMPAT:start-->
+<hr>
+<h3>Compatibility: the question you actually have</h3>
+<p><strong>Tested against RPG Maker MZ with the stock scripts unmodified</strong>, verified by running the plugin in the real engine rather than only in tests.</p>
+<p><strong>Plugin Manager order:</strong> <code>TownwrightCore.js</code>, <code>Townwright.js</code>. Any order works.</p>
+
+<p><strong>Core methods extended: 4 by saved-original prototype extension, <em>none replaced</em>:</strong> <code>Game_System.prototype.initialize</code>, <code>Game_Player.prototype.reserveTransfer</code>, <code>Game_Player.prototype.performTransfer</code>, <code>Scene_Map.prototype.start</code>.</p>
+<p>Tested in RPG Maker MZ 1.10.0 with Strew and Wrack installed beside it, on the same map. Untested: pixel movement, map-scroll wrap, VisuStella Events &amp; Movement Core. Another plugin that rewrites map tiles as a map loads may clash on a town map; maps with no town note are left alone.</p>
+<p><strong>It also extends one method on a core singleton, the same way: original saved and called through:</strong> <code>DataManager.isMapLoaded</code>. Another plugin patching that one keeps working.</p>
+<hr>
+<!--COMPAT:end-->
+<p><strong>From the same studio:</strong> <a href="https://csaf.itch.io/wrack">Wrack</a> burns or ruins the town you just made, tile by tile. <a href="https://csaf.itch.io/strew">Strew</a> dresses it with flowers and debris. <a href="https://csaf.itch.io/township">Township</a> gives its people a day. The tiles in these pictures are <a href="https://csaf.itch.io/verdant-09-town">Verdant 09 Town</a>, <a href="https://csaf.itch.io/verdant-45-walls-roofs">Verdant 45 Walls &amp; Roofs</a>, <a href="https://csaf.itch.io/verdant-01-overworld">Verdant 01 Overworld</a>, <a href="https://csaf.itch.io/verdant-04-tidewater">Verdant 04 Tidewater</a> and Verdant 8-Bit (in the <a href="https://csaf.itch.io/verdant-retro-library">Verdant Retro Library</a>).</p>
+<p>Code written with AI assistance. The tile art in these pictures is our own and was made with AI assistance. The plugin ships no art.</p>
