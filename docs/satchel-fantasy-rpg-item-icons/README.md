@@ -5,7 +5,8 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Satchel: 794 Fantasy RPG Item Icons  
 **Engine:** Cross-engine UI/GUI kits generated from ONE theme spec by Kernel/ui/uikit_gen.js: pixel (hard pixels, palette-closed) and HD (SVG via headless Chrome) atlases + per-cell PNGs + atlas.json, exported as a Godot 4 Theme + self-screenshotting demo, Unity .meta spriteBorder + USS, Unreal margin CSV, GameMaker nine-slice JSON, RPG Maker MZ 192x192 Window.png and a Ren'Py gui/ set; PROVEN by Wings/UIKits/Tools/uikit_gate.js (stretch test at five sizes with zero edge drift, native redraw match, the widget x state matrix counted, contrast >= 4.5:1, a headless Godot screenshot the agent then LOOKS at). See Wings/UIKits/CLAUDE.md.  
-**Docs published:** 2026-11-23
+**Store page:** https://csaf.itch.io/ui-glyphs-pixel-game-icons  
+**Docs published:** 2026-11-30
 
 
 ---
@@ -18,7 +19,7 @@ Made by Core Systems Asset Factory. The art is AI-generated (see LICENSE.txt).
 
 ## Every icon is a different item
 
-All 794 icons were looked at one by one; frames with defects (garbled lettering, empty or featureless frames) and any item drawn twice were removed before packing. Some different items share an outline: sixty swords all lie on the same diagonal, and six potions share one bottle in six colours. Our near-duplicate check (a 9 x 8 greyscale outline hash, the strictest one we run) finds 449 of the 794 icons with no outline twin anywhere in the pack; `atlas/atlas.json` marks those `"pairFree": true`. The other 345 are different items that share an outline with at least one sibling (a frost sword and a flame sword, a red and a blue mana vial).
+All 794 icons were looked at one by one; frames with defects (garbled lettering, empty or featureless frames) and any item drawn twice were removed before packing. Some different items share an outline: sixty swords all lie on the same diagonal, and six potions share one bottle in six colours. Our near-duplicate check (a 9 x 8 greyscale outline hash, the strictest one we run) finds 237 of the 794 icons with no outline twin anywhere in the pack; `atlas/atlas.json` marks those `"noTwin": true`. The other 557 are different items that share an outline with at least one sibling (a frost sword and a flame sword, a red and a blue mana vial). If you want a ready-made pick with no two look-alikes, take the 449 of the 794 icons marked `"pairFree": true`: no two of them share an outline (some of them do share one with an icon outside that set).
 
 ## What is inside
 
@@ -26,7 +27,7 @@ All 794 icons were looked at one by one; frames with defects (garbled lettering,
 | --- | --- |
 | `png/32/<category>/<id>.png` | 794 icons at 32 x 32, one PNG each |
 | `atlas/atlas_32.png` | every icon on one sheet, 16 columns, 512 x 1600 |
-| `atlas/atlas.json` | the index: id, name, category, PNG path, atlas rectangle, MZ icon index and `pairFree` of every icon |
+| `atlas/atlas.json` | the index: id, name, category, PNG path, atlas rectangle, MZ icon index, `pairFree` and `noTwin` of every icon |
 | `palette.json` | the 56 colours every opaque pixel uses, as 13 ramps |
 | `godot/` | a Godot 4 project: the atlas, one AtlasTexture `.tres` per icon, and a demo scene that shows all 794 |
 | `unity/` | the atlas with its `.meta`: Sprite (Multiple), one named sprite per icon, Point filter, 32 pixels per unit |
