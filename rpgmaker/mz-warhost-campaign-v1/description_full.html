@@ -1,0 +1,42 @@
+<p><em>Also inside the <a href="https://csaf.itch.io/mz-plugin-library">MZ Plugin Library</a>: every CSAF MZ plugin in one download, and every new one joins it.</em></p>
+<p>Warhost Campaign adds three drawn war scenes to RPG Maker MZ in one download of 8 plugin files: a siege, a war camp and a campaign map, all carrying the same army.</p>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTQ4NDYyNC8zMzA3MDg5NS5naWY=/original/lNZ0MS.gif" alt="One campaign in MZ: recruits walk to their regiments' banners in a drawn war camp, the host's banner token marches to Eastwatch on a drawn campaign map, the Storm Host comes with a siege tower and the defenders choose fire arrows, the tower burns, the war record reads victory, and the map counts 173 men home"></p>
+<p>Three parts, 8 raw JavaScript plugin files, no image files: every soldier, banner, wall, tent and map is drawn in code. Each part works alone; together the camp raises the army, the map marches it and the siege fights at the walls. Licence: any commercial or free RPG Maker project, no royalty; no redistribution of the source.</p>
+<hr>
+<h3>Compatibility: the question you actually have</h3>
+<p><strong>Tested against RPG Maker MZ with the stock scripts unmodified</strong>, verified by running the plugin in the real engine rather than only in tests.</p>
+<p><strong>Plugin Manager order:</strong></p>
+<ol>
+<li><code>WarhostCore.js</code>: Warhost core: the army battle simulation (no drawing). Used by all three parts (and by Warhost 1.1, a separate plugin). Put it anywhere in the list.</li>
+<li><code>WarhostDraw.js</code>: Warhost drawing: soldiers, banners, battlefields and the war record, all drawn from code. Used by all three parts (and by Warhost 1.1, a separate plugin).</li>
+<li><code>WarhostSiegeCore.js</code>: Warhost Siege core: the rules of a siege battle (no drawing). Needs WarhostCore.js. Required by WarhostSiege.js. Put it anywhere in the list.</li>
+<li><code>WarhostSiege.js</code>: Warhost Siege: storm or hold a drawn fortress with armies of drawn soldiers.</li>
+<li><code>WarhostMusterCore.js</code>: Warhost Muster rules: the war camp's regiments, the recruits, the order of battle. Required by WarhostMuster.js.</li>
+<li><code>WarhostMuster.js</code>: Warhost Muster: a drawn war camp: fill your regiments from the recruits, choose who marches and set the order of battle.</li>
+<li><code>WarhostMarchCore.js</code>: Warhost March rules: strongholds, roads, hosts on the march and the meetings that open a battle. Required by WarhostMarch.js.</li>
+<li><code>WarhostMarch.js</code>: Warhost March: a drawn campaign map: your host's banner marches between strongholds, and every meeting on the road opens a battle or a siege.</li>
+</ol>
+<p>This order reads sensibly in the list and <strong>nothing depends on it</strong>: each scene finds its core and the two shared Warhost files the first time it opens. The in-engine test installs the volume from its zip and runs the camp, the map and the siege with the files in this order, in reverse and shuffled, and with each part turned off. Turn on only the parts you want: each part needs its own two files and the two shared ones. <code>WarhostCore.js</code> and <code>WarhostDraw.js</code> are the same files Warhost 1.1 ships: if you own Warhost, keep one copy. Each part adds its own scene and patches nothing in MZ's own code.</p>
+<p><strong>It patches no core RPG Maker method at all</strong>, so there is nothing of anyone else's for it to collide with.</p>
+
+<h2>Warhost Siege: storm or hold the wall</h2>
+<ul>
+<li>A curtain wall with towers and a gate, painted from a seed. Attack with ladders, a ram or a siege tower; defend by pushing the ladders down, pouring oil at the gate or shooting fire arrows.</li>
+<li>The siege plays out soldier by soldier, a war record closes it, and the survivors go back into your variables.</li>
+</ul>
+<h2>Warhost Muster: the war camp</h2>
+<ul>
+<li>A tent and a banner for each regiment. Send recruits from the table and every man walks to his banner.</li>
+<li>Choose who marches and who stays, set the order of battle on a drawn map of the field, and break camp: each regiment's soldiers go into its own variable.</li>
+</ul>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTQ4NDYyNC8zMzA3MDk1Ni5wbmc=/original/1PlnaZ.png" alt="Four frames from one run in MZ: the war camp with six regiments, the campaign map with the same 194 men as the host, the camp's regiments holding the wall in Warhost Siege, and the map after the victory with 173 men"></p>
+<h2>Warhost March: the campaign map</h2>
+<ul>
+<li>Coast, hills, woods, rivers, roads and up to 16 strongholds, each side's ground washed in its banner's colour. Your host and every enemy host is a banner token.</li>
+<li>March one road a day, then the enemy marches. A meeting at walls opens Warhost Siege; the map takes back exactly the survivors.</li>
+</ul>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTQ4NDYyNC8zMzA3MTAwNC5wbmc=/original/jJTnzm.png" alt="Warhost March: a drawn campaign map of a moor with seven strongholds, each side's ground washed in its banner colour, the road to a besieged fort lit in gold"></p>
+<h2>Tested together</h2>
+<p>Installed from this download into a blank MZ 1.10.0 project: a camp mustered, the map opened with that army, a siege fought and won, and the camp opened again at the survivors, with no soldier made anywhere. The checks pass in three plugin orders and with each part turned off.</p>
+<p>Field battles on screen need <a href="https://csaf.itch.io/warhost">Warhost 1.1</a>, a separate plugin and not in this download; without it, battles in the open are fought off screen by the rules in the included WarhostCore.js. All three parts are also inside the <a href="https://csaf.itch.io/mz-plugin-library">MZ Plugin Library</a>, byte for byte, and the Library carries Warhost 1.1 too.</p>
+<p>Made by Core Systems Asset Factory. The code was written with AI assistance and tested in the MZ engine.</p>
