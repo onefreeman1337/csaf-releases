@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 855 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 856 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-11-30T00:40:29.925Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-11-30T14:38:47.334Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -2566,7 +2566,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## RPG Maker MZ plugins
 
-Plugins for RPG Maker MZ, shipped as readable JavaScript source. 132 products.
+Plugins for RPG Maker MZ, shipped as readable JavaScript source. 133 products.
 
 ### Ajar - Searchable Furniture for RPG Maker MZ: Drawers, Lids, Sacks and Shelves in Your Own Tileset Open
 
@@ -3597,6 +3597,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/warhost · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/warhost/ · Paid · Engines: RPG Maker
 
 Want the whole set? Warhost is an army battle plugin for RPG Maker MZ and MV: up to 240 drawn figures a side, 4 formations and 5 painted fields, with no image files to import.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Warhost Campaign: 3 Army War Scene Plugins for RPG Maker MZ
+
+Store: https://csaf.itch.io/mz-warhost-campaign · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-warhost-campaign/ · Paid · Engines: RPG Maker
+
+Also inside the MZ Plugin Library: every CSAF MZ plugin in one download, and every new one joins it.
 
 AI disclosure: AI Assisted, Code, Graphics
 
