@@ -1,0 +1,37 @@
+<p><em>Also inside the <a href="https://csaf.itch.io/mz-plugin-library">MZ Plugin Library</a>: every CSAF MZ plugin in one download, and every new one joins it.</em></p>
+<p><strong>Remains is an RPG Maker MZ plugin that leaves 6 kinds of fallen body, over 6 kinds of stain, where your enemies died, struck from their own walking sprites.</strong></p>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTQ4NzE3Ny8zMzA4NzE0NC5naWY=/original/nmH5UT.gif" alt="Fallen enemies lie where they died on an MZ map, struck from their own walking sprites, and decay as the party walks past"></p>
+<p>Mark an event with <code>&lt;Remains&gt;</code>. When it is erased, its own sprite lies down where it stood and stays there: across map changes, saves and loads. Then it ages as the party walks past it.</p>
+<h2>What it draws</h2>
+<ul>
+<li><strong>Six falls</strong>: on its side with the knees drawn up, face down, sprawled, sat slumped with the head lolled, a scorched husk with embers and smoke, frozen standing in a block of ice.</li>
+<li><strong>Six grounds, six shapes</strong>: a blood pool with a smear and drops, ichor with bubbles, a burst of ash, a slime blob with strands, a long oil slick with a rainbow sheen, a star of frost.</li>
+<li><strong>Five stages</strong>: fresh, flies (the colour drains and flies circle; a frozen body cracks and drips instead), picked, bones laid out on the body's own proportions, a faint mark, then gone.</li>
+<li><strong>How it died</strong>: if the last enemy of the battle fell to Fire or Thunder the body is a husk on ash; Ice leaves it frozen; Darkness leaves ichor. The element names are parameters.</li>
+</ul>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTQ4NzE3Ny8zMzA4NzE2MS5wbmc=/original/CGJfHZ.png" alt="The six falls: side, face down, sprawled, slumped, scorched husk, frozen"></p>
+<h2>No new art</h2>
+<p>Every picture is made from the character's own walking sheet when it is first needed. No image ships with the plugin, and the save keeps only where each body lies, about 110 bytes a body.</p>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTQ4NzE3Ny8zMzA4NzE5My5wbmc=/original/%2Bz97RT.png" alt="Remains struck from different walking sprites"></p>
+<h2>For your events</h2>
+<ul>
+<li>A note tag, <code>&lt;Remains: sprawled ichor&gt;</code>, or nothing at all for the defaults.</li>
+<li>Plugin commands: lay an event down, lay any sprite on any tile already aged (a battlefield of bones in one event), age remains (a night at the inn), clear them.</li>
+<li>Chase events and action battle systems call one command, or <code>CsafRemains.lay(eventId, 'husk', 'ash')</code>.</li>
+<li>Bodies never block the way and are never interacted with: they are pictures on the ground below the characters.</li>
+<li>Ages by party steps, minutes of play, or your own day variable.</li>
+</ul>
+<hr>
+<h3>Compatibility: the question you actually have</h3>
+<p><strong>Tested against RPG Maker MZ with the stock scripts unmodified</strong>, verified by running the plugin in the real engine rather than only in tests.</p>
+<p><strong>Plugin Manager order:</strong></p>
+<ol>
+<li><code>PostureCore.js</code>: Posture core: derives sitting, kneeling, lying, sleeping, collapsed, waving and cheering frames from a walking sheet. Place ABOVE Posture.</li>
+<li><code>RemainsCore.js</code>: Remains core: strikes a fallen body, the stain under it and every stage of its decay from a character's own walking sheet. Place ABOVE Remains.</li>
+<li><code>Remains.js</code>: Remains: bodies that stay where they fell, struck from your own sprites, with a ground stain and a decay saved with the game.</li>
+</ol>
+<p>If the order is wrong the game still runs: <code>Remains.js</code> finds <code>RemainsCore.js</code> and <code>PostureCore.js</code> the first time a body is laid (the in-engine and fresh-install tests load <code>Remains.js</code> first). <code>PostureCore.js</code> is the same file Posture and Knack ship, byte for byte: keep one copy.</p>
+<p><strong>Core methods extended: 4 by saved-original prototype extension, <em>none replaced</em>:</strong> <code>Game_Event.prototype.erase</code>, <code>Game_Action.prototype.executeDamage</code>, <code>Spriteset_Map.prototype.createCharacters</code>, <code>Spriteset_Map.prototype.update</code>.</p>
+<p>Because nothing is clobbered, Remains co-exists with other plugins that patch the same seams, including large suites.</p>
+<p><strong>It also extends one method on a core singleton, the same way: original saved and called through:</strong> <code>BattleManager.setup</code>. Another plugin patching that one keeps working.</p>
+<p>Written with AI assistance: code and graphics. Pairs with <a href="https://csaf.itch.io/stricken">Stricken</a> (states shown on the map from your own sprites) and <a href="https://csaf.itch.io/posture">Posture</a> (sit, kneel, lie and sleep).</p>
