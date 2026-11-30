@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 862 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 866 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-11-30T20:40:12.694Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-11-30T22:26:03.529Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -1280,7 +1280,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/sprite-library · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/sprite-library/ · Paid
 
-Buy once, keep every pack that joins. How the future packs work Every new CSAF sprite pack is added here on its launch day. You do not pay again: the files appear in your itch.io library.
+Buy once, keep every pack that joins.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1400,7 +1400,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/wildmark-collection · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/wildmark-collection/ · Paid
 
-Royalty free in commercial games, no credit required. Buy once, keep every Wildmark pack that joins. How the future packs work When a new Wildmark pack comes out, its files are added to this page on launch day.
+Royalty free in commercial games, no credit required. Buy once, keep every Wildmark pack that joins.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1414,7 +1414,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 92 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 93 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -1872,6 +1872,14 @@ Portcullis is 123 dungeon mechanism sound effects in WAV and OGG for Godot, Unit
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Reelhouse 00: 46 Free Casino Sound Effects
+
+Store: https://csaf.itch.io/reelhouse-00-free-casino-sound-effects-sampler · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/reelhouse-00-free-casino-sound-effects-sampler/ · Free · pay what you want
+
+Reelhouse 00 is 46 free casino sound effects in WAV and OGG for Godot, Unity, GameMaker, RPG Maker and any engine, cut from seven paid Reelhouse packs.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Reelhouse Floor: 320 Slot Machine Sound Effects
 
 Store: https://csaf.itch.io/reelhouse-floor-slot-machine-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/reelhouse-floor-slot-machine-sound-effects/ · Paid
@@ -2000,11 +2008,11 @@ Want the whole set? Slackwater is a pack of 129 fishing sound effects for any ga
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Sound Library: All 160 Royalty Free Game Sound Effects Packs + Every New One
+### Sound Library: All 163 Royalty Free Game Sound Effects Packs + Every New One
 
 Store: https://csaf.itch.io/sound-library · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/sound-library/ · Paid
 
-CSAF Sound Library is 21,640 royalty free sound effects in 160 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.
+CSAF Sound Library is 21,957 royalty free sound effects in 163 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2590,7 +2598,15 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## RPG Maker MZ plugins
 
-Plugins for RPG Maker MZ, shipped as readable JavaScript source. 136 products.
+Plugins for RPG Maker MZ, shipped as readable JavaScript source. 138 products.
+
+### After Dark: 3 Horror Scenes for RPG Maker MZ
+
+Store: https://csaf.itch.io/after-dark · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/after-dark/ · Paid · Engines: RPG Maker
+
+Also inside the MZ Plugin Library: every CSAF MZ plugin in one download, and every new one joins it.
+
+AI disclosure: AI Assisted, Code, Graphics, Text
 
 ### Ajar - Searchable Furniture for RPG Maker MZ: Drawers, Lids, Sacks and Shelves in Your Own Tileset Open
 
@@ -3557,6 +3573,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/township · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/township/ · Paid · Engines: RPG Maker
 
 Want the whole set? Township is an NPC daily routine plugin for RPG Maker MZ and MV: 9 plugin commands give every townsperson a real day, overnight shifts included.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Townwright: 6 Kinds of Generated Town for RPG Maker MZ
+
+Store: https://csaf.itch.io/townwright · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/townwright/ · Paid · Engines: RPG Maker
+
+Also inside the MZ Plugin Library: every CSAF MZ plugin in one download, and every new one joins it. Townwright is an RPG Maker MZ plugin that lays out 6 kinds of town from a seed and draws them with your own tileset.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -6444,11 +6468,11 @@ Every CSAF UI kit in one download: 40 kits, 60 themes and 5,517 widgets for Godo
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### UI Kit Sampler: 56 Free Pixel UI Themes
+### UI Kit Sampler: 60 Free Pixel UI Themes
 
 Store: https://csaf.itch.io/ui-kit-sampler-12-free-pixel-ui-themes · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/ui-kit-sampler-12-free-pixel-ui-themes/ · Free · pay what you want · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-A free sampler of 56 pixel art game UI themes for Godot 4, RPG Maker MZ, Unity, Unreal and GameMaker, one from each of our 38 paid UI kits.
+A free sampler of 60 pixel art game UI themes for Godot 4, RPG Maker MZ, Unity, Unreal and GameMaker, one from each of our 40 paid UI kits.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -6706,7 +6730,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## 3D model packs
 
-Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 31 products.
+Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 32 products.
 
 ### Ashfall: 14 Animated PSX Wasteland Raiders and Survivors
 
@@ -6945,6 +6969,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/showa-dusk-psx-japanese-horror-townsfolk · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/showa-dusk-psx-japanese-horror-townsfolk/ · Paid · Engines: Blender
 
 Want the whole set? Showa Dusk is 14 low poly PS1-style residents of a small rural Japanese town after dark, for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Signal: 14 Animated PSX Space Horror Cultist Characters
+
+Store: https://csaf.itch.io/signal-psx-space-horror-cultists · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/signal-psx-space-horror-cultists/ · Paid · Engines: Blender
+
+Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
