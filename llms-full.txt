@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 856 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 858 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-11-30T15:56:43.891Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-11-30T18:58:35.343Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -1176,7 +1176,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/mourncrest-collection · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/mourncrest-collection/ · Paid
 
-Royalty free in commercial games, no credit required. Buy once, keep every Mourncrest pack that joins. How the future packs work When a new Mourncrest pack comes out, its files are added to this page on launch day.
+Royalty free in commercial games, no credit required. Quick facts What it is: 7 Mourncrest undead sprite packs on one page: 32 animated characters, 45 grave goods and 44 portraits, for Godot 4 and RPG Maker MZ.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1414,7 +1414,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 90 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 91 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -1637,6 +1637,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/escapement-clockwork-sfx · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/escapement-clockwork-sfx/ · Paid
 
 Want the whole set? Escapement is 109 clockwork, steam and machine sound effects in WAV and OGG for RPG Maker, Godot, Unity, GameMaker or Unreal. Royalty free, with a free demo.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Exclusion II: 308 Post Apocalyptic Sound Effects
+
+Store: https://csaf.itch.io/exclusion-ii-post-apocalyptic-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/exclusion-ii-post-apocalyptic-sound-effects/ · Paid
+
+Want the whole set? Exclusion II is 308 royalty free post apocalyptic sound effects for Godot, Unity, GameMaker and any engine, in 3 packs.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2138,7 +2146,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 53 products.
+Game music packs. Formats and track counts are stated on each store page. 54 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -2347,6 +2355,14 @@ Store: https://csaf.itch.io/jade-mountains · Our page: https://onefreeman1337.g
 Want the whole set? Jade Mountains is a 44 track wuxia music pack for RPG Maker MZ, Godot, Unity and GameMaker, with editable MIDI and seamless loops.
 
 AI disclosure: AI Assisted, Code, Graphics
+
+### Lofi Takes: 132 Idle, Shop and Visual Novel Music Tracks
+
+Store: https://csaf.itch.io/lofi-takes · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/lofi-takes/ · Paid
+
+Want the whole set? Lofi Takes is 132 lofi game music tracks for idle, shop and visual novel games in Godot, Unity, GameMaker or RPG Maker. Three complete chill lofi scores in one download, and every loop comes in two or three takes.
+
+AI disclosure: AI Assisted, Code, Graphics The music is composed by code written with AI assistance and rendered from MIDI through FluidSynth and the GeneralUser GS soundfont. No generative audio model is used. The cover and store images are made with AI tools.
 
 ### Longships - A Norse Saga Music Pack - 44 Tracks
 
@@ -2614,7 +2630,7 @@ Store: https://csaf.itch.io/armorial · Our page: https://onefreeman1337.github.
 
 Armorial is a 3 file RPG Maker MZ plugin that ends your game with a fate plate for each character, and a coat of arms built from what the player did. Royalty free in commercial games.
 
-AI disclosure: AI Assisted, Code, Graphics
+AI disclosure: AI Assisted, Code, Graphics, Text
 
 ### Arras: the playthrough, woven, a Tapestry Plugin for RPG Maker MZ
 
@@ -2772,7 +2788,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/cipher-core · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/cipher-core/ · Paid · Engines: RPG Maker
 
-Cipher Core is 3 RPG Maker MZ plugins for an invented written language: 122 glyphs stay unread until the player proves what they mean. Royalty free in commercial games.
+Want the whole set? Cipher Core is 3 RPG Maker MZ plugins for an invented written language: 122 glyphs stay unread until the player proves what they mean.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -2796,7 +2812,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/cogwheel · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/cogwheel/ · Paid · Engines: RPG Maker
 
-Cogwheel is a 4 plugin dungeon puzzle kit for RPG Maker MZ: put a notetag on an event and it becomes a block, boulder, mirror or plate with its own drawn body.
+Want the whole set? Cogwheel is a 4 plugin dungeon puzzle kit for RPG Maker MZ: put a notetag on an event and it becomes a block, boulder, mirror or plate with its own drawn body.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2838,7 +2854,7 @@ Store: https://csaf.itch.io/derby · Our page: https://onefreeman1337.github.io/
 
 Derby is a snail racing and betting minigame for RPG Maker MZ with 5 drawn courses and a photo finish. Royalty free in your games, one plugin command to open.
 
-AI disclosure: AI Assisted, Code, Graphics
+AI disclosure: AI Assisted, Code, Graphics, Text
 
 ### Elytra: Generated Insect Bestiary for RPG Maker MZ
 
@@ -2900,7 +2916,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/escutcheon-mz · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/escutcheon-mz/ · Paid · Engines: RPG Maker
 
-Escutcheon is an RPG Maker MZ plugin that draws your party HUD as plates of worked metal, from 10 forms and 11 materials, with no image files.
+Want the whole set? Escutcheon is an RPG Maker MZ plugin that draws your party HUD as plates of worked metal, from 10 forms and 11 materials, with no image files.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3012,7 +3028,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/herbarium · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/herbarium/ · Paid · Engines: RPG Maker
 
-Herbarium is 4 RPG Maker MZ plugins that draw a botanical plate for every herb, root and fungus from that item's own data. Royalty free in commercial games.
+Want the whole set? Herbarium is 4 RPG Maker MZ plugins that draw a botanical plate for every herb, root and fungus from that item's own data. Royalty free in commercial games.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3134,7 +3150,7 @@ Store: https://csaf.itch.io/mz-plugin-library · Our page: https://onefreeman133
 
 Each plugin sits in its own folder exactly as its own page delivers it, with its own Readme, LICENSE and plugin commands. Royalty free in commercial games.
 
-AI disclosure: AI Assisted, Code, Graphics
+AI disclosure: AI Assisted, Code, Graphics, Text
 
 ### Niello: Generated Weapon and Armour Plates for RPG Maker MZ
 
@@ -3164,7 +3180,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/pelt · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/pelt/ · Paid · Engines: RPG Maker
 
-Pelt is a team dodgeball minigame for RPG Maker MZ: your party plays any troop on 5 drawn courts, with special throws from their own skills. Royalty free in your games.
+Want the whole set? Pelt is a team dodgeball minigame for RPG Maker MZ: your party plays any troop on 5 drawn courts, with special throws from their own skills.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3172,7 +3188,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/pendant · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/pendant/ · Paid · Engines: RPG Maker
 
-Pendant is a spot the difference plugin for RPG Maker MZ and MV: any picture, hung twice in a drawn gallery, with 1 to 12 generated differences. Royalty free.
+Want the whole set? Pendant is a spot the difference plugin for RPG Maker MZ and MV: any picture, hung twice in a drawn gallery, with 1 to 12 generated differences.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3220,7 +3236,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/quires · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/quires/ · Paid · Engines: RPG Maker
 
-Quires is an RPG Maker MZ plugin that draws every book in your database as a bound volume, from 10 coverings and 19 tooled devices.
+Want the whole set? Quires is an RPG Maker MZ plugin that draws every book in your database as a bound volume, from 10 coverings and 19 tooled devices.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3276,7 +3292,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/round-up · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/round-up/ · Paid · Engines: RPG Maker
 
-Round-up is a herding minigame plugin for RPG Maker MZ, played on your own map: drive a flock of up to 32 generated animals into the pen before the bell.
+Want the whole set? Round-up is a herding minigame plugin for RPG Maker MZ, played on your own map: drive a flock of up to 32 generated animals into the pen before the bell.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3556,7 +3572,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/visage · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/visage/ · Paid · Engines: RPG Maker
 
-Visage carves a mask for every creature in your RPG Maker MZ database from its own record: 10 face structures, 12 superstructures, 6 inlays and 5 ages.
+Want the whole set? Visage carves a mask for every creature in your RPG Maker MZ database from its own record: 10 face structures, 12 superstructures, 6 inlays and 5 ages.
 
 AI disclosure: AI Assisted, Code, Graphics
 

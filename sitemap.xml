@@ -3,7 +3,7 @@
   <url><loc>https://onefreeman1337.github.io/csaf-releases/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/studio/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/tilesets/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-00-sample/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-00-sample/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-01-overworld/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-02-elevation/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-03-worlds/</loc><lastmod>2026-11-27</lastmod></url>
@@ -149,7 +149,7 @@
   <url><loc>https://onefreeman1337.github.io/csaf-releases/sprite-packs/mourncrest-03-barrow-beasts/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/sprite-packs/mourncrest-04-iron-wardens/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/sprite-packs/mourncrest-05-grave-goods/</loc><lastmod>2026-11-13</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/sprite-packs/mourncrest-collection/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/sprite-packs/mourncrest-collection/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/sprite-packs/mourncrest-portraits/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/sprite-packs/mourncrest-reforged-01-restless-dead/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/sprite-packs/mourncrest-reforged-choir-beasts-wardens/</loc><lastmod>2026-11-27</lastmod></url>
@@ -208,6 +208,7 @@
   <url><loc>https://onefreeman1337.github.io/csaf-releases/sound-effects/duat-ancient-egypt-sound-effects/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/sound-effects/dwell-place-beds/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/sound-effects/escapement-clockwork-sfx/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/sound-effects/exclusion-ii-post-apocalyptic-sound-effects/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/sound-effects/exclusion-irradiated-zone-sound-effects/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/sound-effects/farside-space-travel-sound-effects/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/sound-effects/footfall-footstep-sfx/</loc><lastmod>2026-11-30</lastmod></url>
@@ -297,6 +298,7 @@
   <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/horror-manor/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/ironmarch/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/jade-mountains/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/lofi-takes/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/longships/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/music-library/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/nightglass/</loc><lastmod>2026-11-27</lastmod></url>
@@ -325,139 +327,139 @@
   <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/wildwood/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/zarya/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/ajar/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/aloft/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/anvil/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/any-picture-minigames-sampler/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/aperture-core/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/armorial/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/arras/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/ascent/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/askew/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/asterism/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/augury/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/barrage/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/barrow/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/bazaar-core/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/ajar/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/aloft/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/anvil/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/any-picture-minigames-sampler/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/aperture-core/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/armorial/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/arras/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/ascent/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/askew/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/asterism/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/augury/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/barrage/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/barrow/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/bazaar-core/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/bivouac/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/bout/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/bracket/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/broadside/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-byplay/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/cartouche/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/chimera-battle/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/chimera-core/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/chimera-field/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/chorograph/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/chronicle-core/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/cipher-core/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-clemency/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/cloudshadow/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/cogwheel/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/colophon/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/colosseum-core/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/courtcard/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/creel/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/derby/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/elytra/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/emaki/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/embrace/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/encore-boss-second-phases/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/ephemeris/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/epistolary/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/escapement/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/escutcheon-mz/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/facet/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/fathom/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/fetch-doppelganger-bosses/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/bout/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/bracket/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/broadside/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-byplay/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/cartouche/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/chimera-battle/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/chimera-core/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/chimera-field/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/chorograph/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/chronicle-core/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/cipher-core/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-clemency/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/cloudshadow/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/cogwheel/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/colophon/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/colosseum-core/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/courtcard/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/creel/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/derby/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/elytra/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/emaki/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/embrace/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/encore-boss-second-phases/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/ephemeris/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/epistolary/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/escapement/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/escutcheon-mz/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/facet/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/fathom/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/fetch-doppelganger-bosses/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/fete/</loc><lastmod>2026-11-03</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/formulary/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/fray/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/frontispiece/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/gargoyle/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/glaze/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/goose/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/hallmark/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/hearsay/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/hedgerow/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/herbarium/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/hoist/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/formulary/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/fray/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/frontispiece/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/gargoyle/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/glaze/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/goose/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/hallmark/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/hearsay/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/hedgerow/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/herbarium/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/hoist/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/ident/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/incantation/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/inscribe/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/intertitle/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/jigsaw/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/journeywork/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/knack/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/leadlight/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/lineage/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/liturgy/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/living-icons/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/loop-core/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/lucidity/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-plugin-library/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/niello/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/over-the-shoulder/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/patina/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/pelt/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/pendant/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/pennant/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-picture-parlour/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/inscribe/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/intertitle/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/jigsaw/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/journeywork/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/knack/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/leadlight/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/lineage/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/liturgy/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/living-icons/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/loop-core/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/lucidity/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-plugin-library/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/niello/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/over-the-shoulder/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/patina/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/pelt/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/pendant/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/pennant/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-picture-parlour/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/pinfall/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/plinth/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/posture/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/quires/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/quizmaster/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-rally/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-rearguard/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/plinth/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/posture/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/quires/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/quizmaster/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-rally/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-rearguard/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/rebus/</loc><lastmod>2026-11-13</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/rebuttal/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/refectory/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/round-up/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/rebuttal/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/refectory/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/round-up/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/rummage/</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/sampler/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/sapper/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/scales/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/scathe/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/schuss/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/sentiment/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/shipwright/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/sigil-core/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/smithereens/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/song-sheets/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/specie/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/spellwright/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/stature/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-storied-systems/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/sampler/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/sapper/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/scales/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/scathe/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/schuss/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/sentiment/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/shipwright/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/sigil-core/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/smithereens/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/song-sheets/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/specie/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/spellwright/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/stature/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-storied-systems/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/strata/</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/strew/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/stricken/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-stride/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/table-service/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/taproom/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/temperament/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/tether/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/threads/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/threshold/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/tilestack/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/timber/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/touchpaper/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/township/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-trailblazer/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/tray/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/unveil/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/verdict-core/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/strew/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/stricken/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-stride/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/table-service/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/taproom/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/temperament/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/tether/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/threads/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/threshold/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/tilestack/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/timber/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/touchpaper/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/township/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-trailblazer/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/tray/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/unveil/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/verdict-core/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/vigil/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/visage/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/vista/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/vivarium/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/voyage-core/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/wanted-posters/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/warhost/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/visage/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/vista/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/vivarium/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/voyage-core/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/wanted-posters/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/warhost/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-warhost-campaign/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/windowskin-foundry/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/wrack/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/your-own-art-sampler/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/windowskin-foundry/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/wrack/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/your-own-art-sampler/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/affliction-gamemaker/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/anvil-gamemaker/</loc><lastmod>2026-11-27</lastmod></url>
@@ -694,7 +696,7 @@
   <url><loc>https://onefreeman1337.github.io/csaf-releases/free-browser-games/anneal/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/free-browser-games/banneret-succession/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/free-browser-games/bannwald/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/free-browser-games/bitterworks/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/free-browser-games/bitterworks/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/free-browser-games/brattice/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/free-browser-games/bullet-hell-botanist/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/free-browser-games/busy-hour/</loc><lastmod>2026-11-27</lastmod></url>
@@ -822,7 +824,7 @@
   <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/fogbank-godot/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/glimpse-godot/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/gnomon-godot/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/godot-sampler/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/godot-sampler/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/godot-collection/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/jigsaw-godot/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/kickup-godot/</loc><lastmod>2026-11-27</lastmod></url>
