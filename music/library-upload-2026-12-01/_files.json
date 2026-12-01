@@ -1,0 +1,58 @@
+[
+ {
+  "f": "add_nightward.png",
+  "bytes": 335591,
+  "sha256": "4b29b15067588342de9d7cb4c3dddcc8c8de7ec5c15f8aa2236049f8da32d685",
+  "w": 1280,
+  "h": 800,
+  "kind": "png"
+ },
+ {
+  "f": "add_fieldfare.png",
+  "bytes": 332107,
+  "sha256": "bf6b9dde255f015edd4b478e6bb9d8f2761659a8563c3da9d1bf02a0b58bf86b",
+  "w": 1280,
+  "h": 800,
+  "kind": "png"
+ },
+ {
+  "f": "gif_1_the_library.gif",
+  "bytes": 2609730,
+  "sha256": "f4a5a901ba4c101180387a2e3690ef5640ce604d41456b5b9c7feb00b72ff263",
+  "w": 600,
+  "h": 450,
+  "kind": "gif"
+ },
+ {
+  "f": "shot_1_every_album.png",
+  "bytes": 1490293,
+  "sha256": "2a02e5373155f3aba7036d7a0fdd07fd905abc147faab88ede97a7f52039a4cb",
+  "w": 1280,
+  "h": 1483,
+  "kind": "png"
+ },
+ {
+  "f": "shot_6_inside_5.png",
+  "bytes": 339588,
+  "sha256": "58d64dfd7c7a5c81cdc39afcb8ab8ef80b5d7e8a661a047ab95159aff2e71f49",
+  "w": 1280,
+  "h": 1394,
+  "kind": "png"
+ },
+ {
+  "f": "shot_6_value.png",
+  "bytes": 110375,
+  "sha256": "5e2209bbae8957fb6e366037df8e7c17f1aaeda46f5dad8882354080a2dac9e9",
+  "w": 1280,
+  "h": 916,
+  "kind": "png"
+ },
+ {
+  "f": "cover.png",
+  "bytes": 468391,
+  "sha256": "08999761d3f316073d899735f7f94c62f1ab9636b9058e7ef76c76f5f74dc9a9",
+  "w": 630,
+  "h": 500,
+  "kind": "png"
+ }
+]
