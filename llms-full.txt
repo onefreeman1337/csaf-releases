@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 866 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 867 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-11-30T22:26:03.529Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-11-30T23:05:25.671Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -3180,7 +3180,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/mz-plugin-library · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-plugin-library/ · Paid · Engines: RPG Maker
 
-Each plugin sits in its own folder exactly as its own page delivers it, with its own Readme, LICENSE and plugin commands. Royalty free in commercial games.
+Quick facts What it is: 149 RPG Maker MZ plugins in one download, every paid CSAF plugin for MZ, in 7 folders: your own sprites and icons, maps and world, battle, minigames, art generated from your database, menus and interface, story and systems.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -5070,7 +5070,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Games
 
-Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 57 products.
+Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 58 products.
 
 ### ANATOMIST II: GRAFT, a Game Boy roguelike, free demo in your browser
 
@@ -5279,6 +5279,14 @@ Store: https://csaf.itch.io/last-cart-out · Our page: https://onefreeman1337.gi
 LAST CART OUT is a one-thumb HTML5 mine cart escape you play in the browser: six levels, 26 bends, and a mine coming down behind you. It is free, it runs on a phone with nothing to install, and a clean run takes a little over two minutes.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
+
+### LAST KITE UP: a one-button rooftop kite fight
+
+Store: https://csaf.itch.io/last-kite-up · Our page: https://onefreeman1337.github.io/csaf-releases/games/last-kite-up/ · Free
+
+LAST KITE UP is a free one-button browser game in six rounds: fly a fighter kite from a city rooftop and cut every rival's string, from noon to night.
+
+AI disclosure: AI Assisted, Code, Graphics, Text Code, design and text written with AI assistance (Claude). In-game art is drawn by that code; the far skyline silhouette and the cover illustration were generated with an AI image model (FLUX). All sound and music is synthesised by the game's own code: no samples, no AI audio.
 
 ### Linguist of the Deep: Alien Language Puzzle, Free Demo
 
