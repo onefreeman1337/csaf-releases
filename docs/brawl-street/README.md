@@ -5,6 +5,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Brawl Street: a side-scrolling beat 'em up from your own party and troops, for RPG Maker MZ  
 **Engine:** RPG Maker MZ  
+**Store page:** https://csaf.itch.io/mz-plugin-library  
 **Docs published:** 2026-12-01
 
 
@@ -45,7 +46,8 @@ Copyright (c) 2026 Core Systems Asset Factory. Terms of use: LICENSE.txt.
   the stock troops): a player who fights from the edge of the group, throws enemies into the others and spends specials
   on crowds kept more HP than a player who only mashes the strike button on every setting, and on Hard, on a street of
   two packs of three (goblins, gnomes, a crow) and then a Treant with a Hi_monster, cleared it 95 to 100% of the time and
-  kept 67 to 68% of the party's HP, where the masher cleared it 65 to 70% of the time and kept 26% (two sets of 20 seeds).
+  kept 70 to 72% of the party's HP, where the masher cleared it 45 to 50% of the time and kept 14 to 17% (two sets of 20
+  seeds, version 1.0.1).
 - **A designed face.** Party and enemy life bars, a special meter, a combo counter, hit sparks, stars circling over a
   knocked-down fighter until it gets up, a GO arrow and the result lettering (STAGE CLEAR! or DEFEATED, words that suit
   any backdrop) are drawn by the plugin. No MZ window, no font file and no image file is used.
@@ -90,8 +92,12 @@ BrawlStreet.start({ troops: [1, 2, 3], battleback1: 'Grassland', battleback2: 'G
 | Tab (gamepad Y) | Pass control to the next party member on the street |
 | Walk into an enemy | Grab it. Strike knees it (the third knee drops it); Heavy, or Back + Strike, throws it |
 
-A touch or a mouse click strikes. The meter fills when you land hits and when you take them. Version 1.0 is one player,
+A touch or a mouse click strikes. The meter fills when you land hits and when you take them. Version 1.0.1 is one player,
 played with a keyboard or a gamepad.
+
+**1.0.1:** a member no longer takes a spot one above another member around a fight, and waiting enemies stand on four
+spots at four depths instead of three, so fewer bodies are drawn over each other. `BrawlCore.js` and `BrawlDraw.js` are
+now shared with Brawl Ring (part 2 of the volume), byte for byte: with both scenes, keep one copy of each.
 
 ## Results
 
