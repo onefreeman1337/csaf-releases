@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 867 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 869 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-01T13:29:48.890Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-01T16:12:52.480Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -3176,11 +3176,11 @@ Lucidity is 3 RPG Maker MZ plugins for horror games: one sanity value, 5 tiers i
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### MZ Plugin Library: 153 RPG Maker MZ Plugins + Every New One
+### MZ Plugin Library: 154 RPG Maker MZ Plugins + Every New One
 
 Store: https://csaf.itch.io/mz-plugin-library · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-plugin-library/ · Paid · Engines: RPG Maker
 
-Quick facts What it is: 153 RPG Maker MZ plugins in one download, every paid CSAF plugin for MZ, in 7 folders.
+Quick facts What it is: 154 RPG Maker MZ plugins in one download, every paid CSAF plugin for MZ, in 7 folders.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -5070,7 +5070,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Games
 
-Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 58 products.
+Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 59 products.
 
 ### ANATOMIST II: GRAFT, a Game Boy roguelike, free demo in your browser
 
@@ -5205,6 +5205,14 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 Store: https://csaf.itch.io/downbeat · Our page: https://onefreeman1337.github.io/csaf-releases/games/downbeat/ · Paid · free browser demo on the page
 
 DOWNBEAT is a short rhythm action game for Windows, with a free demo you can play in your browser on this page: the first area, THE GREENWOOD, and its boss.
+
+AI disclosure: AI Assisted, Code, Graphics, Text
+
+### DOWNSAMPLE: your health is the screen resolution
+
+Store: https://csaf.itch.io/downsample · Our page: https://onefreeman1337.github.io/csaf-releases/games/downsample/ · Free
+
+DOWNSAMPLE is a free browser action game where your health is the screen's resolution. Made for PIXEL-DECK JAM #1 (theme "THE LAST PIXEL", 1 to 8 December 2026), built during the jam.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -6738,7 +6746,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## 3D model packs
 
-Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 32 products.
+Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 33 products.
 
 ### Ashfall: 14 Animated PSX Wasteland Raiders and Survivors
 
@@ -6849,6 +6857,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/greyhollow-psx-townsfolk · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/greyhollow-psx-townsfolk/ · Paid · Engines: Blender
 
 Want the whole set? Greyhollow, Plaguewick and Hollyfrost are 42 low poly PS1-style characters for Godot 4, Unity and Unreal: 14 medieval townsfolk, 14 people of a plague village and 14 Christmas characters.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Grimewall: 132 PSX Horror Textures and 12 Skyboxes
+
+Store: https://csaf.itch.io/grimewall-psx-horror-textures · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/grimewall-psx-horror-textures/ · Paid · Engines: Godot
+
+Want the whole set? Grimewall is 132 seamless PS1-style horror textures for Godot 4, Unity and Unreal, plus 24 door and wall panels, 24 cut-out decals and 12 cube-map skyboxes.
 
 AI disclosure: AI Assisted, Code, Graphics
 
