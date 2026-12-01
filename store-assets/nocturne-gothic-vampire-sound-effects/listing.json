@@ -1,0 +1,70 @@
+{
+  "title": "Nocturne: 317 Gothic Vampire Sound Effects",
+  "slug": "nocturne-gothic-vampire-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/nocturne-gothic-vampire-sound-effects/README.md",
+  "priceUSD": 14.99,
+  "priceTier": "premium",
+  "shortText": "317 gothic vampire sound effects: a castle, a hunter's arsenal and the vampire itself.",
+  "tags": [
+    "sound-effects",
+    "vampire",
+    "gothic",
+    "horror",
+    "castle",
+    "dark-fantasy",
+    "asset-pack",
+    "royalty-free",
+    "wav",
+    "ogg"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 443,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $19.99.</p>\n<p>Nocturne is 317 royalty free gothic vampire sound effects for Godot, Unity, GameMaker and any engine, in 3 packs.</p>\n<p><img src=\"{{IMG:gif_1_nocturne.gif}}\" alt=\"The three packs: Castle, Hunter and Thirst, then each pack's plates drawn from its own files\"></p>\n<p>A vampire game needs three kinds of sound: the castle the story is set in, the hunter's arsenal, and the creature itself. Each pack is built as structure a game wires to its systems: ladders a game maps to a number, lifecycles with a seamless loop to hold, and a grid.</p>\n<h3>Castle: doors, the coffin and the storm (108 sounds)</h3>\n<p>The great door, the crypt gate, a hidden passage, the coffin and the drawbridge as lifecycles, every state its own file. One storm's thunder at four distances, from overhead to far away. Candles and chandeliers, gargoyles and falling stone, shutters and stained glass, goblets, tomes and a chapel bell, and 8 seamless place beds: the great hall, the crypt, the chapel, the tower, the dungeon, the storm on the glass, the hearth and a torch.</p>\n<p><img src=\"{{IMG:castle_thunder_ladder_and_lifecycles.png}}\" alt=\"Castle plate drawn from the pack's own files\"></p>\n<h3>Hunter: the crossbow, stakes and holy water (107 sounds)</h3>\n<p>A 3 by 3 grid of an ash bolt, a silver tipped bolt and a blessed bolt into an oak door, a stone wall and a creature. A stake driven home in four blows, each deeper and darker. The crossbow, the flintlock, the ward circle and an oil lantern as lifecycles. Holy water, a crucifix, garlic and a swinging censer, a silver blade, sunlight, wolfsbane, a silver trap and a hand bell.</p>\n<p><img src=\"{{IMG:hunter_stake_ladder_and_bolt_grid.png}}\" alt=\"Hunter plate drawn from the pack's own files\"></p>\n<h3>Thirst: the vampire itself (102 sounds)</h3>\n<p>Hisses, snarls and screeches, a hunger ladder from sated to frenzied, and the victim's heartbeat from resting to racing. The feed, the turn to mist, the turn to a swarm of bats and death by dawn as lifecycles, each with a seamless loop. Bats, blood, hypnosis and dark powers, the cloak, the rise from the coffin, claws and a death by the stake.</p>\n<p><img src=\"{{IMG:thirst_hunger_heartbeat_and_lifecycles.png}}\" alt=\"Thirst plate drawn from the pack's own files\"></p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 16 seamless loops with loop points in both formats, import notes for six engines. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code with no samples, recordings or generative audio model; the code and the cover were made with AI tools. Nothing here is a human voice and nothing here is music.</p>\n<p>The documentation, with the full file list and import notes for each engine, is on <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/nocturne-gothic-vampire-sound-effects/README.md\">GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds under a tenth of each pack, the first take from its groups.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "gif_1_nocturne.gif",
+    "castle_thunder_ladder_and_lifecycles.png",
+    "hunter_stake_ladder_and_bolt_grid.png",
+    "thirst_hunger_heartbeat_and_lifecycles.png"
+  ],
+  "builtFrom": {
+    "kits": 3,
+    "sounds": 317,
+    "loops": 16,
+    "checks": 2900,
+    "per": [
+      {
+        "dir": "Castle",
+        "short": "Castle",
+        "sounds": 108,
+        "loops": 8,
+        "title": "Nocturne Castle: Gothic Castle Door, Crypt, Candle and Storm Sound Effects"
+      },
+      {
+        "dir": "Hunter",
+        "short": "Hunter",
+        "sounds": 107,
+        "loops": 3,
+        "title": "Nocturne Hunter: Vampire Hunter Weapon, Relic and Ward Sound Effects"
+      },
+      {
+        "dir": "Thirst",
+        "short": "Thirst",
+        "sounds": 102,
+        "loops": 5,
+        "title": "Nocturne Thirst: Vampire Creature Sound Effects"
+      }
+    ]
+  }
+}
