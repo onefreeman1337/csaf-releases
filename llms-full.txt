@@ -2,7 +2,7 @@
 
 > Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 867 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-01T03:30:29.770Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-01T05:50:15.337Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -1096,7 +1096,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/kithfell-collection · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/kithfell-collection/ · Paid
 
-Royalty free in commercial games, no credit required. Buy once, keep every Kithfell pack that joins. How the future packs work When a new Kithfell pack comes out, its files are added to this page on launch day.
+Royalty free in commercial games, no credit required.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1296,7 +1296,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/deepwarren-collection · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/deepwarren-collection/ · Paid
 
-23 dungeon monsters on one locked palette, every one of them combat-complete.
+23 dungeon monsters on one locked palette, every one of them combat-complete. Quick facts What it is: both Deepwarren sprite packs in one download: 23 dungeon monsters, 12 that walk and 11 that fly, inside one 96 colour palette.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2388,11 +2388,11 @@ Longships is a 44 track Norse saga score for RPGs: the longhall and the whale ro
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Music Library: 66 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One
+### Music Library: 68 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One
 
 Store: https://csaf.itch.io/music-library · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/music-library/ · Paid
 
-CSAF Music Library is 66 royalty free game music albums, 2,988 tracks as OGG and MIDI, for Godot, Unity, GameMaker, RPG Maker and any engine.
+CSAF Music Library is 68 royalty free game music albums, 3,072 tracks as OGG and MIDI, for Godot, Unity, GameMaker, RPG Maker and any engine.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3176,11 +3176,11 @@ Lucidity is 3 RPG Maker MZ plugins for horror games: one sanity value, 5 tiers i
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### MZ Plugin Library: 151 RPG Maker MZ Plugins + Every New One
+### MZ Plugin Library: 152 RPG Maker MZ Plugins + Every New One
 
 Store: https://csaf.itch.io/mz-plugin-library · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-plugin-library/ · Paid · Engines: RPG Maker
 
-Each plugin sits in its own folder exactly as its own page delivers it, with its own Readme, LICENSE and plugin commands. Royalty free in commercial games.
+Quick facts What it is: 152 RPG Maker MZ plugins in one download, every paid CSAF plugin for MZ, in 7 folders.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -6468,11 +6468,11 @@ Want the whole set? Triple Stack is three UI kits for casual and idle games, for
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### UI Kit Collection: All 40 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One
+### UI Kit Collection: All 41 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One
 
 Store: https://csaf.itch.io/ui-kit-collection · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/ui-kit-collection/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-Every CSAF UI kit in one download: 40 kits, 60 themes and 5,517 widgets for Godot 4, Unity and RPG Maker MZ. Royalty free in your games. Try 56 of the themes first in the free UI Kit Sampler.
+Every CSAF UI kit in one download: 41 kits, 62 themes and 5,701 widgets for Godot 4, Unity and RPG Maker MZ. Royalty free in your games. Try 60 of the themes first in the free UI Kit Sampler.
 
 AI disclosure: AI Assisted, Code, Graphics
 
