@@ -5,6 +5,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Mirage: heat shimmer and phantom oases from your own tiles, for RPG Maker MZ  
 **Engine:** RPG Maker MZ  
+**Store page:** https://csaf.itch.io/mz-plugin-library  
 **Docs published:** 2026-12-01
 
 
@@ -107,6 +108,12 @@ Mirage.list();                                   // every mirage on this map: st
 - The phantoms sit above the ground and below every character.
 - Saves: one small record per map with heat or a mirage. Saves made before you installed the plugin load
   normally.
+
+## Versions
+
+- **1.0.1**: a mirage stays in view while Drift or Wrack plays a transition on the same map. In 1.0.0 it was hidden under
+  the transition's picture of the old map until the front passed.
+- **1.0.0**: first release.
 
 ## Measured, not promised
 
