@@ -2,7 +2,7 @@
 
 > Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 867 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-01T05:50:15.337Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-01T09:52:28.242Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -1304,7 +1304,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/farmstead-collection · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/farmstead-collection/ · Paid
 
-24 farm animals and farmhands on one locked palette, every one in 4 directions, at 144x144 and 72x72. What is in it Farmstead 01: Byre and Barn (8): dairy cow, sow, ewe, billy goat, rooster, gander, milkmaid, stablehand.
+24 farm animals and farmhands on one locked palette, every one in 4 directions, at 144x144 and 72x72.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1436,7 +1436,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/babble-01-dialogue-voices · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/babble-01-dialogue-voices/ · Paid
 
-Babble 01 is 650 royalty free dialogue sound effects for RPG Maker, Godot and any engine: 10 speakers who talk in made up syllables, in 5 moods.
+Want the whole family? Babble 01 is 650 royalty free dialogue sound effects for RPG Maker, Godot and any engine: 10 speakers who talk in made up syllables, in 5 moods.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2308,7 +2308,7 @@ Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Four Greens - A Handheld Adventure Score - 42 Tracks
+### Four Greens: 42 Game Boy Music Tracks for GB Studio
 
 Store: https://csaf.itch.io/four-greens · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/four-greens/ · Paid
 
@@ -6948,7 +6948,7 @@ Want the whole set? Plaguewick is also sold on the Greyhollow page, together wit
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Character Library: 29 Low Poly Packs + Every New One
+### PSX Character Library: 30 Low Poly Packs + Every New One
 
 Store: https://csaf.itch.io/psx-character-library · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/psx-character-library/ · Paid · Engines: Blender
 
@@ -6956,11 +6956,11 @@ Every new pack we release is added here on its launch day, free for everyone who
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Characters Sampler: 29 Free Low Poly 3D Characters
+### PSX Characters Sampler: 30 Free Low Poly 3D Characters
 
 Store: https://csaf.itch.io/psx-characters-sampler · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/psx-characters-sampler/ · Free · pay what you want · Engines: Blender
 
-PSX Characters Sampler is 29 free low poly PS1 style 3D characters for Godot 4, Unity and Unreal, each rigged with 45 animation clips.
+PSX Characters Sampler is 30 free low poly PS1 style 3D characters for Godot 4, Unity and Unreal, each rigged with 45 animation clips.
 
 AI disclosure: AI Assisted, Code, Graphics
 
