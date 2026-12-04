@@ -1,0 +1,65 @@
+{
+  "title": "Reticle: 353 Shooter Hit Feedback Sound Effects",
+  "priceUSD": 14.99,
+  "priceTier": "premium",
+  "shortText": "Hit markers, kill confirms and pings for shooters in three looks: 353 WAV and OGG.",
+  "tags": [
+    "sound-effects",
+    "fps",
+    "shooter",
+    "user-interface",
+    "retro",
+    "cartoon",
+    "military",
+    "boomer-shooter",
+    "asset-pack",
+    "royalty-free"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 379,
+  "html": "<p>Reticle is 353 royalty free shooter hit feedback sound effects in 3 kits for Godot, Unity, Unreal, GameMaker and any engine that plays WAV or OGG.</p>\n<p><img src=\"{{IMG:gif_1_reticle.gif}}\" alt=\"The three kits, Tactical, Retro and Toon, then each kit's plates drawn from its own files\"></p>\n<p>Also inside the <a href=\"https://csaf.itch.io/sound-library\">CSAF Sound Library</a>: every sound effects pack from the studio in one download, plus every new one.</p>\n<p>Reticle is the feedback layer that plays on top of your weapons: the hit marker, the kill confirm, the warning when health is critical, the ping a teammate sees. Every kit voices the same 111 core files under the same names, so you wire your events once and swap one folder to change the whole look. Each kit is a complete pack in its own folder with its own Readme, cue sheet, licence and proof.</p>\n<p><img src=\"{{IMG:volume_one_name_three_looks.png}}\" alt=\"The same file names drawn from each of the three kits\"></p>\n<h3>Tactical: a modern military shooter (117 sounds)</h3>\n<p>Dry struck steel hit markers on a 4 by 2 grid of target and round weight (head, armour, body, scenery), ceramic plate kill confirms, armour breaks and plates, a field radio keyed on and off, gear settling on a vest, and 7 game state sets including critical health, downed and revive, a capture point and the magazine.</p>\n<p><img src=\"{{IMG:tactical_every_sound.png}}\" alt=\"Tactical plate drawn from the kit's own files\"></p>\n<h3>Retro: a nineties arena shooter (118 sounds)</h3>\n<p>The same events reduced to a few bits: crunchy pulse wave hit markers, chunky kill confirms, multi kill and damage ladders, bodies bursting into chunks, a hidden area found and a keycard picked up.</p>\n<p><img src=\"{{IMG:retro_hit_grid_and_ladders.png}}\" alt=\"Retro plate drawn from the kit's own files\"></p>\n<h3>Toon: a cartoon party shooter (118 sounds)</h3>\n<p>Rubbery pops for hits, boings for damage, round bloops for confirms, paint splats, confetti pops and rubber ricochets for paint, water and party shooters.</p>\n<p><img src=\"{{IMG:toon_game_states.png}}\" alt=\"Toon plate drawn from the kit's own files\"></p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 12 seamless loops with loop points in both formats, import notes for Godot, Unity, Unreal, GameMaker and the web. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; the code and the cover were made with AI tools. There are no gunshots here and nothing is a voice or a tune.</p>\n<h3>Try it free</h3>\n<p>The free demo holds the same eight events from every kit, so you can hear one file name in three looks, plus the first sound of each kit's own group.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "gif_1_reticle.gif",
+    "volume_one_name_three_looks.png",
+    "tactical_every_sound.png",
+    "retro_hit_grid_and_ladders.png",
+    "toon_game_states.png"
+  ],
+  "builtFrom": {
+    "kits": 3,
+    "sounds": 353,
+    "loops": 12,
+    "checks": 3222,
+    "per": [
+      {
+        "dir": "Tactical",
+        "short": "Tactical",
+        "sounds": 117,
+        "loops": 4,
+        "title": "Reticle Tactical: Hit Feedback Sound Effects for a Modern Military Shooter"
+      },
+      {
+        "dir": "Retro",
+        "short": "Retro",
+        "sounds": 118,
+        "loops": 4,
+        "title": "Reticle Retro: Hit Feedback Sound Effects for a Nineties Arena Shooter"
+      },
+      {
+        "dir": "Toon",
+        "short": "Toon",
+        "sounds": 118,
+        "loops": 4,
+        "title": "Reticle Toon: Hit Feedback Sound Effects for a Cartoon Party Shooter"
+      }
+    ]
+  }
+}
