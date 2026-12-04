@@ -1,11 +1,12 @@
-# Night Terminal Volume: 3 Sci-Fi HUD Kits for 6 Engines — Documentation
+# Night Terminal Volume: 3 Sci-Fi HUD UI Kits for 6 Engines — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Night Terminal Volume: 3 Sci-Fi HUD Kits for 6 Engines  
+**Product:** Night Terminal Volume: 3 Sci-Fi HUD UI Kits for 6 Engines  
 **Engine:** Cross-engine UI/GUI kits generated from ONE theme spec by Kernel/ui/uikit_gen.js: pixel (hard pixels, palette-closed) and HD (SVG via headless Chrome) atlases + per-cell PNGs + atlas.json, exported as a Godot 4 Theme + self-screenshotting demo, Unity .meta spriteBorder + USS, Unreal margin CSV, GameMaker nine-slice JSON, RPG Maker MZ 192x192 Window.png and a Ren'Py gui/ set; PROVEN by Wings/UIKits/Tools/uikit_gate.js (stretch test at five sizes with zero edge drift, native redraw match, the widget x state matrix counted, contrast >= 4.5:1, a headless Godot screenshot the agent then LOOKS at). See Wings/UIKits/CLAUDE.md.  
-**Docs published:** 2026-12-01
+**Store page:** https://csaf.itch.io/night-terminal-volume-sci-fi-hud-kits  
+**Docs published:** 2026-12-04
 
 
 ---
