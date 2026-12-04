@@ -1,0 +1,64 @@
+{
+  "title": "Slipstream: 356 Arcade Racing Sound Effects",
+  "priceUSD": 14.99,
+  "priceTier": "premium",
+  "shortText": "Kart racer, anti gravity racer and powerboat sound effects: 356 WAV and OGG files.",
+  "tags": [
+    "sound-effects",
+    "racing",
+    "kart",
+    "arcade",
+    "futuristic",
+    "boat",
+    "asset-pack",
+    "royalty-free",
+    "wav",
+    "ogg"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 436,
+  "html": "<p>Slipstream is 356 royalty free arcade racing sound effects in 3 packs for Godot, Unity, GameMaker and any engine that plays WAV or OGG.</p>\n<p><img src=\"{{IMG:gif_1_slipstream.gif}}\" alt=\"The three packs: Item Box, Maglev and Wake, then each pack's plates drawn from its own files\"></p>\n<p>Also inside the <a href=\"https://csaf.itch.io/sound-library\">CSAF Sound Library</a>: every sound effects pack from the studio in one download, plus every new one.</p>\n<p>Three packs for three racers that are not a car on a circuit: a kart racer with its items and drifts, an anti gravity racer, and powerboats and jet skis on open water. Each pack is complete in its own folder with its own Readme, licence, naming manifest and proof, so you can copy one folder into a project and leave the others.</p>\n<h3>Item Box: the kart racer (126 sounds)</h3>\n<p>The game layer of a toy kart racer: item boxes and the roulette, eight items from use to impact (peel, shell, homing shell, oil slick, rocket, shield, spike trap, lightning bolt), three boost tiers, drift sparks that charge and release by tier, a coin streak, hit reactions, the race, three toy engines from idle to top speed, and six horns.</p>\n<p><img src=\"{{IMG:kart_ladders_and_lifecycles.png}}\" alt=\"Item Box plate drawn from the pack's own files\"></p>\n<h3>Maglev: the anti gravity racer (124 sounds)</h3>\n<p>A craft on a magnetic track: three hover drives (thrum, whine, pulse), each with five seamless speed loops from a crawl to flat out, spin up, spin down and pass bys; boost pads, airbrakes, a shield hit ladder by force, a recharge lane, a 3 by 2 wall grid (steel rail, energy fence, glass wall, grazed or slammed), pickups, four weapons and race cues.</p>\n<p><img src=\"{{IMG:maglev_drives_ladders_and_walls.png}}\" alt=\"Maglev plate drawn from the pack's own files\"></p>\n<h3>Wake: powerboats and jet skis (106 sounds)</h3>\n<p>Racing on open water: four craft (an outboard runabout, an offshore inboard, a two stroke jet ski, a turbine hydroplane), each starting, idling and stopping, with seamless load loops from trolling to flat out; a 4 by 2 hull slap grid of speed by flat or choppy water, spray that brightens with speed, carves and wake crossings, jumps with landings that lengthen with the height, collisions, capsizing and righting, race horns and water beds.</p>\n<p><img src=\"{{IMG:wake_craft_slaps_and_ladders.png}}\" alt=\"Wake plate drawn from the pack's own files\"></p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 91 seamless loops with loop points in both formats, import notes for Godot, Unity, Unreal, GameMaker, RPG Maker and the web. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; the code and the cover were made with AI tools. There are no voices, no crowd and no music.</p>\n<h3>Try it free</h3>\n<p>The free demo holds the first sound of every group in each pack, the same files as the full download.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "gif_1_slipstream.gif",
+    "kart_ladders_and_lifecycles.png",
+    "maglev_drives_ladders_and_walls.png",
+    "wake_craft_slaps_and_ladders.png"
+  ],
+  "builtFrom": {
+    "kits": 3,
+    "sounds": 356,
+    "loops": 91,
+    "checks": 3327,
+    "per": [
+      {
+        "dir": "ItemBox",
+        "short": "Item Box",
+        "sounds": 126,
+        "loops": 29,
+        "title": "Item Box: Kart Racer Sound Effects"
+      },
+      {
+        "dir": "Maglev",
+        "short": "Maglev",
+        "sounds": 124,
+        "loops": 33,
+        "title": "Maglev: Anti Gravity Racer Sound Effects"
+      },
+      {
+        "dir": "Wake",
+        "short": "Wake",
+        "sounds": 106,
+        "loops": 29,
+        "title": "Wake: Powerboat and Jet Ski Racing Sound Effects"
+      }
+    ]
+  }
+}
