@@ -1,0 +1,70 @@
+{
+  "title": "Hellas: 330 Greek Myth Sound Effects",
+  "slug": "hellas-greek-myth-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/hellas-greek-myth-sound-effects/README.md",
+  "priceUSD": 14.99,
+  "priceTier": "premium",
+  "shortText": "330 Greek myth sound effects: the gods, bronze age heroes and the labyrinth's monsters.",
+  "tags": [
+    "sound-effects",
+    "greek",
+    "mythology",
+    "ancient",
+    "fantasy",
+    "monsters",
+    "asset-pack",
+    "royalty-free",
+    "wav",
+    "ogg"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 446,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $19.99.</p>\n<p>Hellas is 330 royalty free Greek myth sound effects for Godot, Unity, GameMaker and any engine, in 3 packs.</p>\n<p><img src=\"{{IMG:gif_1_hellas.gif}}\" alt=\"The three packs: Gods, Heroes and Labyrinth, then each pack's plates drawn from its own files\"></p>\n<p>A Greek myth game needs three kinds of sound: the powers of the gods, the bronze of the heroes, and the monsters waiting in the maze. Each pack is built as structure a game wires to its systems: ladders a game maps to a number, lifecycles with a seamless loop to hold, and a grid.</p>\n<h3>Gods: thunderbolts, the sea and the underworld (107 sounds)</h3>\n<p>One thunderbolt cast at four powers, from a spark to a cataclysm. The sea surge, the underworld gate, the aegis, a curse and an ascension as lifecycles. Forked lightning, a trident and the waves, the ferryman's oar and coin, chains of the deep, boons and smiting, temple doors, braziers and a toppling column, a golden apple, winged sandals, and loops for the mountain, the temple, the shore and the underworld river.</p>\n<p><img src=\"{{IMG:gods_wrath_ladder_and_lifecycles.png}}\" alt=\"Gods plate drawn from the pack's own files\"></p>\n<h3>Heroes: bronze, the chariot and the arena (112 sounds)</h3>\n<p>A 3 by 3 grid of a bronze sword, a spear thrust and an olive wood club into a bronze faced shield, a bronze cuirass and flesh. Soldiers advancing from a walk to the charge. The chariot, the shield wall, the javelin and the sling as lifecycles. Swords drawn, parries, arrow volleys, the arena gate, nets and the discus, a laurel crown, the golden fleece, oars, a ram and a bronze forge.</p>\n<p><img src=\"{{IMG:heroes_advance_ladder_and_strike_grid.png}}\" alt=\"Heroes plate drawn from the pack's own files\"></p>\n<h3>Labyrinth: the monsters and the maze (111 sounds)</h3>\n<p>The bull headed guardian from a snort to a frenzy, and its hooves from a wary approach to a headlong charge. The gorgon's stare, a hydra head severed and regrown, the shifting walls and a harpy raid as lifecycles. The gorgon's serpents, the hydra, harpies, the three headed hound, the cyclops, the chimera and a centaur, and the maze's thread, traps and dead ends.</p>\n<p><img src=\"{{IMG:labyrinth_rage_charge_and_lifecycles.png}}\" alt=\"Labyrinth plate drawn from the pack's own files\"></p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 25 seamless loops with loop points in both formats, import notes for six engines. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code with no samples, recordings or generative audio model; the code and the cover were made with AI tools. Nothing here is a human voice and nothing here is music.</p>\n<p>The documentation, with the full file list and import notes for each engine, is on <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/hellas-greek-myth-sound-effects/README.md\">GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds under a tenth of each pack, the first take from its groups.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "gif_1_hellas.gif",
+    "gods_wrath_ladder_and_lifecycles.png",
+    "heroes_advance_ladder_and_strike_grid.png",
+    "labyrinth_rage_charge_and_lifecycles.png"
+  ],
+  "builtFrom": {
+    "kits": 3,
+    "sounds": 330,
+    "loops": 25,
+    "checks": 3026,
+    "per": [
+      {
+        "dir": "Gods",
+        "short": "Gods",
+        "sounds": 107,
+        "loops": 11,
+        "title": "Hellas Gods: Thunderbolt, Sea, Underworld, Temple and Divine Power Sound Effects"
+      },
+      {
+        "dir": "Heroes",
+        "short": "Heroes",
+        "sounds": 112,
+        "loops": 7,
+        "title": "Hellas Heroes: Bronze Age Sword, Spear, Shield, Chariot and Arena Sound Effects"
+      },
+      {
+        "dir": "Labyrinth",
+        "short": "Labyrinth",
+        "sounds": 111,
+        "loops": 7,
+        "title": "Hellas Labyrinth: Minotaur, Gorgon, Hydra, Harpy and Maze Trap Sound Effects"
+      }
+    ]
+  }
+}
