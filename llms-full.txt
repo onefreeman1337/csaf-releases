@@ -2,7 +2,7 @@
 
 > Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 887 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-04T09:03:16.077Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-04T10:29:56.323Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -928,7 +928,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/emberwrit-01-strikes-and-impacts · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/emberwrit-01-strikes-and-impacts/ · Paid
 
-Emberwrit 01 is 10 animated pixel art VFX for 2D games at 128 and 64 px, as PNG frames, sheets and a Godot 4 importer. Commercial use is fine, no credit needed.
+Want the whole set? Emberwrit 01 is 10 animated pixel art VFX for 2D games at 128 and 64 px, as PNG frames, sheets and a Godot 4 importer. Commercial use is fine, no credit needed.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1684,7 +1684,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/farside-space-travel-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/farside-space-travel-sound-effects/ · Paid
 
-The space journey, as one sound 121 space and sci fi sound effects in WAV and OGG for any game engine (Unity, Unreal, Godot, GameMaker, RPG Maker and HTML5): 4 complete jump drives (a heavy jump drive, a warp bubble, a ring jump gate and a fold drive), each with spool up, a charge in three...
+Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2080,11 +2080,11 @@ Slipstream is 356 royalty free arcade racing sound effects in 3 packs for Godot,
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Sound Library: All 163 Royalty Free Game Sound Effects Packs + Every New One
+### Sound Library: All 172 Royalty Free Game Sound Effects Packs + Every New One
 
 Store: https://csaf.itch.io/sound-library · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/sound-library/ · Paid
 
-CSAF Sound Library is 21,957 royalty free sound effects in 163 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.
+CSAF Sound Library is 22,929 royalty free sound effects in 172 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2844,7 +2844,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/broadside · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/broadside/ · Paid · Engines: RPG Maker
 
-Ship-to-ship battles for RPG Maker MZ, drawn broadside-on like an age-of-sail painting. Two sailing ships fight on a painted sea under a painted sky. Your ship rolls on the swell in the foreground; the enemy lies beyond her.
+Want the whole set? Ship-to-ship battles for RPG Maker MZ, drawn broadside-on like an age-of-sail painting. Two sailing ships fight on a painted sea under a painted sky.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3756,7 +3756,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/wanted-posters · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/wanted-posters/ · Paid · Engines: RPG Maker
 
-Wanted Posters is a 4 plugin bounty board for RPG Maker MZ: every bounty prints its own broadside, with an engraved beast, period type and a wax seal.
+Want the whole set? Wanted Posters is a 4 plugin bounty board for RPG Maker MZ: every bounty prints its own broadside, with an engraved beast, period type and a wax seal.
 
 AI disclosure: AI Assisted, Code, Graphics
 
