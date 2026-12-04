@@ -5,6 +5,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Sunscour  
 **Engine:** RPG Maker MZ  
+**Store page:** https://csaf.itch.io/mz-sunscour  
 **Docs published:** 2026-12-04
 
 
