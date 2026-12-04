@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 880 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 887 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-04T06:39:31.874Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-04T08:45:26.711Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -1438,7 +1438,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 97 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 100 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -1928,6 +1928,14 @@ Portcullis is 123 dungeon mechanism sound effects in WAV and OGG for Godot, Unit
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Prize Floor: 317 Arcade Prize Machine Sound Effects
+
+Store: https://csaf.itch.io/prize-floor-arcade-prize-machine-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/prize-floor-arcade-prize-machine-sound-effects/ · Paid
+
+Prize Floor is 317 royalty free arcade prize machine sound effects in 3 packs for Godot, Unity, GameMaker and any engine that plays WAV or OGG.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Reelhouse 00: 46 Free Casino Sound Effects
 
 Store: https://csaf.itch.io/reelhouse-00-free-casino-sound-effects-sampler · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/reelhouse-00-free-casino-sound-effects-sampler/ · Free · pay what you want
@@ -2064,6 +2072,14 @@ Want the whole set? Slackwater is a pack of 129 fishing sound effects for any ga
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Slipstream: 356 Arcade Racing Sound Effects
+
+Store: https://csaf.itch.io/slipstream-arcade-racing-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/slipstream-arcade-racing-sound-effects/ · Paid
+
+Slipstream is 356 royalty free arcade racing sound effects in 3 packs for Godot, Unity, GameMaker and any engine that plays WAV or OGG.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Sound Library: All 163 Royalty Free Game Sound Effects Packs + Every New One
 
 Store: https://csaf.itch.io/sound-library · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/sound-library/ · Paid
@@ -2100,7 +2116,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/steel-and-bone-medieval-combat-impacts · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/steel-and-bone-medieval-combat-impacts/ · Paid
 
-Steel and Bone is 144 medieval combat sound effects for Unity, Unreal, Godot, GameMaker and web: 8 weapons struck on 6 materials, filed by what hits what.
+Want the whole set? Steel and Bone is 144 medieval combat sound effects for Unity, Unreal, Godot, GameMaker and web: 8 weapons struck on 6 materials, filed by what hits what.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2125,6 +2141,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/tamers-call-monster-taming-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/tamers-call-monster-taming-sound-effects/ · Paid
 
 Want the whole set? Tamer's Call is 360 royalty free monster taming sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, in 3 packs.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Teebox: 330 Golf Sound Effects
+
+Store: https://csaf.itch.io/teebox-golf-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/teebox-golf-sound-effects/ · Paid
+
+Teebox is 330 royalty free golf sound effects in 3 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2408,7 +2432,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/horror-manor · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/horror-manor/ · Paid
 
-Horror Manor is a 42 track PSX survival horror music pack for RPG Maker MZ, Godot, Unity and GameMaker, every room built from one five note lullaby. It is royalty free in games, and two full tracks are free to download on this page.
+Want the whole set? Horror Manor is a 42 track PSX survival horror music pack for RPG Maker MZ, Godot, Unity and GameMaker, every room built from one five note lullaby.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3020,7 +3044,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/facet · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/facet/ · Paid · Engines: RPG Maker
 
-Facet is an RPG Maker MZ plugin that draws every gem, ore and crystal in your database as a cut, lit stone: 13 cuts and 16 minerals, all drawn in code.
+Want the whole set? Facet is an RPG Maker MZ plugin that draws every gem, ore and crystal in your database as a cut, lit stone: 13 cuts and 16 minerals, all drawn in code.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -6338,7 +6362,7 @@ AI disclosure: AI Assisted, Code, Graphics, Sounds, Text
 
 ## UI kits
 
-Game UI and GUI kits built from one theme: widgets with every state, nine-slice panels and exports for Godot, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py. Widget counts and formats are stated on each store page. 31 products.
+Game UI and GUI kits built from one theme: widgets with every state, nine-slice panels and exports for Godot, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py. Widget counts and formats are stated on each store page. 32 products.
 
 ### App Drawer: Dating App + Social Feed Phone UI Kit, 6 Looks
 
@@ -6468,6 +6492,14 @@ Iron Bastion is a castle UI kit for strategy games, for Godot 4, Unity, Unreal, 
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Night Terminal Volume: 3 Sci-Fi HUD UI Kits for 6 Engines
+
+Store: https://csaf.itch.io/night-terminal-volume-sci-fi-hud-kits · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/night-terminal-volume-sci-fi-hud-kits/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole set? Night Terminal Volume holds three science fiction HUD kits for Godot 4 and five more engines: 248 widgets in 466 widget state images.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Night Terminal: Sci-Fi HUD UI Kit (Pixel + HD)
 
 Store: https://csaf.itch.io/night-terminal-sci-fi-hud-kit · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/night-terminal-sci-fi-hud-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
@@ -6590,7 +6622,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Godot 4 addons
 
-Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page. 30 products.
+Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page. 33 products.
 
 ### Arras for Godot 4: Your Playthrough Woven Into a Tapestry
 
@@ -6605,6 +6637,22 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 Store: https://csaf.itch.io/augury-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/augury-godot/ · Paid · Engines: Godot
 
 Want the whole set?
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Aviary: 48 Birds Drawn in Code for Godot 4
+
+Store: https://csaf.itch.io/aviary-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/aviary-godot/ · Paid · Engines: Godot
+
+Want the whole set? Aviary is a Godot 4.7 addon with 48 bird species drawn in code that perch on your own tiles and scatter from the player. A free MIT lite with 12 species is on this page.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Barrage: 48 Bullet Hell Dodge Attacks for Godot 4
+
+Store: https://csaf.itch.io/barrage-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/barrage-godot/ · Paid · Engines: Godot
+
+Want the whole set? Barrage is a Godot 4.7 addon for the dodge phase of an Undertale style battle: 48 ready attacks across 14 patterns, every projectile drawn in code.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -6712,6 +6760,14 @@ Want the whole set? Lantern: 48 2D lighting presets for Godot 4, from window lig
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Refectory: 46 Plated Dishes Drawn in Code for Godot 4
+
+Store: https://csaf.itch.io/refectory-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/refectory-godot/ · Paid · Engines: Godot
+
+Want the whole set? Refectory is a Godot 4.7 addon that draws a plated dish from the ingredients your cooking system used: 20 dish forms on 16 service vessels, 46 demo dishes, no image files.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Scathe: Battle Damage Drawn Into Your Sprites for Godot 4
 
 Store: https://csaf.itch.io/scathe-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/scathe-godot/ · Paid · Engines: Godot
@@ -6732,7 +6788,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/sigil-core-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/sigil-core-godot/ · Paid · Engines: Godot
 
-60 magic circles for Godot 4 that cast, hold and break Sigil Core for Godot 4 draws spell seals live: rings, a ring of runes, a star or polygon figure, spokes and a core glyph, 60 seals in six schools.
+Want the whole set? 60 magic circles for Godot 4 that cast, hold and break Sigil Core for Godot 4 draws spell seals live: rings, a ring of runes, a star or polygon figure, spokes and a core glyph, 60 seals in six schools.
 
 AI disclosure: AI Assisted, Code, Graphics
 
