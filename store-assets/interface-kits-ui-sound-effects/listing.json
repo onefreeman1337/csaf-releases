@@ -1,0 +1,78 @@
+{
+  "title": "Interface Kits: 624 UI Sound Effects",
+  "priceUSD": 14.99,
+  "priceTier": "premium",
+  "shortText": "Menu, button and chat UI sound effects in four matched looks: 624 WAV and OGG files.",
+  "tags": [
+    "sound-effects",
+    "user-interface",
+    "gui",
+    "menu",
+    "buttons",
+    "mobile",
+    "casual",
+    "asset-pack",
+    "royalty-free",
+    "wav"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 441,
+  "html": "<p>Interface Kits is 624 royalty free UI sound effects in 4 kits for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.</p>\n<p><img src=\"{{IMG:gif_1_interfacekits.gif}}\" alt=\"The four kits: Glass, Paper, Bubble and Phone, then each kit's plates drawn from its own files\"></p>\n<p>Also inside the <a href=\"https://csaf.itch.io/sound-library\">CSAF Sound Library</a>: every sound effects pack from the studio in one download, plus every new one.</p>\n<p>Four UI looks, one naming scheme. The same 127 file names sit in all four kits: primary, secondary and danger buttons on a 3 by 3 grid of hover, press and release, confirm and cancel, toggles, checkboxes, sliders, scrolling, windows, popups, dropdowns, dialogue, tooltips, text entry, alerts, inventory slots, hearts, coins and a reward ladder. Each kit voices them in its own material at one loudness target, so swapping one folder changes how a whole interface sounds without renaming a file.</p>\n<p><img src=\"{{IMG:volume_one_name_four_materials.png}}\" alt=\"The same file names drawn in all four kits, each from its own shipped file\"></p>\n<h3>Glass: modern minimal (152 sounds)</h3>\n<p>Struck glass and soft clicks. Its extras: pane taps from thin to slab, hold to confirm at three lengths, drawers, card flips, toasts, favourites, a sheen sweep and a pane clink. It carries 3 ladders and 15 lifecycles.</p>\n<p><img src=\"{{IMG:glass_buttons_and_ladders.png}}\" alt=\"Glass plate drawn from the kit's own files\"></p>\n<h3>Paper: book and journal (158 sounds)</h3>\n<p>Page turns from a flick to a slow turn, books and clasps opening and closing, bookmarks, edge tabs, a quill that scratches, dips and writes as a loop, quest stamps for new, active, done and failed, and a wax seal pressed and broken. It carries 2 ladders and 16 lifecycles.</p>\n<p><img src=\"{{IMG:paper_buttons_and_ladders.png}}\" alt=\"Paper plate drawn from the kit's own files\"></p>\n<h3>Bubble: chunky casual (154 sounds)</h3>\n<p>Pops from tiny to large, a combo ladder from x1 to x4, a bubble blown, wobbling as a loop and burst, squishes, boings, jelly, rubber squeaks, bloops and a sticker slap. It carries 3 ladders and 12 lifecycles.</p>\n<p><img src=\"{{IMG:bubble_buttons_and_ladders.png}}\" alt=\"Bubble plate drawn from the kit's own files\"></p>\n<h3>Phone: phone and chat (160 sounds)</h3>\n<p>Messages sent, received and deleted, sent, delivered and read ticks, a typing loop, a ringing call, accept, decline and hang up, vibration and three haptic weights, notification banners, unread badges, battery cues, a camera shutter, lock and unlock, and a voicemail beep. It carries 3 ladders and 13 lifecycles.</p>\n<p><img src=\"{{IMG:phone_lifecycles.png}}\" alt=\"Phone plate drawn from the kit's own files\"></p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 13 seamless loops with loop points in both formats, import notes for Godot, Unity, Unreal, GameMaker, RPG Maker and the web. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; the code and the cover were made with AI tools. Nothing here is a voice or a tune.</p>\n<h3>Try it free</h3>\n<p>The free demo holds the same core moments from all four kits plus the first sound of each kit's own extras, the same files as the full download.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "gif_1_interfacekits.gif",
+    "volume_one_name_four_materials.png",
+    "glass_buttons_and_ladders.png",
+    "paper_buttons_and_ladders.png",
+    "bubble_buttons_and_ladders.png",
+    "phone_lifecycles.png"
+  ],
+  "builtFrom": {
+    "kits": 4,
+    "sounds": 624,
+    "loops": 13,
+    "checks": 5673,
+    "per": [
+      {
+        "dir": "Glass",
+        "short": "Glass",
+        "sounds": 152,
+        "loops": 2,
+        "title": "Glass: Modern Minimal UI Sound Effects",
+        "uikit": "Clean Slate"
+      },
+      {
+        "dir": "Paper",
+        "short": "Paper",
+        "sounds": 158,
+        "loops": 3,
+        "title": "Paper: Book and Journal UI Sound Effects",
+        "uikit": "Codex Pages"
+      },
+      {
+        "dir": "Bubble",
+        "short": "Bubble",
+        "sounds": 154,
+        "loops": 3,
+        "title": "Bubble: Chunky Casual UI Sound Effects",
+        "uikit": "Casual Pop"
+      },
+      {
+        "dir": "Phone",
+        "short": "Phone",
+        "sounds": 160,
+        "loops": 5,
+        "title": "Phone: Phone and Chat UI Sound Effects",
+        "uikit": "Phone Line"
+      }
+    ],
+    "sharedIds": 127
+  }
+}
