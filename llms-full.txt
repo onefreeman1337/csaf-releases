@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 870 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 873 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-01T18:19:18.855Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-04T04:37:34.138Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -1414,7 +1414,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 94 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 95 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -1476,7 +1476,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/blip-00-free-dialogue-voices-sampler · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/blip-00-free-dialogue-voices-sampler/ · Free · pay what you want
 
-Free dialogue voices for your text boxes Free download: 32 dialogue sound effects in WAV and OGG for Godot 4, Unity, GameMaker, RPG Maker MV and MZ, Unreal or the web.
+Want the whole family? Free dialogue voices for your text boxes Free download: 32 dialogue sound effects in WAV and OGG for Godot 4, Unity, GameMaker, RPG Maker MV and MZ, Unreal or the web.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1733,6 +1733,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/hearthlight-cozy-farming-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/hearthlight-cozy-farming-sound-effects/ · Paid
 
 Hearthlight is 107 cozy farming sound effects for RPG Maker, Godot, Unity, GameMaker or Unreal: 8 crops from planting to harvest. Royalty free, with a free demo.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Hellas: 330 Greek Myth Sound Effects
+
+Store: https://csaf.itch.io/hellas-greek-myth-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/hellas-greek-myth-sound-effects/ · Paid
+
+Want the whole set? Hellas is 330 royalty free Greek myth sound effects for Godot, Unity, GameMaker and any engine, in 3 packs.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2148,7 +2156,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/wade-liquid-and-submerged-movement · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/wade-liquid-and-submerged-movement/ · Paid
 
-Wade is 135 water sound effects for Unity, Godot, RPG Maker and GameMaker, with every movement sound authored at 5 depths. Royalty free for commercial games, with a free demo.
+Want the whole set? Wade is 135 water sound effects for Unity, Godot, RPG Maker and GameMaker, with every movement sound authored at 5 depths. Royalty free for commercial games, with a free demo.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2606,7 +2614,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## RPG Maker MZ plugins
 
-Plugins for RPG Maker MZ, shipped as readable JavaScript source. 138 products.
+Plugins for RPG Maker MZ, shipped as readable JavaScript source. 139 products.
 
 ### After Dark: 3 Horror Scenes for RPG Maker MZ
 
@@ -3501,6 +3509,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/mz-stride · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-stride/ · Paid · Engines: RPG Maker
 
 Also inside the MZ Plugin Library: every CSAF MZ plugin in one download, and every new one joins it.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Sunscour: 3 Desert Map Plugins for RPG Maker MZ
+
+Store: https://csaf.itch.io/mz-sunscour · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-sunscour/ · Paid · Engines: RPG Maker
+
+Also inside the MZ Plugin Library: every CSAF MZ plugin in one download, and every new one joins it. Sunscour adds 3 desert layers to RPG Maker MZ maps in one download of 6 plugin files: a sandstorm, a town buried in sand and a mirage.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -5078,7 +5094,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Games
 
-Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 59 products.
+Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 60 products.
 
 ### ANATOMIST II: GRAFT, a Game Boy roguelike, free demo in your browser
 
@@ -5429,6 +5445,14 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 Store: https://csaf.itch.io/scruple · Our page: https://onefreeman1337.github.io/csaf-releases/games/scruple/ · Paid · free browser demo on the page
 
 A tray of sealed packets of metal. Each one is stamped with what it weighs. Exactly one of them is lying. SCRUPLE is a Game Boy ROM containing forty assay problems.
+
+AI disclosure: AI Assisted, Code, Graphics, Text
+
+### SICKLEMOOR: a farm season and 4 barrows of sword fights
+
+Store: https://csaf.itch.io/sicklemoor · Our page: https://onefreeman1337.github.io/csaf-releases/games/sicklemoor/ · Paid · free browser demo on the page
+
+Want the whole set? SICKLEMOOR is one of them. SICKLEMOOR is a short action RPG for Windows with a free browser demo: one 28 day season on a moorland smallholding and four barrows of real time sword fights under the moor.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
