@@ -6,7 +6,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 **Product:** Brawl Bonus: a smash-it bonus stage from your own picture, for RPG Maker MZ  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/mz-plugin-library  
-**Docs published:** 2026-12-01
+**Docs published:** 2026-12-04
 
 
 ---
@@ -125,6 +125,11 @@ keeps how many stages were played and smashed and the most seconds ever left on 
 - Any picture works. A picture that cannot be loaded, or one with under 8 pixels of opaque art, is replaced by the drawn
   cart and the console says why; the stage still runs.
 - Any battleback pair works.
+
+## Versions
+
+- **1.0.1**: the line under SMASHED! reads `10 SECONDS LEFT. 30 HITS` (its dash read as a minus).
+- **1.0.0**: first release.
 
 ## Questions
 
