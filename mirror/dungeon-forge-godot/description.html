@@ -1,0 +1,26 @@
+<p><strong>Want the whole set?</strong> The <a href="https://csaf.itch.io/godot-collection">Godot Collection</a> holds the CSAF Godot addon packs on one page, plus every new one, for $19.99.</p>
+<p>Dungeon Forge is a Godot 4.7 addon with 48 level recipes, 16 dungeons, 16 caves and 16 towns, that generate a level from a seed and paint it onto your own TileMapLayers. A free MIT lite with 12 recipes is on this page.</p>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTI0MzE4MC8zMzI3NTE3MC5naWY=/original/YdwZm1.gif" alt="The demo browser generating one level after another: dungeons, caves and towns, each with its markers and props"></p>
+<p>Press Generate in the Inspector and the level is drawn in the editor and saved in your scene, ready to edit by hand. Or call <code>generate_with(seed)</code> at runtime for a new floor every run.</p>
+<h2>What it writes, in one pass</h2>
+<ul>
+<li>Ground, an over layer (roofs, moss, crystals) and a props layer, on TileMapLayers you choose or that it creates.</li>
+<li>Marker2D spawns: a start, an exit as far away as the level allows, enemies per room (never in the start room), chests at dead ends, townsfolk on the roads.</li>
+<li>Collision as a StaticBody2D of merged rectangles over every solid role.</li>
+<li>Props placed by rule: against walls, in room centres, at dead ends, on roadsides and on roofs.</li>
+</ul>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTI0MzE4MC8zMzI3NTE4NS5wbmc=/original/zZWoRi.png" alt="The same recipe and seed drawn in different tilesets"></p>
+<h2>Your tiles</h2>
+<p>A ForgePalette maps each role (floor, wall, water, road, roof and ten more) to your tiles in one of three ways: a 47 tile blob autotile sheet read by its mask table, Godot's own terrains, or plain tiles with weighted variants. Swap the palette and the same recipe and seed draw the same level in other tiles.</p>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTI0MzE4MC8zMzI3NTE4Ny5wbmc=/original/uLZtvN.png" alt="All 48 recipes on one board: dungeons, caves, towns and ruins"></p>
+<h2>What is inside</h2>
+<ul>
+<li><strong>16 generators</strong>: BSP, linked rooms, maze, great hall, cell block, radial shrine, cellular caves, drunkard tunnels, worm burrows, chambers, grid town, roadside hamlet, plaza town, walled town, farmstead, ruined town.</li>
+<li><strong>Features</strong>: pillars, pools, chasms, sewer channels, lakes, rivers, crystal seams, moss, fields, hedgerows and roofs.</li>
+<li><strong>48 recipes and 48 preset scenes</strong>, 7 demo palettes and a demo browser. Dungeons and caves always come out as one walkable piece.</li>
+</ul>
+<h2>Details</h2>
+<p>Every recipe was run and photographed under Forward+ and Compatibility in Godot 4.7.2 with zero engine errors; earlier versions were not run. GDScript only, readable source, no plugin to enable. Documentation: <a href="https://github.com/onefreeman1337/csaf-releases/blob/main/docs/gd-dungeon-forge-seeded-dungeons-caves-and-towns-onto-tilemaplayers-with-placement-rules/README.md">the Dungeon Forge Readme</a>. The demo tiles are cut from six of our tilesets, each sold separately: <a href="https://csaf.itch.io/verdant-05-depths">Depths</a>, <a href="https://csaf.itch.io/verdant-22-sewers">Sewers</a>, <a href="https://csaf.itch.io/verdant-69-caverns">Caverns</a>, <a href="https://csaf.itch.io/verdant-29-crystal-hollows">Crystal Hollows</a>, <a href="https://csaf.itch.io/verdant-09-town">Town</a> and <a href="https://csaf.itch.io/verdant-23-ruins">Ruins</a>.</p>
+<p>Licence: use it in any number of games and edit it freely; no resale of the files as a pack; no AI training. The free lite is MIT for its code. This pack is AI generated: the generators, recipes, presets and demo were made with AI.</p>
+<p>Made something with it? A comment or a rating helps other developers find it.</p>
+<p>Copyright (c) 2026 Core Systems Asset Factory.</p>
