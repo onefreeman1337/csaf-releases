@@ -1,0 +1,64 @@
+{
+  "title": "Primeval: 314 Dinosaur Sound Effects",
+  "priceUSD": 14.99,
+  "priceTier": "premium",
+  "shortText": "Dinosaur roars, calls, footfalls, eggs, wings and water: 314 sounds in WAV and OGG.",
+  "tags": [
+    "sound-effects",
+    "dinosaurs",
+    "monsters",
+    "creatures",
+    "prehistoric",
+    "roar",
+    "survival",
+    "animals",
+    "asset-pack",
+    "royalty-free"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 448,
+  "html": "<p>Primeval is 314 royalty free dinosaur sound effects in 3 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.</p>\n<p><img src=\"{{IMG:gif_1_primeval.gif}}\" alt=\"The three packs: Giants, Hunters and Herds, Sky and Sea, then each pack's plates drawn from its own files\"></p>\n<p>Also inside the <a href=\"https://csaf.itch.io/sound-library\">CSAF Sound Library</a>: every sound effects pack from the studio in one download, plus every new one.</p>\n<p>A cast, not a bag of roars: 18 dinosaurs and prehistoric reptiles, and every one ships the same 6 states in the same order (an idle loop, alert, attack, hurt, death and its own signature call), with several takes of alert, attack and hurt. One creature script drives the whole cast by changing the name at the front of a file.</p>\n<h3>Giants (106 sounds)</h3>\n<p>A long neck, a tyrant lizard, an armoured club tail, a sail back, a three horn and a plate back: closed mouth booms at rest, roars that roughen as they fall, and each species' own footfalls. Plus tail swishes, horn clashes, armour hits, bone crunches, a tree pushed over, distant tremors, a passing herd and jungle, swamp and volcano beds.</p>\n<p><img src=\"{{IMG:giants_cast.png}}\" alt=\"Giants cast plate drawn from the pack's own files\"></p>\n<h3>Hunters and Herds (103 sounds)</h3>\n<p>A crested duckbill with a horn like call, a dome head, a frilled spitter, a sickle claw raptor, an ostrich runner and a little snapper, each with its own footfalls. Plus claw rakes, pounces, egg cracks, a hatching egg, hatchling chirps, a nest, a herd at a sprint and a night jungle bed.</p>\n<p><img src=\"{{IMG:hunters_cast.png}}\" alt=\"Hunters and Herds cast plate drawn from the pack's own files\"></p>\n<h3>Sky and Sea (105 sounds)</h3>\n<p>A sea lizard, a long neck swimmer and a fish lizard, each with a swim pass; a giant sky strider, a crested glider and a toothed flapper, each with wing beats. Plus dive splashes, breaches, take offs, landings, fish catches, tail slaps and glide wind, deep water and sea cliff beds.</p>\n<p><img src=\"{{IMG:skysea_cast.png}}\" alt=\"Sky and Sea cast plate drawn from the pack's own files\"></p>\n<h3>Measured, not described</h3>\n<p>Every species is its own throat: an automated gate measured every pair of species in each pack apart in brightness or length, each cast spanning 3.32x to 7.78x in brightness, and every state of a species its own sound. 2,888 signal checks passed with none failed.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 29 seamless loops with loop points in both formats, import notes for six engines. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; the code and the cover were made with AI tools. These are designed creature voices: nobody knows what a dinosaur sounded like, and nothing here is music.</p>\n<h3>Try it free</h3>\n<p>The free demo holds one sound of every group in each pack plus every state of one species, the same files as the full download.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "gif_1_primeval.gif",
+    "giants_cast.png",
+    "hunters_cast.png",
+    "skysea_cast.png"
+  ],
+  "builtFrom": {
+    "kits": 3,
+    "sounds": 314,
+    "loops": 29,
+    "checks": 2888,
+    "per": [
+      {
+        "dir": "Giants",
+        "short": "Giants",
+        "sounds": 106,
+        "loops": 11,
+        "title": "Primeval: Giants (Dinosaur Voices and Sound Effects)"
+      },
+      {
+        "dir": "Hunters",
+        "short": "Hunters and Herds",
+        "sounds": 103,
+        "loops": 9,
+        "title": "Primeval: Hunters and Herds (Dinosaur Voices and Sound Effects)"
+      },
+      {
+        "dir": "SkyAndSea",
+        "short": "Sky and Sea",
+        "sounds": 105,
+        "loops": 9,
+        "title": "Primeval: Sky and Sea (Dinosaur Age Voices and Sound Effects)"
+      }
+    ]
+  }
+}
