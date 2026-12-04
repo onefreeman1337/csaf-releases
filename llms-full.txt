@@ -1,12 +1,12 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 887 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 893 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-04T10:29:56.323Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-04T12:13:07.006Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
-Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 105 products.
+Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 106 products.
 
 ### Verdant 00: Free Tileset Sampler, 878 Tiles [16x16]
 
@@ -669,6 +669,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/verdant-gb · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-gb/ · Paid · Engines: Unity, Tiled, Godot
 
 Want the whole set? Verdant GB is a 16x16 Game Boy style tileset for GB Studio, Tiled, Godot 4, RPG Maker MZ and Unity, drawn only in the four GB Studio shades (#071821 #306850 #86c06c #e0f8cf).
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Verdant GBC 4: Fantasy Interiors Tileset [16x16]
+
+Store: https://csaf.itch.io/verdant-gbc-04-interiors · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-gbc-04-interiors/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
+
+Want the whole family?
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -6362,7 +6370,7 @@ AI disclosure: AI Assisted, Code, Graphics, Sounds, Text
 
 ## UI kits
 
-Game UI and GUI kits built from one theme: widgets with every state, nine-slice panels and exports for Godot, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py. Widget counts and formats are stated on each store page. 32 products.
+Game UI and GUI kits built from one theme: widgets with every state, nine-slice panels and exports for Godot, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py. Widget counts and formats are stated on each store page. 33 products.
 
 ### App Drawer: Dating App + Social Feed Phone UI Kit, 6 Looks
 
@@ -6489,6 +6497,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/iron-bastion-medieval-strategy-ui-kit · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/iron-bastion-medieval-strategy-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
 Iron Bastion is a castle UI kit for strategy games, for Godot 4, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py: 58 widgets with stone wall frames and turret corners.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Moongate: Wuxia UI Kit, Three Chinese Fantasy Themes
+
+Store: https://csaf.itch.io/moongate-wuxia-ui-kit · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/moongate-wuxia-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole set? Moongate is a wuxia UI kit for Godot 4 and five more engines: 101 widgets in 179 states, in three Chinese fantasy themes, pixel and HD.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -6622,7 +6638,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Godot 4 addons
 
-Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page. 33 products.
+Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page. 37 products.
 
 ### Arras for Godot 4: Your Playthrough Woven Into a Tapestry
 
@@ -6672,11 +6688,35 @@ Want the whole set? Cartography: a journey map for Godot 4 that draws itself as 
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Dungeon Forge: 48 Level Recipes for Godot 4
+
+Store: https://csaf.itch.io/dungeon-forge-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/dungeon-forge-godot/ · Paid · Engines: Godot
+
+Want the whole set? Dungeon Forge is a Godot 4.7 addon with 48 level recipes, 16 dungeons, 16 caves and 16 towns, that generate a level from a seed and paint it onto your own TileMapLayers.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Emberflux: 120 2D Combat VFX for Godot 4
 
 Store: https://csaf.itch.io/emberflux · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/emberflux/ · Paid · Engines: Godot
 
 Want the whole set? 120 combat effects for 2D Godot games, in six elements that are six different shapes 120 hit, slash, burst, projectile, buff and status effects for Godot 4, every one a shader computed at runtime.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Equinox: 48 Season Looks for Godot 4
+
+Store: https://csaf.itch.io/equinox-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/equinox-godot/ · Paid · Engines: Godot
+
+Want the whole set? Equinox is a Godot 4.7 addon that takes the 2D map you already painted through 48 season looks, 12 per season, by redrawing your own tiles in one shader.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Escapement: 48 Clockwork Gear Puzzles for Godot 4
+
+Store: https://csaf.itch.io/escapement-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/escapement-godot/ · Paid · Engines: Godot
+
+Want the whole set? Escapement puts clockwork gear puzzles into a Godot 4.7 game: 48 mechanisms in 12 workshops, every wheel and plate drawn in code. A free MIT lite with 12 mechanisms is on this page.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -6773,6 +6813,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/scathe-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/scathe-godot/ · Paid · Engines: Godot
 
 Scathe: battle damage drawn into your own sprites, for Godot 4 Scathe is a Godot 4.7 addon that draws the damage every hit leaves on your own enemy and player sprites: 49 presets, 7 kinds of mark on 7 materials, and an HP band wear that grinds the whole sprite down as its health falls.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Schuss: 48 Downhill Runs for Godot 4
+
+Store: https://csaf.itch.io/schuss-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/schuss-godot/ · Paid · Engines: Godot
+
+Want the whole set? Schuss puts downhill run minigames into a Godot 4.7 game: 48 courses in 12 themes, 5 ride modes and 3 goals, every slope and obstacle drawn in code.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -7108,7 +7156,7 @@ Want the whole set? Plaguewick is also sold on the Greyhollow page, together wit
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Character Library: 30 Low Poly Packs + Every New One
+### PSX Character Library: 31 Low Poly Packs + Every New One
 
 Store: https://csaf.itch.io/psx-character-library · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/psx-character-library/ · Paid · Engines: Blender
 

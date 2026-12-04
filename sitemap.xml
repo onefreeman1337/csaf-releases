@@ -86,6 +86,7 @@
   <url><loc>https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-battlebacks/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-forge-tileset-generator/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-gb/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-gbc-04-interiors/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-gbc/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-harvestables/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-hd-01-highland/</loc><lastmod>2026-12-01</lastmod></url>
@@ -284,61 +285,61 @@
   <url><loc>https://onefreeman1337.github.io/csaf-releases/sound-effects/whelp-to-elder-monster-voice-sound-effects/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/sound-effects/willow-and-scrum-cricket-rugby-sound-effects/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/adversary-battle-boss-suite/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/aero-days/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/aetherbound-vol-1/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/aetherbound-vol-2/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/airship/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/arcade-genre-scores/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/ashen-realm/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/astral-grimoire/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/adversary-battle-boss-suite/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/aero-days/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/aetherbound-vol-1/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/aetherbound-vol-2/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/airship/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/arcade-genre-scores/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/ashen-realm/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/astral-grimoire/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/attract-mode/</loc><lastmod>2026-11-03</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/bright-and-cute/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/canopy/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/compliance/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/cozy-game-clock/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/deep-space/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/dramatis-personae/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/elven-realms/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/bright-and-cute/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/canopy/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/compliance/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/cozy-game-clock/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/deep-space/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/dramatis-personae/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/elven-realms/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/embercrown/</loc><lastmod>2026-11-13</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/fm-drive/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/four-greens/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/four-riders/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/frostfall/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/gumshoe/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/hearthmoot/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/fm-drive/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/four-greens/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/four-riders/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/frostfall/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/gumshoe/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/hearthmoot/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/horror-manor/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/ironmarch/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/jade-mountains/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/ironmarch/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/jade-mountains/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/lockdown-ps1-survival-music/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/lofi-takes/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/longships/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/music-library/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/nightglass/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/overdub-score/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/free-game-music-sampler/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/quiet-hours/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/saltline/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/sengoku/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/sortie/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/spooky-season/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/storybook/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/the-blight/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/the-common-route/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/the-crimson-court/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/the-holy-order/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/the-keepsake/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/lofi-takes/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/longships/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/music-library/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/nightglass/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/overdub-score/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/free-game-music-sampler/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/quiet-hours/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/saltline/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/sengoku/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/sortie/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/spooky-season/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/storybook/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/the-blight/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/the-common-route/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/the-crimson-court/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/the-holy-order/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/the-keepsake/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/the-lantern-road-vol-2/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/the-lantern-road/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/the-long-campaign/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/the-run/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/the-sunken-choir/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/the-turning-sky/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/throne-and-shadow/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/unfathomed/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/wayfarer/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/wildwood/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/zarya/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/the-lantern-road/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/the-long-campaign/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/the-run/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/the-sunken-choir/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/the-turning-sky/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/throne-and-shadow/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/unfathomed/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/wayfarer/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/wildwood/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/game-music/zarya/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/after-dark/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/ajar/</loc><lastmod>2026-12-01</lastmod></url>
@@ -819,6 +820,7 @@
   <url><loc>https://onefreeman1337.github.io/csaf-releases/ui-kits/four-shade-four-colour-handheld-ui-kit/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/ui-kits/hearthwood-cozy-farming-ui-kit/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/ui-kits/iron-bastion-medieval-strategy-ui-kit/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/ui-kits/moongate-wuxia-ui-kit/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/ui-kits/night-terminal-volume-sci-fi-hud-kits/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/ui-kits/night-terminal-sci-fi-hud-kit/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/ui-kits/one-bit-1-bit-ui-kit/</loc><lastmod>2026-12-01</lastmod></url>
@@ -842,7 +844,10 @@
   <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/barrage-godot/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/broadsheet-godot/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/cartography-godot/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/dungeon-forge-godot/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/emberflux/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/equinox-godot/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/escapement-godot/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/fathom-godot/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/faultline-godot/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/fogbank-godot/</loc><lastmod>2026-12-04</lastmod></url>
@@ -855,6 +860,7 @@
   <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/lantern-godot/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/refectory-godot/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/scathe-godot/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/schuss-godot/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/sentiment-tether-godot/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/sigil-core-godot/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/smithereens-godot/</loc><lastmod>2026-12-04</lastmod></url>
@@ -870,39 +876,39 @@
   <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/weatherglass-godot/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-addons/wrack-godot/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/ashfall-psx-wastelanders/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/black-site-psx-containment-facility/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/blackwater-psx-zombies/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/bloom-psx-space-horror-infected-crew/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/butchers-night-psx-slasher-villains/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/camp-redfern-psx-summer-camp/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/cordon-psx-exclusion-zone-characters/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/courtyard-psx-post-soviet-residents/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/crosstown-psx-city-civilians/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/deep-station-psx-space-horror-crew/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/eight-angles-retro-fps-enemies/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/fort-vale-psx-soldiers/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/foxhole-psx-ww2-soldiers/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/greyhollow-psx-townsfolk/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/grimewall-psx-horror-textures/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/grimsnout-psx-orcs-goblins/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/highcourt-psx-royal-court/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/hollow-congregation-psx-cultists/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/hollyfrost-psx-christmas-characters/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/ironvale-psx-fantasy-adventurers/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/kombinat-psx-soviet-factory-rail-and-metro-workers/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/last-shift-psx-survivors/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/night-beat-psx-police/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/oathfall-psx-dark-knights/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/outpost-psx-sci-fi-marines/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/pale-hours-psx-ghosts/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/plaguewick-psx-plague-village/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/ashfall-psx-wastelanders/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/black-site-psx-containment-facility/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/blackwater-psx-zombies/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/bloom-psx-space-horror-infected-crew/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/butchers-night-psx-slasher-villains/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/camp-redfern-psx-summer-camp/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/cordon-psx-exclusion-zone-characters/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/courtyard-psx-post-soviet-residents/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/crosstown-psx-city-civilians/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/deep-station-psx-space-horror-crew/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/eight-angles-retro-fps-enemies/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/fort-vale-psx-soldiers/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/foxhole-psx-ww2-soldiers/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/greyhollow-psx-townsfolk/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/grimewall-psx-horror-textures/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/grimsnout-psx-orcs-goblins/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/highcourt-psx-royal-court/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/hollow-congregation-psx-cultists/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/hollyfrost-psx-christmas-characters/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/ironvale-psx-fantasy-adventurers/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/kombinat-psx-soviet-factory-rail-and-metro-workers/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/last-shift-psx-survivors/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/night-beat-psx-police/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/oathfall-psx-dark-knights/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/outpost-psx-sci-fi-marines/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/pale-hours-psx-ghosts/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/plaguewick-psx-plague-village/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/psx-character-library/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/psx-characters-sampler/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/saint-oswin-psx-asylum/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/showa-dusk-psx-japanese-horror-townsfolk/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/signal-psx-space-horror-cultists/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/syndicate-psx-gangsters/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/saint-oswin-psx-asylum/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/showa-dusk-psx-japanese-horror-townsfolk/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/signal-psx-space-horror-cultists/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://onefreeman1337.github.io/csaf-releases/3d-models/syndicate-psx-gangsters/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/godot-4-tilesets/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/tiled-tilesets/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-tilesets/</loc><lastmod>2026-12-04</lastmod></url>
