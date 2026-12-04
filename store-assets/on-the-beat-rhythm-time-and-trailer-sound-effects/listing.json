@@ -1,0 +1,63 @@
+{
+  "title": "On the Beat: 402 Rhythm, Time and Trailer Sound Effects",
+  "priceUSD": 14.99,
+  "priceTier": "premium",
+  "shortText": "Rhythm game, time control and trailer sound effects in 3 kits: 402 sounds, WAV and OGG.",
+  "tags": [
+    "sound-effects",
+    "rhythm",
+    "trailer",
+    "time-travel",
+    "sfx",
+    "audio",
+    "asset-pack",
+    "wav",
+    "ogg",
+    "royalty-free"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 425,
+  "html": "<p>On the Beat is 402 royalty free sound effects in 3 kits for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.</p>\n<p><img src=\"{{IMG:gif_1_three_kits.gif}}\" alt=\"The kit plates: every onset inside the first millisecond, four verbs by three voices, a hit bed with every hit labelled by time\"></p>\n<p>Also inside the <a href=\"https://csaf.itch.io/sound-library\">CSAF Sound Library</a>: every sound effects pack from the studio in one download, plus every new one.</p>\n<p>Three kits cut to the frame, for sound that has to land on a beat. Each kit is a complete pack in its own folder with its own Readme, licence, naming manifest and proof, so you can copy one folder into a project and leave the others.</p>\n<h3>Backbeat: rhythm game feedback (131 sounds)</h3>\n<p>Four hitsound kits (soft clap, rim click, deep tap, bright digital tick) by four hit types, judgement ladders from miss to perfect with early and late tints, holds with seamless loops, slider ticks and spinners, combo milestones and the combo break, fever, a non verbal count in, and the results screen. Every hitsound, judgement and tick reaches half its peak within 0.635 ms of the first sample (70 files measured), so a hit scheduled on the beat starts on the beat.</p>\n<p><img src=\"{{IMG:backbeat_onset.png}}\" alt=\"The first 3 ms of every hitsound, each onset inside the first millisecond\"></p>\n<h3>Sandglass: time control (135 sounds)</h3>\n<p>Stop, slow, rewind and fast forward, each with enter takes, a seamless hold loop, exit takes and a refused take for an empty meter, in a worn tape voice, a clockwork voice and an arcane voice. The world held still in small, medium and large spaces, objects hanging in time, time loop resets and a charge meter. 16 state sets, no two states of one alike (84 pairs measured).</p>\n<p><img src=\"{{IMG:sandglass_mechanisms.png}}\" alt=\"Four verbs by three voices, each with enter, hold, exit and refused\"></p>\n<h3>Cold Open: game trailer hits (136 sounds)</h3>\n<p>Hits and sub drops, risers at five lengths, whooshes and swipes, logo and title reveals, risers that land on a hit, and 12 assembled hit beds of 30, 60 and 90 seconds in four moods. Every bed has a CSV listing each hit by time; all 122 listed hits were found again in the WAVs, the furthest 2.74 ms from its listed time.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 35 seamless loops with loop points in both formats, import notes for Godot, Unity, Unreal, GameMaker, RPG Maker and the web. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; the code and the cover were made with AI tools.</p>\n<h3>Try it free</h3>\n<p>The free demo holds the first sound of every group in each kit, the same files as the full download.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "gif_1_three_kits.gif",
+    "backbeat_onset.png",
+    "sandglass_mechanisms.png"
+  ],
+  "builtFrom": {
+    "kits": 3,
+    "sounds": 402,
+    "loops": 35,
+    "checks": 3683,
+    "per": [
+      {
+        "dir": "Backbeat",
+        "short": "Backbeat",
+        "sounds": 131,
+        "loops": 7,
+        "title": "Backbeat: Rhythm Game Sound Effects"
+      },
+      {
+        "dir": "Sandglass",
+        "short": "Sandglass",
+        "sounds": 135,
+        "loops": 28,
+        "title": "Sandglass: Time Control Sound Effects"
+      },
+      {
+        "dir": "ColdOpen",
+        "short": "Cold Open",
+        "sounds": 136,
+        "loops": 0,
+        "title": "Cold Open: Game Trailer Sound Effects"
+      }
+    ]
+  }
+}
