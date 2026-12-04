@@ -5,7 +5,8 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Brawl Ring: a survival round in a ring from your own party and troops, for RPG Maker MZ  
 **Engine:** RPG Maker MZ  
-**Docs published:** 2026-12-01
+**Store page:** https://csaf.itch.io/mz-plugin-library  
+**Docs published:** 2026-12-04
 
 
 ---
@@ -123,6 +124,13 @@ keeps how many rounds were played and survived and the longest hold.
 - Any battleback pair works: the arena dims it and the stands and the mat cover its middle and its floor, so what shows
   is its upper part, its colours in the crowd and the mat.
 - An enemy is drawn from its own battler image, trimmed to the creature, and the ring keeps your enemies' relative sizes.
+
+## Versions
+
+- **1.0.1**: the round's words (ROUND, FIGHT!, SURVIVED!, KNOCKED OUT and the line under them) now sit on a dark band, so
+  the crowd's pennants no longer show through the letters, and the knocked-out line reads `HELD 0:51. 0 BEATEN` (its dash
+  read as a minus).
+- **1.0.0**: first release.
 
 ## Questions
 
