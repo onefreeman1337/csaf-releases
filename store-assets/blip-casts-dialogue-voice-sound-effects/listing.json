@@ -1,0 +1,63 @@
+{
+  "title": "Blip Casts: 312 Dialogue Voice Sound Effects",
+  "priceUSD": 13.99,
+  "priceTier": "premium",
+  "shortText": "Text box voices for horror, starship and monster casts: 39 speakers in WAV and OGG.",
+  "tags": [
+    "sound-effects",
+    "dialogue",
+    "text-box",
+    "voice",
+    "horror",
+    "sci-fi",
+    "monsters",
+    "asset-pack",
+    "wav",
+    "ogg"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 384,
+  "html": "<p>Blip Casts is 312 royalty free dialogue blip sounds, 39 speakers in 3 casts, for Godot, Unity, GameMaker, RPG Maker and any engine.</p>\n<p><img src=\"{{IMG:gif_1_blip_casts.gif}}\" alt=\"The three casts and their voices, drawn from the shipped files\"></p>\n<p>Also inside the <a href=\"https://csaf.itch.io/blip-library\">Blip Library</a> and the <a href=\"https://csaf.itch.io/sound-library\">CSAF Sound Library</a>, which hold every pack from the studio plus every new one.</p>\n<p>Three new casts for the Blip text box voice series: the ticks, chirps and murmurs a dialogue box plays as a line types out. Every speaker has the series' eight cues (three blip takes, soft, loud, question, exclamation, page turn) under the same file names as every Blip pack, so a dialogue system wired for one takes these by changing the speaker id.</p>\n<h3>Haunt: a horror cast (13 voices, 104 sounds)</h3>\n<p>The wraith, shadow, cultist, night nurse, butcher, porcelain doll, puppet, mannequin, twins, mirror, dead radio, priest and clown. Several speak slowly by design, one blip per word, so a horror line reads as dread rather than chatter.</p>\n<p><img src=\"{{IMG:shot_1_every_sound.png}}\" alt=\"A plate drawn from the shipped files\"></p>\n<h3>Orbit: a starship crew (13 voices, 104 sounds)</h3>\n<p>The pilot, engineer, medic, admiral, cadet, xeno, insectoid, smuggler, shipmind, drone, mech, clone and quartz. Human crew, alien crew and machines.</p>\n<h3>Lair: monsters that talk (13 voices, 104 sounds)</h3>\n<p>The troll, dragon, golem, ogre, mimic, slime, skeleton, myconid, lich, demon, kobold, goblin and harpy. The troll and the dragon speak dark and slow; the goblin, the kobold and the harpy quick and bright.</p>\n<p><img src=\"{{IMG:shot_2_seven_casts_no_collisions.png}}\" alt=\"A plate drawn from the shipped files\"></p>\n<h3>Every voice is a different synthesis method</h3>\n<p>Not one patch at 39 pitches. With Blip 01 to 04 the series holds 91 voices, and the shipped check compares every pair: 4,095 of 4,095 are separated by brightness or length. 15 of the new voices are slow speakers; the Readme says which suit every glyph and which suit one blip per word.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, every file a one shot, notes for Godot, Unity, Unreal, GameMaker, RPG Maker and the web. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; the code and the cover were made with AI tools. The voices say no words.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 30 of the 312 sounds: one blip take each from ten voices of every cast.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "gif_1_blip_casts.gif",
+    "shot_1_every_sound.png",
+    "shot_2_seven_casts_no_collisions.png"
+  ],
+  "builtFrom": {
+    "kits": 3,
+    "sounds": 312,
+    "voices": 39,
+    "checks": 2835,
+    "per": [
+      {
+        "dir": "Haunt",
+        "short": "Haunt",
+        "sounds": 104,
+        "voices": 13,
+        "title": "Haunt: Horror Dialogue Voices"
+      },
+      {
+        "dir": "Orbit",
+        "short": "Orbit",
+        "sounds": 104,
+        "voices": 13,
+        "title": "Orbit: Starship Crew Dialogue Voices"
+      },
+      {
+        "dir": "Lair",
+        "short": "Lair",
+        "sounds": 104,
+        "voices": 13,
+        "title": "Lair: Talking Monster Dialogue Voices"
+      }
+    ]
+  }
+}
