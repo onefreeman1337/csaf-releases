@@ -1,0 +1,64 @@
+{
+  "title": "Glimmerwood: 354 Fantasy World Sound Effects",
+  "priceUSD": 14.99,
+  "priceTier": "premium",
+  "shortText": "Mushroom forest, crystal cave and fairy glade sound effects: 354 sounds in WAV and OGG.",
+  "tags": [
+    "sound-effects",
+    "fantasy",
+    "mushroom",
+    "crystal",
+    "fairy",
+    "forest",
+    "cave",
+    "platformer",
+    "asset-pack",
+    "royalty-free"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 422,
+  "html": "<p>Glimmerwood is 354 royalty free sound effects in 3 kits for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.</p>\n<p><img src=\"{{IMG:gif_1_glimmerwood.gif}}\" alt=\"The three kits: Sporewood, Shardlight and Dewglade, then each kit's plates drawn from its own files\"></p>\n<p>Also inside the <a href=\"https://csaf.itch.io/sound-library\">CSAF Sound Library</a>: every sound effects pack from the studio in one download, plus every new one.</p>\n<p>Three kits for the magical places a fantasy platformer, metroidvania or RPG is built from: a mushroom forest, crystal caverns and a fairy glade. Each kit is a complete pack in its own folder with its own Readme, licence, naming manifest and proof, so you can copy one folder into a project and leave the others.</p>\n<h3>Sporewood: a mushroom forest (124 sounds)</h3>\n<p>Soft, damp and rubbery: bounce caps on a 4 by 3 grid of cap size and action (land, squash, rebound), puffballs bursting at four sizes, spore clouds, mushrooms growing and withering, a glowing cap and a glowing grove, foraging, and four myconid creatures from a squeaky sprout to a giant, each with an idle, alert, attack, hurt and death call. 8 ladders and 3 lifecycles a game can wire to its own numbers.</p>\n<p><img src=\"{{IMG:sporewood_caps.png}}\" alt=\"Sporewood plate drawn from the kit's own files\"></p>\n<h3>Shardlight: crystal caverns (115 sounds)</h3>\n<p>Hard and ringing: crystals tapped and left ringing at four sizes from a shard to a monolith, crystals growing from a seed to a bloom, a chisel harvest, a sympathetic chain, a geode opened, a resonance attuned or thrown into discord, a prism beam, a waystone warp, four crystal sentinels and footsteps on gravel, glass, geode shell and quartz sand.</p>\n<p><img src=\"{{IMG:shardlight_sizes.png}}\" alt=\"Shardlight plate drawn from the kit's own files\"></p>\n<h3>Dewglade: a fairy glade (115 sounds)</h3>\n<p>Light and airy: wings at four sizes from a pixie to a moth queen, each with a takeoff, a seamless hover and a landing, pixie dust, flowers opening from a bud to a giant bloom, dew and pond water, a fairy ring, a will o wisp, a veil of invisibility, foraging and footsteps on moss, clover, petals and fallen leaves.</p>\n<p><img src=\"{{IMG:dewglade_wings_and_steps.png}}\" alt=\"Dewglade plate drawn from the kit's own files\"></p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 27 seamless loops with loop points in both formats, import notes for Godot, Unity, Unreal, GameMaker, RPG Maker and the web. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; the code and the cover were made with AI tools. The creatures make calls, not speech, and nothing here is music.</p>\n<h3>Try it free</h3>\n<p>The free demo holds the first sound of every group in each kit, the same files as the full download.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "gif_1_glimmerwood.gif",
+    "sporewood_caps.png",
+    "shardlight_sizes.png",
+    "dewglade_wings_and_steps.png"
+  ],
+  "builtFrom": {
+    "kits": 3,
+    "sounds": 354,
+    "loops": 27,
+    "checks": 3248,
+    "per": [
+      {
+        "dir": "Sporewood",
+        "short": "Sporewood",
+        "sounds": 124,
+        "loops": 8,
+        "title": "Sporewood: Mushroom and Fungal World Sound Effects"
+      },
+      {
+        "dir": "Shardlight",
+        "short": "Shardlight",
+        "sounds": 115,
+        "loops": 7,
+        "title": "Shardlight: Crystal Cavern Sound Effects"
+      },
+      {
+        "dir": "Dewglade",
+        "short": "Dewglade",
+        "sounds": 115,
+        "loops": 12,
+        "title": "Dewglade: Fairy Glade Sound Effects"
+      }
+    ]
+  }
+}
