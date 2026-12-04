@@ -1,0 +1,64 @@
+{
+  "title": "Mantle: 334 Superhero Power Sound Effects",
+  "priceUSD": 14.99,
+  "priceTier": "premium",
+  "shortText": "Flight, super strength and energy power sound effects: 334 WAV and OGG files.",
+  "tags": [
+    "sound-effects",
+    "superhero",
+    "superpowers",
+    "action",
+    "flight",
+    "sci-fi",
+    "asset-pack",
+    "royalty-free",
+    "wav",
+    "ogg"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 450,
+  "html": "<p>Mantle is 334 royalty free superhero power sound effects in 3 packs for Godot, Unity, GameMaker and any engine that plays WAV or OGG.</p>\n<p><img src=\"{{IMG:gif_1_mantle.gif}}\" alt=\"The three packs: Updraft, Bedrock and Aether, then each pack's plates drawn from its own files\"></p>\n<p>Also inside the <a href=\"https://csaf.itch.io/sound-library\">CSAF Sound Library</a>: every sound effects pack from the studio in one download, plus every new one.</p>\n<p>Three packs for the three kinds of power a superhero game is built on: moving, hitting and projecting. Each pack is complete in its own folder with its own Readme, licence, naming manifest and proof, so you can copy one folder into a project.</p>\n<h3>Updraft: flight and speed (108 sounds)</h3>\n<p>Take offs from a leap or a blast; hovering; flight at five speeds as seamless loops; fly bys that get shorter as they get faster; banks, rolls, dives and pull ups; the sound barrier; landings that lengthen with the drop; a cape that snaps and flutters in three strengths of wind; super speed with a four step burst; slowed time, super jumps with a three step charge, gliding, a grapple line, thrusters and four sky beds.</p>\n<p><img src=\"{{IMG:flight_ladders_and_lifecycles.png}}\" alt=\"Updraft plate drawn from the pack's own files\"></p>\n<h3>Bedrock: strength and impact (112 sounds)</h3>\n<p>Punches that lengthen with their power from a jab to a super punch; thunder claps, stomps and shockwave rings; ground pounds that lengthen with the drop; a 3 by 4 strike grid of force (light, heavy, super) by target (concrete, steel plate, car body, packed earth); lifting a car, a girder and a boulder from grab to throw, with landings and catches; bullets off skin; breaking through four kinds of wall; tearing metal; a fissure; rubble and heavy footsteps.</p>\n<p><img src=\"{{IMG:might_ladders_and_strike_grid.png}}\" alt=\"Bedrock plate drawn from the pack's own files\"></p>\n<h3>Aether: energy and mind (114 sounds)</h3>\n<p>Eye beams with a charge, a seamless beam, three power loops, hits and a clash; energy blasts with five step charge and release ladders and impacts; a force field that raises, holds and drops, with a four step hit ladder from a tap to crushing; telekinesis by mass; teleports, phasing and a cloak; shrinking and growing in three steps; mind powers and a mind shield; drain, absorb, overload, power up and down; three aura loops, hard light constructs and palm shots.</p>\n<p><img src=\"{{IMG:aether_ladders_and_lifecycles.png}}\" alt=\"Aether plate drawn from the pack's own files\"></p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 49 seamless loops with loop points in both formats, import notes for Godot, Unity, Unreal, GameMaker, RPG Maker and the web. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; the code and the cover were made with AI tools. There are no voices, no crowd and no music.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 32 of the 334 sounds: the first sound of 31 of the 38 groups.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "gif_1_mantle.gif",
+    "flight_ladders_and_lifecycles.png",
+    "might_ladders_and_strike_grid.png",
+    "aether_ladders_and_lifecycles.png"
+  ],
+  "builtFrom": {
+    "kits": 3,
+    "sounds": 334,
+    "loops": 49,
+    "checks": 3086,
+    "per": [
+      {
+        "dir": "Updraft",
+        "short": "Updraft",
+        "sounds": 108,
+        "loops": 22,
+        "title": "Updraft: Superhero Flight and Speed Sound Effects"
+      },
+      {
+        "dir": "Bedrock",
+        "short": "Bedrock",
+        "sounds": 112,
+        "loops": 8,
+        "title": "Bedrock: Superhero Strength and Impact Sound Effects"
+      },
+      {
+        "dir": "Aether",
+        "short": "Aether",
+        "sounds": 114,
+        "loops": 19,
+        "title": "Aether: Superhero Energy and Mind Power Sound Effects"
+      }
+    ]
+  }
+}
