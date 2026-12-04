@@ -1,12 +1,12 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 873 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 880 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-04T04:37:34.138Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-04T06:39:31.874Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
-Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 104 products.
+Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 105 products.
 
 ### Verdant 00: Free Tileset Sampler, 878 Tiles [16x16]
 
@@ -744,6 +744,14 @@ Want the whole set? Verdant Iso 01 is 240 isometric pixel art tiles on a 64x32 g
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Verdant Iso Halls and Homes: 534 Isometric Interior Tiles
+
+Store: https://csaf.itch.io/verdant-iso-halls-and-homes · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-iso-halls-and-homes/ · Paid · Engines: Tiled, Godot
+
+Want the whole set? Verdant Iso Halls and Homes is 534 isometric pixel art tiles on a 64x32 grid for Godot 4 and Tiled: 9 furnished rooms from 3 Verdant Iso packs.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Verdant Library: All 112 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One
 
 Store: https://csaf.itch.io/verdant-library · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-library/ · Paid · Engines: Unity, Tiled, Godot
@@ -842,7 +850,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sprite packs
 
-Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 71 products.
+Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 73 products.
 
 ### Bestiary: 12 Dragon, Yokai and Giant Bug Sprites
 
@@ -892,6 +900,14 @@ Want the whole set? The 12 creatures of Deepwarren 01: The Living Dark as RPG Ma
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Deepwarren Forge: 11 Golem and Fire Monster Sprites
+
+Store: https://csaf.itch.io/deepwarren-forge-golems-fire-monsters · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/deepwarren-forge-golems-fire-monsters/ · Paid
+
+Deepwarren Forge is 11 top-down pixel art monster sprites for Godot 4, RPG Maker MZ and any engine that reads PNG sheets: golems, a minotaur and fire born foes.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Deepwarren Sampler: Free Giant Rat and Bat Monster Sprites
 
 Store: https://csaf.itch.io/deepwarren-sampler · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/deepwarren-sampler/ · Free · pay what you want
@@ -913,6 +929,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/emberwrit-01-strikes-and-impacts · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/emberwrit-01-strikes-and-impacts/ · Paid
 
 Emberwrit 01 is 10 animated pixel art VFX for 2D games at 128 and 64 px, as PNG frames, sheets and a Godot 4 importer. Commercial use is fine, no credit needed.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Emberwrit Skill Sets: 40 Battle Skills for RPG Maker MZ
+
+Store: https://csaf.itch.io/emberwrit-skill-sets · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/emberwrit-skill-sets/ · Paid
+
+Want the whole set? 40 pixel art battle skills for RPG Maker MZ, each a 12 frame animation with its own sound effect and icon, installed by one plugin and a note tag.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1414,7 +1438,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 95 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 97 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -1752,6 +1776,14 @@ Want the whole set? Home Crowd is 344 royalty free sound effects for soccer, bas
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Horde: 326 Survivors Like Sound Effects
+
+Store: https://csaf.itch.io/horde-survivors-like-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/horde-survivors-like-sound-effects/ · Paid
+
+Want the whole set? Horde is 326 royalty free survivors like sound effects for Godot, Unity, GameMaker and any engine, in 3 packs.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Hullward: 419 PSX Sci-Fi Sound Effects
 
 Store: https://csaf.itch.io/hullward · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/hullward/ · Paid
@@ -1821,6 +1853,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/mainspring-lighthouse-clock-tower-observatory-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/mainspring-lighthouse-clock-tower-observatory-sound-effects/ · Paid
 
 Mainspring is 338 royalty free sound effects for a lighthouse, a clock tower and an observatory, for Godot, Unity, GameMaker and any engine.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Mantle: 334 Superhero Power Sound Effects
+
+Store: https://csaf.itch.io/mantle-superhero-power-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/mantle-superhero-power-sound-effects/ · Paid
+
+Mantle is 334 royalty free superhero power sound effects in 3 packs for Godot, Unity, GameMaker and any engine that plays WAV or OGG.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2178,7 +2218,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 54 products.
+Game music packs. Formats and track counts are stated on each store page. 55 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -2385,6 +2425,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/jade-mountains · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/jade-mountains/ · Paid
 
 Want the whole set? Jade Mountains is a 44 track wuxia music pack for RPG Maker MZ, Godot, Unity and GameMaker, with editable MIDI and seamless loops.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Lockdown: 132 PS1 Survival Action and Horror Music Tracks
+
+Store: https://csaf.itch.io/lockdown-ps1-survival-music · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/lockdown-ps1-survival-music/ · Paid
+
+Made for PSX style games. The PSX Character Library holds our low poly PSX characters, among them the Fort Vale soldiers, the Last Shift survivors and the Deep Station crew.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4746,7 +4794,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Unreal Engine 5 plugins
 
-Editor plugins for Unreal Engine 5. 43 products.
+Editor plugins for Unreal Engine 5. 42 products.
 
 ### AnimNotify Event Rebinder - UE5 plugin
 
@@ -5009,14 +5057,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/retarget-relinker · Our page: https://onefreeman1337.github.io/csaf-releases/unreal-engine-plugins/retarget-relinker/ · Paid · Engines: Unreal Engine
 
 You retargeted the animations. The new character has its own library now. And every gameplay Blueprint, Anim Blueprint default, DataTable row and soft reference in the new character's folder still plays the old character's animations.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Row Rename Surgeon - UE5 plugin
-
-Store: https://csaf.itch.io/row-rename-surgeon · Our page: https://onefreeman1337.github.io/csaf-releases/unreal-engine-plugins/row-rename-surgeon/ · Paid · Engines: Unreal Engine
-
-Rename a row. Watch everything that used it quietly stop working. Unreal renames a DataTable row by re-keying the table and doing nothing else.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -6550,7 +6590,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Godot 4 addons
 
-Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page. 28 products.
+Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page. 30 products.
 
 ### Arras for Godot 4: Your Playthrough Woven Into a Tapestry
 
@@ -6680,6 +6720,14 @@ Scathe: battle damage drawn into your own sprites, for Godot 4 Scathe is a Godot
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Sentiment & Tether: 96 Emotion and Bond Presets for Godot 4
+
+Store: https://csaf.itch.io/sentiment-tether-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/sentiment-tether-godot/ · Paid · Engines: Godot
+
+Want the whole set? Sentiment and Tether is a Godot 4.7 addon with 96 presets: twelve feelings drawn onto your own portraits in four styles, and 48 cords for the bonds in your party.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Sigil Core for Godot 4: 60 Procedural Magic Circles
 
 Store: https://csaf.itch.io/sigil-core-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/sigil-core-godot/ · Paid · Engines: Godot
@@ -6693,6 +6741,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/smithereens-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/smithereens-godot/ · Paid · Engines: Godot
 
 Smithereens: 48 2D breakables for Godot 4 that break the way their material would A pot bursts into curved sherds. A crate splits into planks along its grain.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Soothsay: 144 Fortune Telling Presets for Godot 4
+
+Store: https://csaf.itch.io/soothsay-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/soothsay-godot/ · Paid · Engines: Godot
+
+Want the whole set? Soothsay is a Godot 4.7 volume of three fortune telling addons with 144 presets: rune casts, star charts and spirit boards, all drawn in code.
 
 AI disclosure: AI Assisted, Code, Graphics
 
