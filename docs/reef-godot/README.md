@@ -1,9 +1,9 @@
-# Reef for Godot 4: Reefs Grown on Your Own TileMapLayer — Documentation
+# Reef for Godot 4: Reefs Grown on Your Own TileMapLayer, 12 Families in 4 Waters (48 Presets) — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Reef for Godot 4: Reefs Grown on Your Own TileMapLayer  
+**Product:** Reef for Godot 4: Reefs Grown on Your Own TileMapLayer, 12 Families in 4 Waters (48 Presets)  
 **Engine:** Godot 4.7.2 addon packs (Tools/godot, GDScript + .gdshader, 2D-first): Line A1 VFX and shader packs of 40+ runtime-computed presets with exported parameters, compiling under BOTH Forward+ and Compatibility; Line A2 ports of CSAF's SOLD RPG Maker winners (sigil-core, wrack, jigsaw); Line B Chronicle's systems re-shipped with their designed look after the JRPG has played them (M1). PROVEN by Kernel/godot/gd_gate.js (headless import + --check-only parse + demo run, then every preset photographed WINDOWED under forward_plus and gl_compatibility against an empty-stage control, two visibility instruments, dedupe.js + a pixel-level pair check, raw-source, docs, no .godot cache; the agent then LOOKS). See Wings/Godot/CLAUDE.md.  
 **Docs published:** 2026-12-04
 
@@ -39,7 +39,7 @@ reef.current = Vector2(12, 0)
 
 Open `demo/demo.tscn` and press F5 to see every preset on the same rock stage (LEFT / RIGHT next preset, UP / DOWN
 next family in the same water, Q / E turn the current, R grow a new reef). Every scene in `addons/reef/presets/` is one
-preset on that stage (F6).
+preset on that stage: run one alone (F6) and it centres and frames itself at the largest whole scale that fits the window.
 
 ## How it reads your map
 
