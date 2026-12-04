@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 893 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 894 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-04T21:09:00.264Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-04T21:15:22.688Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -5166,7 +5166,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Games
 
-Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 60 products.
+Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 61 products.
 
 ### ANATOMIST II: GRAFT, a Game Boy roguelike, free demo in your browser
 
@@ -5319,6 +5319,14 @@ Store: https://csaf.itch.io/dowser · Our page: https://onefreeman1337.github.io
 Dowser is minesweeper with no numbers, in 15 fields and 3 digs. The first 4 fields are free in your browser. Nobody hands you a count here.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
+
+### EMBERWALK: a winter horror walk
+
+Store: https://csaf.itch.io/emberwalk · Our page: https://onefreeman1337.github.io/csaf-releases/games/emberwalk/ · Free
+
+EMBERWALK is a free browser game: a short top-down winter horror walk. Made for Frostbite Jam: Winter Horror (twist "Light is warmth", 4 to 13 December 2026) and built during the jam, from 4 December 2026.
+
+AI disclosure: AI Assisted, Code, Graphics, Text Code, design and all text written with AI assistance (Claude). Snow ground textures generated with PixelLab. Store cover illustration generated with FLUX.1 schnell. Sprites are pixel bitmaps written with AI assistance in code. Music and sound are synth code rendered to audio files; no generative audio model.
 
 ### GLASSWRIGHT: Stained Glass Workshop Game, Free Demo
 
