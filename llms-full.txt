@@ -2,7 +2,7 @@
 
 > Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 894 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-04T21:15:22.688Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-04T23:07:28.533Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -3432,6 +3432,14 @@ Want the whole set? Round-up is a herding minigame plugin for RPG Maker MZ, play
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### RPG Maker MZ Plugin Sampler: 6 Free Plugins, Doors, Breakable Pots, Sitting and Minigames
+
+Store: https://csaf.itch.io/your-own-art-sampler · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/your-own-art-sampler/ · Free · pay what you want · Engines: RPG Maker
+
+Six free RPG Maker MZ plugins in two downloads: three that work from your own art, three minigames from any picture. This RPG Maker MZ Plugin Sampler is six free plugins for RPG Maker MZ (1.x core scripts) in two downloads.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Rummage - I Spy and Seek-and-Find Scenes for RPG Maker MZ, Made From Your Own Items and Characters
 
 Store: https://csaf.itch.io/rummage · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/rummage/ · Paid · Engines: RPG Maker
@@ -3797,14 +3805,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/wrack · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/wrack/ · Paid · Engines: RPG Maker
 
 Want the whole set? Wrack is a 2 file RPG Maker MZ plugin that shows your own town burned, ruined, overgrown or abandoned, made from the tileset it already uses.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Your Own Art Sampler - Free RPG Maker MZ Plugins: Doors, Breakable Pots and Sitting Poses From Your Own Art
-
-Store: https://csaf.itch.io/your-own-art-sampler · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/your-own-art-sampler/ · Free · pay what you want · Engines: RPG Maker
-
-Three free RPG Maker MZ plugins that work from your own art. Your Own Art Sampler is three free plugins for RPG Maker MZ (1.x core scripts). Threshold Lite swings open a door tile from your own tileset when its stock door event turns.
 
 AI disclosure: AI Assisted, Code, Graphics
 
