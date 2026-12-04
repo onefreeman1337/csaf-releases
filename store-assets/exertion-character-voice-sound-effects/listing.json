@@ -1,0 +1,67 @@
+{
+  "title": "Exertion: 420 Character Voice Sound Effects",
+  "priceUSD": 12.99,
+  "priceTier": "premium",
+  "priceJustification": "Three kits in one listing (Fight 120, Move 140, React 160 sounds, ten characters each); singly at $7.99 they sum to $23.97, and $12.99 is 54.2% of that, under the volume rule's 60% ceiling.",
+  "shortText": "Attacks, hurts, jumps and gasps for ten game characters: 420 WAV and OGG files.",
+  "tags": [
+    "sound-effects",
+    "voices",
+    "characters",
+    "combat",
+    "platformer",
+    "rpg",
+    "action",
+    "reactions",
+    "asset-pack",
+    "royalty-free"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 404,
+  "html": "<p>Exertion is 420 royalty free character effort sounds, ten speakers in 3 kits, for Godot, Unity, GameMaker, RPG Maker and any engine.</p>\n<p><img src=\"{{IMG:gif_1_exertion.gif}}\" alt=\"The ten speakers and the three kits, drawn from the shipped files\"></p>\n<p>Also inside the <a href=\"https://csaf.itch.io/sound-library\">CSAF Sound Library</a>: every sound effects pack from the studio in one download, plus every new one.</p>\n<p>Ten characters who fight, move and react, each in one synthetic voice. The cast is the ten speakers of the Babble 01 dialogue pack, rendered from the same voice settings (pitch, vocal tract size, tilt, breath and pace), so a character who talks in Babble attacks, climbs and gasps in Exertion from the same settings. The voices are stylised and plainly synthetic, never recordings of people, and they say no words.</p>\n<p>The cast: Wren the hero, Pip a child, Mott an elder, Bellamy a merchant, Grask a warrior, Seraphine a noble, Snik a trickster, Unit a robot, Wisp a spirit and Bram a giant.</p>\n<p><img src=\"{{IMG:shot_1_the_cast.png}}\" alt=\"The ten speakers, drawn from the shipped files\"></p>\n<h3>Fight: combat efforts (120 sounds)</h3>\n<p>A light and a heavy attack, a light and a heavy hurt, a defeat and a block for every speaker, two takes of each, on a 10 by 6 grid of speaker and effort. Each speaker's hurts form a ladder from a light hit to a heavy hit to defeat, each one longer than the last, so a game can pick the cry by the size of the hit.</p>\n<p><img src=\"{{IMG:shot_2_fight_every_sound.png}}\" alt=\"Every Fight sound, drawn from the kit's own files\"></p>\n<h3>Move: movement efforts (140 sounds)</h3>\n<p>Jump, land, climb, lift, throw and fall for every speaker, two takes of each, plus a seamless strain loop and a panting loop per speaker: 20 loops. Lift, hold and throw make a carrying lifecycle for each speaker, with the strain loop as the hold.</p>\n<p><img src=\"{{IMG:shot_3_move_every_sound.png}}\" alt=\"Every Move sound, drawn from the kit's own files\"></p>\n<h3>React: reactions (160 sounds)</h3>\n<p>Gasp, surprise, cheer, sigh, yawn, sneeze, cough and shiver for every speaker, two takes of each, on a 10 by 8 grid.</p>\n<p><img src=\"{{IMG:shot_4_react_every_sound.png}}\" alt=\"Every React sound, drawn from the kit's own files\"></p>\n<p><img src=\"{{IMG:shot_5_ladders_and_lifecycles.png}}\" alt=\"The hurt ladders and the carrying lifecycles, measured from the shipped files\"></p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 20 seamless loops with loop points in both formats, import notes for Godot, Unity, Unreal, GameMaker and RPG Maker. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; the code and the cover were made with AI tools.</p>\n<h3>Try it free</h3>\n<p>The free demo holds Wren and Snik in all three kits: one take of every effort plus Wren's two loops, 42 sounds, the same files as the full download.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "gif_1_exertion.gif",
+    "shot_1_the_cast.png",
+    "shot_2_fight_every_sound.png",
+    "shot_3_move_every_sound.png",
+    "shot_4_react_every_sound.png",
+    "shot_5_ladders_and_lifecycles.png"
+  ],
+  "builtFrom": {
+    "kits": 3,
+    "sounds": 420,
+    "loops": 20,
+    "checks": 3829,
+    "per": [
+      {
+        "dir": "Fight",
+        "short": "Fight",
+        "sounds": 120,
+        "loops": 0,
+        "title": "Fight: Combat Effort Voices for Ten Characters"
+      },
+      {
+        "dir": "Move",
+        "short": "Move",
+        "sounds": 140,
+        "loops": 20,
+        "title": "Move: Movement Effort Voices for Ten Characters"
+      },
+      {
+        "dir": "React",
+        "short": "React",
+        "sounds": 160,
+        "loops": 0,
+        "title": "React: Reaction Voices for Ten Characters"
+      }
+    ]
+  }
+}
