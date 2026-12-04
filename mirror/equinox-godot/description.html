@@ -1,0 +1,20 @@
+<p><strong>Want the whole set?</strong> The <a href="https://csaf.itch.io/godot-collection">Godot Collection</a> holds the CSAF Godot addon packs on one page, plus every new one, for $19.99.</p>
+<p>Equinox is a Godot 4.7 addon that takes the 2D map you already painted through 48 season looks, 12 per season, by redrawing your own tiles in one shader. A free MIT lite with 12 looks is on this page.</p>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTIzNzkzMi8zMzI3NDU3Ni5naWY=/original/7gePpu.gif" alt="One village map crossfading through the year, from spring blossom to deep snow"></p>
+<p>Add one Equinox2D node beside your TileMapLayers, pick a look, and your village goes through the year: snow settles on roofs and open ground, caps the open tops of trees and fills the dark joints of a road; ponds freeze with cracks and break up in the thaw; leaves turn tree by tree and fall into drifts; blossom opens; paths go wet and gather puddles; grass dries to straw. No second tileset, no image files.</p>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTIzNzkzMi8zMzI3NDU3Ny5wbmc=/original/u73s%2Fz.png" alt="The same village map in spring, summer, autumn and winter"></p>
+<h2>What it reads</h2>
+<p>Equinox works out what every tile is: grass, path, soil, water, roof, wall, foliage or bare. Tag tiles with an <code>equinox_surface</code> custom data layer, name the atlas texture (roof, thatch, cobble, water, hedge, tree), or let it read the tile colours. Then a roof holds more snow than a wall, and a road fills at its joints first.</p>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTIzNzkzMi8zMzI3NDYwMS5wbmc=/original/d3ziGO.png" alt="Snow on roofs, tree tops and cobble joints, shown close up"></p>
+<h2>What is inside</h2>
+<ul>
+<li><strong>48 looks in four seasons</strong>: thaw to pollen haze, high summer to monsoon, first turn to bare November, first snow to polar night.</li>
+<li><strong>Equinox2D</strong>: <code>set_look(look, seconds)</code> crossfades every number, so snow lands in patches and fills in; <code>blend(a, b, t)</code> follows your game's calendar day by day; <code>apply_to_item</code> covers sprites that are not tiles; <code>restore()</code> puts your map back.</li>
+<li><strong>Looks you can make</strong>: every look is a small resource of amounts and colours (snow, ice, leaf litter, blossom, flowers, wet ground, frost, dry grass, icicles, berries, light pools), and every one of them crossfades.</li>
+<li><strong>A demo project</strong> with a village, a pond and a mode that plays the whole year.</li>
+</ul>
+<h2>Details</h2>
+<p>Every look was run and photographed under Forward+ and Compatibility in Godot 4.7.2 with zero engine errors, and the two renderers' frames match to 1/255; earlier versions were not run. Pure GDScript and one .gdshader, no GDExtension, no plugin to enable. Equinox draws through a duplicate of your TileSet, so your map and your TileSet stay as you made them. The demo tiles come from our own Verdant tilesets. Documentation: <a href="https://github.com/onefreeman1337/csaf-releases/blob/main/docs/gd-equinox-for-godot-4-48-seasons-drawn-onto-your-own-tiles/README.md">the Equinox Readme</a>.</p>
+<p>Licence: use it in any number of games and edit it freely; no resale of the files as a pack; no AI training. The free lite is MIT. This pack is AI generated: the scripts, the shader, the looks and the demo were made with AI.</p>
+<p>Made something with it? A comment or a rating helps other developers find it.</p>
+<p>Copyright (c) 2026 Core Systems Asset Factory.</p>
