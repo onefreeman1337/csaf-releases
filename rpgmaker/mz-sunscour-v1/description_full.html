@@ -1,0 +1,41 @@
+<p><em>Also inside the <a href="https://csaf.itch.io/mz-plugin-library">MZ Plugin Library</a>: every CSAF MZ plugin in one download, and every new one joins it.</em></p>
+<p>Sunscour adds 3 desert layers to RPG Maker MZ maps in one download of 6 plugin files: a sandstorm, a town buried in sand and a mirage.</p>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTUxNDI2MC8zMzI2NzUxMy5naWY=/original/fJbokX.gif" alt="One desert town in MZ: a wall of dust rolls in from the west with its shadow ahead, and as the dust thins a front of sand buries the town; a phantom oasis still hangs on the sand until the hooded traveller walks up to it and it fades away"></p>
+<p>Three parts, 6 raw JavaScript plugin files, no image files. Licence: any commercial or free RPG Maker project, no royalty; no redistribution of the source. The storm is drawn in code, and the sand and the mirages are made from the tileset your map already uses; each part works alone.</p>
+<hr>
+<h3>Compatibility: the question you actually have</h3>
+<p><strong>Tested against RPG Maker MZ with the stock scripts unmodified</strong>, verified by running the plugin in the real engine rather than only in tests.</p>
+<p><strong>Plugin Manager order:</strong></p>
+<ol>
+<li><code>HaboobCore.js</code>: [CSAF] Haboob core: the rules of a sandstorm (front, shadow, dust, sight). Install with Haboob.js.</li>
+<li><code>Haboob.js</code>: [CSAF] Haboob: sandstorms that roll across your map. A dust wall with its shadow running ahead, sight closing round the party.</li>
+<li><code>DriftCore.js</code>: [Drift] Core: derives sand-drifted and sand-buried tiles from your own tileset pixels.</li>
+<li><code>Drift.js</code>: [Drift] Your own town drifted with sand or buried in it, re-struck from your own tileset at load time.</li>
+<li><code>MirageCore.js</code>: [CSAF] Mirage core: the rules of a mirage (where the phantom pool lies, when it vanishes, how the heat shimmers). Install with Mirage.js.</li>
+<li><code>Mirage.js</code>: [CSAF] Mirage: heat shimmer over your map, and phantom oases built from your own water and palm tiles that vanish as the party walks up.</li>
+</ol>
+<p>This order reads sensibly in the list and <strong>nothing depends on it</strong>: each entry file finds its core the first time a map needs it. The in-engine test installs the volume from its zip and runs the storm, the burial and the mirage on one map with the files in this order, in reverse, alphabetical and shuffled, and with each part turned off. MZ's screen tint filter stays first in every order; Haboob's and Mirage's filters follow it in their Plugin Manager order. Turn on only the parts you want: each part needs only its own two files.</p>
+<p><strong>Core methods extended: 14 by saved-original prototype extension, <em>none replaced</em>:</strong> <code>Tilemap.prototype._addAllSpots</code>, <code>Tilemap.prototype._addSpotTile</code>, <code>Tilemap.prototype.updateTransform</code>, <code>Tilemap.prototype._addSpot</code>, <code>CombinedLayer.prototype.addRect</code>, <code>Spriteset_Map.prototype.loadTileset</code>, <code>Spriteset_Map.prototype.update</code>, <code>Spriteset_Map.prototype.destroy</code>, <code>Scene_Map.prototype.isReady</code>, <code>Game_Switches.prototype.onChange</code>, <code>Game_Interpreter.prototype.updateWaitMode</code>, <code>Game_System.prototype.initialize</code>, <code>Game_System.prototype.onAfterLoad</code>, <code>Spriteset_Map.prototype.createLowerLayer</code>.</p>
+<p>Because nothing is clobbered, Sunscour co-exists with other plugins that patch the same seams, including large suites.</p>
+
+<h2>Haboob: the sandstorm</h2>
+<ul>
+<li>A wall of dust rolls across your map from upwind, its shadow running ahead over the ground the dust has not reached.</li>
+<li>Inside it sight closes to a ring round the party and grains stream past. Three storms: haboob, gale, haze. A variable and a switch let your events react.</li>
+</ul>
+<h2>Drift: your town under the sand</h2>
+<ul>
+<li>Drift reads your tileset and derives two states, drifted and buried, from its pixels: sand banked against walls and doors, streets and lawns under one body of rippled sand.</li>
+<li>The whole map, a region or a rectangle, with a wind, years or fade transition. Your map file is never touched.</li>
+</ul>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTUxNDI2MC8zMzI2NzUyOC5wbmc=/original/IHWsRq.png" alt="Four frames of one desert town from one run in MZ: clear air with a mirage on the sand, the dust wall rolling in with its shadow ahead, the town buried with its pool kept, and the mirage fading as the traveller walks up"></p>
+<h2>Mirage: an oasis that vanishes as you walk up</h2>
+<ul>
+<li>Heat shimmer on the far side of the screen, still air round the party.</li>
+<li>An oasis built from your own water tiles and the palms at your own water's edge, its twin beneath it. Walk up and it fades; the event's self switch A turns on.</li>
+</ul>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTUxNDI2MC8zMzI2NzU1Ny5wbmc=/original/A1LtXU.png" alt="Drift on a green village: the village as drawn, then buried in sand made from its own tiles, sand banked against the walls and over the doors"></p>
+<h2>Tested together</h2>
+<p>Installed from this download into a fresh MZ project holding our test desert town, all six files on and every parameter at its default: a haboob crossed the map, the town was buried under it, the storm cleared, and the oasis still hung on the sand until the traveller walked up. The checks pass in four plugin orders and with each part turned off.</p>
+<p>Drift and our <a href="https://csaf.itch.io/wrack">Wrack</a> share MZ's spare tile texture slots: on a map where Wrack has a state, Drift stands down. For cloud shadows over green maps, see <a href="https://csaf.itch.io/cloudshadow">Cloudshadow</a>. All three parts are also inside the <a href="https://csaf.itch.io/mz-plugin-library">MZ Plugin Library</a>.</p>
+<p>Made by Core Systems Asset Factory. The code was written with AI assistance and tested in the MZ engine.</p>
