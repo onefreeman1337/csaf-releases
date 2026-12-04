@@ -1,0 +1,64 @@
+{
+  "title": "Teebox: 330 Golf Sound Effects",
+  "priceUSD": 14.99,
+  "priceTier": "premium",
+  "shortText": "Course, mini golf and arcade golf sound effects: 330 sounds in WAV and OGG.",
+  "tags": [
+    "sound-effects",
+    "golf",
+    "minigolf",
+    "sports",
+    "arcade",
+    "asset-pack",
+    "royalty-free",
+    "wav",
+    "ogg",
+    "game-assets"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 441,
+  "html": "<p>Teebox is 330 royalty free golf sound effects in 3 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.</p>\n<p><img src=\"{{IMG:gif_1_teebox.gif}}\" alt=\"The three packs: Links, Windmill Hole and Power Shot, then each pack's plates drawn from its own files\"></p>\n<p>Also inside the <a href=\"https://csaf.itch.io/sound-library\">CSAF Sound Library</a>: every sound effects pack from the studio in one download, plus every new one.</p>\n<p>Three packs for the three golf games people make: a course, a mini golf park and an arcade or party golf game. Each pack is complete in its own folder with its own Readme, licence, naming manifest and proof, so you can copy one folder into a project and leave the others.</p>\n<h3>Links: course golf (117 sounds)</h3>\n<p>Heard from the tee box: four clubs on a 4 by 3 grid of club and contact (pure, thin, fat), a putt ladder from a tap in to a long lag, swings by speed, landings on eight surfaces from the green to a fence, seamless rolls, the cup, the tee, the bag, a golf cart, an impact sprinkler and course beds.</p>\n<p><img src=\"{{IMG:links_strikes_and_ladders.png}}\" alt=\"Links plate drawn from the pack's own files\"></p>\n<h3>Windmill Hole: mini golf (102 sounds)</h3>\n<p>Painted timber, felt and fibreglass, heard at ball height: a rental putter ladder, five borders on a 5 by 2 grid of material and speed (timber rail, brick edge, rubber bumper, steel rail, fibreglass rock), rolls on felt, planks, a tube and a steel ramp, and 13 obstacles as sets of states: windmill, loop the loop, jump ramp, tunnel, drawbridge, pond, turntable, trapdoor, conveyor, swing gate, volcano, seesaw and funnel. Made to sit beside <a href=\"https://csaf.itch.io/fairway-gamemaker\">Fairway</a>, our mini golf system for GameMaker.</p>\n<p><img src=\"{{IMG:windmill_borders_and_putts.png}}\" alt=\"Windmill Hole plate drawn from the pack's own files\"></p>\n<h3>Power Shot: arcade golf (111 sounds)</h3>\n<p>Bright and punchy: a swing meter with a charge loop and a power ladder that brightens to full power, aim and club cues, power drives and super shots, fire, ice, rocket, magnet and ghost balls, a teleporter, a hammer, a cannon, a fan and a bomb, boost and jump pads, lava and a void, collisions, respawns, turns, a countdown, and result cues from a bogey to an albatross that grow longer with the score.</p>\n<p><img src=\"{{IMG:power_meter_and_lifecycles.png}}\" alt=\"Power Shot plate drawn from the pack's own files\"></p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 36 seamless loops with loop points in both formats, import notes for Godot, Unity, Unreal, GameMaker, RPG Maker and the web. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; the code and the cover were made with AI tools. There are no voices, no crowd and no music.</p>\n<h3>Try it free</h3>\n<p>The free demo holds the first sound of every group in each pack, the same files as the full download.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "gif_1_teebox.gif",
+    "links_strikes_and_ladders.png",
+    "windmill_borders_and_putts.png",
+    "power_meter_and_lifecycles.png"
+  ],
+  "builtFrom": {
+    "kits": 3,
+    "sounds": 330,
+    "loops": 36,
+    "checks": 3038,
+    "per": [
+      {
+        "dir": "Links",
+        "short": "Links",
+        "sounds": 117,
+        "loops": 9,
+        "title": "Links: Course Golf Sound Effects"
+      },
+      {
+        "dir": "WindmillHole",
+        "short": "Windmill Hole",
+        "sounds": 102,
+        "loops": 14,
+        "title": "Windmill Hole: Mini Golf Sound Effects"
+      },
+      {
+        "dir": "PowerShot",
+        "short": "Power Shot",
+        "sounds": 111,
+        "loops": 13,
+        "title": "Power Shot: Arcade Golf Sound Effects"
+      }
+    ]
+  }
+}
