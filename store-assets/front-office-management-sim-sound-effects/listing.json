@@ -1,0 +1,64 @@
+{
+  "title": "Front Office: 357 Management Sim Sound Effects",
+  "priceUSD": 14.99,
+  "priceTier": "premium",
+  "shortText": "Management sim sound effects for staff, money and city zoning: 357 sounds in WAV and OGG.",
+  "tags": [
+    "sound-effects",
+    "management",
+    "tycoon",
+    "city-builder",
+    "simulation",
+    "economy",
+    "sfx",
+    "asset-pack",
+    "wav",
+    "ogg"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 426,
+  "html": "<p>Front Office is 357 royalty free sound effects in 3 kits for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.</p>\n<p><img src=\"{{IMG:gif_1_front_office.gif}}\" alt=\"The three kits: Payroll, Ticker and Zoning, then each kit's plates drawn from its own files\"></p>\n<p>Also inside the <a href=\"https://csaf.itch.io/sound-library\">CSAF Sound Library</a>: every sound effects pack from the studio in one download, plus every new one.</p>\n<p>Three kits for the loop a business, tycoon or city builder game runs on: the people, the money and the map. Each kit is a complete pack in its own folder with its own Readme, licence, naming manifest and proof, so you can copy one folder into a project and leave the others.</p>\n<h3>Payroll: staff and contracts (119 sounds)</h3>\n<p>The office a business sim runs from: a punch clock and shift bells, hiring and dismissal stamps, task assignment, promotions, morale rising and falling, a strike, payday, and contracts from the offer through the signature and the deadline to delivery or breach. 6 lifecycles a game can wire state by state and 8 ladders that climb by weight and brightness, never by a tune.</p>\n<p><img src=\"{{IMG:payroll_lifecycles.png}}\" alt=\"Payroll plate drawn from the kit's own files\"></p>\n<h3>Ticker: reports and markets (120 sounds)</h3>\n<p>A counting house and a trading floor before screens: a ticker tape machine, a teletype, an adding machine and its tally roll, a ledger and PAID stamps. Price moves at five sizes up and down, a trading session from the opening bell to the close, crashes and rallies, period closes from a day to a year, profit and loss at five sizes, invoices, loans, tax and an audit. 6 ladders, so a game maps a number straight to a file.</p>\n<p><img src=\"{{IMG:ticker_ladders.png}}\" alt=\"Ticker plate drawn from the kit's own files\"></p>\n<h3>Zoning: city zoning, utilities and permits (118 sounds)</h3>\n<p>The planner's desk and the city it draws: zone painting on a 4 by 3 grid of zone type and brush size, development by level, roads, power and water from laying to outage to restore, service coverage, permits and ordinances, approval, population milestones, demolition by size and city beds at three levels of activity.</p>\n<p><img src=\"{{IMG:zoning_matrix.png}}\" alt=\"Zoning plate drawn from the kit's own files\"></p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 18 seamless loops with loop points in both formats, import notes for Godot, Unity, Unreal, GameMaker, RPG Maker and the web. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; the code and the cover were made with AI tools. There are no voices and nothing here is music.</p>\n<h3>Try it free</h3>\n<p>The free demo holds the first sound of every group in each kit, the same files as the full download.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "gif_1_front_office.gif",
+    "payroll_lifecycles.png",
+    "ticker_ladders.png",
+    "zoning_matrix.png"
+  ],
+  "builtFrom": {
+    "kits": 3,
+    "sounds": 357,
+    "loops": 18,
+    "checks": 3262,
+    "per": [
+      {
+        "dir": "Payroll",
+        "short": "Payroll",
+        "sounds": 119,
+        "loops": 5,
+        "title": "Payroll: Staff and Contracts Sound Effects for Management Sims"
+      },
+      {
+        "dir": "Ticker",
+        "short": "Ticker",
+        "sounds": 120,
+        "loops": 7,
+        "title": "Ticker: Reports and Market Sound Effects for Management Sims"
+      },
+      {
+        "dir": "Zoning",
+        "short": "Zoning",
+        "sounds": 118,
+        "loops": 6,
+        "title": "Zoning: City Builder Sound Effects for Zoning, Utilities and Permits"
+      }
+    ]
+  }
+}
