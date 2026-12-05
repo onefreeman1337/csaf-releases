@@ -1,12 +1,12 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 937 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 940 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-05T07:16:02.238Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-05T07:45:33.181Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
-Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 110 products.
+Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 111 products.
 
 ### Verdant 00: Free Tileset Sampler, 878 Tiles [16x16]
 
@@ -268,7 +268,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/verdant-32-orbital-station · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-32-orbital-station/ · Paid · Engines: RPG Maker, Tiled, Godot
 
-Verdant 32 is 637 16x16 tiles for RPG Maker MZ, Tiled and Godot 4: a station's hangar bay, command deck and engineering space, with 10 autotile sets. Commercial use is allowed in unlimited projects, with no credit needed.
+Want the whole set? Verdant 32 is 637 16x16 tiles for RPG Maker MZ, Tiled and Godot 4: a station's hangar bay, command deck and engineering space, with 10 autotile sets.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -656,6 +656,14 @@ Want the whole set? Verdant Battlebacks is 40 pixel art battle backgrounds for R
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Verdant Deeps: Dwarf Hold, Ossuary & Drowned Vault [16x16]
+
+Store: https://csaf.itch.io/verdant-deeps · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-deeps/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
+
+Want the whole set? Verdant Deeps is a 16x16 dungeon tileset of 721 tiles for RPG Maker MZ, Tiled, Godot 4 and Unity. Three underground settings in one download: the Dwarf Hold, the Ossuary and the Drowned Vault.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Verdant Farmstead: Orchard, Vineyard & Farmyard [16x16]
 
 Store: https://csaf.itch.io/verdant-farmstead · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-farmstead/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
@@ -944,7 +952,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/deepwarren-forge-golems-fire-monsters · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/deepwarren-forge-golems-fire-monsters/ · Paid
 
-Deepwarren Forge is 11 top-down pixel art monster sprites for Godot 4, RPG Maker MZ and any engine that reads PNG sheets: golems, a minotaur and fire born foes.
+Want the whole set? Deepwarren Forge is 11 top-down pixel art monster sprites for Godot 4, RPG Maker MZ and any engine that reads PNG sheets: golems, a minotaur and fire born foes.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1104,7 +1112,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/hearthhands-collection · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/hearthhands-collection/ · Paid
 
-Royalty free in commercial games, no credit required. Buy once, keep every Hearthhands pack that joins. How the future packs work When a new Hearthhands pack comes out, its files are added to this page on launch day.
+Royalty free in commercial games, no credit required. Buy once, keep every Hearthhands pack that joins.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -6578,7 +6586,7 @@ AI disclosure: AI Assisted, Code, Graphics, Sounds, Text
 
 ## UI kits
 
-Game UI and GUI kits built from one theme: widgets with every state, nine-slice panels and exports for Godot, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py. Widget counts and formats are stated on each store page. 46 products.
+Game UI and GUI kits built from one theme: widgets with every state, nine-slice panels and exports for Godot, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py. Widget counts and formats are stated on each store page. 48 products.
 
 ### App Drawer: Dating App + Social Feed Phone UI Kit, 6 Looks
 
@@ -6780,6 +6788,14 @@ One Bit is a 1-bit UI kit for Godot 4, Unity, Unreal, GameMaker, RPG Maker MZ, R
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Phone Line Type: 4 Pixel Fonts + 60 Chat Pictograms
+
+Store: https://csaf.itch.io/phone-line-type-chat-pixel-fonts · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/phone-line-type-chat-pixel-fonts/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole set?
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Phone Line: Visual Novel Phone and Chat UI Kit (Pixel + HD)
 
 Store: https://csaf.itch.io/phone-line-visual-novel-phone-and-chat-ui-kit · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/phone-line-visual-novel-phone-and-chat-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
@@ -6865,6 +6881,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/skjold-norse-viking-ui-kit · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/skjold-norse-viking-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
 Want the whole set? Skjold is a Norse UI kit for Godot 4 and five more engines: 89 widgets in 165 states, in three Viking themes, pixel and HD.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Slate Type: 4 Pixel UI Fonts, Latin + Cyrillic, 33 Languages
+
+Store: https://csaf.itch.io/slate-type-pixel-ui-fonts · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/slate-type-pixel-ui-fonts/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
