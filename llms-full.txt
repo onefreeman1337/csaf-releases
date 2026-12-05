@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 907 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 913 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-05T02:31:42.304Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-05T06:16:03.605Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -1446,7 +1446,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 105 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 110 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -1704,11 +1704,27 @@ Want the whole set? Footfall is 576 footstep sound effects for Unity, Godot, Unr
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Front Office: 357 Management Sim Sound Effects
+
+Store: https://csaf.itch.io/front-office-management-sim-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/front-office-management-sim-sound-effects/ · Paid
+
+Front Office is 357 royalty free sound effects in 3 kits for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Game Sound Effects Sampler: 350 Free Sounds from 175 Packs
 
 Store: https://csaf.itch.io/game-sound-effects-sampler · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/game-sound-effects-sampler/ · Free · pay what you want
 
 350 free royalty free sound effects in WAV and OGG for Godot, Unity, GameMaker, RPG Maker and any engine, two from each of the 175 packs in our Sound Library.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Glimmerwood: 354 Fantasy World Sound Effects
+
+Store: https://csaf.itch.io/glimmerwood-fantasy-world-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/glimmerwood-fantasy-world-sound-effects/ · Paid
+
+Glimmerwood is 354 royalty free sound effects in 3 kits for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1768,6 +1784,14 @@ Want the whole set? Every pet from greeting to sleep 126 cozy pet sound effects:
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Hearthlight Homecraft: 360 Cozy Sound Effects
+
+Store: https://csaf.itch.io/hearthlight-homecraft-cozy-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/hearthlight-homecraft-cozy-sound-effects/ · Paid
+
+Hearthlight Homecraft is 360 royalty free sound effects in 3 kits for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Hearthlight: Cozy Farming Sound Effects
 
 Store: https://csaf.itch.io/hearthlight-cozy-farming-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/hearthlight-cozy-farming-sound-effects/ · Paid
@@ -1805,6 +1829,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/hullward · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/hullward/ · Paid
 
 Want the whole set? Hullward is 419 royalty free PSX style sound effects for sci-fi games in Godot, Unity, GameMaker and any engine, in three packs. Made for low poly station games.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Interface Kits: 624 UI Sound Effects
+
+Store: https://csaf.itch.io/interface-kits-ui-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/interface-kits-ui-sound-effects/ · Paid
+
+Interface Kits is 624 royalty free UI sound effects in 4 kits for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1901,6 +1933,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/nocturne-gothic-vampire-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/nocturne-gothic-vampire-sound-effects/ · Paid
 
 Want the whole set? Nocturne is 317 royalty free gothic vampire sound effects for Godot, Unity, GameMaker and any engine, in 3 packs.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### On the Beat: 402 Rhythm, Time and Trailer Sound Effects
+
+Store: https://csaf.itch.io/on-the-beat-rhythm-time-and-trailer-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/on-the-beat-rhythm-time-and-trailer-sound-effects/ · Paid
+
+On the Beat is 402 royalty free sound effects in 3 kits for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -7042,7 +7082,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## 3D model packs
 
-Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 34 products.
+Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 35 products.
 
 ### Ashfall: 14 Animated PSX Wasteland Raiders and Survivors
 
@@ -7065,6 +7105,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/blackwater-psx-zombies · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/blackwater-psx-zombies/ · Paid · Engines: Blender
 
 Want the whole set? Blackwater is also sold on the Last Shift page, together with 13 PSX survivors on the same skeleton.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Bladewright: 44 PSX Medieval Weapons + FPS Hands
+
+Store: https://csaf.itch.io/bladewright-psx-medieval-weapons-fps-hands · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/bladewright-psx-medieval-weapons-fps-hands/ · Paid · Engines: Blender
+
+Want the whole set? Bladewright is 44 low poly PS1-style medieval and fantasy weapons for Godot 4, Unity and Unreal, plus a rigged pair of first-person arms with 40 animation clips.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -7276,11 +7324,11 @@ Every new pack we release is added here on its launch day, free for everyone who
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Characters Sampler: 30 Free Low Poly 3D Characters
+### PSX Characters Sampler: 31 Free Low Poly 3D Characters
 
 Store: https://csaf.itch.io/psx-characters-sampler · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/psx-characters-sampler/ · Free · pay what you want · Engines: Blender
 
-PSX Characters Sampler is 30 free low poly PS1 style 3D characters for Godot 4, Unity and Unreal, each rigged with 45 animation clips.
+PSX Characters Sampler is 31 free low poly PS1 style 3D characters for Godot 4, Unity and Unreal, each rigged with 45 animation clips.
 
 AI disclosure: AI Assisted, Code, Graphics
 
