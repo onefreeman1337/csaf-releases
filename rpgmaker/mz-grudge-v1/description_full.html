@@ -1,0 +1,44 @@
+<p><em>Also inside the <a href="https://csaf.itch.io/mz-plugin-library">MZ Plugin Library</a>: every CSAF MZ plugin in one download, and every new one joins it.</em></p>
+<p>Grudge adds a nemesis system to RPG Maker MZ in one download of 6 plugin files: the enemy that beats your party comes back named, ranked and scarred.</p>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTUyODUzMy8zMzM2NDQxNC5naWY=/original/DKmuwI.gif" alt="Grudge in MZ: an enemy that beat the party is remembered by name and comes back behind a drawn plate, an ogre returns with burn and blade scars healed into its own battler image, and a war board fills with pinned rival cards on red strings"></p>
+<p>Three parts, 6 raw JavaScript plugin files and the two typefaces of the entrance plate. Licence: any commercial or free RPG Maker project, no royalty; no redistribution of the source. Every nemesis is your own enemy, drawn from your own battler images: no new art to make. Memory works alone; Marks and Board each read Memory's record.</p>
+<hr>
+<h3>Compatibility: the question you actually have</h3>
+<p><strong>Tested against RPG Maker MZ with the stock scripts unmodified</strong>, verified by running the plugin in the real engine rather than only in tests.</p>
+<p><strong>Plugin Manager order:</strong></p>
+<ol>
+<li><code>Grudge.js</code>: Grudge Memory 1.0.0: enemies that beat the party, outlast its escape or flee are remembered, named, ranked, and come back.</li>
+<li><code>GrudgeCore.js</code>: Grudge Memory 1.0.0 (core): the rules: who is remembered, how a nemesis ranks, returns and speaks. Needs Grudge.js.</li>
+<li><code>GrudgeMarks.js</code>: Grudge Marks 2/2: a returning nemesis wears the healed scars of the fights it lived through, in its own battler art.</li>
+<li><code>GrudgeMarksCore.js</code>: Grudge Marks 1/2: the healed scars: drawn into a nemesis's own battler from what its fights did to it. No engine code.</li>
+<li><code>GrudgeBoard.js</code>: Grudge Board 3/3: the rival board: every nemesis pinned by rank, cut from its own battler art, strung to whom it answers.</li>
+<li><code>GrudgeBoardCore.js</code>: Grudge Board 1.0.0 (core): who sits on the rival board, whom each answers to, where its card goes. Needs GrudgeBoard.js.</li>
+</ol>
+<p>This order reads sensibly in the list and <strong>nothing depends on it</strong>: each part finds its core (and Marks and Board find Grudge Memory) the first time it needs them. The in-engine test installs the volume from its zip and runs a nemesis made by play, its scarred return and the board with the files in this order, in reverse and shuffled, and with each part turned off. Turn on only the parts you want: Memory works alone; Marks and Board each need Memory, and without it each says so once in the console while battles run as stock. Put the Grudge files <strong>below</strong> other battle plugins; they were tested with MZ's stock battle system only.</p>
+<p><strong>Core methods extended: 14 by saved-original prototype extension, <em>none replaced</em>:</strong> <code>Game_Troop.prototype.setup</code>, <code>Game_Troop.prototype.enemyNames</code>, <code>Game_Enemy.prototype.name</code>, <code>Game_Enemy.prototype.paramBase</code>, <code>Game_Enemy.prototype.exp</code>, <code>Game_Enemy.prototype.gold</code>, <code>Game_Action.prototype.executeHpDamage</code>, <code>Game_Battler.prototype.escape</code>, <code>Spriteset_Battle.prototype.isBusy</code>, <code>Window_MenuCommand.prototype.addOriginalCommands</code>, <code>Scene_Menu.prototype.createCommandWindow</code>, <code>Sprite_Enemy.prototype.initMembers</code>, <code>Sprite_Enemy.prototype.loadBitmap</code>, <code>Sprite_Enemy.prototype.update</code>.</p>
+<p>Because nothing is clobbered, Grudge co-exists with other plugins that patch the same seams, including large suites.</p>
+<p><strong>It also extends 3 methods on core singletons, the same way: original saved and called through:</strong> <code>BattleManager.endBattle</code>, <code>BattleManager.initMembers</code>, <code>BattleManager.displayStartMessages</code>. Another plugin patching those keeps working.</p>
+<p><strong>It also defines 2 methods that their core class only inherited:</strong> <code>Spriteset_Battle.prototype.createUpperLayer</code> (inherited from <code>Spriteset_Base</code>), <code>Sprite_Enemy.prototype.destroy</code> (inherited from <code>Sprite</code>). That touches those classes only, never the parent. If another plugin redefines the same method on the same class, load Grudge after it.</p>
+
+<h2>Memory: the enemy remembers you</h2>
+<ul>
+<li>After each battle it decides who is remembered: the enemy that hurt the party most when it lost or ran, or the enemy that got away. It gets a generated name, an epithet earned from what happened ("the Unburned" after surviving fire) and a line about the last time.</li>
+<li>Five ranks from Marked to Overlord, each stronger and worth more. It returns in a later troop behind a drawn entrance plate, and cheats death 20% of the time by default. Notetags, parameters and six plugin commands.</li>
+</ul>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTUyODUzMy8zMzM2NDQyMi5wbmc=/original/N5axDW.png" alt="Grudge Memory: one nemesis's entrance plate at each of five ranks, Marked, Rival, Captain, Warlord and Overlord, each with its epithet and line"></p>
+<h2>Marks: it wears what you did to it</h2>
+<ul>
+<li>The strongest hits it lived through heal into scars painted into its own battler image where they landed: a blade leaves a seam, a blow a fracture, fire glossy burn tissue, frost a patch, lightning a pale fern, poison a stained pit.</li>
+<li>It reads what the creature is made of and mends each one differently: flesh, shell, stone, metal, slime or spirit. A fresh scar is pink and raised and fades over the battles that follow.</li>
+</ul>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTUyODUzMy8zMzM2NDQ0Mi5wbmc=/original/ou25l4.png" alt="Grudge Marks: six before and after pairs on an ogre, a blade seam, a blow fracture, a fire burn, a frost patch, a lightning fern and a poison pit"></p>
+<h2>Board: every rival on one wall</h2>
+<ul>
+<li>A Nemeses command in the main menu opens a war board: one row per rank, every nemesis on a pinned card cut from its own battler art, red strings to the nemesis it answers to, the slain struck through.</li>
+<li>Pick a card and the panel tells its story. Shown here with 40 rivals; on a 12 nemesis campaign it measured 2 draw calls a frame in MZ.</li>
+</ul>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTUyODUzMy8zMzM2NDQ2MC5wbmc=/original/DGVZrX.png" alt="Grudge Board: a war board of forty pinned rival cards on red strings, one selected with its story in the side panel"></p>
+<h2>Tested together</h2>
+<p>Installed from this download into a blank MZ project with MZ's own database, all six files on and every parameter at its default: the party hit a Goblin with Fire I and an Attack and lost to it, Memory remembered it, it came back with a burn and a seam painted into its stock battler, and the Nemeses command opened the board with its card. The checks pass in three plugin orders and with each part turned off, and a save made with all three loads with every file removed.</p>
+<p>All three parts are also inside the <a href="https://csaf.itch.io/mz-plugin-library">MZ Plugin Library</a>: if you own it, you already have Grudge.</p>
+<p>Made by Core Systems Asset Factory. The code was written with AI assistance and tested in the MZ engine; the nemesis names, epithets and lines were written with AI tools.</p>
