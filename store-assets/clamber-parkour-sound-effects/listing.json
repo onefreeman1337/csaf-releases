@@ -1,0 +1,70 @@
+{
+  "title": "Clamber Parkour: 322 Parkour Sound Effects",
+  "slug": "clamber-parkour-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/clamber-parkour-sound-effects/README.md",
+  "priceUSD": 14.99,
+  "priceTier": "premium",
+  "shortText": "322 parkour sound effects: vaults, wall runs, slides, rolls, rails and rooftops.",
+  "tags": [
+    "sound-effects",
+    "parkour",
+    "movement",
+    "platformer",
+    "action",
+    "foley",
+    "asset-pack",
+    "royalty-free",
+    "wav",
+    "ogg"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 444,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Clamber Parkour is 322 royalty free parkour sound effects for Godot, Unity, GameMaker and any engine, in 3 packs at three body weights.</p>\n<p><img src=\"{{IMG:gif_1_clamberparkour.gif}}\" alt=\"The three packs: Vaults and Wall Runs, Slides, Rolls and Landings, and Rails, Bars and Rooftops, then each pack's plates drawn from its own files\"></p>\n<p>Three packs for the moves between climbing and running: over the obstacle, down to the ground, across the roofs. One body makes every contact, and moves that change with the body come at light, medium and heavy weight.</p>\n<h3>Vaults and Wall Runs (105 sounds)</h3>\n<p>A 5 by 4 grid of vaults: speed, kong, lazy, dash and reverse vaults over a brick wall, a concrete barrier, a steel railing and a wooden fence, two takes a cell. Wall jumps, cat leaps, tic tacs and kong precisions at three weights. A wall run on brick and on a shipping container as lifecycles with a loop to hold. Wall taps, spins, flips and passes, the railing and fence answering back, a hood slide over a car, cloth, trainers, and courtyard and underpass loops.</p>\n<p><img src=\"{{IMG:vaults_weight_ladders_and_vault_grid.png}}\" alt=\"Vaults and Wall Runs plate drawn from the pack's own files\"></p>\n<h3>Slides, Rolls and Landings (111 sounds)</h3>\n<p>A 4 by 3 grid of landings: a precision hop, a one storey drop, a two storey drop and a crash, each at three weights. A drop into a roll from four heights, each rolling further, and the hero landing at three weights. Slides on concrete, gravel, a metal roof and wet tile as lifecycles. Safety, dive, shoulder and back rolls, knee and under bar slides, falls and recoveries, landing on cardboard, a mattress or a roof tile, and loops for a back alley and a parking garage.</p>\n<p><img src=\"{{IMG:landings_landing_grid_and_ladders.png}}\" alt=\"Slides, Rolls and Landings plate drawn from the pack's own files\"></p>\n<h3>Rails, Bars and Rooftops (106 sounds)</h3>\n<p>A precision landing on a steel rail at three weights, and a leap between roofs from a short gap to a huge one. A rail balance, a bar swing, a shop awning, a pole slide and a fire escape as lifecycles. Laches, underbars and bar flips, scaffold tubes and boards, cracking skylights, slipping tiles, tin roofs, gutters, hatches and parapets, and loops for rooftop wind, night and rain.</p>\n<p><img src=\"{{IMG:rooftops_rail_and_gap_ladders_and_lifecycles.png}}\" alt=\"Rails, Bars and Rooftops plate drawn from the pack's own files\"></p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 22 seamless loops with loop points in both formats, import notes for six engines. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; AI tools wrote the code and made the cover. Nothing here is a human voice or music.</p>\n<p>Full file list and engine import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/clamber-parkour-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds under a tenth of each pack.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "gif_1_clamberparkour.gif",
+    "vaults_weight_ladders_and_vault_grid.png",
+    "landings_landing_grid_and_ladders.png",
+    "rooftops_rail_and_gap_ladders_and_lifecycles.png"
+  ],
+  "builtFrom": {
+    "kits": 3,
+    "sounds": 322,
+    "loops": 22,
+    "checks": 2952,
+    "per": [
+      {
+        "dir": "VaultsWallRuns",
+        "short": "Vaults and Wall Runs",
+        "sounds": 105,
+        "loops": 6,
+        "title": "Vaults and Wall Runs Sound Effects"
+      },
+      {
+        "dir": "SlidesRollsLandings",
+        "short": "Slides, Rolls and Landings",
+        "sounds": 111,
+        "loops": 6,
+        "title": "Clamber Parkour Slides, Rolls and Landings: Height and Weight Landings, Roll Outs, Slides and Falls Sound Effects"
+      },
+      {
+        "dir": "RailsBarsRooftops",
+        "short": "Rails, Bars and Rooftops",
+        "sounds": 106,
+        "loops": 10,
+        "title": "Clamber Parkour Rails, Bars and Rooftops: Rail Landings, Bar Swings, Roof Gaps and Rooftop Sound Effects"
+      }
+    ]
+  }
+}
