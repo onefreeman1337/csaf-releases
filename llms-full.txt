@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 896 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 901 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-05T00:02:05.426Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-05T00:50:37.365Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -1446,7 +1446,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 100 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 101 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -1701,6 +1701,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/footfall-footstep-sfx · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/footfall-footstep-sfx/ · Paid
 
 Want the whole set? Footfall is 576 footstep sound effects for Unity, Godot, Unreal, GameMaker and the web, on 12 surfaces at 4 gaits and 3 weights. Royalty free, with a free demo.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Game Sound Effects Sampler: 350 Free Sounds from 175 Packs
+
+Store: https://csaf.itch.io/game-sound-effects-sampler · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/game-sound-effects-sampler/ · Free · pay what you want
+
+350 free royalty free sound effects in WAV and OGG for Godot, Unity, GameMaker, RPG Maker and any engine, two from each of the 175 packs in our Sound Library.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2088,11 +2096,11 @@ Slipstream is 356 royalty free arcade racing sound effects in 3 packs for Godot,
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Sound Library: All 172 Royalty Free Game Sound Effects Packs + Every New One
+### Sound Library: All 175 Royalty Free Game Sound Effects Packs + Every New One
 
 Store: https://csaf.itch.io/sound-library · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/sound-library/ · Paid
 
-CSAF Sound Library is 22,929 royalty free sound effects in 172 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.
+CSAF Sound Library is 23,246 royalty free sound effects in 175 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2250,7 +2258,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 55 products.
+Game music packs. Formats and track counts are stated on each store page. 56 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -2516,6 +2524,14 @@ Overture is a free game music sampler: 68 tracks, two from each of our 34 game m
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Pocket Trilogy: 126 Game Boy Music Tracks for GB Studio
+
+Store: https://csaf.itch.io/pocket-trilogy-gb-studio-music · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/pocket-trilogy-gb-studio-music/ · Paid
+
+Want the whole set? Pocket Trilogy is 126 royalty free Game Boy music tracks for GB Studio, every one a native.uge file you copy into assets/music.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Quiet Hours: 44 Track Lofi Game Music Pack
 
 Store: https://csaf.itch.io/quiet-hours · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/quiet-hours/ · Paid
@@ -2694,7 +2710,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## RPG Maker MZ plugins
 
-Plugins for RPG Maker MZ, shipped as readable JavaScript source. 139 products.
+Plugins for RPG Maker MZ, shipped as readable JavaScript source. 140 products.
 
 ### After Dark: 3 Horror Scenes for RPG Maker MZ
 
@@ -2847,6 +2863,14 @@ Store: https://csaf.itch.io/bracket · Our page: https://onefreeman1337.github.i
 Every shop in your town already knows what it sells. None of them has a sign. A shop in RPG Maker MZ is an event with a Shop Processing command in it.
 
 AI disclosure: AI Assisted, Code, Graphics
+
+### Brawl: 3 Beat 'Em Up Scenes for RPG Maker MZ
+
+Store: https://csaf.itch.io/mz-brawl · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-brawl/ · Paid · Engines: RPG Maker
+
+Also inside the MZ Plugin Library: every CSAF MZ plugin in one download, and every new one joins it. Brawl adds 3 beat 'em up scenes to RPG Maker MZ in one download of 7 plugin files: a street brawl, a survival ring and a bonus stage.
+
+AI disclosure: AI Assisted, Code, Graphics, Text
 
 ### Broadside - Ship-to-Ship Naval Battles for RPG Maker MZ: Drawn Ships, Fire on the Roll
 
@@ -6646,7 +6670,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Godot 4 addons
 
-Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page. 38 products.
+Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page. 40 products.
 
 ### Arras for Godot 4: Your Playthrough Woven Into a Tapestry
 
@@ -6693,6 +6717,14 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 Store: https://csaf.itch.io/cartography-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/cartography-godot/ · Paid · Engines: Godot
 
 Want the whole set? Cartography: a journey map for Godot 4 that draws itself as the player explores, in 48 styles Your player walks; the map draws itself.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Cloudshadow: 48 Skies of Cloud Shadow for Godot 4
+
+Store: https://csaf.itch.io/cloudshadow-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/cloudshadow-godot/ · Paid · Engines: Godot
+
+Want the whole set? Cloudshadow draws the shadows of passing weather over your own TileMapLayers in Godot 4.7: 48 skies in 8 families, every shadow computed in code.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -6805,6 +6837,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/lantern-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/lantern-godot/ · Paid · Engines: Godot
 
 Want the whole set? Lantern: 48 2D lighting presets for Godot 4, from window light to a whole day and night Light that has a shape, flames that live, a sky that runs the day, and darkness that follows your player.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Plinth: 48 Statue Materials for Godot 4
+
+Store: https://csaf.itch.io/plinth-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/plinth-godot/ · Paid · Engines: Godot
+
+Want the whole set? Plinth strikes your own sprites as statues in Godot 4.7: 48 materials, from bronze and marble to obsidian, jade and rusted iron, with live petrification and a generated base that carries a name cut into the stone.
 
 AI disclosure: AI Assisted, Code, Graphics
 
