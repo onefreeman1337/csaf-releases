@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 894 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 896 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-04T23:11:48.533Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-05T00:02:05.426Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -700,7 +700,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/verdant-hd-01-highland · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-hd-01-highland/ · Paid · Engines: Tiled, Godot
 
-Verdant HD 01 is 497 32x32 highland tiles for Godot 4, Tiled and any engine that takes your own tile size: meadow, scarp, crag, moor and tarn at two heights.
+Want the whole set? Verdant HD 01 is 497 32x32 highland tiles for Godot 4, Tiled and any engine that takes your own tile size: meadow, scarp, crag, moor and tarn at two heights.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3140,7 +3140,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/hearsay · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/hearsay/ · Paid · Engines: RPG Maker
 
-Hearsay is a plugin for RPG Maker MZ that charts the places your party has only heard about, using 41 drawn marks and 4 grades of confidence. One licence covers unlimited games, commercial or free.
+Want the whole set? Hearsay is a plugin for RPG Maker MZ that charts the places your party has only heard about, using 41 drawn marks and 4 grades of confidence.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -6646,7 +6646,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Godot 4 addons
 
-Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page. 37 products.
+Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page. 38 products.
 
 ### Arras for Godot 4: Your Playthrough Woven Into a Tapestry
 
@@ -6808,6 +6808,14 @@ Want the whole set? Lantern: 48 2D lighting presets for Godot 4, from window lig
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Reef: 48 Reef Presets Grown on Your Tiles for Godot 4
+
+Store: https://csaf.itch.io/reef-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/reef-godot/ · Paid · Engines: Godot
+
+Want the whole set? Reef is a Godot 4.7 addon with 48 presets that grows coral, sponges, kelp, sea grass, anemones and shells along the edges of the TileMapLayer you already painted.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Refectory: 46 Plated Dishes Drawn in Code for Godot 4
 
 Store: https://csaf.itch.io/refectory-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/refectory-godot/ · Paid · Engines: Godot
@@ -6946,7 +6954,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## 3D model packs
 
-Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 33 products.
+Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 34 products.
 
 ### Ashfall: 14 Animated PSX Wasteland Raiders and Survivors
 
@@ -7073,6 +7081,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/grimsnout-psx-orcs-goblins · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/grimsnout-psx-orcs-goblins/ · Paid · Engines: Blender
 
 Want the whole set? Grimsnout is a pack of 14 low poly PS1-style orcs, goblins and an ogre for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Hardsuit: 14 Animated PSX Space Suit Characters
+
+Store: https://csaf.itch.io/hardsuit-psx-space-suit-characters · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/hardsuit-psx-space-suit-characters/ · Paid · Engines: Blender
+
+Want the whole set? Hardsuit is 14 low poly PS1-style characters in pressure suits, the people who work outside the hull of a deep space station, for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
 
 AI disclosure: AI Assisted, Code, Graphics
 
