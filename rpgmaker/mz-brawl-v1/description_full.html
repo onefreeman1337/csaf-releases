@@ -1,0 +1,41 @@
+<p><em>Also inside the <a href="https://csaf.itch.io/mz-plugin-library">MZ Plugin Library</a>: every CSAF MZ plugin in one download, and every new one joins it.</em></p>
+<p>Brawl adds 3 beat 'em up scenes to RPG Maker MZ in one download of 7 plugin files: a street brawl, a survival ring and a bonus stage.</p>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTUyMTM2Ny8zMzMxNjA3My5naWY=/original/91S9yY.gif" alt="Three scenes in MZ: a party of four fights a wave of enemies along a dusk street while a combo counter climbs, then holds a ring under a cheering crowd against the clock, then smashes a merchant cart to splinters in a twenty second bonus stage"></p>
+<p>Three parts, 7 raw JavaScript plugin files and one side-on street backdrop. Licence: any commercial or free RPG Maker project, no royalty; no redistribution of the source. Your own party fights your own troops over your own battlebacks: no new art and no map to lay out. Each part works alone.</p>
+<hr>
+<h3>Compatibility: the question you actually have</h3>
+<p><strong>Tested against RPG Maker MZ with the stock scripts unmodified</strong>, verified by running the plugin in the real engine rather than only in tests.</p>
+<p><strong>Plugin Manager order:</strong></p>
+<ol>
+<li><code>BrawlCore.js</code>: Brawl 1/3: the rules: a belt brawl on depth lanes, waves, screens, a ring round, chains, grabs, specials from skills. No engine code.</li>
+<li><code>BrawlDraw.js</code>: Brawl 2/3: the look: the street and the ring over your battlebacks, the crowd, depth shading, hit sparks, the combo counter and the HUD.</li>
+<li><code>BrawlStreet.js</code>: Brawl 3/3: Brawl Street: a side-scrolling beat 'em up scene, your party against your troops, wave after wave, over your own battlebacks.</li>
+<li><code>BrawlRing.js</code>: Brawl 3/3: Brawl Ring: hold the ring against wave after wave of your own troops until the bell, under a crowd, over your own battlebacks.</li>
+<li><code>SmithereensCore.js</code>: [CSAF] Smithereens core: materials and seeded fracture maps. Install with Smithereens.js.</li>
+<li><code>SmithereensCut.js</code>: [CSAF] Smithereens cut: fragments cut from your own graphics. Install with Smithereens.js.</li>
+<li><code>BrawlBonus.js</code>: Brawl 3/3: Brawl Bonus: the genre's bonus stage. Your party has seconds to smash YOUR picture to pieces, broken the way its material breaks.</li>
+</ol>
+<p>This order reads sensibly in the list and <strong>nothing depends on it</strong>: each scene finds the two shared Brawl files (and Bonus the two Smithereens files) the first time it opens. The in-engine test installs the volume from its zip and runs Street, Ring and Bonus from events with the files in this order, in reverse and shuffled, and with each part turned off. Turn on only the parts you want: each part needs <code>BrawlCore.js</code>, <code>BrawlDraw.js</code> and its own file (Bonus also the two Smithereens files). The two Smithereens files describe themselves as installed with <code>Smithereens.js</code>: here Brawl Bonus uses them instead, and they are the same files our Smithereens plugin ships, so if you own it, keep one copy. Each part adds its own scene and patches nothing in MZ's own code.</p>
+<p><strong>It patches no core RPG Maker method at all</strong>, so there is nothing of anyone else's for it to collide with.</p>
+
+<h2>Street: the side-scrolling brawl</h2>
+<ul>
+<li>Your party walks right along a street drawn from your battlebacks, screen by screen; each screen holds a wave from one of the troops you name.</li>
+<li>A three hit chain, a heavy strike, a jump kick, grabs and throws, and up to three specials per member made from the skills it knows. Easy, Normal and Hard.</li>
+</ul>
+<h2>Ring: hold it until the bell</h2>
+<ul>
+<li>A ring with ropes over your battlebacks, a crowd in the stands that rises on every knockdown, and your troops coming in through the ropes from both sides until the clock runs out.</li>
+<li>SURVIVED or KNOCKED OUT, written to a variable and a switch your events read.</li>
+</ul>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTUyMTM2Ny8zMzMxNjA4OS5wbmc=/original/7KBzBY.png" alt="Brawl Ring: a party of four in a roped ring on a harbour, a packed crowd waving flags behind the ropes, the round clock and a combo counter"></p>
+<h2>Bonus: smash it before time runs out</h2>
+<ul>
+<li>20 seconds on the clock by default (you set 10 to 60) to smash one of your own pictures (a wagon, a statue, a crate stack), and it breaks the way its material would: wood into splinters, stone into chunks, ceramic into curved shards, crystal into facets, ice into wide slabs.</li>
+<li>Leave the picture blank and the plugin draws a merchant cart.</li>
+</ul>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTUyMTM2Ny8zMzMxNjA5OC5wbmc=/original/ObksK8.png" alt="Brawl Bonus: four materials breaking, wood into splinters, stone into chunks, ceramic into curved shards and crystal into facets"></p>
+<h2>Tested together</h2>
+<p>Installed from this download into a blank MZ project with MZ's own database, all seven files on and every parameter at its default: a street ran to STAGE CLEAR!, a ring ran to the bell and the drawn cart broke, each started from an event. The checks pass in three plugin orders and with each part turned off, and a save made with all three loads with every file removed.</p>
+<p>For one on one duels between your characters, see <a href="https://csaf.itch.io/bout">Bout</a>. Bonus breaks pictures with the same two files as our <a href="https://csaf.itch.io/smithereens">Smithereens</a>. All three parts are also inside the <a href="https://csaf.itch.io/mz-plugin-library">MZ Plugin Library</a>.</p>
+<p>Made by Core Systems Asset Factory. The code was written with AI assistance and tested in the MZ engine.</p>
