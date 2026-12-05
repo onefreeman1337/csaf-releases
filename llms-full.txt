@@ -1,12 +1,12 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 943 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 946 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-05T14:38:08.373Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-05T14:54:19.013Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
-Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 111 products.
+Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 114 products.
 
 ### Verdant 00: Free Tileset Sampler, 878 Tiles [16x16]
 
@@ -709,6 +709,30 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/verdant-gbc-04-interiors · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-gbc-04-interiors/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
 
 Want the whole family?
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Verdant GBC Far Lands: Five Regions Tileset [16x16]
+
+Store: https://csaf.itch.io/verdant-gbc-far-lands · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-gbc-far-lands/ · Paid · Engines: RPG Maker, Tiled, Godot
+
+Want the whole set? Verdant GBC Far Lands is a 16x16 Game Boy Color tileset for GB Studio, Tiled, Godot 4 and RPG Maker MZ: 1,197 tiles in five regions, with day, dusk and night palettes that differ by colour alone.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Verdant GBC Farm: Fields, Ranch, Barn Tileset [16x16]
+
+Store: https://csaf.itch.io/verdant-gbc-farm-fields-ranch-barn · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-gbc-farm-fields-ranch-barn/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
+
+Want the whole set? Verdant GBC Farm is a 16x16 Game Boy Color tileset for GB Studio, Tiled, Godot 4, RPG Maker MZ and Unity: 482 tiles for a farm, in three environments, in four seasons and a night palette that differ by colour alone.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Verdant GBC Platformer: Meadow, Cave, Castle Tileset [16x16]
+
+Store: https://csaf.itch.io/verdant-gbc-platformer-meadow-cave-castle · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-gbc-platformer-meadow-cave-castle/ · Paid · Engines: Tiled, Godot, GB Studio
+
+Want the whole set? Verdant GBC Platformer is a 16x16 Game Boy Color tileset for side-view platformers in GB Studio, Tiled and Godot 4. 451 tiles: a meadow, a cave and a castle, by day and by night, with collision on every tile.
 
 AI disclosure: AI Assisted, Code, Graphics
 
