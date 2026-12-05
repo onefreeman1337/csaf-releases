@@ -1,0 +1,20 @@
+<p><strong>Want the whole set?</strong> The <a href="https://csaf.itch.io/godot-collection">Godot Collection</a> holds the CSAF Godot addon packs on one page, plus every new one, for $19.99.</p>
+<p>Cloudshadow draws the shadows of passing weather over your own TileMapLayers in Godot 4.7: 48 skies in 8 families, every shadow computed in code. A free MIT lite with 12 skies is on this page.</p>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTIwODQ2NC8zMzMxNTA0OS5naWY=/original/f0wO3h.gif" alt="Cloud shadows drifting across a harbour town map, darker and cooler on the water"></p>
+<p>One Cloudshadow2D node and one canvas shader. It reads your TileMapLayers once, works out what every cell is, then draws the sky's shadow over the world every frame in one multiplicative pass: what is under a cloud is darkened and cooled, never replaced.</p>
+<h2>The shadow lands by surface</h2>
+<ul>
+<li>Water loses the most light and goes coolest, because it mirrors the sky.</li>
+<li>A roof stands two cells up, so its shadow falls displaced along the sun. A covered cell takes none.</li>
+<li>The deepest shadow is capped at 58% of the light, so no sky punches a black hole in your map.</li>
+</ul>
+<p>It reads a custom data layer on your TileSet, a word in a layer's name (Water, Roofs, Cliffs, Interior) or the tile's own colour. shade_at() answers game logic from the same arithmetic: plants that want sun, a stealth bonus in shade.</p>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTIwODQ2NC8zMzMxNTA1My5wbmc=/original/NVzdL%2F.png" alt="The same harbour three times: no sky, one full cloud deck with the water darkest, and the surface map it read"></p>
+<h2>48 skies, each built differently</h2>
+<p>Fair weather, layered decks, high cloud, storms, whole weather systems, smoke, flyovers and fantasy: cumulus heaps and cloud streets, cirrus streaks and mares' tails, contrails and a jet stream, a squall line and a supercell, a cyclone and its eye, fronts and lee waves, volcanic ash and a haboob, geese in formation, an airship, a wyvern, a sky leviathan, an eclipse, sky islands and a shattered sky. Three altitudes drift at three speeds along a wind that slowly veers. Every sky is a small resource you can duplicate and change.</p>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTIwODQ2NC8zMzMxNTA1Ny5wbmc=/original/UamN7%2B.png" alt="All 48 skies on one board, each over the same harbour map, as the pack gate photographed them"></p>
+<h2>Details</h2>
+<p>Every sky was photographed under Forward+ and Compatibility in Godot 4.7.2 with zero engine errors; earlier versions were not run. Pure GDScript and one .gdshader, no plugin to enable. The demo harbour uses our <a href="https://csaf.itch.io/verdant-10-harbour">Verdant 10 Harbour</a> tiles. Documentation: <a href="https://github.com/onefreeman1337/csaf-releases/blob/main/docs/cloudshadow-godot/README.md">the Cloudshadow Readme</a>.</p>
+<p>Licence: use it in any number of games and edit it freely; no resale of the files as a pack; no AI training. The free lite is MIT for its code. This pack is AI generated: the code and every drawn shadow were made with AI, and the cover is a generated illustration.</p>
+<p>Made something with it? A comment or a rating helps other developers find it.</p>
+<p>Copyright (c) 2026 Core Systems Asset Factory.</p>
