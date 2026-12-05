@@ -2,7 +2,7 @@
 
 > Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 907 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-05T02:10:56.948Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-05T02:31:42.304Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -5244,7 +5244,7 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 
 Store: https://csaf.itch.io/anatomist · Our page: https://onefreeman1337.github.io/csaf-releases/games/anatomist/ · Paid · free browser demo on the page
 
-ANATOMIST is a Game Boy roguelike where a monster's shape is its stat block: 8,640 creatures drawn by a real 32 KB cartridge. The free browser demo on this page is floors 1 to 4, with no download and no account.
+Play it on your Android phone: join the test. ANATOMIST is in a closed test on Google Play, free and without ads.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
