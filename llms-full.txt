@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 949 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 950 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-05T19:19:11.989Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-05T21:22:20.231Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -2466,7 +2466,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 58 products.
+Game music packs. Formats and track counts are stated on each store page. 59 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -2553,14 +2553,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/canopy · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/canopy/ · Paid
 
 Want the whole set? Canopy is a 44 track jungle adventure music pack for any game engine: one expedition in six legs, in OGG and MIDI.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Compliance: 44 Track Dystopia Music Pack
-
-Store: https://csaf.itch.io/compliance · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/compliance/ · Paid
-
-Compliance is a 44 track corporate dystopia music pack for any game engine: one megacorp building, from the welcome video to the fire exit.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2665,6 +2657,22 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/hearthmoot · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/hearthmoot/ · Paid
 
 Want the whole set? Hearthmoot is a 42 track folk village music pack for RPG Maker MZ, Godot, Unity and GameMaker, with editable MIDI and seamless loops.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Hold The Line: 44 Tower Defense and Strategy Music Tracks
+
+Store: https://csaf.itch.io/compliance · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/compliance/ · Paid
+
+Want the whole set? Hold The Line is 44 royalty free music tracks for tower defense and strategy games in Godot, Unity, GameMaker or RPG Maker.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Hold The Line: 44 Tower Defense and Strategy Music Tracks
+
+Store: https://csaf.itch.io/hold-the-line-tower-defense-music · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/hold-the-line-tower-defense-music/ · Paid
+
+Want the whole set? Hold The Line is 44 royalty free music tracks for tower defense and strategy games in Godot, Unity, GameMaker or RPG Maker.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3520,11 +3528,11 @@ Lucidity is 3 RPG Maker MZ plugins for horror games: one sanity value, 5 tiers i
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### MZ Plugin Library: 157 RPG Maker MZ Plugins + Every New One
+### MZ Plugin Library: 158 RPG Maker MZ Plugins + Every New One
 
 Store: https://csaf.itch.io/mz-plugin-library · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-plugin-library/ · Paid · Engines: RPG Maker
 
-Quick facts What it is: 157 RPG Maker MZ plugins in one download, every paid CSAF plugin for MZ, in 7 folders.
+Quick facts What it is: 158 RPG Maker MZ plugins in one download, every paid CSAF plugin for MZ, in 7 folders.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
