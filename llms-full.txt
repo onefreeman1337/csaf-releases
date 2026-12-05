@@ -1,12 +1,12 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 913 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 935 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-05T06:16:03.605Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-05T06:26:32.579Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
-Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 106 products.
+Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 110 products.
 
 ### Verdant 00: Free Tileset Sampler, 878 Tiles [16x16]
 
@@ -656,6 +656,14 @@ Want the whole set? Verdant Battlebacks is 40 pixel art battle backgrounds for R
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Verdant Farmstead: Orchard, Vineyard & Farmyard [16x16]
+
+Store: https://csaf.itch.io/verdant-farmstead · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-farmstead/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
+
+Want the whole set? Verdant Farmstead is a 16x16 farm tileset of 707 tiles for RPG Maker MZ, Tiled, Godot 4 and Unity. Three settings in one download: the Orchard, the Vineyard and the Farmyard.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Verdant Forge — Tileset Generator
 
 Store: https://csaf.itch.io/verdant-forge-tileset-generator · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-forge-tileset-generator/ · Paid
@@ -669,6 +677,22 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/verdant-gb · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-gb/ · Paid · Engines: Unity, Tiled, Godot
 
 Want the whole set? Verdant GB is a 16x16 Game Boy style tileset for GB Studio, Tiled, Godot 4, RPG Maker MZ and Unity, drawn only in the four GB Studio shades (#071821 #306850 #86c06c #e0f8cf).
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Verdant GBC 2: Coast, Forest, Port, Tower Tileset [16x16]
+
+Store: https://csaf.itch.io/verdant-gbc-02-coast-forest-mountain-port-tower · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-gbc-02-coast-forest-mountain-port-tower/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
+
+Want the whole set? Verdant GBC 2 is a 16x16 Game Boy Color tileset for GB Studio, Tiled, Godot 4, RPG Maker MZ and Unity: 1,067 tiles across five environments, in four seasons and a night palette that differ by colour alone.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Verdant GBC 3: Elemental Dungeons Tileset [16x16]
+
+Store: https://csaf.itch.io/verdant-gbc-03-elemental-dungeons · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-gbc-03-elemental-dungeons/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
+
+Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -848,6 +872,14 @@ Verdant Side is a 16x16 side-view platformer tileset for Godot 4 and Tiled: thre
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Verdant Temples: Cloister, Sanctum & Idol Court [16x16]
+
+Store: https://csaf.itch.io/verdant-temple-complex · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-temple-complex/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
+
+Want the whole set? Verdant Temples is a 16x16 temple tileset of 573 tiles for RPG Maker MZ, Tiled, Godot 4 and Unity. Three settings in one download: the Cloister, the Sanctum and the Idol Court.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Verdant Wonders: Poison Fen, Sky Isles, Great Tree, Fantasy Tileset [16x16]
 
 Store: https://csaf.itch.io/verdant-wonders · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-wonders/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
@@ -858,7 +890,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sprite packs
 
-Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 73 products.
+Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 79 products.
 
 ### Bestiary: 12 Dragon, Yokai and Giant Bug Sprites
 
@@ -929,6 +961,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/deepwarren-side · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/deepwarren-side/ · Paid
 
 Want the whole set? Deepwarren Side is 15 pixel art side-view monster sprites for Godot 4 and any engine that reads PNG sheets: crypt undead, cavern beasts and wildwood monsters.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Dreadmark: 6 Animated Side-View Pixel Boss Sprites
+
+Store: https://csaf.itch.io/dreadmark-six-bosses · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/dreadmark-six-bosses/ · Paid
+
+Want the whole set? Dreadmark: Six Bosses is six side-view pixel art boss sprites for platformers and action games, each with eight animations, a hit flash and a phase 2 palette.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1004,6 +1044,14 @@ Want the whole set? 47 nature sprites for Godot 4, RPG Maker MZ or any engine, i
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Handheld 01: 50 Held Weapons and Tools for Wildmark
+
+Store: https://csaf.itch.io/handheld-01-held-weapons-and-tools · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/handheld-01-held-weapons-and-tools/ · Paid
+
+Want the whole set? Handheld 01 is 50 pixel art weapons and tools held in every frame of the four Wildmark 01 heroes, in 4 facings, idle and walk, at 128 and 64 px.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Hearthhands 01: The Working Day — 200x200 & 100x100 villager sprites
 
 Store: https://csaf.itch.io/hearthhands-01-the-working-day · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/hearthhands-01-the-working-day/ · Paid
@@ -1060,6 +1108,14 @@ Royalty free in commercial games, no credit required. Buy once, keep every Heart
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Hearthhands Portraits II: 236 Dialogue Faces for RPG Maker
+
+Store: https://csaf.itch.io/hearthhands-portraits-ii · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/hearthhands-portraits-ii/ · Paid
+
+Want the whole family? Hearthhands Portraits II is 236 pixel art dialogue portraits for RPG Maker MZ and any engine: 59 villagers in four expressions, each drawn from its own sprite.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Hearthhands Portraits: 38 Dialogue Sprites [64 & 128 px]
 
 Store: https://csaf.itch.io/hearthhands-portraits · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/hearthhands-portraits/ · Paid
@@ -1081,6 +1137,22 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/hearthhands-side-town-keep-road · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/hearthhands-side-town-keep-road/ · Paid
 
 Want the whole family? 29 medieval townsfolk sprites for side-scrolling games.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Kept Year Cast: 12 Top-Down RPG Character Sprites
+
+Store: https://csaf.itch.io/kept-year-cast · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/kept-year-cast/ · Paid · Engines: RPG Maker
+
+Want the whole set? Kept Year Cast is 12 top-down pixel art RPG characters in four facings, with an idle and a 4-frame walk, ready for RPG Maker MZ, Godot 4 or any engine.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Kept Year Faces: 60 RPG Dialogue Portraits, 96x96
+
+Store: https://csaf.itch.io/kept-year-faces · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/kept-year-faces/ · Paid
+
+Want the whole set? Kept Year Faces is 60 pixel art dialogue portraits for RPGs: 12 villagers in 5 expressions each, native 96x96, with RPG Maker MZ face sets.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1340,6 +1412,14 @@ Store: https://csaf.itch.io/farmstead-collection · Our page: https://onefreeman
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Tidewell 02: 120 Insect Sprites, Net and Jar Poses
+
+Store: https://csaf.itch.io/tidewell-02-net-and-jar · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/tidewell-02-net-and-jar/ · Paid
+
+Want the whole set? Tidewell 02: Net and Jar is 120 animated pixel art insects and small creatures for a bug catching game, each with a loop, a jar pose and a net pose.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Tidewell: 48 Animated Fish and Water Creature Sprites
 
 Store: https://csaf.itch.io/tidewell · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/tidewell/ · Paid
@@ -1446,7 +1526,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 110 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 111 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -1533,6 +1613,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/blip-04-dialogue-voices · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/blip-04-dialogue-voices/ · Paid
 
 A village cast of dialogue voices 104 dialogue sounds. 13 new speakers, each a different synthesis method.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Blip Casts: 312 Dialogue Voice Sound Effects
+
+Store: https://csaf.itch.io/blip-casts-dialogue-voice-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/blip-casts-dialogue-voice-sound-effects/ · Paid
+
+Blip Casts is 312 royalty free dialogue blip sounds, 39 speakers in 3 casts, for Godot, Unity, GameMaker, RPG Maker and any engine.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -6482,7 +6570,7 @@ AI disclosure: AI Assisted, Code, Graphics, Sounds, Text
 
 ## UI kits
 
-Game UI and GUI kits built from one theme: widgets with every state, nine-slice panels and exports for Godot, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py. Widget counts and formats are stated on each store page. 34 products.
+Game UI and GUI kits built from one theme: widgets with every state, nine-slice panels and exports for Godot, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py. Widget counts and formats are stated on each store page. 45 products.
 
 ### App Drawer: Dating App + Social Feed Phone UI Kit, 6 Looks
 
@@ -6580,6 +6668,14 @@ Ember Court is a gilt and plum pixel RPG UI kit for Godot 4, Unity, Unreal, Game
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Faience: Ancient Egypt UI Kit
+
+Store: https://csaf.itch.io/faience-ancient-egypt-ui-kit · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/faience-ancient-egypt-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole set? Faience is an ancient Egypt UI kit for Godot 4 and five more engines: 87 widgets in 166 widget state images, pixel and HD, with a free sampler on this page.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Felt Table: Card Game and Deckbuilder UI Kit (Pixel + HD)
 
 Store: https://csaf.itch.io/felt-table-card-game-and-deckbuilder-ui-kit · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/felt-table-card-game-and-deckbuilder-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
@@ -6617,6 +6713,22 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/iron-bastion-medieval-strategy-ui-kit · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/iron-bastion-medieval-strategy-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
 Iron Bastion is a castle UI kit for strategy games, for Godot 4, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py: 58 widgets with stone wall frames and turret corners.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Kylix: Ancient Greek UI Kit, Three Pottery Themes
+
+Store: https://csaf.itch.io/kylix-ancient-greek-ui-kit · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/kylix-ancient-greek-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole set? Kylix is an ancient Greek UI kit for Godot 4 and five more engines: 89 widgets in 165 states, in three pottery themes, pixel and HD.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Lancet: Stained Glass Fantasy UI Kit
+
+Store: https://csaf.itch.io/lancet-stained-glass-fantasy-ui-kit · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/lancet-stained-glass-fantasy-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole set? Lancet is a stained glass fantasy UI kit for Godot 4 and five more engines: 84 widgets in 160 widget state images, pixel and HD, with a free sampler on this page.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -6668,6 +6780,22 @@ Want the whole set? 1,758 pixel game icons in four packs, with files for Godot 4
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Pocketful: 432 Modern Day Item Icons at 32 and 16 px
+
+Store: https://csaf.itch.io/pocketful-modern-item-icons · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/pocketful-modern-item-icons/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole family? Pocketful is 432 pixel icons of everyday modern items for Godot 4, RPG Maker MZ and four more engines, with a free sampler on this page.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Prompt Keys: 120 Keyboard, Mouse and Gamepad Prompt Icons
+
+Store: https://csaf.itch.io/prompt-keys-input-prompt-icons · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/prompt-keys-input-prompt-icons/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole family? Prompt Keys is 120 pixel input prompts for keyboard, mouse and gamepad, for Godot 4 and five more engines, with a free sampler on this page.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Proscenium: 9 Title, Settings, Save Screens, Godot UI Kit
 
 Store: https://csaf.itch.io/proscenium-title-settings-and-save-screen-ui-kit · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/proscenium-title-settings-and-save-screen-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
@@ -6676,11 +6804,51 @@ Proscenium is a UI kit for Godot 4 with 9 runnable menu screens (title, settings
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Saddlebag: Western UI Kit, Three Frontier Themes
+
+Store: https://csaf.itch.io/saddlebag-western-ui-kit · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/saddlebag-western-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole set? Saddlebag is a Western UI kit for Godot 4 and five more engines: 98 widgets in 177 states, in three frontier themes, pixel and HD.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Satchel: 794 Fantasy RPG Item Icons at 32 px
+
+Store: https://csaf.itch.io/satchel-fantasy-rpg-item-icons · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/satchel-fantasy-rpg-item-icons/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole family? Satchel is 794 pixel item icons for fantasy RPGs, for Godot 4, RPG Maker MZ and four more engines, with a free sampler on this page.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Scoreline: Sports Scoreboard and Match HUD UI Kit
+
+Store: https://csaf.itch.io/scoreline-sports-scoreboard-ui-kit · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/scoreline-sports-scoreboard-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole set? Scoreline is a sports scoreboard and match HUD UI kit for Godot 4 and five more engines: 127 widgets in 208 widget state images, pixel and HD, with a free sampler on this page.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Sengoku: Feudal Japan UI Kit
+
+Store: https://csaf.itch.io/sengoku-feudal-japan-ui-kit · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/sengoku-feudal-japan-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole set? Sengoku is a feudal Japan UI kit for Godot 4 and five more engines: 90 widgets in 169 widget state images, pixel and HD, with a free sampler on this page.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Silverpoint: Minimal Fantasy UI Kit (Pixel + HD)
 
 Store: https://csaf.itch.io/silverpoint-minimal-fantasy-ui-kit · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/silverpoint-minimal-fantasy-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
 Silverpoint is a minimal fantasy UI kit for Godot 4, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py: 65 widgets on vellum panels with ink hairlines and bookplate corners.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Skjold: Norse UI Kit, Three Viking Themes
+
+Store: https://csaf.itch.io/skjold-norse-viking-ui-kit · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/skjold-norse-viking-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole set? Skjold is a Norse UI kit for Godot 4 and five more engines: 89 widgets in 165 states, in three Viking themes, pixel and HD.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -6745,6 +6913,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/verdant-frame-ui-kit-for-the-verdant-tilesets · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/verdant-frame-ui-kit-for-the-verdant-tilesets/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
 Verdant Frame is a UI kit drawn in the Verdant tileset palette, for Godot 4, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py: 58 widgets with mossy stone frames and leaf tufts.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Weekday: Dating Sim Planner UI Kit, Three Looks
+
+Store: https://csaf.itch.io/weekday-dating-sim-planner-ui-kit · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/weekday-dating-sim-planner-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole set? Weekday is a dating sim and life sim planner UI kit for Godot 4 and five more engines: 109 widgets in 232 states, in three looks, pixel and HD.
 
 AI disclosure: AI Assisted, Code, Graphics
 
