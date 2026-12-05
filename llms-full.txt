@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 901 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 907 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-05T00:50:37.365Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-05T02:10:56.948Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -788,7 +788,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/verdant-props · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-props/ · Paid · Engines: Unity, GameMaker, RPG Maker, Tiled, Godot
 
-Verdant Props is a 16x16 props tileset for RPG Maker MZ, Tiled, Godot 4, Unity and GameMaker: 70 props across 10 biomes, each transparent and grounded.
+Want the whole set? Verdant Props is a 16x16 props tileset for RPG Maker MZ, Tiled, Godot 4, Unity and GameMaker: 70 props across 10 biomes, each transparent and grounded.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1446,7 +1446,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 101 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 105 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -1848,6 +1848,14 @@ Want the whole set? Leeward is 165 ship, sea and harbour sound effects in WAV an
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Leshy: 316 Slavic Folk Horror Sound Effects
+
+Store: https://csaf.itch.io/leshy-slavic-folk-horror-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/leshy-slavic-folk-horror-sound-effects/ · Paid
+
+Want the whole set? Leshy is 316 royalty free Slavic folk horror sound effects for Godot, Unity, GameMaker and any engine, in 3 packs.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Longhaul: Survival and Crafting Sound Effects
 
 Store: https://csaf.itch.io/longhaul-survival-crafting-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/longhaul-survival-crafting-sound-effects/ · Paid
@@ -1944,6 +1952,14 @@ Portcullis is 123 dungeon mechanism sound effects in WAV and OGG for Godot, Unit
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Primeval: 314 Dinosaur Sound Effects
+
+Store: https://csaf.itch.io/primeval-dinosaur-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/primeval-dinosaur-sound-effects/ · Paid
+
+Primeval is 314 royalty free dinosaur sound effects in 3 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Prize Floor: 317 Arcade Prize Machine Sound Effects
 
 Store: https://csaf.itch.io/prize-floor-arcade-prize-machine-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/prize-floor-arcade-prize-machine-sound-effects/ · Paid
@@ -1989,6 +2005,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/reroll-auto-battler-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/reroll-auto-battler-sound-effects/ · Paid
 
 Want the whole set? Reroll is 322 royalty free auto battler sound effects in 3 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Reticle: 353 Shooter Hit Feedback Sound Effects
+
+Store: https://csaf.itch.io/reticle-shooter-hit-feedback-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/reticle-shooter-hit-feedback-sound-effects/ · Paid
+
+Reticle is 353 royalty free shooter hit feedback sound effects in 3 kits for Godot, Unity, Unreal, GameMaker and any engine that plays WAV or OGG.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2144,6 +2168,14 @@ Want the whole set? Stratagem is 552 royalty free tactics RPG battle sound effec
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Sunstone: 317 Aztec and Mesoamerican Sound Effects
+
+Store: https://csaf.itch.io/sunstone-aztec-and-mesoamerican-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/sunstone-aztec-and-mesoamerican-sound-effects/ · Paid
+
+Want the whole set? Sunstone is 317 royalty free Aztec and Mesoamerican sound effects for Godot, Unity, GameMaker and any engine, in 3 packs.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Tally: 137 Clicker and Idle Game Sound Effects
 
 Store: https://csaf.itch.io/tally-clicker-feedback · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/tally-clicker-feedback/ · Paid
@@ -2258,7 +2290,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 56 products.
+Game music packs. Formats and track counts are stated on each store page. 57 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -2425,6 +2457,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/frostfall · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/frostfall/ · Paid
 
 Frostfall is a 44 track score for one winter biome in a fantasy game, gone deep rather than wide: the first snow, the white road, the tundra by day and by night, the aurora, a frontier hold, a trapper's camp, a village of ice fishers, the frozen lake, the pine forest, the glacier and the high...
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Gaslight: 44 Victorian Gothic Mystery Music Tracks
+
+Store: https://csaf.itch.io/gaslight · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/gaslight/ · Paid
+
+Want the whole set? Gaslight is 44 royalty free music tracks for Victorian gothic and mystery games in Godot, Unity, GameMaker or RPG Maker. It holds 38 full pieces and 6 stingers, each as OGG and editable MIDI.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -6402,7 +6442,7 @@ AI disclosure: AI Assisted, Code, Graphics, Sounds, Text
 
 ## UI kits
 
-Game UI and GUI kits built from one theme: widgets with every state, nine-slice panels and exports for Godot, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py. Widget counts and formats are stated on each store page. 33 products.
+Game UI and GUI kits built from one theme: widgets with every state, nine-slice panels and exports for Godot, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py. Widget counts and formats are stated on each store page. 34 products.
 
 ### App Drawer: Dating App + Social Feed Phone UI Kit, 6 Looks
 
@@ -6441,6 +6481,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/casual-pop-chunky-bright-game-ui-kit · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/casual-pop-chunky-bright-game-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
 Casual Pop is a chunky candy UI kit for casual and party games, for Godot 4, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py: 58 widgets with thick ink outlines and a gloss shine.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Cenote: Jungle Temple UI Kit, Three Mesoamerican Themes
+
+Store: https://csaf.itch.io/cenote-jungle-temple-ui-kit · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/cenote-jungle-temple-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole set? Cenote is a jungle temple UI kit for Godot 4 and five more engines: 111 widgets in 189 states, in three Mesoamerican themes, pixel and HD.
 
 AI disclosure: AI Assisted, Code, Graphics
 
