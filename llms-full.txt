@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 940 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 943 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-05T07:45:33.181Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-05T14:38:08.373Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -2434,7 +2434,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 57 products.
+Game music packs. Formats and track counts are stated on each store page. 58 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -2609,6 +2609,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/gaslight · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/gaslight/ · Paid
 
 Want the whole set? Gaslight is 44 royalty free music tracks for Victorian gothic and mystery games in Godot, Unity, GameMaker or RPG Maker. It holds 38 full pieces and 6 stingers, each as OGG and editable MIDI.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Gloamhold: 44 PS1 JRPG and Horror Music Tracks
+
+Store: https://csaf.itch.io/gloamhold-ps1-jrpg-horror-music · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/gloamhold-ps1-jrpg-horror-music/ · Paid
+
+Made for PSX style games. The PSX Character Library holds low poly characters to match, from the Ironvale adventurers to the Hollow Congregation cultists.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2816,7 +2824,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/the-lantern-road · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/the-lantern-road/ · Paid
 
-Forty-two tracks. One road.
+Want the whole set? Forty-two tracks. One road.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3188,7 +3196,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/derby · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/derby/ · Paid · Engines: RPG Maker
 
-Derby is a snail racing and betting minigame for RPG Maker MZ with 5 drawn courses and a photo finish. Royalty free in your games, one plugin command to open.
+Want the whole set? Derby is a snail racing and betting minigame for RPG Maker MZ with 5 drawn courses and a photo finish. Royalty free in your games, one plugin command to open.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -5374,7 +5382,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Games
 
-Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 61 products.
+Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 62 products.
 
 ### ANATOMIST II: GRAFT, a Game Boy roguelike, free demo in your browser
 
@@ -5581,6 +5589,14 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 Store: https://csaf.itch.io/holloway · Our page: https://onefreeman1337.github.io/csaf-releases/games/holloway/ · Paid · free browser demo on the page
 
 Want the whole set? HOLLOWAY is a top-down adventure on a hand-built highland: a sword, four tools and three barrows. Every new game reshuffles which chest holds which tool or key, and which barrow sits behind which mouth.
+
+AI disclosure: AI Assisted, Code, Graphics, Text
+
+### HOUNDSWORN: a ranger, her hound and 3 keepers of the wood
+
+Store: https://csaf.itch.io/houndsworn · Our page: https://onefreeman1337.github.io/csaf-releases/games/houndsworn/ · Paid · free browser demo on the page
+
+Want the whole set? HOUNDSWORN is a top-down action adventure in hand-written HTML5: 14 rooms, 3 keepers, and a hound you send to pin, hold, pull and dig.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -7236,7 +7252,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/timber-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/timber-godot/ · Paid · Engines: Godot
 
-Timber is a Godot 4.7 addon that makes the trees on your TileMapLayer choppable: 48 fell styles, every chip, log and stump drawn in code. Royalty free in your games.
+Want the whole set? Timber is a Godot 4.7 addon that makes the trees on your TileMapLayer choppable: 48 fell styles, every chip, log and stump drawn in code.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -7298,7 +7314,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## 3D model packs
 
-Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 35 products.
+Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 36 products.
 
 ### Ashfall: 14 Animated PSX Wasteland Raiders and Survivors
 
@@ -7337,6 +7353,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/bloom-psx-space-horror-infected-crew · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/bloom-psx-space-horror-infected-crew/ · Paid · Engines: Blender
 
 Want the whole set? Bloom is 14 low poly PS1-style infected crew of a deep space station, the enemies for a science fiction survival horror game, for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Brigands: 14 Animated PSX Fantasy Bandit Characters
+
+Store: https://csaf.itch.io/brigands-psx-fantasy-bandits · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/brigands-psx-fantasy-bandits/ · Paid · Engines: Blender
+
+Want the whole set? Brigands is 14 low poly PS1-style fantasy outlaws, the bandit band your party meets on the forest road, for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
 
 AI disclosure: AI Assisted, Code, Graphics
 
