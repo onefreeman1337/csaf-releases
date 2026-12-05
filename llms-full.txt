@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 935 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 937 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-05T06:26:32.579Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-05T07:16:02.238Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -1526,7 +1526,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 111 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 112 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -1773,6 +1773,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/exclusion-irradiated-zone-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/exclusion-irradiated-zone-sound-effects/ · Paid
 
 Want the whole set?
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Exertion: 420 Character Voice Sound Effects
+
+Store: https://csaf.itch.io/exertion-character-voice-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/exertion-character-voice-sound-effects/ · Paid
+
+Exertion is 420 royalty free character effort sounds, ten speakers in 3 kits, for Godot, Unity, GameMaker, RPG Maker and any engine.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3464,11 +3472,11 @@ Lucidity is 3 RPG Maker MZ plugins for horror games: one sanity value, 5 tiers i
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### MZ Plugin Library: 155 RPG Maker MZ Plugins + Every New One
+### MZ Plugin Library: 156 RPG Maker MZ Plugins + Every New One
 
 Store: https://csaf.itch.io/mz-plugin-library · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-plugin-library/ · Paid · Engines: RPG Maker
 
-Quick facts What it is: 155 RPG Maker MZ plugins in one download, every paid CSAF plugin for MZ, in 7 folders.
+Quick facts What it is: 156 RPG Maker MZ plugins in one download, every paid CSAF plugin for MZ, in 7 folders.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -6570,7 +6578,7 @@ AI disclosure: AI Assisted, Code, Graphics, Sounds, Text
 
 ## UI kits
 
-Game UI and GUI kits built from one theme: widgets with every state, nine-slice panels and exports for Godot, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py. Widget counts and formats are stated on each store page. 45 products.
+Game UI and GUI kits built from one theme: widgets with every state, nine-slice panels and exports for Godot, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py. Widget counts and formats are stated on each store page. 46 products.
 
 ### App Drawer: Dating App + Social Feed Phone UI Kit, 6 Looks
 
@@ -6633,6 +6641,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/codex-pages-book-and-journal-ui-kit · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/codex-pages-book-and-journal-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
 Codex Pages is an 83 widget book and journal UI kit in pixel and HD, with files for Godot 4, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py. Royalty free in your games, and a free sampler ships on this page.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Codex Type: 3 Book Pixel Fonts + 78 Illuminated Initials
+
+Store: https://csaf.itch.io/codex-type-book-pixel-fonts · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/codex-type-book-pixel-fonts/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
