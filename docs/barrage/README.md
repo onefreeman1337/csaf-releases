@@ -1,19 +1,19 @@
-# Barrage: Undertale Style Dodge Battles for RPG Maker MZ — Documentation
+# Barrage — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Barrage: Undertale Style Dodge Battles for RPG Maker MZ  
+**Product:** Barrage  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/barrage  
-**Docs published:** 2026-11-05
+**Docs published:** 2026-12-06
 
 
 ---
 
 # Barrage for RPG Maker MZ
 
-**Version 1.0.**
+**Version 1.0.1.** (What changed: see the end of this file.)
 
 **Every enemy attack becomes a dodge.** When an enemy uses a skill that damages your party, the battle pauses and a
 framed arena opens. The player steers a small heart, the soul, through that enemy's attack: embers spiralling out of a
@@ -35,9 +35,12 @@ every hit the soul took scales the damage. Touch nothing and the attack misses.
 **Every projectile is drawn by the plugin.** Eighteen forms and no image files: ember, shard, spark, droplet, pebble,
 leaf, mote, wisp, blade, bone, feather, needle, stone, orb, coin, thorn, fang and note.
 
-**Every attack can be dodged.** The plugin's tests prove, for every pattern at every tier, that a path exists which no
-shot touches, and find such a path through every aimed attack. Shots that appear inside the arena fade in and cannot
-hit until they are solid, and a spiral's burning source is on screen before its first arm.
+**Built to be dodgeable, and tested on a sample.** The plugin's tests compose 700 single-phase attacks (every pattern
+except aimed, at every tier, 20 seeds each, plus rain of the smallest form) and a solver finds a path no shot touches
+through each one; a search bot finds one through 50 aimed attacks (5 tiers, 10 seeds). That is a sample of what the
+plugin can compose, not a proof of every attack: your enemies' attacks use seeds the tests never saw, and boss attacks
+that chain two or three phases are not checked. Shots that appear inside the arena fade in and cannot hit until they
+are solid, and a spiral's burning source is on screen before its first arm.
 
 ## Installing
 
@@ -67,6 +70,9 @@ them, not when it loads (tested with `Barrage.js` loading first).
 - **The engine still rolls its own hit and evasion** for the attack afterwards, as it always does. Barrage changes how
   much an attack does, and makes a perfect dodge a miss.
 - While the arena is up the battle is dimmed and the battle log is hidden; both come back when it closes.
+- **Time Progress battle:** an enemy can attack while the party or actor command window is open. While the arena is
+  up that window takes no keys, clicks or touches (the arrow keys move only the soul, and OK does nothing), and the touch cancel
+  button is hidden. When the arena closes, the window is back exactly where the player left it.
 
 ## Plugin parameters (Barrage.js)
 
@@ -93,7 +99,9 @@ A skill's tag wins over an enemy's.
 | `<Barrage Boss>` | Attacks in phases, whatever its HP. |
 | `<Barrage Off>` | Never opens a phase. |
 
-An unknown form or pattern name is ignored and the composed one is used.
+An unknown form or pattern name is ignored and the composed one is used. Full width brackets and colons, as a Japanese
+IME types them (`＜Barrage Form：ember＞`), are read the same as `<Barrage Form: ember>`. The form and pattern names
+themselves stay in English.
 
 ## Which words pick which form
 
@@ -133,6 +141,43 @@ fangs, a Pirate does not).
 
 The first row that matches wins, top to bottom.
 
+**Japanese names.** A Japanese project's element and enemy names are read too (the English rows first, then these, in
+the same order). Japanese has no spaces, so these words are found anywhere in a name (炎属性 throws embers, 人狼
+fangs). Half width katakana (ｽﾗｲﾑ) and full width letters (ＦＩＲＥ) read as their ordinary forms. A few words are left
+out because they sit inside unrelated words: バット (inside コンバット), くま (inside あくま), 地 (inside 地獄), 波 (inside
+音波). Physical, 物理, 通常 and 無属性 are not elements here: they fall through to the enemy's name.
+
+| Element name contains (Japanese) | Form |
+| --- | --- |
+| 炎, 火, 焔, 熱, 溶岩, ファイア, フレイム, ブレイズ, バーン, マグマ | ember |
+| 氷, 冰, 雪, 冷, 凍, アイス, フロスト, ブリザード, フリーズ | shard |
+| 雷, 電, 稲妻, サンダー, ライトニング, スパーク, ボルト, ショック | spark |
+| 水, 海, 雨, 潮, 毒, 酸, アクア, ウォーター, ポイズン | droplet |
+| 土, 大地, 岩, 石, 砂, アース, ストーン, ロック, クエイク | pebble |
+| 風, 嵐, 竜巻, 旋風, ウィンド, ウインド, エア, トルネード, ゲイル | leaf |
+| 光, 聖, 陽, 星, 輝, ホーリー, ライト, シャイン | mote |
+| 闇, 暗, 影, 死, 呪, 冥, 邪, 虚無, ダーク, シャドウ, シャドー, カース, デス, ヴォイド | wisp |
+| 音, 歌, 曲, 響, サウンド, ソング, ミュージック, ソニック | note |
+
+| Enemy name contains (Japanese) | Form |
+| --- | --- |
+| カラス, ガラス (end of name), からす, 鴉, 烏, クロウ, レイヴン, レイブン, 鳥, バード, ハーピー, ハーピィ, ホーク, 鷹, フクロウ, 梟, グリフォン, イーグル, 鷲, フェニックス, 不死鳥 | feather |
+| トレント, ツリー, 樹, 植物, プラント, ツタ, 蔦, ドライアド, マンドラゴラ, マンドレイク, ローズ, 薔薇, バラ, サボテン, カクタス, イバラ, 茨, 棘, ソーン | thorn |
+| スケルトン, 骸骨, がいこつ, ボーン, アンデッド, ゾンビ, グール, リッチ, スカル, 髑髏, 骨 | bone |
+| ウルフ, 狼, おおかみ, ドッグ, 犬, いぬ, ハウンド, ビースト, 獣, キャット, 猫, ねこ, タイガー, 虎, ライオン, 獅子, ベア, 熊, スネーク, 蛇, へび, サーペント, ラット, 鼠, ネズミ, ねずみ, 蝙蝠, コウモリ, こうもり, 牙 | fang |
+| スライム, ゼリー, ジェリー, ウーズ, ブロブ, カエル, かえる, 蛙, フロッグ, 魚, さかな, フィッシュ, クラゲ, 海月 | droplet |
+| ゴーレム, ノーム, ロック, ストーン, 石, 岩, ガーゴイル, 像, ドワーフ | stone |
+| ゴースト, 幽霊, 亡霊, 霊, おばけ, お化け, スピリット, ファントム, レイス, スペクター, シェイド, ウィスプ, ナイトメア, 悪夢 | wisp |
+| 蜂, ハチ, ワスプ, ホーネット, スパイダー, 蜘蛛, クモ, スコーピオン, 蠍, サソリ, インセクト, 虫, マンティス, カマキリ, 蟷螂, 針, ビー (end of name) | needle |
+| メイジ, 魔術師, 魔法使い, 魔導士, 魔道士, 魔導師, ウィッチ, 魔女, ウィザード, ソーサラー, ソーサレス, プリースト, 僧侶, 司祭, 神官, インプ, デーモン, 悪魔, あくま, 魔族, カルト, 信者, 賢者, セージ | orb |
+| ドラゴン, 竜, 龍, ドレイク, ワイバーン, サラマンダー | ember |
+| ミミック, 宝箱, 商人, マーチャント, ゴールド, 黄金, コイン, 盗賊, シーフ, バンディット, 山賊 | coin |
+| フェアリー, 妖精, ピクシー, エンジェル, 天使, スプライト | mote |
+| セイレーン, セイレン, サイレン, ハープ, 歌, 吟遊詩人 | note |
+| ゴブリン, オーク, ナイト, 騎士, ソルジャー, 兵, 侍, サムライ, 武者, ウォリアー, 戦士, ガード, 剣, ソード, ブレード | blade |
+
+With these, a Japanese project reaches all eighteen forms without a notetag.
+
 | Strongest stat (against your median) | Form |
 | --- | --- |
 | Attack | blade |
@@ -156,10 +201,13 @@ The first row that matches wins, top to bottom.
 - **Screen size:** the arena is 384 by 216 arena pixels, scaled between 1x and 2x to fit your screen above the
   battle status, and centred.
 - **Save files:** Barrage writes nothing into them.
-- **The patches:** every engine method Barrage uses is extended and its original is called, never replaced. The
-  phase opens from `BattleManager.updateAction`, the method MZ runs for each target of an action. A battle plugin
-  that carries out actions without calling that method will not open the phase. Barrage is tested with MZ's own
-  battle system and not yet with VisuStella's Battle Core.
+- **The patches:** every engine method Barrage uses is extended and its original is called, with two deliberate
+  exceptions: on a perfect dodge `Game_Action.itemHit` returns 0 for an actor without calling the original (that is
+  the MISS), and while the arena is on screen `Window_Selectable.isOpenAndActive` returns false without calling it
+  (that is what keeps a command window from taking the dodge keys). The phase opens from
+  `BattleManager.updateAction`, the method MZ runs for each target of an action. A battle plugin that carries out
+  actions without calling that method will not open the phase. Barrage is tested in MZ's own battle system (core
+  1.10.0) in Turn Based and in both Time Progress modes (Active and Wait), and not yet with VisuStella's Battle Core.
 - **Cost:** on the heaviest attack the plugin can compose (a three-phase boss at tier 4: rain, a ring and a spiral of
   feathers), measured in MZ, the whole battle scene drew in **31** draw calls a frame, every shot from one texture,
   with no display object created per frame.
@@ -169,6 +217,21 @@ The first row that matches wins, top to bottom.
 On MZ's own sample enemies, unedited: Goblin throws blades (aimed), Gnome stones (sweep), Crow feathers (wall), Treant
 thorns (aimed), and Hi_monster, a boss at 4 times the median Max HP, throws orbs (sweep, then ring) with its Attack
 and embers (spiral, then wall) with Fire I.
+
+## What changed
+
+**1.0.1**
+- Time Progress battle: an enemy attack could open the arena while a command window was still taking input, so the
+  arrow keys moved its cursor and OK picked a command under the dodge. While the arena is up, no window takes input
+  now, and the window is given back where the player left it.
+- Japanese element and enemy names pick forms (炎 embers, カラス feathers, スライム droplets and the rest), so a
+  Japanese project reaches all eighteen forms without notetags. Before, its names fell to the stat fallback, which
+  can return only five forms.
+- Full width notetags (`＜Barrage Off＞`) and half width katakana are read.
+- An English project composes exactly the same attacks as in 1.0.0 (checked attack by attack on MZ's sample database).
+- The test claim is worded as what it is: a tested sample, not a proof of every attack.
+
+**1.0.0** First release.
 
 ## Terms
 
