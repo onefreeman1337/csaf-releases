@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 950 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 953 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-05T21:22:20.231Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-06T01:13:52.054Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -1420,7 +1420,7 @@ Store: https://csaf.itch.io/sparkfall-02-game-feel · Our page: https://onefreem
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Sprite Library: 72 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One
+### Sprite Library: 73 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One
 
 Store: https://csaf.itch.io/sprite-library · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/sprite-library/ · Paid
 
@@ -1566,7 +1566,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 112 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 113 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -1717,6 +1717,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/chokepoint-tower-defense-lane-command · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/chokepoint-tower-defense-lane-command/ · Paid
 
 132 sounds for tower defense, lane strategy and autobattlers — built as a state language, not a bag of impacts. A tower defense player learns the lane by ear.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Clamber Parkour: 322 Parkour Sound Effects
+
+Store: https://csaf.itch.io/clamber-parkour-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/clamber-parkour-sound-effects/ · Paid
+
+Want the whole set? Clamber Parkour is 322 royalty free parkour sound effects for Godot, Unity, GameMaker and any engine, in 3 packs at three body weights.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2942,7 +2950,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## RPG Maker MZ plugins
 
-Plugins for RPG Maker MZ, shipped as readable JavaScript source. 140 products.
+Plugins for RPG Maker MZ, shipped as readable JavaScript source. 141 products.
 
 ### After Dark: 3 Horror Scenes for RPG Maker MZ
 
@@ -3384,6 +3392,14 @@ Want the whole set? Goose is a party board game plugin for RPG Maker MZ: a dice 
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Grudge: 3 Part Nemesis System for RPG Maker MZ
+
+Store: https://csaf.itch.io/mz-grudge · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-grudge/ · Paid · Engines: RPG Maker
+
+Also inside the MZ Plugin Library: every CSAF MZ plugin in one download, and every new one joins it.
+
+AI disclosure: AI Assisted, Code, Graphics, Text
+
 ### Hallmark: 2,688 Weapon and Armour Icons for RPG Maker MZ
 
 Store: https://csaf.itch.io/hallmark · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/hallmark/ · Paid · Engines: RPG Maker
@@ -3528,11 +3544,11 @@ Lucidity is 3 RPG Maker MZ plugins for horror games: one sanity value, 5 tiers i
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### MZ Plugin Library: 158 RPG Maker MZ Plugins + Every New One
+### MZ Plugin Library: 159 RPG Maker MZ Plugins + Every New One
 
 Store: https://csaf.itch.io/mz-plugin-library · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-plugin-library/ · Paid · Engines: RPG Maker
 
-Quick facts What it is: 158 RPG Maker MZ plugins in one download, every paid CSAF plugin for MZ, in 7 folders.
+Quick facts What it is: 159 RPG Maker MZ plugins in one download, every paid CSAF plugin for MZ, in 7 folders.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -5422,7 +5438,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Games
 
-Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 64 products.
+Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 65 products.
 
 ### ANATOMIST II: GRAFT, a Game Boy roguelike, free demo in your browser
 
@@ -5685,6 +5701,14 @@ AI disclosure: AI Assisted, Code, Graphics, Text Code, design and text written w
 Store: https://csaf.itch.io/linguist-of-the-deep · Our page: https://onefreeman1337.github.io/csaf-releases/games/linguist-of-the-deep/ · Paid · free browser demo on the page
 
 Linguist of the Deep is a puzzle adventure: learn 18 glyphs of an alien language by watching a reef speak, across 7 zones. The first 3 zones are a free browser demo.
+
+AI disclosure: AI Assisted, Code, Graphics, Text
+
+### LIVEWIRE: a cyberpunk courier action game
+
+Store: https://csaf.itch.io/livewire · Our page: https://onefreeman1337.github.io/csaf-releases/games/livewire/ · Paid · free browser demo on the page
+
+Want the whole set? LIVEWIRE is a top-down cyberpunk action game for Windows with a free browser demo: 9 deliveries, 3 bosses and 7 kinds of foe in one neon district.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
