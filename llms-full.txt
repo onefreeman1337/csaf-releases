@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 960 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 962 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-06T15:29:26.491Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-06T19:49:20.345Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -1452,7 +1452,7 @@ Store: https://csaf.itch.io/sparkfall-02-game-feel · Our page: https://onefreem
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Sprite Library: 74 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One
+### Sprite Library: 75 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One
 
 Store: https://csaf.itch.io/sprite-library · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/sprite-library/ · Paid
 
@@ -2506,7 +2506,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 61 products.
+Game music packs. Formats and track counts are stated on each store page. 63 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -2748,6 +2748,14 @@ Want the whole set? Jade Mountains is a 44 track wuxia music pack for RPG Maker 
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Kemet: 44 Ancient Egypt Music Tracks
+
+Store: https://csaf.itch.io/kemet · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/kemet/ · Paid
+
+Want the whole set? Kemet is 44 royalty free music tracks for an Ancient Egypt game in Godot, Unity, GameMaker or RPG Maker. It holds 38 full pieces and 6 stingers, each as OGG and editable MIDI.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Lockdown: 132 PS1 Survival Action and Horror Music Tracks
 
 Store: https://csaf.itch.io/lockdown-ps1-survival-music · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/lockdown-ps1-survival-music/ · Paid
@@ -2969,6 +2977,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/unfathomed · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/unfathomed/ · Paid
 
 Want the whole set? Unfathomed is a 44 track cosmic horror music pack for investigation, exploration and survival horror games in Godot, Unity, GameMaker or RPG Maker.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Village Folk: 130 Town and Village Game Music Tracks
+
+Store: https://csaf.itch.io/village-folk · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/village-folk/ · Paid
+
+Want the whole set? Village Folk is 130 folk game music tracks: three complete scores for a folk village, a Slavic village and a Mediterranean coast village.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3440,7 +3456,7 @@ Want the whole set? Goose is a party board game plugin for RPG Maker MZ: a dice 
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Grudge: 3 Part Nemesis System for RPG Maker MZ
+### Grudge: Rival Enemies That Remember, Return Scarred and Climb the Ranks, 3 Plugins for RPG Maker MZ
 
 Store: https://csaf.itch.io/mz-grudge · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-grudge/ · Paid · Engines: RPG Maker
 
@@ -3592,11 +3608,11 @@ Lucidity is 3 RPG Maker MZ plugins for horror games: one sanity value, 5 tiers i
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### MZ Plugin Library: 163 RPG Maker MZ Plugins + Every New One
+### MZ Plugin Library: 164 RPG Maker MZ Plugins + Every New One
 
 Store: https://csaf.itch.io/mz-plugin-library · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-plugin-library/ · Paid · Engines: RPG Maker
 
-Quick facts What it is: 163 RPG Maker MZ plugins in one download, every paid CSAF plugin for MZ, in 7 folders.
+Quick facts What it is: 164 RPG Maker MZ plugins in one download, every paid CSAF plugin for MZ, in 7 folders.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
