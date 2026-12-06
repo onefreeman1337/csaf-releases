@@ -5,7 +5,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Verdant Breeze: Animated Grass and Trees Tileset [16x16]  
 **Engine:** PixelLab API (REST, from Node) — grid-aligned tile sheets + autotiles  
-**Store page:** https://csaf.itch.io/verdant-library  
+**Store page:** https://csaf.itch.io/verdant-breeze  
 **Docs published:** 2026-12-06
 
 
