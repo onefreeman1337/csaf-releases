@@ -1,0 +1,66 @@
+[
+ {
+  "f": "add_gaslight.png",
+  "bytes": 387665,
+  "sha256": "d1a4e95772df0508c7bed8a0bf572891bb029a48d742ce21f5ce7eaee5eb5a7b",
+  "w": 1280,
+  "h": 800,
+  "kind": "png"
+ },
+ {
+  "f": "gif_1_the_library.gif",
+  "bytes": 2632911,
+  "sha256": "107ecba6a716c04b4f45c7f0b537dd2b3880dea3601583b9a7d47f4b23d9c6b3",
+  "w": 600,
+  "h": 450,
+  "kind": "gif"
+ },
+ {
+  "f": "shot_1_every_album.png",
+  "bytes": 1505394,
+  "sha256": "fa06e786721d7c107bab10c995f1627220119b947db244c940e108a3d2d698dd",
+  "w": 1280,
+  "h": 1483,
+  "kind": "png"
+ },
+ {
+  "f": "shot_2_inside_1.png",
+  "bytes": 344754,
+  "sha256": "407f968ba94da4c7b93387506ef8ba983df8dca46b572f7fb673ab8d40b2f09d",
+  "w": 1280,
+  "h": 1341,
+  "kind": "png"
+ },
+ {
+  "f": "shot_5_inside_4.png",
+  "bytes": 365994,
+  "sha256": "0d11c6189561c3fdc814aa1e32136e67a48216295c87a3b28802225fa02f1661",
+  "w": 1280,
+  "h": 1472,
+  "kind": "png"
+ },
+ {
+  "f": "shot_6_inside_5.png",
+  "bytes": 373002,
+  "sha256": "09d5e2444af09875baf6a72806e9c5230d9897f729169be189dc4f72b40e02c4",
+  "w": 1280,
+  "h": 1472,
+  "kind": "png"
+ },
+ {
+  "f": "shot_6_value.png",
+  "bytes": 114703,
+  "sha256": "f1ec2401874c76955dc4d7872069aa47dcdc3028f6be4bae283aa83241ea41e2",
+  "w": 1280,
+  "h": 939,
+  "kind": "png"
+ },
+ {
+  "f": "cover.png",
+  "bytes": 468004,
+  "sha256": "a6569863100296909d2bec8bd3ddfca167cafc053688609ab5c3d1c4f44a5a70",
+  "w": 630,
+  "h": 500,
+  "kind": "png"
+ }
+]
