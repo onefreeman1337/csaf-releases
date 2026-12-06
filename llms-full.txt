@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 958 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 959 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-06T07:18:25.019Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-06T11:32:22.196Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -2498,7 +2498,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 60 products.
+Game music packs. Formats and track counts are stated on each store page. 61 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -2825,6 +2825,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/sengoku · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/sengoku/ · Paid
 
 Want the whole set?
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Solano: 44 Mediterranean Village Music Tracks
+
+Store: https://csaf.itch.io/solano · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/solano/ · Paid
+
+Want the whole set? Solano is 44 royalty free music tracks for a Mediterranean coast village in Godot, Unity, GameMaker or RPG Maker. It holds 38 full pieces and 6 stingers, each as OGG and editable MIDI.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3576,11 +3584,11 @@ Lucidity is 3 RPG Maker MZ plugins for horror games: one sanity value, 5 tiers i
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### MZ Plugin Library: 160 RPG Maker MZ Plugins + Every New One
+### MZ Plugin Library: 161 RPG Maker MZ Plugins + Every New One
 
 Store: https://csaf.itch.io/mz-plugin-library · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-plugin-library/ · Paid · Engines: RPG Maker
 
-Quick facts What it is: 160 RPG Maker MZ plugins in one download, every paid CSAF plugin for MZ, in 7 folders.
+Quick facts What it is: 161 RPG Maker MZ plugins in one download, every paid CSAF plugin for MZ, in 7 folders.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
