@@ -1,12 +1,12 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 953 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 955 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-06T01:13:52.054Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-06T01:25:46.925Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
-Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 115 products.
+Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 117 products.
 
 ### Verdant 00: Free Tileset Sampler, 878 Tiles [16x16]
 
@@ -848,6 +848,14 @@ Want the whole set? Verdant Props is a 16x16 props tileset for RPG Maker MZ, Til
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Verdant Rail Yard: Track, Wagons and Loading Tileset [16x16]
+
+Store: https://csaf.itch.io/verdant-rail-yard · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-rail-yard/ · Paid · Engines: RPG Maker, Tiled, Godot
+
+Want the whole set? Verdant Rail Yard is a 16x16 top-down railway tileset for RPG Maker MZ, Tiled and Godot 4 with 443 tiles in one 72-colour palette.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Verdant Retro Library: 9 Game Boy, GB Studio & NES Tilesets
 
 Store: https://csaf.itch.io/verdant-retro-library · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-retro-library/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
@@ -917,6 +925,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/verdant-temple-complex · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-temple-complex/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
 
 Want the whole set? Verdant Temples is a 16x16 temple tileset of 573 tiles for RPG Maker MZ, Tiled, Godot 4 and Unity. Three settings in one download: the Cloister, the Sanctum and the Idol Court.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Verdant Weather: 43 Animated Overlay Tilesets [16x16]
+
+Store: https://csaf.itch.io/verdant-weather-overlays · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-weather-overlays/ · Paid · Engines: Tiled, Godot
+
+Want the whole set? Verdant Weather is 43 animated weather overlays for 16x16 maps in Tiled and Godot 4. RPG Maker MZ is not offered. Commercial use permitted in unlimited projects, no attribution required; you may not resell the pack.
 
 AI disclosure: AI Assisted, Code, Graphics
 
