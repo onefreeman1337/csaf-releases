@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 962 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 963 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-06T19:49:20.345Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-06T19:56:53.610Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -7134,7 +7134,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Godot 4 addons
 
-Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page. 40 products.
+Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page. 41 products.
 
 ### Arras for Godot 4: Your Playthrough Woven Into a Tapestry
 
@@ -7165,6 +7165,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/barrage-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/barrage-godot/ · Paid · Engines: Godot
 
 Want the whole set? Barrage is a Godot 4.7 addon for the dodge phase of an Undertale style battle: 48 ready attacks across 14 patterns, every projectile drawn in code.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Benthic: 156 Underwater Presets for Godot 4
+
+Store: https://csaf.itch.io/benthic-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/benthic-godot/ · Paid · Engines: Godot
+
+Want the whole set? Benthic is a Godot 4.7 volume of three underwater addons with 156 presets, under Forward+ and Compatibility.
 
 AI disclosure: AI Assisted, Code, Graphics
 
