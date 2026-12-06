@@ -1,12 +1,12 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 957 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 958 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-06T03:52:30.349Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-06T04:39:26.611Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
-Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 117 products.
+Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 118 products.
 
 ### Verdant 00: Free Tileset Sampler, 878 Tiles [16x16]
 
@@ -653,6 +653,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/verdant-battlebacks · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-battlebacks/ · Paid · Engines: RPG Maker
 
 Want the whole set? Verdant Battlebacks is 40 pixel art battle backgrounds for RPG Maker MZ, with 1280x720 and VX Ace sets: 10 biomes, each at dawn, day, dusk and night.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Verdant Breeze: Animated Grass and Trees Tileset [16x16]
+
+Store: https://csaf.itch.io/verdant-breeze · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-breeze/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
+
+Want the whole set? Verdant Breeze is a 16x16 animated meadow tileset of 3,780 tiles. The wave rolls in Tiled and Godot 4, Unity gets brushes that pulse, and RPG Maker MZ gets still pages.
 
 AI disclosure: AI Assisted, Code, Graphics
 
