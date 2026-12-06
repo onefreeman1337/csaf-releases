@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 955 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 957 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-06T01:25:46.925Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-06T03:52:30.349Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -2320,11 +2320,11 @@ Slipstream is 356 royalty free arcade racing sound effects in 3 packs for Godot,
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Sound Library: All 175 Royalty Free Game Sound Effects Packs + Every New One
+### Sound Library: All 178 Royalty Free Game Sound Effects Packs + Every New One
 
 Store: https://csaf.itch.io/sound-library · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/sound-library/ · Paid
 
-CSAF Sound Library is 23,246 royalty free sound effects in 175 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.
+CSAF Sound Library is 23,568 royalty free sound effects in 178 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2490,7 +2490,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 59 products.
+Game music packs. Formats and track counts are stated on each store page. 60 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -2652,6 +2652,14 @@ Frostfall is a 44 track score for one winter biome in a fantasy game, gone deep 
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Gaslight and Crimson: 132 Gothic Game Music Tracks
+
+Store: https://csaf.itch.io/gaslight-and-crimson · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/gaslight-and-crimson/ · Paid
+
+Want the whole set? Gaslight and Crimson is 132 gothic game music tracks: three complete scores for a vampire castle, a cathedral and a Victorian city.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Gaslight: 44 Victorian Gothic Mystery Music Tracks
 
 Store: https://csaf.itch.io/gaslight · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/gaslight/ · Paid
@@ -2748,11 +2756,11 @@ Longships is a 44 track Norse saga score for RPGs: the longhall and the whale ro
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Music Library: 68 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One
+### Music Library: 69 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One
 
 Store: https://csaf.itch.io/music-library · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/music-library/ · Paid
 
-CSAF Music Library is 68 royalty free game music albums, 3,072 tracks as OGG and MIDI, for Godot, Unity, GameMaker, RPG Maker and any engine.
+CSAF Music Library is 69 royalty free game music albums, 3,116 tracks as OGG and MIDI, for Godot, Unity, GameMaker, RPG Maker and any engine.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -7410,7 +7418,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## 3D model packs
 
-Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 36 products.
+Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 37 products.
 
 ### Ashfall: 14 Animated PSX Wasteland Raiders and Survivors
 
@@ -7689,6 +7697,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/signal-psx-space-horror-cultists · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/signal-psx-space-horror-cultists/ · Paid · Engines: Blender
 
 Want the whole set?
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Sublevel: 73 PSX Horror Facility Props
+
+Store: https://csaf.itch.io/sublevel-psx-horror-facility-props · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/sublevel-psx-horror-facility-props/ · Paid · Engines: Blender
+
+Want the whole set? Sublevel is 73 low poly PS1-style props for an abandoned underground research hospital, for Godot 4, Unity and Unreal.
 
 AI disclosure: AI Assisted, Code, Graphics
 
