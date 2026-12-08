@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 933 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 934 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-08T05:37:20.632Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-08T07:51:08.640Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -3492,7 +3492,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/intertitle · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/intertitle/ · Paid · Engines: RPG Maker
 
-Intertitle is an RPG Maker MZ plugin that gives every map and every boss a title card, drawn in code in 5 constructions from data you already wrote.
+Want the whole set? Intertitle is an RPG Maker MZ plugin that gives every map and every boss a title card, drawn in code in 5 constructions from data you already wrote.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -6966,7 +6966,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Godot 4 addons
 
-Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page. 32 products.
+Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page. 33 products.
 
 ### Arras for Godot 4: Your Playthrough Woven Into a Tapestry
 
@@ -7215,6 +7215,14 @@ Store: https://csaf.itch.io/weatherglass-godot · Our page: https://onefreeman13
 Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
+
+### Worlds: 48 World Map Styles for Godot 4
+
+Store: https://csaf.itch.io/worlds-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/worlds-godot/ · Paid · Engines: Godot
+
+Want the whole set? Worlds generates a whole fantasy world from one seed in Godot 4.7 and draws it as a finished map in any of 48 styles.
+
+AI disclosure: AI Assisted, Code, Graphics, Text
 
 ### Wrack for Godot 4: 40 Aftermaths for Your Own TileMap
 
