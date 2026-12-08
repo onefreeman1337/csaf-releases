@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 940 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 941 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-08T22:08:05.771Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-08T22:18:32.154Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -2474,7 +2474,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 68 products.
+Game music packs. Formats and track counts are stated on each store page. 69 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -2617,6 +2617,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/embercrown · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/embercrown/ · Paid
 
 Embercrown is a 43 track JRPG score written to the NES sound chip's pitched budget: two pulse channels and a triangle. Not a modern arrangement with square wave patches on top.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Fantasy RPG Music: 178 Medieval Tracks in Four Albums
+
+Store: https://csaf.itch.io/fantasy-rpg-music · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/fantasy-rpg-music/ · Paid
+
+Want the whole set? Fantasy RPG Music is 178 royalty free game music tracks in four complete scores: a campaign, an overworld, every battle and a medieval war.
 
 AI disclosure: AI Assisted, Code, Graphics
 
