@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 937 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 938 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-08T12:15:23.009Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-08T14:01:16.315Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -2474,7 +2474,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 65 products.
+Game music packs. Formats and track counts are stated on each store page. 66 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -2769,6 +2769,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/music-library · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/music-library/ · Paid
 
 CSAF Music Library is 69 royalty free game music albums, 3,116 tracks as OGG and MIDI, for Godot, Unity, GameMaker, RPG Maker and any engine.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Nadir: 44 Dark Fantasy Action RPG Music Tracks
+
+Store: https://csaf.itch.io/nadir · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/nadir/ · Paid
+
+Want the whole set? Nadir is 44 royalty free music tracks for a dark fantasy action RPG or dungeon crawler in Godot, Unity, GameMaker or RPG Maker. It holds 35 full pieces and 9 stingers, each as OGG and editable MIDI.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -7112,11 +7120,11 @@ Godot 4 Shader and VFX Sampler: 132 free presets from 11 addons A free download 
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Godot Collection: All 42 Godot 4 Shader, 2D VFX and Addon Packs + Every New One
+### Godot Collection: All 43 Godot 4 Shader, 2D VFX and Addon Packs + Every New One
 
 Store: https://csaf.itch.io/godot-collection · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/godot-collection/ · Paid · Engines: Godot
 
-Every CSAF addon pack for Godot 4 in one project: 42 packs, 2,183 presets for 2D games, royalty free, and every new pack joins on launch day. The other 19 have no page of their own.
+Every CSAF addon pack for Godot 4 in one project: 43 packs, 2,231 presets for 2D games, royalty free, and every new pack joins on launch day. The other 21 have no page of their own.
 
 AI disclosure: AI Assisted, Code, Graphics
 
