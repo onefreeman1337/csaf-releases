@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 935 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 936 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-08T07:59:45.249Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-08T08:56:36.537Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -2474,7 +2474,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 63 products.
+Game music packs. Formats and track counts are stated on each store page. 64 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -2561,6 +2561,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/canopy · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/canopy/ · Paid
 
 Want the whole set? Canopy is a 44 track jungle adventure music pack for any game engine: one expedition in six legs, in OGG and MIDI.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Chrome Coast: 44 80s Synthwave Game Music Tracks
+
+Store: https://csaf.itch.io/chrome-coast · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/chrome-coast/ · Paid
+
+Want the whole set? Chrome Coast is 44 royalty free music tracks for an 80s action or racing game in Godot, Unity, GameMaker or RPG Maker. It holds 36 full pieces and 8 stingers, each as OGG and editable MIDI.
 
 AI disclosure: AI Assisted, Code, Graphics
 
