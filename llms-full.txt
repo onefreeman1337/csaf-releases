@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 934 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 935 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-08T07:51:08.640Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-08T07:59:45.249Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -914,7 +914,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sprite packs
 
-Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 80 products.
+Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 81 products.
 
 ### Bestiary: 12 Dragon, Yokai and Giant Bug Sprites
 
@@ -993,6 +993,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/deepwarren-side · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/deepwarren-side/ · Paid
 
 Want the whole set? Deepwarren Side is 15 pixel art side-view monster sprites for Godot 4 and any engine that reads PNG sheets: crypt undead, cavern beasts and wildwood monsters.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Draught & Saddle: 18 Draught Animal and Vehicle Sprites
+
+Store: https://csaf.itch.io/draught-and-saddle · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/draught-and-saddle/ · Paid
+
+18 pixel art sprites for RPG Maker MZ, Godot 4 or any engine: 7 draught animals and 11 Cart & Keel vehicles hitched to their teams, in four directions.
 
 AI disclosure: AI Assisted, Code, Graphics
 
