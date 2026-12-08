@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 936 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 937 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-08T08:56:36.537Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-08T12:15:23.009Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -2474,7 +2474,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 64 products.
+Game music packs. Formats and track counts are stated on each store page. 65 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -2849,6 +2849,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/storybook · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/storybook/ · Paid
 
 Want the whole set? Storybook is a 44 track fairy tale music pack for any game engine: one book in five chapters, and a music box storyteller opens every full piece.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Synthwave Music: 130 Cyberpunk and 80s Night Drive Tracks
+
+Store: https://csaf.itch.io/synthwave-music · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/synthwave-music/ · Paid
+
+Want the whole set? Synthwave Music is 130 royalty free synthwave game music tracks: three complete scores for a neon city at night, a dystopian megacorp and an 80s night drive.
 
 AI disclosure: AI Assisted, Code, Graphics
 
