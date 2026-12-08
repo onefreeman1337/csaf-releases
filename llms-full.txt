@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 938 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 939 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-08T14:01:16.315Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-08T16:05:11.122Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -2474,7 +2474,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 66 products.
+Game music packs. Formats and track counts are stated on each store page. 67 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -2577,6 +2577,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/cozy-game-clock · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/cozy-game-clock/ · Paid
 
 Want the whole set? Cozy Game Clock is 142 cozy game music tracks for life sim and farming games in Godot, Unity, GameMaker or RPG Maker: three complete scores on one game clock.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Dark Fantasy Music: 130 Soulslike, Gothic and ARPG Tracks
+
+Store: https://csaf.itch.io/dark-fantasy-music · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/dark-fantasy-music/ · Paid
+
+Want the whole set? Dark Fantasy Music is 130 royalty free game music tracks in three complete scores: a soulslike ruined kingdom, a gothic dungeon crawler, an action RPG descent.
 
 AI disclosure: AI Assisted, Code, Graphics
 
