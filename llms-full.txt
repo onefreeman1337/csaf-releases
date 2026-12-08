@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 939 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 940 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-08T16:56:38.329Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-08T19:01:38.686Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -220,7 +220,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/verdant-26-deep-ocean · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-26-deep-ocean/ · Paid · Engines: RPG Maker, Tiled, Godot
 
-Verdant 26 Deep Ocean is a 16x16 pixel art tileset of the sea floor for RPG Maker MZ, Tiled and Godot 4.
+Want the whole set? Verdant 26 Deep Ocean is a 16x16 pixel art tileset of the sea floor for RPG Maker MZ, Tiled and Godot 4.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2474,7 +2474,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 67 products.
+Game music packs. Formats and track counts are stated on each store page. 68 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -2793,6 +2793,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/nightglass · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/nightglass/ · Paid
 
 Forty-two tracks for a whole city, not for one street corner.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Oathfield: 44 Medieval War Epic Music Tracks
+
+Store: https://csaf.itch.io/oathfield · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/oathfield/ · Paid
+
+Want the whole set? Oathfield is 44 royalty free music tracks for a medieval fantasy war in an RPG or strategy game made in Godot, Unity, GameMaker or RPG Maker.
 
 AI disclosure: AI Assisted, Code, Graphics
 
