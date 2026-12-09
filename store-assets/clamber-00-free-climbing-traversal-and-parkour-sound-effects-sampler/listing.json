@@ -1,0 +1,32 @@
+{
+  "wing": "soundfx",
+  "title": "Clamber 00: 48 Free Climbing and Parkour Sound Effects",
+  "priceUSD": 0,
+  "priceTier": "small",
+  "pricingModel": "pwyw",
+  "suggestedUSD": 2,
+  "shortText": "Free climbing, grapple, zipline, glider and parkour SFX from seven Clamber packs.",
+  "tags": [
+    "sound-effects",
+    "climbing",
+    "parkour",
+    "grappling-hook",
+    "zipline",
+    "glider",
+    "movement",
+    "foley",
+    "royalty-free",
+    "asset-pack"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 446,
+  "html": "<p><strong>From the same studio:</strong> the <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Clamber 00 is 48 free climbing, traversal and parkour sound effects in WAV and OGG for Godot, Unity, GameMaker and any engine, from seven paid Clamber packs.</p>\n<p><img src=\"{{IMG:gif_1_clamber-00.gif}}\" alt=\"The seven Clamber packs in this sampler, then its plates drawn from the shipped files\"></p>\n<p>Hear the whole Clamber line in your own game before you buy: ropes, ladders and rock; the grappling hook, the zipline and the glider; vaults, landings and rails. Under 10 percent of any pack. Royalty free for commercial games, no credit required.</p>\n<p><img src=\"{{IMG:shot_2_one_route_seven_packs.png}}\" alt=\"One route across all seven Clamber packs, each waveform measured from the file in this download\"></p>\n<h2>What is inside</h2>\n<ul>\n<li><strong>48 sounds</strong> in WAV and OGG, 16 bit mono, with <strong>9 seamless loops</strong>: a rope and a metal ladder climb, the grapple line and its reel, two zipline rides, a rappel, a glide and a wall run. The loop region is the whole file, written into both formats.</li>\n<li><strong>One route across seven packs:</strong> a ladder climb, a grapple shot, a zipline brake, a glider landing, a safety roll, a vault and a rail landing.</li>\n<li><strong>One loudness band:</strong> the inner 80 percent sits inside 2.21 dB.</li>\n<li><strong>The paid files, byte for byte</strong>, each already in its page's free demo, with a pack prefix on the name. sampler_proof.json lists every sha256; pack_proof.json 449 signal checks, 0 failed.</li>\n</ul>\n<p>No ladder, mechanism, grid or variation set is complete here. The paid packs hold 1307 sounds between them.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/clamber-00-free-climbing-traversal-and-parkour-sound-effects-sampler/README.md\">documentation</a>.</p>\n<p><img src=\"{{IMG:shot_5_the_ladders.png}}\" alt=\"The paid packs' ladders this cut touches, every rung measured from the paid pack's files, free rungs bright\"></p>\n<h2>Paid, from the same studio</h2>\n<ul>\n<li><a href=\"https://csaf.itch.io/clamber-climbing-sound-effects\">Clamber: Climbing Sound Effects</a>, $9.99: grab, climb, shimmy, slip and let go on twelve holds at three weights, 660 sounds.</li>\n<li><a href=\"https://csaf.itch.io/clamber-traversal\">Clamber Traversal: 325 Grapple, Zipline and Glider Sounds</a>, $14.99: 3 packs (Grappling Hook; Zipline, Rope Swing and Rappel; Glider and Wingsuit), 325 sounds.</li>\n<li><a href=\"https://csaf.itch.io/clamber-parkour-sound-effects\">Clamber Parkour: 322 Parkour Sound Effects</a>, $14.99: 3 packs (Vaults and Wall Runs; Slides, Rolls and Landings; Rails, Bars and Rooftops), 322 sounds.</li>\n<li><a href=\"https://csaf.itch.io/sound-library\">Sound Library: All 187 Royalty Free Game Sound Effects Packs + Every New One</a>, $24.99: every sound effects pack of ours on one page, all seven Clamber packs included, plus every new one.</li>\n</ul>\n<p>Each paid page also carries its own larger free demo. If these suit your game, follow Core Systems Asset Factory on itch to hear when the next Clamber pack ships.</p>\n<h2>Licence</h2>\n<p><strong>Free, royalty free, commercial use, no credit required.</strong> Use the sounds in any game; do not resell them as sounds. Full terms in LICENSE.txt. Synthesised from code, no recordings or sample libraries. The checks measure the signal, not whether the sounds are good: listen in your game.</p>\n<p><em>AI disclosure: the synthesis code was written with AI assistance; no generative audio model was used. The cover and store graphics are AI generated.</em></p>"
+}
