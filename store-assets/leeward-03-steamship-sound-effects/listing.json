@@ -1,0 +1,64 @@
+{
+  "title": "Leeward 03: 128 Steamship and Ironclad Sound Effects",
+  "slug": "leeward-03-steamship-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/leeward-03-steamship-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "128 steamship sound effects: engine, telegraph, paddles, whistles, hull, turret and guns.",
+  "tags": [
+    "sound-effects",
+    "steampunk",
+    "ships",
+    "naval",
+    "industrial",
+    "victorian",
+    "royalty-free",
+    "asset-pack",
+    "wav",
+    "ogg"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 447,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "name": "Leeward",
+      "what": "the sailing ship at sea and in harbour",
+      "url": "https://csaf.itch.io/leeward-ships-sea-and-harbour"
+    },
+    {
+      "name": "Leeward 02",
+      "what": "that ship in a sea fight",
+      "url": "https://csaf.itch.io/leeward-02-the-sea-fight"
+    },
+    {
+      "name": "Iron Road",
+      "what": "the steam locomotive",
+      "url": "https://csaf.itch.io/iron-road-steam-railway-sound-effects"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Leeward 03 is 128 royalty free steamship and ironclad sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 20 seamless loops.</p>\n<p><img src=\"{{IMG:shot_2_five_events_from_three_places.png}}\" alt=\"Whistle, safety valve, heavy gun, shell on armour and fog siren, each heard in the engine room, on deck and from another ship\"></p>\n<p>The third Leeward set: steam and iron. Five events ship as heard in the engine room, on deck and from another ship (15 files, every pair measured apart), and five machines as start, loop, stop and fail (20 states).</p>\n<h3>The engine room and the stokehold</h3>\n<p>A triple expansion engine looping at four speeds (45, 60, 100, 120 rpm), with its start, wind down and stall. Every telegraph order from Stop to Full Astern as its own file, plus Finished With Engines and the replies. Coal shovelled, the furnace door, boiler pressure, the gauge needle, the safety valve lifting, the main steam valve, the speaking tube, the ash hoist and the bilge pump.</p>\n<p><img src=\"{{IMG:shot_3_engine_paddle_screw_and_the_telegraph.png}}\" alt=\"The engine, paddle wheels and screw at every speed, and every telegraph order, drawn from the shipped files\"></p>\n<h3>Paddle, screw, whistle and bell</h3>\n<p>Paddle wheels and the screw at three speeds each, the screw churning astern and racing. Whistles from a launch to a liner, the five manoeuvring signals as blast codes, the fog siren and the ship's bell, struck singly, at two bells and at eight.</p>\n<h3>The iron hull and the ironclad</h3>\n<p>Rivets, plate clangs, the hull groaning, the coal chute, iron ladders, hatches, a watertight door and a steam windlass with the anchor. The turret traversing and jamming, the breech, the shell rammed, the charge loaded, the hoist, light and heavy guns, quick firers, shells on armour, ricochets, a shell overhead, a near miss and armour spall.</p>\n<p><img src=\"{{IMG:shot_4_five_lifecycles.png}}\" alt=\"Engine, paddle wheels, turret, watertight door and windlass as start, loop, stop and fail\"></p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 20 seamless loops with loop points in both formats, import notes for six engines, one loudness band (inner 80 percent inside 1.06 dB). Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; AI tools wrote the code and made the cover. Nothing here is a voice or music.</p>\n<p>Full file list and engine import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/leeward-03-steamship-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 25 of the 128 sounds, unaltered: the heavy gun from all three places, the engine at all four speeds and the turret lifecycle.</p>\n<h3>Already own the other Leeward sets?</h3>\n<p><a href=\"https://csaf.itch.io/leeward-ships-sea-and-harbour\">Leeward</a> is the sailing ship at sea and in harbour; <a href=\"https://csaf.itch.io/leeward-02-the-sea-fight\">Leeward 02</a> is that ship in a sea fight; <a href=\"https://csaf.itch.io/iron-road-steam-railway-sound-effects\">Iron Road</a> is the steam locomotive. All 49 roles this pack shares with them were measured against theirs, file against file: every one is a different sound.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "shot_2_five_events_from_three_places.png",
+    "shot_3_engine_paddle_screw_and_the_telegraph.png",
+    "shot_4_five_lifecycles.png"
+  ],
+  "builtFrom": {
+    "sounds": 128,
+    "loops": 20,
+    "demo": 25,
+    "checks": 1183,
+    "roles": 49
+  }
+}
