@@ -1,0 +1,130 @@
+[
+ {
+  "f": "add_vanguard.png",
+  "bytes": 118129,
+  "sha256": "9a80e37d956bbbf0c584ff9cbf4aca7fa5fd8693278fa759c6d7f100bf505f89",
+  "w": 1280,
+  "h": 742,
+  "kind": "png"
+ },
+ {
+  "f": "add_solano.png",
+  "bytes": 271506,
+  "sha256": "d67f01f734439cf4e165e41df45e30d77f1a4000b4d3d9dbc37908e0ec3eb9ca",
+  "w": 1280,
+  "h": 800,
+  "kind": "png"
+ },
+ {
+  "f": "add_kemet.png",
+  "bytes": 398334,
+  "sha256": "85520de58cbdd25df207dc8ee5ba4e455e44e55580fefe1e0e86428864956738",
+  "w": 1280,
+  "h": 800,
+  "kind": "png"
+ },
+ {
+  "f": "add_chrome-coast.png",
+  "bytes": 368054,
+  "sha256": "bee00a160cdd7ffe32c0e6118f66f752b8da86690cc6c9d39b7ab34caaec13d2",
+  "w": 1280,
+  "h": 800,
+  "kind": "png"
+ },
+ {
+  "f": "add_nadir.png",
+  "bytes": 308856,
+  "sha256": "4639eec209b166243826bb155f458241ae831fd57b0767ad19614504f4b68f5c",
+  "w": 1280,
+  "h": 800,
+  "kind": "png"
+ },
+ {
+  "f": "add_oathfield.png",
+  "bytes": 343210,
+  "sha256": "b0cbbaf5c8697651a796d58448bc371b90a46a9e5452184b383917f0aa14a8e0",
+  "w": 1280,
+  "h": 800,
+  "kind": "png"
+ },
+ {
+  "f": "gif_1_the_library.gif",
+  "bytes": 2859447,
+  "sha256": "3a0a62e298b18aaf28ece9d23695001cd92d57448f9b72c593ffd4757124991e",
+  "w": 600,
+  "h": 450,
+  "kind": "gif"
+ },
+ {
+  "f": "shot_1_every_album.png",
+  "bytes": 1310780,
+  "sha256": "8fff61d7b29cf77ecf9895b256c133dc10491f9d759106ce0a2103e4b032907e",
+  "w": 1280,
+  "h": 1446,
+  "kind": "png"
+ },
+ {
+  "f": "shot_2_inside_1.png",
+  "bytes": 367695,
+  "sha256": "c93bc2403d07e062bf94a9fb9725f941c475b95feb200c592980104eb42fd6b1",
+  "w": 1280,
+  "h": 1419,
+  "kind": "png"
+ },
+ {
+  "f": "shot_3_inside_2.png",
+  "bytes": 359343,
+  "sha256": "c7a0ed891938c5a05291c7cb22cf3eff9e9ef383e8176e854b861c9b48f52fc8",
+  "w": 1280,
+  "h": 1447,
+  "kind": "png"
+ },
+ {
+  "f": "shot_4_inside_3.png",
+  "bytes": 362689,
+  "sha256": "d82b18f381cffbaae29e0288cd0614d3be23e3baadcf3336c6aad676c922c838",
+  "w": 1280,
+  "h": 1472,
+  "kind": "png"
+ },
+ {
+  "f": "shot_5_inside_4.png",
+  "bytes": 359935,
+  "sha256": "752731eda5e46424dc4bdafe13d5ac56415d5e4c5c1b4fb1c8bcd12400bda796",
+  "w": 1280,
+  "h": 1394,
+  "kind": "png"
+ },
+ {
+  "f": "shot_6_inside_5.png",
+  "bytes": 366014,
+  "sha256": "bfab5d6298c28fd935a833ecccf3b20c340b0f3b02da8144c266eddf87ae0abc",
+  "w": 1280,
+  "h": 1472,
+  "kind": "png"
+ },
+ {
+  "f": "shot_7_inside_6.png",
+  "bytes": 205833,
+  "sha256": "8defa78af30c6e4affbae701fd0e59e3a0dea9a7f645dc2ac720087a897ad9ed",
+  "w": 1280,
+  "h": 873,
+  "kind": "png"
+ },
+ {
+  "f": "shot_6_value.png",
+  "bytes": 151779,
+  "sha256": "81aadf881be15fea6303efc50cee685e88eb8535bf86948da49b2479f10baf27",
+  "w": 1280,
+  "h": 1102,
+  "kind": "png"
+ },
+ {
+  "f": "cover.png",
+  "bytes": 476213,
+  "sha256": "438ae17c0ec95cd9c25afce0c22d7fe62bfe2d9c615380409b7f0685fd4c314a",
+  "w": 630,
+  "h": 500,
+  "kind": "png"
+ }
+]
