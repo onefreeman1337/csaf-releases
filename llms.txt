@@ -1,12 +1,12 @@
 # Core Systems Asset Factory (CSAF)
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 942 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 943 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
 Each product page gives the product title, its line, the engines it is made for, the opening of its public description, its tags, its AI disclosure exactly as the store page states it, whether it is free or paid, and one link to its itch.io page.
 
 ## Catalogue
 
-- [Tilesets](https://onefreeman1337.github.io/csaf-releases/tilesets/): 113 products. Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page.
+- [Tilesets](https://onefreeman1337.github.io/csaf-releases/tilesets/): 114 products. Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page.
 - [Sprite packs](https://onefreeman1337.github.io/csaf-releases/sprite-packs/): 82 products. Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page.
 - [Sound effect packs](https://onefreeman1337.github.io/csaf-releases/sound-effects/): 113 products. Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page.
 - [Game music packs](https://onefreeman1337.github.io/csaf-releases/game-music/): 69 products. Game music packs. Formats and track counts are stated on each store page.
@@ -24,7 +24,7 @@ Each product page gives the product title, its line, the engines it is made for,
 ## Libraries: a whole line on one store page
 
 - [Verdant Interiors Library: All 8 Interior Tileset Packs](https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-interiors-library/): one itch.io page that holds the tileset packs of that set and each new one that joins it. Store page: https://csaf.itch.io/verdant-interiors-library
-- [Verdant Library: All 112 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One](https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-library/): one itch.io page that holds the tileset packs of that set and each new one that joins it. Store page: https://csaf.itch.io/verdant-library
+- [Verdant Library: All 113 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One](https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-library/): one itch.io page that holds the tileset packs of that set and each new one that joins it. Store page: https://csaf.itch.io/verdant-library
 - [Verdant Overworld Library: 7 Town & Castle Tilesets](https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-overworld-library/): one itch.io page that holds the tileset packs of that set and each new one that joins it. Store page: https://csaf.itch.io/verdant-overworld-library
 - [Verdant Retro Library: 9 Game Boy, GB Studio & NES Tilesets](https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-retro-library/): one itch.io page that holds the tileset packs of that set and each new one that joins it. Store page: https://csaf.itch.io/verdant-retro-library
 - [Hearthhands Library: 10 Villager Sprite Packs, Every New One](https://onefreeman1337.github.io/csaf-releases/sprite-packs/hearthhands-collection/): one itch.io page that holds the pixel art sprite packs of that set and each new one that joins it. Store page: https://csaf.itch.io/hearthhands-collection
@@ -48,9 +48,9 @@ Each product page gives the product title, its line, the engines it is made for,
 
 ## Catalogue by engine
 
-- [Godot 4 tilesets](https://onefreeman1337.github.io/csaf-releases/godot-4-tilesets/): 109 tileset packs for Godot 4.
-- [Tiled tilesets](https://onefreeman1337.github.io/csaf-releases/tiled-tilesets/): 109 tileset packs for Tiled.
-- [RPG Maker MZ tilesets](https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-tilesets/): 95 tileset packs for RPG Maker MZ.
+- [Godot 4 tilesets](https://onefreeman1337.github.io/csaf-releases/godot-4-tilesets/): 110 tileset packs for Godot 4.
+- [Tiled tilesets](https://onefreeman1337.github.io/csaf-releases/tiled-tilesets/): 110 tileset packs for Tiled.
+- [RPG Maker MZ tilesets](https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-tilesets/): 96 tileset packs for RPG Maker MZ.
 - [Unity tilesets](https://onefreeman1337.github.io/csaf-releases/unity-tilesets/): 63 tileset packs for Unity.
 - [GameMaker tilesets](https://onefreeman1337.github.io/csaf-releases/gamemaker-tilesets/): 19 tileset packs for GameMaker.
 - [Godot 4 sprite packs](https://onefreeman1337.github.io/csaf-releases/godot-4-sprite-packs/): 3 pixel art sprite packs for Godot 4.
