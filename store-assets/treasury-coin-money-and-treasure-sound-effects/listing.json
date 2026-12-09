@@ -1,0 +1,70 @@
+{
+  "title": "Treasury: 316 Coin, Money and Treasure Sound Effects",
+  "slug": "treasury-coin-money-and-treasure-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/treasury-coin-money-and-treasure-sound-effects/README.md",
+  "priceUSD": 14.99,
+  "priceTier": "premium",
+  "shortText": "316 coin, money and treasure sound effects: coins, a dragon hoard and a market.",
+  "tags": [
+    "sound-effects",
+    "coins",
+    "money",
+    "treasure",
+    "fantasy",
+    "medieval",
+    "rpg",
+    "royalty-free",
+    "wav",
+    "ogg"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 434,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Treasury is 316 royalty free coin, money and treasure sound effects for Godot, Unity, GameMaker and any engine, in 3 packs.</p>\n<p><img src=\"{{IMG:gif_1_treasury.gif}}\" alt=\"The three packs: Coin and Purse, The Hoard and The Market, then each pack's plates drawn from its own files\"></p>\n<p>Each pack holds ladders a game maps to a number and lifecycles with a loop to hold.</p>\n<h3>Coin and Purse (106 sounds)</h3>\n<p>A 3 by 3 drop grid: one copper, silver or gold coin dropped on an oak counter, a flagstone floor and a felt spread. Copper, silver and gold poured from a purse, from a few coins to a cascade, so a payout maps to a rung. A drawstring purse, a spinning coin, a sack of coin and a coin flip as lifecycles. Coins bitten, tested, stacked and toppled, paying and counting change, coins into a jar, a coffer, a bowl and a cup, and place loops from a money changer's table to the strongroom.</p>\n<p><img src=\"{{IMG:coin_pour_ladders_and_drop_grid.png}}\" alt=\"Coin and Purse plate drawn from the pack's own files\"></p>\n<h3>The Hoard (105 sounds)</h3>\n<p>Gold coin poured into a chest already half full, from a scoop to a torrent. A heap of gold, a dragon's bed of gold (shifting gold, never a roar), a treasure cascade and gems sifted through the fingers as lifecycles. Wading through coin, rubies, emeralds, diamonds and pearls, crowns and sceptres, goblets and plate, rings and chains, ingots and bars, the glint of the find, and place loops from a dragon cave to sunken treasure and a pirate cave.</p>\n<p><img src=\"{{IMG:hoard_pour_ladder_and_lifecycles.png}}\" alt=\"The Hoard plate drawn from the pack's own files\"></p>\n<h3>The Market (105 sounds)</h3>\n<p>An oak gavel from a light tap to the stroke that closes a sale, one strike a file, and an abacus from a small sum to a royal one. The haggle (offer, counter, deal and walk away), the market stall, the toll gate and the tax chest as lifecycles. Brass scales and weights, a quill and ledger, wax seals and parchment, tally sticks, crates and a shop bell, the auction's paddle and block, and place loops from a market square at morning to a toll road in rain.</p>\n<p><img src=\"{{IMG:market_gavel_abacus_and_lifecycles.png}}\" alt=\"The Market plate drawn from the pack's own files\"></p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 26 seamless loops with loop points in both formats, import notes for six engines. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; AI tools wrote the code and made the cover. Nothing here is a voice or music.</p>\n<p>Full file list and engine import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/treasury-coin-money-and-treasure-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds under a tenth of each pack.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "gif_1_treasury.gif",
+    "coin_pour_ladders_and_drop_grid.png",
+    "hoard_pour_ladder_and_lifecycles.png",
+    "market_gavel_abacus_and_lifecycles.png"
+  ],
+  "builtFrom": {
+    "kits": 3,
+    "sounds": 316,
+    "loops": 26,
+    "checks": 2901,
+    "per": [
+      {
+        "dir": "Coin",
+        "short": "Coin and Purse",
+        "sounds": 106,
+        "loops": 8,
+        "title": "Treasury Coin and Purse: Coin Drop, Coin Pour, Purse and Payment Sound Effects"
+      },
+      {
+        "dir": "Hoard",
+        "short": "The Hoard",
+        "sounds": 105,
+        "loops": 11,
+        "title": "Treasury Hoard: Gold Coin, Gems, Crowns and Dragon Bed Sound Effects"
+      },
+      {
+        "dir": "Market",
+        "short": "The Market",
+        "sounds": 105,
+        "loops": 7,
+        "title": "Treasury Market: Scales, Ledger, Haggle, Auction and Toll Gate Sound Effects"
+      }
+    ]
+  }
+}
