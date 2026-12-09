@@ -1,0 +1,70 @@
+{
+  "title": "Tuath: 315 Celtic Myth Sound Effects",
+  "slug": "tuath-celtic-myth-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/tuath-celtic-myth-sound-effects/README.md",
+  "priceUSD": 14.99,
+  "priceTier": "premium",
+  "shortText": "315 Celtic myth sound effects: a druid grove, the Otherworld and a war band.",
+  "tags": [
+    "sound-effects",
+    "celtic",
+    "fantasy",
+    "druid",
+    "mythology",
+    "magic",
+    "asset-pack",
+    "royalty-free",
+    "wav",
+    "ogg"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 446,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Tuath is 315 royalty free Celtic myth sound effects for Godot, Unity, GameMaker and any engine, in 3 packs.</p>\n<p><img src=\"{{IMG:gif_1_tuath.gif}}\" alt=\"The three packs: Druid Grove, Otherworld and War Band, then each pack's plates drawn from its own files\"></p>\n<p>Three packs: the druid grove with its stone circle and holy well, the Otherworld beyond the veil, and the war band of the hill forts. Each holds ladders a game maps to a number and lifecycles with a loop to hold.</p>\n<h3>Druid Grove (106 sounds)</h3>\n<p>A 3 by 3 grid of carving: a bronze chisel, a flint burin and an iron knife cutting ogham notches into a living oak, a granite standing stone and a red deer antler. A hand quern turned from slow to fast. The cauldron, the Samhain bonfire, the holy well and a waking standing stone as lifecycles. The stone circle, a golden sickle through mistletoe, rites and offerings, herbs and brews, the bog, a raven, a stag and an owl, and loops for an oak grove at dawn, wind in the stone circle and a Samhain night.</p>\n<p><img src=\"{{IMG:grove_quern_ladder_and_carving_grid.png}}\" alt=\"Druid Grove plate drawn from the pack's own files\"></p>\n<h3>Otherworld (105 sounds)</h3>\n<p>The veil between the worlds thinning at four strengths, from faint to torn. A barrow mound, a fog crossing, the Wild Hunt, a fairy ring and the banshee as lifecycles. Wisps and corpse candles, the selkie and the kelpie, the hollow hill with its silver branch and gold cups, hounds baying and hooves overhead, a slip in time and frost creeping, and loops for inside the barrow, a misty moor, a lough shore at night and a frozen moment.</p>\n<p><img src=\"{{IMG:otherworld_veil_ladder_and_lifecycles.png}}\" alt=\"Otherworld plate drawn from the pack's own files\"></p>\n<h3>War Band (104 sounds)</h3>\n<p>The bronze carnyx from a low call to a roar, one pitch a file, and one hide drum from muster to frenzy. The chariot, the hill fort gate, the charge and the shield wall as lifecycles. Iron swords drawn and clashing, spears and javelins, slings, chariot wheels and horses, torcs, helms and ring mail, the palisade and the rampart, the fallen, and loops for a ridge before battle, a hill fort at night and a burning roundhouse.</p>\n<p><img src=\"{{IMG:war_carnyx_drum_and_lifecycles.png}}\" alt=\"War Band plate drawn from the pack's own files\"></p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 29 seamless loops with loop points in both formats, import notes for six engines. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; AI tools wrote the code and made the cover. Nothing here is a human voice or music.</p>\n<p>Full file list and engine import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/tuath-celtic-myth-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds under a tenth of each pack.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "gif_1_tuath.gif",
+    "grove_quern_ladder_and_carving_grid.png",
+    "otherworld_veil_ladder_and_lifecycles.png",
+    "war_carnyx_drum_and_lifecycles.png"
+  ],
+  "builtFrom": {
+    "kits": 3,
+    "sounds": 315,
+    "loops": 29,
+    "checks": 2895,
+    "per": [
+      {
+        "dir": "Grove",
+        "short": "Druid Grove",
+        "sounds": 106,
+        "loops": 9,
+        "title": "Tuath Druid Grove: Stone Circle, Cauldron, Holy Well and Ogham Sound Effects"
+      },
+      {
+        "dir": "Otherworld",
+        "short": "Otherworld",
+        "sounds": 105,
+        "loops": 12,
+        "title": "Tuath Otherworld: Banshee, Barrow, Kelpie and Wild Hunt Sound Effects"
+      },
+      {
+        "dir": "War",
+        "short": "War Band",
+        "sounds": 104,
+        "loops": 8,
+        "title": "Tuath War Band: Carnyx, Chariot, Sword and Hill Fort Sound Effects"
+      }
+    ]
+  }
+}
