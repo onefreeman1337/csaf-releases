@@ -1,0 +1,58 @@
+{
+  "title": "Garage: 144 Car Mechanic and Workshop Sound Effects",
+  "slug": "garage-car-mechanic-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/garage-car-mechanic-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "144 car repair sounds: lift, jack, impact wrench, engine, tyre bay and the finished job.",
+  "tags": [
+    "sound-effects",
+    "cars",
+    "garage",
+    "mechanic",
+    "vehicles",
+    "simulation",
+    "royalty-free",
+    "asset-pack",
+    "wav",
+    "ogg"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 446,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "name": "Haulage",
+      "what": "vehicles, motors and machines under load",
+      "url": "https://csaf.itch.io/haulage-vehicle-motor-machine-sfx"
+    },
+    {
+      "name": "Pit Lane",
+      "what": "motor racing and the pit stop",
+      "url": "https://csaf.itch.io/pit-lane-racing-sound-effects"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Garage is 144 royalty free car mechanic sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 17 seamless loops.</p>\n<p><img src=\"{{IMG:shot_4_six_machines.png}}\" alt=\"The two post lift, the air compressor, the engine, the tyre changer and the wheel balancer as start, loop, stop and fail\"></p>\n<p>For a car mechanic sim, a garage tycoon or any workshop scene. Six machines ship as start, loop, stop and fail (24 states); four events ship as heard from under the car, in the bay and from the office (12 files, every pair measured apart).</p>\n<h3>The bay and the tools</h3>\n<p>A two post lift raising, lowering, straining and locking; the floor jack, axle stands, the creeper, the compressor, air hoses, the blow gun and the roller door. The impact wrench on short and long lugs, slow and fast ratchets, the breaker bar, the torque wrench, sockets, a pry bar, a wire brush and toolbox drawers.</p>\n<h3>The engine</h3>\n<p>The bonnet; bolts cracked, spun out and dropped in the tray; an oil change from drain plug to dipstick; plugs, the belt and the battery clamps. A four cylinder engine looping at idle, fast idle and held revs (780, 1500, 3200 rpm), three rev tests, a misfire and a rod knock to diagnose, and the crank that fails three ways (flat battery, weak battery, flooded) before the one that catches.</p>\n<p><img src=\"{{IMG:shot_3_the_engine_revs_and_the_crank.png}}\" alt=\"The engine loops at three speeds, three rev tests, the failing cranks and the one that catches, drawn from the shipped files\"></p>\n<h3>The tyre bay and the job</h3>\n<p>Breaking the bead, the tyre changer and its slip, the bead popping on, the valve core, the wheel balancer and its wobble, wheel weights, the wheel onto the hub. Then the job: the part delivered and fitted, the till, the invoice and the keys handed back.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 17 seamless loops with loop points in both formats, import notes for six engines, one loudness band (inner 80 percent inside 1.97 dB). Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; AI tools wrote the code and made the cover. Nothing here is a voice or music.</p>\n<p>Full file list and engine import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/garage-car-mechanic-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 22 of the 144 sounds, unaltered: the impact wrench from all three places, the engine at all three speeds and the compressor from start to stall.</p>\n<h3>Already own our other vehicle packs?</h3>\n<p><a href=\"https://csaf.itch.io/haulage-vehicle-motor-machine-sfx\">Haulage</a> is vehicles, motors and machines under load; <a href=\"https://csaf.itch.io/pit-lane-racing-sound-effects\">Pit Lane</a> is motor racing and the pit stop. All 41 roles this pack shares with them were measured against theirs, file against file: every one is a different sound.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "shot_4_six_machines.png",
+    "shot_3_the_engine_revs_and_the_crank.png"
+  ],
+  "builtFrom": {
+    "sounds": 144,
+    "loops": 17,
+    "demo": 22,
+    "checks": 1324,
+    "roles": 41
+  }
+}
