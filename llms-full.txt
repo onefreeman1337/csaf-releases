@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 949 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 953 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-09T18:04:12.625Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-09T18:10:25.156Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -3086,7 +3086,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## RPG Maker MZ plugins
 
-Plugins for RPG Maker MZ, shipped as readable JavaScript source. 141 products.
+Plugins for RPG Maker MZ, shipped as readable JavaScript source. 144 products.
 
 ### After Dark: 3 Horror Scenes for RPG Maker MZ
 
@@ -3157,6 +3157,14 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 Store: https://csaf.itch.io/arras · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/arras/ · Paid · Engines: RPG Maker
 
 Arras is a 6 file RPG Maker MZ plugin that weaves what your player did into an embroidered Bayeux style frieze. Royalty free in commercial games, with no art files to draw.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Arsenal: Generated Weapon Battle Sprites for RPG Maker MZ
+
+Store: https://csaf.itch.io/mz-arsenal · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-arsenal/ · Paid · Engines: RPG Maker
+
+Want the whole set? Every weapon in your database swings its own battle sprite.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3864,6 +3872,14 @@ Want the whole set? Sampler is 3 RPG Maker MZ plugins that add generated picross
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Sandbag: 3 Part Cover Shooter Battle for RPG Maker MZ
+
+Store: https://csaf.itch.io/mz-sandbag · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-sandbag/ · Paid · Engines: RPG Maker
+
+Want the whole set? Sandbag turns RPG Maker MZ battles into a real-time cover shooter in 7 plugin files: cover that breaks, and poses built from your own battlers.
+
+AI disclosure: AI Assisted, Code, Graphics, Text
+
 ### Sapper - Minesweeper Minigame for RPG Maker MZ: Clear a Field Over Your Picture, No Guessing
 
 Store: https://csaf.itch.io/sapper · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/sapper/ · Paid · Engines: RPG Maker
@@ -4037,6 +4053,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/temperament · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/temperament/ · Paid · Engines: RPG Maker
 
 Want the whole set? Ask the player who they are, and let the answer choose. Temperament is a personality quiz for RPG Maker MZ, the kind of opening the Mystery Dungeon games made famous.
+
+AI disclosure: AI Assisted, Code, Graphics, Text
+
+### Tension: 3 Part Party Battle System for RPG Maker MZ
+
+Store: https://csaf.itch.io/mz-tension · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-tension/ · Paid · Engines: RPG Maker
+
+Want the whole set? Tension turns RPG Maker MZ battles into a Deltarune style party battle: your party in their own colours, one Tension gauge, and a timed FIGHT with a lane per attacker.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -5574,7 +5598,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Games
 
-Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 63 products.
+Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 64 products.
 
 ### ANATOMIST II: GRAFT, a Game Boy roguelike, free demo in your browser
 
@@ -6079,6 +6103,14 @@ Store: https://csaf.itch.io/witness-mark · Our page: https://onefreeman1337.git
 Want the whole set? WITNESS MARK is a deduction game on a real Game Boy ROM with 160 proved fair cases and 390 suspects. Play five cases free in your browser on this page.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
+
+### WREATHE: wrap the dark town in Christmas lights
+
+Store: https://csaf.itch.io/wreathe · Our page: https://onefreeman1337.github.io/csaf-releases/games/wreathe/ · Free
+
+WREATHE is a free browser game made for Wrapped Up 2026 (theme "The Magic of Christmas", 4 to 20 December 2026) and built during the jam, from 8 December 2026.
+
+AI disclosure: AI Assisted, Code, Graphics, Text Code, design, all text and every sprite were written with AI assistance (Claude). The three ground textures were generated with PixelLab and the cover with FLUX.1 schnell. Music and sound effects are synth code rendered to audio: no generative audio model.
 
 ## Free browser games
 
