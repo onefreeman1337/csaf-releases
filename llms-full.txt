@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 944 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 946 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-09T15:10:45.781Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-09T15:28:26.908Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -1582,7 +1582,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 113 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 115 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -2421,6 +2421,22 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/trail-ranch-and-fort-western-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/trail-ranch-and-fort-western-sound-effects/ · Paid
 
 Trail, Ranch and Fort is 117 western sound effects in WAV and OGG for any engine. It covers the frontier outside town: the ranch and the cattle drive, the gold rush placer camp and the frontier fort, with 6 place loops.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Treasury: 316 Coin, Money and Treasure Sound Effects
+
+Store: https://csaf.itch.io/treasury-coin-money-and-treasure-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/treasury-coin-money-and-treasure-sound-effects/ · Paid
+
+Want the whole set? Treasury is 316 royalty free coin, money and treasure sound effects for Godot, Unity, GameMaker and any engine, in 3 packs. Each pack holds ladders a game maps to a number and lifecycles with a loop to hold.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Tuath: 315 Celtic Myth Sound Effects
+
+Store: https://csaf.itch.io/tuath-celtic-myth-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/tuath-celtic-myth-sound-effects/ · Paid
+
+Want the whole set? Tuath is 315 royalty free Celtic myth sound effects for Godot, Unity, GameMaker and any engine, in 3 packs.
 
 AI disclosure: AI Assisted, Code, Graphics
 
