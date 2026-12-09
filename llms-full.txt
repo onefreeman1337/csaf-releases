@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 953 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 954 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-09T18:14:49.117Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-09T18:25:07.348Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -1582,7 +1582,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 117 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 118 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -2045,6 +2045,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/leeward-02-the-sea-fight · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/leeward-02-the-sea-fight/ · Paid
 
 Want the whole set?
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Leeward 03: 128 Steamship and Ironclad Sound Effects
+
+Store: https://csaf.itch.io/leeward-03-steamship-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/leeward-03-steamship-sound-effects/ · Paid
+
+Want the whole set? Leeward 03 is 128 royalty free steamship and ironclad sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 20 seamless loops.
 
 AI disclosure: AI Assisted, Code, Graphics
 
