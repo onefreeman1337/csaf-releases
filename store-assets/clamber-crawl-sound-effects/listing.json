@@ -1,0 +1,70 @@
+{
+  "title": "Clamber Crawl: 342 Crawling and Vent Sound Effects",
+  "slug": "clamber-crawl-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/clamber-crawl-sound-effects/README.md",
+  "priceUSD": 14.99,
+  "priceTier": "premium",
+  "shortText": "342 crawling sound effects: vents and ducts, crawlspaces, prone and cover.",
+  "tags": [
+    "sound-effects",
+    "crawling",
+    "stealth",
+    "movement",
+    "foley",
+    "royalty-free",
+    "asset-pack",
+    "wav",
+    "ogg",
+    "sfx"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 437,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Clamber Crawl is 342 royalty free crawling, vent and prone sound effects for Godot, Unity, GameMaker and any engine, in 3 packs at three body weights.</p>\n<p><img src=\"{{IMG:gif_1_clambercrawl.gif}}\" alt=\"The three packs: Vents and Ducts, Crawlspaces and Tunnels, and Crouch, Prone and Cover, then each pack's plates drawn from its own files\"></p>\n<p>Three packs for the body below standing height: inside the ductwork, under the floor, and down low behind cover. One body makes every contact, and moves that change with the body come at light, medium and heavy weight.</p>\n<h3>Vents and Ducts (116 sounds)</h3>\n<p>A 5 by 4 grid of duct crawls: hands and knees, elbow, belly, backwards and a corner turn through light gauge, heavy gauge and flexible foil duct and a mesh grate, two takes a cell. A panel popping, the duct sagging and the drop from a ceiling vent onto tile, concrete or carpet, each at three weights. The vent grate taken off from inside and crawls through light and heavy duct as lifecycles with a loop to hold, plus creaking panels, kit on metal, louvres and four place loops.</p>\n<p><img src=\"{{IMG:vents_weight_ladders_and_crawl_grid.png}}\" alt=\"Vents and Ducts plate drawn from the pack's own files\"></p>\n<h3>Crawlspaces and Tunnels (110 sounds)</h3>\n<p>A 3 by 6 grid of crawls: hands and knees, forearm and belly crawls on dirt, gravel, mud, floorboards, concrete and rubble, two takes a cell. Squeezing through a gap, dropping into a crawlspace and hauling out at three weights, and sliding under a door, a fence, a car and a truck. A trapdoor, a tunnel hatch, a tunnel crawl and a drain pipe crawl as lifecycles, plus snagged straps, knocked joists, sucking mud and four place loops.</p>\n<p><img src=\"{{IMG:crawlspaces_crawl_grid_and_ladders.png}}\" alt=\"Crawlspaces and Tunnels plate drawn from the pack's own files\"></p>\n<h3>Crouch, Prone and Cover (116 sounds)</h3>\n<p>Crouching, rising, going prone, getting up and the slam into cover against concrete, wood, metal and sandbags, each at three weights. The prone crawl on grass, sand, gravel and concrete as lifecycles with a loop to hold, and hiding in a locker, under a bed and in a closet. Prone rolls, leaning out from cover, kit settling, twigs and gravel under the body, and five place loops.</p>\n<p><img src=\"{{IMG:prone_weight_ladders_and_hiding_lifecycles.png}}\" alt=\"Crouch, Prone and Cover plate drawn from the pack's own files\"></p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 27 seamless loops with loop points in both formats, import notes for six engines. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; AI tools wrote the code and made the cover. Nothing here is a human voice or music.</p>\n<p>Full file list and engine import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/clamber-crawl-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds under a tenth of each pack.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "gif_1_clambercrawl.gif",
+    "vents_weight_ladders_and_crawl_grid.png",
+    "crawlspaces_crawl_grid_and_ladders.png",
+    "prone_weight_ladders_and_hiding_lifecycles.png"
+  ],
+  "builtFrom": {
+    "kits": 3,
+    "sounds": 342,
+    "loops": 27,
+    "checks": 3137,
+    "per": [
+      {
+        "dir": "VentsDucts",
+        "short": "Vents and Ducts",
+        "sounds": 116,
+        "loops": 12,
+        "title": "Vents and Ducts Sound Effects"
+      },
+      {
+        "dir": "CrawlspacesTunnels",
+        "short": "Crawlspaces and Tunnels",
+        "sounds": 110,
+        "loops": 6,
+        "title": "Clamber Crawl Crawlspaces and Tunnels: Surface Crawls, Squeezes, Hatches and Tunnel Sound Effects"
+      },
+      {
+        "dir": "CrouchProneCover",
+        "short": "Crouch, Prone and Cover",
+        "sounds": 116,
+        "loops": 9,
+        "title": "Clamber Crawl Crouch, Prone and Cover: Crouches, Prone Crawls, Cover Slams and Hiding Place Sound Effects"
+      }
+    ]
+  }
+}
