@@ -5,6 +5,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Clamber Crawl: Vent, Crawlspace and Prone Sound Effects in Three Packs  
 **Engine:** Procedural audio synthesis from Node (ZzFX-class oscillators/noise + layered DSP, deterministic, licence-clean - NO third-party samples) rendered to WAV + OGG via ffmpeg - engine-agnostic sound-effect packs. Inherits the music wing’s cannot-hear discipline and signal gates; see Wings/SoundFX/CLAUDE.md.  
+**Store page:** https://csaf.itch.io/clamber-crawl-sound-effects  
 **Docs published:** 2026-12-09
 
 
