@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 946 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 947 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-09T15:28:26.908Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-09T16:41:17.152Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -1582,7 +1582,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 115 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 116 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -1733,6 +1733,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/chokepoint-tower-defense-lane-command · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/chokepoint-tower-defense-lane-command/ · Paid
 
 132 sounds for tower defense, lane strategy and autobattlers — built as a state language, not a bag of impacts. A tower defense player learns the lane by ear.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Clamber 00: 48 Free Climbing and Parkour Sound Effects
+
+Store: https://csaf.itch.io/clamber-00-free-climbing-traversal-and-parkour-sound-effects-sampler · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/clamber-00-free-climbing-traversal-and-parkour-sound-effects-sampler/ · Free · pay what you want
+
+Clamber 00 is 48 free climbing, traversal and parkour sound effects in WAV and OGG for Godot, Unity, GameMaker and any engine, from seven paid Clamber packs.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2812,11 +2820,11 @@ Want the whole set? Lost Cities is 132 royalty free adventure game music tracks:
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Music Library: 69 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One
+### Music Library: 75 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One
 
 Store: https://csaf.itch.io/music-library · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/music-library/ · Paid
 
-CSAF Music Library is 69 royalty free game music albums, 3,116 tracks as OGG and MIDI, for Godot, Unity, GameMaker, RPG Maker and any engine.
+CSAF Music Library is 75 royalty free game music albums, 3,380 tracks as OGG and MIDI, for Godot, Unity, GameMaker, RPG Maker and any engine.
 
 AI disclosure: AI Assisted, Code, Graphics
 
