@@ -1,0 +1,58 @@
+{
+  "title": "Dogfight: 138 Propeller Plane Air Combat Sound Effects",
+  "slug": "dogfight-propeller-plane-air-combat-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/dogfight-propeller-plane-air-combat-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "138 WW1 and WW2 air combat sounds: engines by throttle, guns, flak, bombs, the bail out.",
+  "tags": [
+    "sound-effects",
+    "sfx",
+    "ww2",
+    "ww1",
+    "airplane",
+    "aircraft",
+    "dogfight",
+    "flight",
+    "military",
+    "combat"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 444,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "name": "Barrage",
+      "what": "arcade shooter weapons and explosions",
+      "url": "https://csaf.itch.io/barrage-shmup-bullet-hell-sound-effects"
+    },
+    {
+      "name": "The Sea Fight",
+      "what": "a naval battle under sail",
+      "url": "https://csaf.itch.io/leeward-02-the-sea-fight"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Dogfight is 138 royalty free propeller plane combat sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 29 seamless loops.</p>\n<p><img src=\"{{IMG:shot_3_three_engines_and_the_pass_bys.png}}\" alt=\"A WW1 rotary, a WW2 V12 and a WW2 radial at idle, cruise and full throttle, and seven pass bys, drawn from the shipped files\"></p>\n<p>For a WW1 or WW2 flight game, an arcade dogfighter or a bomber sim. Three engines and three guns ship as start, loop, stop and fail (24 states); four events ship as heard close, at mid distance and far (12 files, every pair measured apart).</p>\n<h3>The engines</h3>\n<p>A WW1 rotary (600, 1080, 1320 rpm), a WW2 V12 inline (780, 2040, 2880 rpm) and a WW2 radial (720, 1800, 2400 rpm), each looping at idle, cruise and full throttle, ready to crossfade as the throttle moves. Each starts, shuts down and sputters out. The dive, the pull out, the rotary blipping its ignition, and seven pass bys with Doppler from the geometry.</p>\n<h3>The cockpit and the guns</h3>\n<p>Throttle, trim, primer, magneto, fuel cock, radio, canopy, gear, flaps and gunsight. Twin machine guns, wing guns and a 20 mm cannon as start, loop, stop and jam, bursts in sets of three, the rear gunner, casings and the turret.</p>\n<p><img src=\"{{IMG:shot_2_four_events_from_three_distances.png}}\" alt=\"A flak burst, a bomb, the cannon and the wing guns heard close, at mid distance and far, on one time axis\"></p>\n<h3>Taking hits, the bombs and the way down</h3>\n<p>Bullets through fabric and aluminium skin, cannon shells, tracer whizzing past, the canopy cracking, engine and fuel tank hits, smoke, fire and a flak barrage. Bomb bay doors, the release, two whistles, a stick of bombs and a dud. Then the stall warning, the spin, the dead engine windmilling, the bail out, the parachute, the crash and the wreck burning.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 29 seamless loops with loop points in both formats, import notes for six engines, one loudness band (inner 80 percent inside 1.19 dB). Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; AI tools wrote the code and made the cover. Nothing here is a voice or music.</p>\n<p>Full file list and engine import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/dogfight-propeller-plane-air-combat-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 19 of the 138 sounds, unaltered: one flak burst from all three distances, the radial at all three throttle settings and the wing guns from first round to jam.</p>\n<h3>Already own our other combat packs?</h3>\n<p><a href=\"https://csaf.itch.io/barrage-shmup-bullet-hell-sound-effects\">Barrage</a> is arcade shooter weapons and explosions; <a href=\"https://csaf.itch.io/leeward-02-the-sea-fight\">The Sea Fight</a> is a naval battle under sail. All 31 roles this pack shares with them were measured against theirs, file against file: every one is a different sound.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "shot_3_three_engines_and_the_pass_bys.png",
+    "shot_2_four_events_from_three_distances.png"
+  ],
+  "builtFrom": {
+    "sounds": 138,
+    "loops": 29,
+    "demo": 19,
+    "checks": 1282,
+    "roles": 31
+  }
+}
