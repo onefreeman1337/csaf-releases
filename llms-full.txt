@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 966 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 968 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-10T08:46:34.259Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-10T14:37:24.819Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -1582,7 +1582,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 122 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 123 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -2368,11 +2368,11 @@ Slipstream is 356 royalty free arcade racing sound effects in 3 packs for Godot,
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Sound Library: All 192 Royalty Free Game Sound Effects Packs + Every New One
+### Sound Library: All 194 Royalty Free Game Sound Effects Packs + Every New One
 
 Store: https://csaf.itch.io/sound-library · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/sound-library/ · Paid · free browser demo on the page
 
-CSAF Sound Library is 25,268 royalty free sound effects in 192 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG. Already own it?
+CSAF Sound Library is 25,514 royalty free sound effects in 194 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG. Already own it?
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2421,6 +2421,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/sunstone-aztec-and-mesoamerican-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/sunstone-aztec-and-mesoamerican-sound-effects/ · Paid
 
 Want the whole set? Sunstone is 317 royalty free Aztec and Mesoamerican sound effects for Godot, Unity, GameMaker and any engine, in 3 packs.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Sweep: 119 Metal Detecting Sound Effects
+
+Store: https://csaf.itch.io/sweep-metal-detecting-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/sweep-metal-detecting-sound-effects/ · Paid
+
+Want the whole set? Sweep is 119 royalty free metal detecting and treasure hunting sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 7 seamless loops.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3126,7 +3134,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## RPG Maker MZ plugins
 
-Plugins for RPG Maker MZ, shipped as readable JavaScript source. 147 products.
+Plugins for RPG Maker MZ, shipped as readable JavaScript source. 148 products.
 
 ### After Dark: 3 Horror Scenes for RPG Maker MZ
 
@@ -3744,7 +3752,7 @@ Lucidity is 3 RPG Maker MZ plugins for horror games: one sanity value, 5 tiers i
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### MZ Plugin Library: 167 RPG Maker MZ Plugins + Every New One
+### MZ Plugin Library: 168 RPG Maker MZ Plugins + Every New One
 
 Store: https://csaf.itch.io/mz-plugin-library · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-plugin-library/ · Paid · Engines: RPG Maker
 
@@ -3757,6 +3765,14 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 Store: https://csaf.itch.io/niello · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/niello/ · Paid · Engines: RPG Maker
 
 Want the whole set? Niello is an RPG Maker MZ plugin that gives every weapon and armour its own engraved plate, from 77 motifs and 9 alloys, and redraws it as the item is used.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Outfitter: Armour Drawn on Your Sprites for RPG Maker MZ
+
+Store: https://csaf.itch.io/mz-outfitter · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-outfitter/ · Paid · Engines: RPG Maker
+
+Want the whole set? What your actors wear, drawn on their own sprites. Outfitter is a royalty-free plugin for RPG Maker MZ, for commercial and non-commercial games.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4356,19 +4372,19 @@ Athanor is a crafting system for GameMaker in pure GML that draws its own art: 1
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Backwoods: 14 Animated PSX Hunters and Woods Characters
+
+Store: https://csaf.itch.io/battalia-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/battalia-gamemaker/ · Paid · Engines: Blender
+
+Want the whole set? Backwoods is 14 low poly PS1-style characters of the American backwoods, the hunters, the woods workers and the family in the hollow, for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Barrage: Bullet Hell Patterns for GameMaker
 
 Store: https://csaf.itch.io/barrage-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/barrage-gamemaker/ · Paid · Engines: GameMaker
 
 Barrage is a pure GML bullet pattern system for GameMaker 2024.14 and later, in which every projectile draws its own art from the pattern that fired it.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Battalia: Army Battles for GameMaker
-
-Store: https://csaf.itch.io/battalia-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/battalia-gamemaker/ · Paid · Engines: GameMaker
-
-Want the whole set? Battalia is an army battle system for GameMaker 2024.14 in pure GML, with a runnable demo room.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -7716,7 +7732,7 @@ Want the whole set? Plaguewick is also sold on the Greyhollow page, together wit
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Character Library: 35 Low Poly Packs + Every New One
+### PSX Character Library: 36 Low Poly Packs + Every New One
 
 Store: https://csaf.itch.io/psx-character-library · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/psx-character-library/ · Paid · Engines: Blender
 
@@ -7724,11 +7740,11 @@ Every new pack we release is added here on its launch day, free for everyone who
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Characters Sampler: 35 Free Low Poly 3D Characters
+### PSX Characters Sampler: 36 Free Low Poly 3D Characters
 
 Store: https://csaf.itch.io/psx-characters-sampler · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/psx-characters-sampler/ · Free · pay what you want · Engines: Blender
 
-Want them all? PSX Characters Sampler is 35 free low poly PS1 style 3D characters for Godot 4, Unity and Unreal, each rigged with 45 animation clips.
+Want them all? PSX Characters Sampler is 36 free low poly PS1 style 3D characters for Godot 4, Unity and Unreal, each rigged with 45 animation clips.
 
 AI disclosure: AI Assisted, Code, Graphics
 
