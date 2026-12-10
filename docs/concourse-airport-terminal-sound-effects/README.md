@@ -1,10 +1,11 @@
-# Concourse: Airport Terminal Sound Effects — Documentation
+# Concourse: 132 Airport Terminal Sound Effects — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Concourse: Airport Terminal Sound Effects  
+**Product:** Concourse: 132 Airport Terminal Sound Effects  
 **Engine:** Procedural audio synthesis from Node (ZzFX-class oscillators/noise + layered DSP, deterministic, licence-clean - NO third-party samples) rendered to WAV + OGG via ffmpeg - engine-agnostic sound-effect packs. Inherits the music wing’s cannot-hear discipline and signal gates; see Wings/SoundFX/CLAUDE.md.  
+**Store page:** https://csaf.itch.io/concourse-airport-terminal-sound-effects  
 **Docs published:** 2026-12-10
 
 
