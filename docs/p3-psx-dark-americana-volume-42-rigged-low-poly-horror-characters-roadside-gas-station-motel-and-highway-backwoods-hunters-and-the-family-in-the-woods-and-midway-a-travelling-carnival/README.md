@@ -10,7 +10,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 ---
 
-# PSX Dark Americana Volume - 42 rigged low poly horror characters
+# PSX Dark Americana Volume - 42 rigged low poly characters for horror games
 
 Three PS1-style character packs from Core Systems Asset Factory in one purchase, each a separate download:
 
@@ -20,7 +20,7 @@ Three PS1-style character packs from Core Systems Asset Factory in one purchase,
 
 In total: 42 characters, 126 palette skins, 45 animation clips each on one CC0 humanoid skeleton, 1493 to 1499 triangles per character, one 256 px texture per skin. GLB, FBX, OBJ + MTL and Blender source for every character, and a PSX shader for Godot 4.
 
-Each download is the same build the pack's own page serves, byte for byte: unzip it and read its own `Readme_for_Users.md` for the import notes (Godot 4, Unity 6, Unreal 5), the clip list and the per character table. Every pack carries its own `LICENSE.txt` and `NOTICE.txt`; they are the same terms as this folder's copies.
+Each download is the same build the pack's own page serves, byte for byte: unzip it and read its own `Readme_for_Users.md` for the import notes (Godot 4, Unity 6, Unreal 5), the clip list and the per character table. Every pack carries its own `LICENSE.txt` and `NOTICE.txt`: the three licences are the same terms word for word (only the first line, the pack's name, differs) and the three notices are identical.
 
 ## The characters
 
@@ -83,7 +83,7 @@ Each download is the same build the pack's own page serves, byte for byte: unzip
 
 ## Free sampler
 
-The free download on this page holds one character from each pack (the same files each pack's own page gives away), with all three skins, every clip and the shader.
+The free sampler download on the itch page (https://csaf.itch.io/psx-dark-americana-characters) holds one character from each pack, the road crew flagger, the deer hunter and the clown (the same files each pack's own page gives away), with all three skins, every clip and the shader.
 
 ## Made with AI tools
 
