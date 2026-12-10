@@ -1,0 +1,68 @@
+{
+  "title": "Sweep: 119 Metal Detecting Sound Effects",
+  "slug": "sweep-metal-detecting-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/sweep-metal-detecting-sound-effects/README.md",
+  "priceUSD": 7.99,
+  "priceTier": "default",
+  "shortText": "119 metal detecting sounds: target tones, a pinpointer, the dig in five soils, the reveal.",
+  "tags": [
+    "sound-effects",
+    "sfx",
+    "metal-detecting",
+    "treasure-hunting",
+    "simulation",
+    "cozy",
+    "digging",
+    "archaeology",
+    "beach",
+    "royalty-free"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 420,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "name": "Exclusion II",
+      "against": "Exclusion II (Anomalies)",
+      "what": "post apocalyptic zone sounds",
+      "url": "https://csaf.itch.io/exclusion-ii-post-apocalyptic-sound-effects"
+    },
+    {
+      "name": "Treasury",
+      "against": "Treasury (Coin)",
+      "what": "coin and treasure sounds",
+      "url": "https://csaf.itch.io/treasury-coin-money-and-treasure-sound-effects"
+    },
+    {
+      "name": "Slackwater",
+      "against": "Slackwater",
+      "what": "fishing sounds",
+      "url": "https://csaf.itch.io/slackwater-fishing-sound-effects"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Sweep is 119 royalty free metal detecting and treasure hunting sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 7 seamless loops.</p>\n<p><img src=\"{{IMG:shot_2_the_tone_chart.png}}\" alt=\"Fifteen target tones, five metals at three depths, drawn from the shipped files\"></p>\n<p>For a metal detecting or treasure hunting sim, a beachcombing or archaeology game. Two instruments ship as states (7 states), 11 sets climb in measured steps, and the dig is a grid of three tools by five soils.</p>\n<h3>The detector and the pinpointer</h3>\n<p>Power on and off, ground balance, sensitivity, buttons, coil sweeps, a threshold hum, iron chatter, pinpoint mode, overload, interference and a low battery. Target tones for five metals at three depths: the tone climbs from a broken iron grunt to a clean silver tone, and shortens as the target sits deeper. The handheld pinpointer far, near and touching, each step faster and higher.</p>\n<h3>The dig</h3>\n<p>A pin probe, a trowel and a shovel in turf, dry sand, clay, gravel and wet beach. Plugs lifted and replaced, holes backfilled, sand sifted, a shovel striking a stone and cutting a root.</p>\n<p><img src=\"{{IMG:shot_3_the_dig_grid.png}}\" alt=\"Three tools in five soils, every cell drawn from its shipped file\"></p>\n<h3>The find and the field</h3>\n<p>The find pulled free at three sizes, cleaned, pouched or binned, logged and sold. The reveal at five rarities: junk is a dull clunk, every rarer find a longer swell with more glints, and the hoard brings coins. Three beds (a ploughed field, a beach at low tide, a woodland edge) and footsteps on three grounds.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, loop points in both, import notes for six engines, one loudness band (inner 80 percent inside 0.83 dB). Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Synthesised in code with no samples, recordings or generative audio model; AI tools wrote the code and made the cover.</p>\n<p>Full file list and engine import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/sweep-metal-detecting-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 11 of the 119 sounds, unaltered: tones from iron to silver, the hum, the pinpointer, two dig cells, a pull, and the reveal for junk and a hoard.</p>\n<h3>Already own one of our other packs?</h3>\n<p><a href=\"https://csaf.itch.io/exclusion-ii-post-apocalyptic-sound-effects\">Exclusion II</a> is our pack of post apocalyptic zone sounds; <a href=\"https://csaf.itch.io/treasury-coin-money-and-treasure-sound-effects\">Treasury</a> is our pack of coin and treasure sounds; <a href=\"https://csaf.itch.io/slackwater-fishing-sound-effects\">Slackwater</a> is our pack of fishing sounds. All 15 roles this pack shares with them were measured against theirs, file against file: every one is a different sound.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "shot_2_the_tone_chart.png",
+    "shot_3_the_dig_grid.png"
+  ],
+  "builtFrom": {
+    "sounds": 119,
+    "loops": 7,
+    "demo": 11,
+    "checks": 1089,
+    "roles": 15,
+    "sibRoles": 15,
+    "gridCells": 15
+  }
+}
