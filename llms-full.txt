@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 970 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 971 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-10T16:03:59.784Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-10T16:14:48.533Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -1590,7 +1590,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 124 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 125 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -1901,6 +1901,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/footfall-footstep-sfx · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/footfall-footstep-sfx/ · Paid
 
 Want the whole set? Footfall is 576 footstep sound effects for Unity, Godot, Unreal, GameMaker and the web, on 12 surfaces at 4 gaits and 3 weights. Royalty free, with a free demo.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Forecourt: 138 Gas Station and Car Wash Sound Effects
+
+Store: https://csaf.itch.io/forecourt-gas-station-and-car-wash-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/forecourt-gas-station-and-car-wash-sound-effects/ · Paid
+
+Want the whole set? Forecourt is 138 royalty free gas station and car wash sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 18 seamless loops.
 
 AI disclosure: AI Assisted, Code, Graphics
 
