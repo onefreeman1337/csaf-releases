@@ -1,0 +1,53 @@
+{
+  "title": "Triage: 154 Hospital and Medical Horror Sound Effects",
+  "slug": "triage-hospital-and-medical-horror-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/triage-hospital-and-medical-horror-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "154 hospital horror sounds: the ward, the theatre and the night shift gone wrong.",
+  "tags": [
+    "sound-effects",
+    "sfx",
+    "horror",
+    "hospital",
+    "medical",
+    "survival-horror",
+    "creepy",
+    "surgery",
+    "ambience",
+    "royalty-free"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 445,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "name": "Haulage",
+      "what": "vehicles, motors and machines under load",
+      "url": "https://csaf.itch.io/haulage-vehicle-motor-machine-sfx"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Triage is 154 royalty free hospital and medical horror sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 37 seamless loops.</p>\n<p><img src=\"{{IMG:shot_2_every_sound_and_its_horror_twin.png}}\" alt=\"12 ward sounds beside their horror twins, drawn from the shipped files on one time axis\"></p>\n<p>For a hospital level in a survival horror game, an asylum or clinic map, or a medical sim. 12 everyday ward sounds each ship with a horror twin (slower, lower, alone or failing), every pair measured apart; 9 machines ship as start, loop and stop (31 states).</p>\n<h3>The working ward</h3>\n<p>Gurneys and wheelchairs rolling at three speeds (0.6, 1.2, 2.3 m/s for the gurney), with a jammed caster. The IV drip and an infusion pump with its blocked line alarm. Curtains, bed rails, the bed motor, the call chime. A bedside monitor at oxygen saturations of 98, 91, 84 percent, its pulse tone falling as the heart rate climbs, plus its alarms. Pills, syringes, gloves, sharps, the doors, a keycard and the lift.</p>\n<h3>The operating theatre</h3>\n<p>Instruments on the tray, forceps, a retractor ratchet, suture scissors. A surgical drill, a bone saw and suction, each starting, running and stopping. Cautery, the scrub sink, the ventilator and a defibrillator that charges, waits, shocks and disarms.</p>\n<p><img src=\"{{IMG:shot_4_start_run_stop.png}}\" alt=\"Nine machines from start to stop, drawn from the shipped files\"></p>\n<h3>The night shift gone wrong</h3>\n<p>A gurney rolling on its own, a drip slowing until it stops, a tube light failing, swing doors opening by themselves, an alarm nobody answers. Distant slams, a gurney crashing into a wall, the morgue drawer slammed shut. Five place beds, from the day ward to the morgue's cold room.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 37 seamless loops with loop points in both formats, import notes for six engines, one loudness band (inner 80 percent inside 1.97 dB). Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; AI tools wrote the code and made the cover. Nothing here is a voice or music, and nothing is modelled on a real medical device.</p>\n<p>Full file list and engine import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/triage-hospital-and-medical-horror-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 17 of the 154 sounds, unaltered: two ward sounds and their twins, the monitor at all three saturations and the surgical drill from start to stop.</p>\n<h3>Already own Haulage?</h3>\n<p><a href=\"https://csaf.itch.io/haulage-vehicle-motor-machine-sfx\">Haulage</a> is our pack of vehicles, motors and machines under load. All 10 roles this pack shares with it (power tools, a compressor and a pump) were measured against its, file against file: every one is a different sound.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "shot_2_every_sound_and_its_horror_twin.png",
+    "shot_4_start_run_stop.png"
+  ],
+  "builtFrom": {
+    "sounds": 154,
+    "loops": 37,
+    "demo": 17,
+    "checks": 1434,
+    "roles": 22
+  }
+}
