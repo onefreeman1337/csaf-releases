@@ -1,0 +1,75 @@
+{
+  "title": "Forecourt: 138 Gas Station and Car Wash Sound Effects",
+  "slug": "forecourt-gas-station-and-car-wash-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/forecourt-gas-station-and-car-wash-sound-effects/README.md",
+  "priceUSD": 7.99,
+  "priceTier": "default",
+  "shortText": "138 gas station sounds: the pump, meter, pay at the pump, air, car wash and vacuum.",
+  "tags": [
+    "sound-effects",
+    "game-audio",
+    "gas-station",
+    "car-wash",
+    "simulation",
+    "horror",
+    "driving",
+    "sfx",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 403,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "name": "Garage",
+      "against": [
+        "Garage (the workshop compressor and tyre bay)"
+      ],
+      "what": "car mechanic workshop sounds",
+      "url": "https://csaf.itch.io/garage-car-mechanic-sound-effects"
+    },
+    {
+      "name": "Shelf Life",
+      "against": [
+        "Shelf Life (the checkout)",
+        "Shelf Life (the shop floor)"
+      ],
+      "what": "store simulator sounds",
+      "url": "https://csaf.itch.io/shelf-life-store-simulator-sound-effects"
+    },
+    {
+      "name": "Haulage",
+      "against": [
+        "Haulage (the truck compressor, fuel cap and air lines)"
+      ],
+      "what": "trucks, motors and heavy machines",
+      "url": "https://csaf.itch.io/haulage-vehicle-motor-machine-sfx"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Forecourt is 138 royalty free gas station and car wash sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 18 seamless loops.</p>\n<p><img src=\"{{IMG:shot_2_machines_start_to_stop.png}}\" alt=\"Six gas station and car wash machines from start to stop, every state drawn from its shipped file\"></p>\n<p>For a gas station simulator, a night shift horror game, a road trip stop or any roadside scene. Six machines ship as states (21 states), four sets run in measured steps, and a drop grid puts three objects on three surfaces.</p>\n<h3>The pump and paying</h3>\n<p>Nozzle lift, filler neck and hang up, the motor from start through its running loop to spin down, fuel into the tank, the auto shutoff click and topping off. The meter rolls one count at three flow rates. A membrane keypad with accept and decline tones, the chip reader, a note acceptor, the receipt and a pump that will not authorise. The driveway bell hose dings once per axle.</p>\n<p><img src=\"{{IMG:shot_3_the_drop_grid.png}}\" alt=\"Car keys, a coin and a can dropped on concrete, a car roof and a drain grate\"></p>\n<h3>The lot and the car wash</h3>\n<p>The coin air machine and a tyre filled to the beep at three sizes, the squeegee, the ice chest, the propane cage, a payphone, the price sign and the tanker delivery. The tunnel wash from token to blowers, every arch in between, the self serve wand bay and the vacuum from start to a blocked hose. Five beds: day, night, canopy rain, the wash from the lot and the canopy lights' hum.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, loop points in both, import notes for six engines, one loudness band (inner 80 percent inside 1.15 dB). Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Synthesised in code with no samples, recordings or generative audio model; AI tools wrote the code and made the cover. No voices and no music.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/forecourt-gas-station-and-car-wash-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 12 of the 138 sounds, unaltered: the pump from start to spin down, the shutoff, a truck on the bell hose, the meter, a tyre, two grid cells, the wand, the night bed and a refused card.</p>\n<h3>Already own one of our other packs?</h3>\n<p><a href=\"https://csaf.itch.io/garage-car-mechanic-sound-effects\">Garage</a>, <a href=\"https://csaf.itch.io/shelf-life-store-simulator-sound-effects\">Shelf Life</a> and <a href=\"https://csaf.itch.io/haulage-vehicle-motor-machine-sfx\">Haulage</a>: all 18 roles this pack shares with them were measured against theirs, file against file, and every one is a different sound.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "shot_2_machines_start_to_stop.png",
+    "shot_3_the_drop_grid.png"
+  ],
+  "builtFrom": {
+    "sounds": 138,
+    "loops": 18,
+    "demo": 12,
+    "checks": 1271,
+    "roles": 24,
+    "sibRoles": 18,
+    "gridCells": 9
+  }
+}
