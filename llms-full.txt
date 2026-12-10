@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 965 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 966 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-10T08:37:29.351Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-10T08:46:34.259Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -3126,7 +3126,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## RPG Maker MZ plugins
 
-Plugins for RPG Maker MZ, shipped as readable JavaScript source. 146 products.
+Plugins for RPG Maker MZ, shipped as readable JavaScript source. 147 products.
 
 ### After Dark: 3 Horror Scenes for RPG Maker MZ
 
@@ -3621,6 +3621,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/herbarium · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/herbarium/ · Paid · Engines: RPG Maker
 
 Want the whole set? Herbarium is 4 RPG Maker MZ plugins that draw a botanical plate for every herb, root and fungus from that item's own data. Royalty free in commercial games.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Hereafter: Your Characters as Ghosts for RPG Maker MZ
+
+Store: https://csaf.itch.io/mz-hereafter · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-hereafter/ · Paid · Engines: RPG Maker
+
+Want the whole set? Your own characters come back as ghosts in RPG Maker MZ: twelve spectral forms re-drawn from the walking sprites and faces you already have.
 
 AI disclosure: AI Assisted, Code, Graphics
 
