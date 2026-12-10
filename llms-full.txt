@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 968 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 970 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-10T14:37:24.819Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-10T16:03:59.784Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -922,7 +922,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sprite packs
 
-Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 82 products.
+Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 83 products.
 
 ### Bestiary: 12 Dragon, Yokai and Giant Bug Sprites
 
@@ -1185,6 +1185,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/hearthhands-side-town-keep-road · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/hearthhands-side-town-keep-road/ · Paid
 
 Want the whole family? 29 medieval townsfolk sprites for side-scrolling games.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Holdout 01: 10 Wasteland Settler NPC Sprites at Work
+
+Store: https://csaf.itch.io/holdout-01-settlers-at-work · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/holdout-01-settlers-at-work/ · Paid
+
+Want the whole set? Holdout 01 is 10 post-apocalyptic settler NPC sprites for RPG Maker MZ, Godot 4 or any engine, each with an idle, a walk and a job loop in four directions.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1582,7 +1590,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 123 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 124 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -1725,6 +1733,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/casebook-detective-investigation-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/casebook-detective-investigation-sound-effects/ · Paid
 
 Want the whole set?
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Cellblock: 127 Prison Sound Effects
+
+Store: https://csaf.itch.io/cellblock-prison-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/cellblock-prison-sound-effects/ · Paid
+
+Want the whole set? Cellblock is 127 royalty free prison sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 11 seamless loops. For a prison escape game, a prison management sim, a stealth breakout or a crime drama.
 
 AI disclosure: AI Assisted, Code, Graphics
 
