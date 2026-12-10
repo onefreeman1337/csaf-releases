@@ -1,0 +1,87 @@
+{
+  "title": "Concourse: 132 Airport Terminal Sound Effects",
+  "slug": "concourse-airport-terminal-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/concourse-airport-terminal-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "132 airport sounds: bag drop, security, the gate, the cabin, the carousel and the apron.",
+  "tags": [
+    "sound-effects",
+    "game-audio",
+    "airport",
+    "travel",
+    "simulation",
+    "airplane",
+    "liminal",
+    "wav",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 448,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "name": "Shelf Life",
+      "against": [
+        "Shelf Life (the checkout belt vs the X-ray belt)",
+        "Shelf Life (the checkout belt vs the carousel)",
+        "Shelf Life (the checkout belt, scanner and scale vs check-in)"
+      ],
+      "url": "https://csaf.itch.io/shelf-life-store-simulator-sound-effects"
+    },
+    {
+      "name": "Cellblock",
+      "against": [
+        "Cellblock (PA tones, tray rails, the sally port)"
+      ],
+      "url": "https://csaf.itch.io/cellblock-prison-sound-effects"
+    },
+    {
+      "name": "Concrete",
+      "against": [
+        "Concrete (place beds and the subway PA chime)"
+      ],
+      "url": "https://csaf.itch.io/concrete-liminal-place-beds"
+    },
+    {
+      "name": "Forecourt",
+      "against": [
+        "Forecourt (the pump keypad and receipt printer)"
+      ],
+      "url": "https://csaf.itch.io/forecourt-gas-station-and-car-wash-sound-effects"
+    },
+    {
+      "name": "Top Shelf",
+      "against": [
+        "Top Shelf (the order ticket printer and the card reader)"
+      ],
+      "url": "https://csaf.itch.io/top-shelf-bar-cocktail-and-nightclub-sound-effects"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Concourse is 132 royalty free airport terminal sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 13 seamless loops.</p>\n<p><img src=\"{{IMG:shot_2_machines_start_to_stop.png}}\" alt=\"Five airport machines from start to stop, every state drawn from its shipped file\"></p>\n<p>For an airport or security checkpoint simulator, a travel scene or a liminal empty terminal. Five machines ship as states (18 states), four sets run in measured steps, and a rolling case grid puts one wheeled case on four floors at two paces.</p>\n<h3>Bag drop and security</h3>\n<p>Bags onto the scale by size, the tag printer, the boarding pass printer, the kiosk, the passport reader accepting and refusing, the queue barriers and the bag drop belt with a jammed bag. Trays loaded with shoes, keys, coins and a laptop and slid on the rollers; the scanner belt reversing for a second look, the walk through arch clear and alarmed, the hand wand, the bag search and the trace swab.</p>\n<p><img src=\"{{IMG:shot_4_the_ordered_runs.png}}\" alt=\"Four ordered runs: bag onto the scale by size, bag onto the carousel by weight, the PA chime by tones, the departures board by rows\"></p>\n<h3>The gate, the cabin and arrivals</h3>\n<p>The PA chime in two, three and four tones with the microphone keyed on and off, the split flap board by rows, the boarding scanner and the gate door. The jet bridge, the aircraft door, overhead bins, seatbelts, the cabin chimes, the galley trolley, tray tables, shades, the air vent and the lavatory. The carousel from its start buzzer to its jam alarm, bags dropped on it by weight, the luggage trolley. On the apron, the belt loader, the baggage tug and a jet at the gate from spool up to spool down. Eight beds, from a busy concourse to the cabin on descent.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, loop points in both, import notes for six engines, one loudness band (inner 80 percent inside 1.66 dB). Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Synthesised in code with no samples, recordings or generative audio model; AI tools wrote the code and made the cover. No voices and no music: the PA keys on, chimes and keys off with nothing spoken.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/concourse-airport-terminal-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 13 of the 132 sounds, unaltered: the scanner belt from on to off, the PA chime, the board, a suitcase on the scale, the arch alarm, two grid cells and two beds.</p>\n<h3>Already own one of our other packs?</h3>\n<p><a href=\"https://csaf.itch.io/shelf-life-store-simulator-sound-effects\">Shelf Life</a>, <a href=\"https://csaf.itch.io/cellblock-prison-sound-effects\">Cellblock</a>, <a href=\"https://csaf.itch.io/concrete-liminal-place-beds\">Concrete</a>, <a href=\"https://csaf.itch.io/forecourt-gas-station-and-car-wash-sound-effects\">Forecourt</a> and <a href=\"https://csaf.itch.io/top-shelf-bar-cocktail-and-nightclub-sound-effects\">Top Shelf</a>: all 32 roles this pack shares with them were measured against theirs, file against file, and every one is a different sound.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "shot_2_machines_start_to_stop.png",
+    "shot_4_the_ordered_runs.png"
+  ],
+  "builtFrom": {
+    "sounds": 132,
+    "loops": 13,
+    "demo": 13,
+    "checks": 1212,
+    "roles": 36,
+    "sibRoles": 32,
+    "gridCells": 8
+  }
+}
