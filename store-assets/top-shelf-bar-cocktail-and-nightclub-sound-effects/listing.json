@@ -1,0 +1,73 @@
+{
+  "title": "Top Shelf: 164 Bar, Cocktail and Nightclub Sound Effects",
+  "slug": "top-shelf-bar-cocktail-and-nightclub-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/top-shelf-bar-cocktail-and-nightclub-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "164 bar sounds: the shaker, pours, the beer tap, ice, glasses, the till and the club door.",
+  "tags": [
+    "sound-effects",
+    "game-audio",
+    "bar",
+    "cocktail",
+    "nightclub",
+    "simulation",
+    "drinks",
+    "wav",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 431,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "name": "Wade",
+      "against": [
+        "Wade (water: pours, fills, bubbling)"
+      ],
+      "url": "https://csaf.itch.io/wade-liquid-and-submerged-movement"
+    },
+    {
+      "name": "Shelf Life",
+      "against": [
+        "Shelf Life (the checkout)",
+        "Shelf Life (the shop floor)",
+        "Shelf Life (the stockroom)"
+      ],
+      "url": "https://csaf.itch.io/shelf-life-store-simulator-sound-effects"
+    },
+    {
+      "name": "Forecourt",
+      "against": [
+        "Forecourt (the pump keypad and receipt printer)"
+      ],
+      "url": "https://csaf.itch.io/forecourt-gas-station-and-car-wash-sound-effects"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Top Shelf is 164 royalty free bar, cocktail and nightclub sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 16 seamless loops.</p>\n<p><img src=\"{{IMG:shot_2_machines_start_to_stop.png}}\" alt=\"Seven bar machines from start to stop, every state drawn from its shipped file\"></p>\n<p>For a bartender or cocktail game, a bar or nightclub simulator, a detective's dive bar or any night out scene. Seven machines ship as states (26 states), six sets run in measured steps, and a set down grid puts three vessels on three surfaces.</p>\n<h3>Cocktails and pours</h3>\n<p>The shaker by ice level from a few cubes to a full tin, the seal cracked or stuck, the strain and the double strain. The stir, the muddler, the jigger by measure, citrus, the zester, bitters, an egg and the garnish. The blender crushing ice and jamming. Pours as spirit, syrup and cream, wine by fill, cans, caps, a cork, champagne and the soda gun.</p>\n<p><img src=\"{{IMG:shot_4_the_ordered_runs.png}}\" alt=\"Six ordered runs: shaker by ice, jigger by measure, pours by liquid, beer by glass, wine by fill, toast by group\"></p>\n<h3>Beer, ice, glass and the room</h3>\n<p>The beer tap from the pull to a kicked keg, beer by glass from a half pint to a pitcher, the keg cellar. The ice machine and ice into five glasses; glasses slid, toasted, washed and broken; the till, the card reader and the tip jar. The jukebox mechanism, the neon sign and the closing shutter. The club door, the velvet rope, the coat check, the fog machine and the strobe. Five beds, from a quiet afternoon to the empty bar after closing.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, loop points in both, import notes for six engines, one loudness band (inner 80 percent inside 1.2 dB). Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Synthesised in code with no samples, recordings or generative audio model; AI tools wrote the code and made the cover. No voices and no music: the club is an unpitched kick through a wall.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/top-shelf-bar-cocktail-and-nightclub-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 14 of the 164 sounds, unaltered: the beer tap from pull to close and a kicked keg, the shaker, the seal cracked, a jigger, ice into a rocks glass, a toast, two grid cells, a champagne cork, the club through a door and the quiet bar bed.</p>\n<h3>Already own one of our other packs?</h3>\n<p><a href=\"https://csaf.itch.io/wade-liquid-and-submerged-movement\">Wade</a>, <a href=\"https://csaf.itch.io/shelf-life-store-simulator-sound-effects\">Shelf Life</a> and <a href=\"https://csaf.itch.io/forecourt-gas-station-and-car-wash-sound-effects\">Forecourt</a>: all 20 roles this pack shares with them were measured against theirs, file against file, and every one is a different sound.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "shot_2_machines_start_to_stop.png",
+    "shot_4_the_ordered_runs.png"
+  ],
+  "builtFrom": {
+    "sounds": 164,
+    "loops": 16,
+    "demo": 14,
+    "checks": 1503,
+    "roles": 28,
+    "sibRoles": 20,
+    "gridCells": 9
+  }
+}
