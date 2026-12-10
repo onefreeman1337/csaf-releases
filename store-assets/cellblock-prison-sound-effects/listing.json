@@ -1,0 +1,67 @@
+{
+  "title": "Cellblock: 127 Prison Sound Effects",
+  "slug": "cellblock-prison-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/cellblock-prison-sound-effects/README.md",
+  "priceUSD": 7.99,
+  "priceTier": "default",
+  "shortText": "127 prison sounds: cell doors, the rack, lockdown klaxons, keys, the yard and the escape.",
+  "tags": [
+    "sound-effects",
+    "game-audio",
+    "prison",
+    "prison-escape",
+    "stealth",
+    "simulation",
+    "management",
+    "crime",
+    "doors",
+    "royalty-free"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 447,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "name": "Sixgun",
+      "against": [
+        "Sixgun (the frontier jailhouse)"
+      ],
+      "what": "western frontier sounds, with a wooden jailhouse",
+      "url": "https://csaf.itch.io/sixgun-western-sound-effects"
+    },
+    {
+      "name": "Hullward",
+      "against": [
+        "Hullward (station klaxon and keypads)",
+        "Hullward (terminals and signals)"
+      ],
+      "what": "sci fi station sounds",
+      "url": "https://csaf.itch.io/hullward"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Cellblock is 127 royalty free prison sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 11 seamless loops.</p>\n<p><img src=\"{{IMG:shot_2_doors_start_to_stop.png}}\" alt=\"Five prison doors and machines from start to stop, every state drawn from its shipped file\"></p>\n<p>For a prison escape game, a prison management sim, a stealth breakout or a crime drama. Five doors and machines ship as states (18 states in 20 files), four sets run in measured steps, and a strike grid puts three strikers on four surfaces.</p>\n<h3>The doors</h3>\n<p>A motorised barred cell door from unlock buzz to slam and jam, with a travel loop on its rail. A hinged steel door with its food slot and peephole. A tier racking shut at four, eight and sixteen doors. The sally port, the rolling yard gate, key rings, a heavy key and a keypad.</p>\n<h3>The routine and lockdown</h3>\n<p>The count bell and buzzer, wordless PA tones in two, three and four chimes, the PA line keyed open, and the breaker banks for lights out and lights on. Lockdown brings the klaxon at three lengths, its loop, strobe relays and every door slamming at once.</p>\n<p><img src=\"{{IMG:shot_3_the_strike_grid.png}}\" alt=\"A baton, a tin cup and a key ring on bars, a steel door, a mess table and the fence\"></p>\n<h3>Inside, the yard and the way out</h3>\n<p>The cell: bunk, steel toilet, sink, a tin cup run along the bars at three paces, tally marks and a loose brick. Mess hall trays and benches, the yard fence and razor wire, the guards' batons, cuffs and radio squelch, the visiting room phone. The escape: a spoon on concrete, a sheet rope, fence cutters and the searchlight. Six beds to loop under it all.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, loop points in both, import notes for six engines, one loudness band (inner 80 percent inside 1.05 dB). Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Synthesised in code with no samples, recordings or generative audio model; AI tools wrote the code and made the cover. No voices and no music.</p>\n<p>Full file list and engine import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/cellblock-prison-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 12 of the 127 sounds, unaltered: one barred door from buzz to slam, the whole tier racking shut, the klaxon and its loop, a PA tone, two grid cells, the tin cup run, the night bed and a refused keypad.</p>\n<h3>Already own one of our other packs?</h3>\n<p><a href=\"https://csaf.itch.io/sixgun-western-sound-effects\">Sixgun</a> is our pack of western frontier sounds, with a wooden jailhouse; <a href=\"https://csaf.itch.io/hullward\">Hullward</a> is our pack of sci fi station sounds. All 13 roles this pack shares with them were measured against theirs, file against file: every one is a different sound.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "shot_2_doors_start_to_stop.png",
+    "shot_3_the_strike_grid.png"
+  ],
+  "builtFrom": {
+    "sounds": 127,
+    "loops": 11,
+    "demo": 12,
+    "checks": 1165,
+    "roles": 19,
+    "sibRoles": 13,
+    "gridCells": 12
+  }
+}
