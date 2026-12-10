@@ -1,0 +1,67 @@
+{
+  "title": "Makeover: 163 Home Renovation Sound Effects",
+  "slug": "makeover-home-renovation-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/makeover-home-renovation-sound-effects/README.md",
+  "priceUSD": 7.99,
+  "priceTier": "default",
+  "shortText": "163 home renovation sounds: strip it out, plaster, paint, paper, floor it and show it off.",
+  "tags": [
+    "sound-effects",
+    "sfx",
+    "renovation",
+    "simulation",
+    "house-flipping",
+    "cozy",
+    "construction",
+    "tools",
+    "painting",
+    "royalty-free"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 447,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "name": "Hearthlight Homecraft",
+      "against": "Homecraft (Spotless)",
+      "what": "cozy sewing, housework and flower shop sounds",
+      "url": "https://csaf.itch.io/hearthlight-homecraft-cozy-sound-effects"
+    },
+    {
+      "name": "Garage",
+      "against": "Garage",
+      "what": "car mechanic workshop sounds",
+      "url": "https://csaf.itch.io/garage-car-mechanic-sound-effects"
+    },
+    {
+      "name": "Haulage",
+      "against": "Haulage",
+      "what": "vehicles, motors and machines under load",
+      "url": "https://csaf.itch.io/haulage-vehicle-motor-machine-sfx"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Makeover is 163 royalty free home renovation sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 10 seamless loops.</p>\n<p><img src=\"{{IMG:shot_2_strip_out_to_reveal.png}}\" alt=\"The job from the strip out to the reveal, four sounds per stage, drawn from the shipped files\"></p>\n<p>For a house flipping or renovation sim, a decorating game or a handyman level. Seven stages of the job, from the strip out to the reveal; 6 tools ship as start, loop and stop (19 states), and 3 sets climb in measured steps.</p>\n<h3>The strip out</h3>\n<p>A sledgehammer through drywall at three strengths, chunks falling, boards ripped off. A wallpaper steamer that starts, runs, spits and stops; scraping and tearing strips. Carpet, gripper rods, skirting and tiles prised up, rubble thrown in the skip, dust sheets.</p>\n<h3>Walls and paint</h3>\n<p>Filler knives, a plaster mixer, hawk and trowel, sanding blocks and an orbital sander. Paint tins levered open and tapped shut, stirring, pouring. A roller on the wall at three paces (0.6, 0.9, 1.2 m/s), brushes cutting in, masking tape, the stepladder.</p>\n<h3>Paper, floors and fit out</h3>\n<p>Pasting, hanging, smoothing and trimming wallpaper. Laminate clicked and tapped, floorboards nailed and squeaking, carpet stretched and trimmed, tiles scored, snapped, set and grouted. A sink, a tap on, running and off, a cordless screwdriver, a new door, light switches and a bulb.</p>\n<h3>The job</h3>\n<p>Sweeping, wiping, a vacuum, the reveal at three sizes (a small fix, a room, a whole house), getting paid, the sold sign. Two room beds: stripped and finished.</p>\n<p><img src=\"{{IMG:shot_4_start_run_stop.png}}\" alt=\"Six tools from start to stop, drawn from the shipped files\"></p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 10 seamless loops with loop points in both formats, import notes for six engines, one loudness band (inner 80 percent inside 2.06 dB). Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; AI tools wrote the code and made the cover.</p>\n<p>Full file list and engine import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/makeover-home-renovation-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 15 of the 163 sounds, unaltered: the roller at all three paces, the sander from start to stop, and the sledgehammer and the reveal at both ends.</p>\n<h3>Already own one of our other packs?</h3>\n<p><a href=\"https://csaf.itch.io/hearthlight-homecraft-cozy-sound-effects\">Hearthlight Homecraft</a> is our pack of cozy sewing, housework and flower shop sounds; <a href=\"https://csaf.itch.io/garage-car-mechanic-sound-effects\">Garage</a> is our pack of car mechanic workshop sounds; <a href=\"https://csaf.itch.io/haulage-vehicle-motor-machine-sfx\">Haulage</a> is our pack of vehicles, motors and machines under load. All 19 roles this pack shares with them (sweeping and wiping, a spanner, power tools and a vacuum) were measured against theirs, file against file: every one is a different sound.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "shot_2_strip_out_to_reveal.png",
+    "shot_4_start_run_stop.png"
+  ],
+  "builtFrom": {
+    "sounds": 163,
+    "loops": 10,
+    "demo": 15,
+    "checks": 1487,
+    "roles": 19,
+    "sibRoles": 19
+  }
+}
