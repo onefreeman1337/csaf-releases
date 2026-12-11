@@ -1,12 +1,12 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 977 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 978 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-11T20:45:37.020Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-11T20:46:47.732Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
-Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 114 products.
+Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 115 products.
 
 ### Free 16x16 Platformer Tileset: Verdant Side Sampler
 
@@ -653,6 +653,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/verdant-farmstead · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-farmstead/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
 
 Want the whole set? Verdant Farmstead is a 16x16 farm tileset of 707 tiles for RPG Maker MZ, Tiled, Godot 4 and Unity. Three settings in one download: the Orchard, the Vineyard and the Farmyard.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Verdant Fjord: Viking Village & Mead Hall Tileset [16x16]
+
+Store: https://csaf.itch.io/verdant-fjord · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-fjord/ · Paid · Engines: RPG Maker, Tiled, Godot
+
+Want the whole set? Verdant Fjord is a 16x16 Viking tileset of 946 tiles for RPG Maker MZ, Tiled and Godot 4. Three settings in one download: the Longhouse Village, the Fjord Shore and the Mead Hall.
 
 AI disclosure: AI Assisted, Code, Graphics
 
