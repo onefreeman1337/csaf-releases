@@ -1,18 +1,26 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 971 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 974 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-10T16:14:48.533Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-11T04:53:02.931Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
 Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 114 products.
 
-### Verdant 00: Free Tileset Sampler, 878 Tiles [16x16]
+### Free 16x16 Platformer Tileset: Verdant Side Sampler
+
+Store: https://csaf.itch.io/verdant-side-sampler · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-side-sampler/ · Free · pay what you want · Engines: Tiled, Godot
+
+A free platformer tileset for Godot 4 and Tiled: 214 side-view tiles at 16x16, cut from the three paid Verdant Side volumes. Free for commercial use, no credit needed.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Free 16x16 Tileset Sampler: Verdant 00, 878 Top Down Tiles
 
 Store: https://csaf.itch.io/verdant-00-sample · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-00-sample/ · Free · pay what you want
 
-A free sampler of the whole Verdant series: 878 tiles at 16x16, one complete autotile set and its grounds from each of 16 paid packs.
+A free 16x16 tileset for top-down maps in RPG Maker MZ, Tiled and Godot 4, with 16 complete 47 mask autotile sets.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -880,14 +888,6 @@ Want the whole set? Verdant Side East is a 16x16 side-view platformer tileset fo
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Verdant Side Sampler: 214 Free Platformer Tiles [16x16]
-
-Store: https://csaf.itch.io/verdant-side-sampler · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-side-sampler/ · Free · pay what you want · Engines: Tiled, Godot
-
-Verdant Side Sampler is 214 free 16x16 side-view platformer tiles for Godot 4 and Tiled, cut from the three paid Verdant Side volumes. Free for commercial use, no credit needed.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Verdant Side Village: Town and Farm Platformer Tiles [16x16]
 
 Store: https://csaf.itch.io/verdant-side-village · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-side-village/ · Paid · Engines: Tiled, Godot
@@ -923,6 +923,14 @@ AI disclosure: AI Assisted, Code, Graphics
 ## Sprite packs
 
 Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 83 products.
+
+### 6 Free RPG Maker Character Sprites: Hearthhands Sampler
+
+Store: https://csaf.itch.io/hearthhands-sampler · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/hearthhands-sampler/ · Free · pay what you want
+
+RPG Maker character sprites of six villagers, with MZ character sheets and Godot 4 SpriteFrames, each walking in 4 directions at 200x200 and 100x100. Want the whole family?
+
+AI disclosure: AI Assisted, Code, Graphics
 
 ### Bestiary: 12 Dragon, Yokai and Giant Bug Sprites
 
@@ -992,7 +1000,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/deepwarren-sampler · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/deepwarren-sampler/ · Free · pay what you want
 
-Free dungeon monster sprites for top-down RPGs and action games, taken file for file from the paid Deepwarren packs: a giant warren rat (Deepwarren 01) and a giant bat (Deepwarren 02), each with an idle pose, a walk or flight loop, a strike, a hurt and a death, plus the same rat as an RPG Maker...
+Two free monster sprites, a giant rat and a giant bat, for Godot, Unity and GameMaker, plus the rat as an RPG Maker MZ battler with all 18 motions.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1172,14 +1180,6 @@ Want the whole family? Hearthhands Portraits is 38 pixel art dialogue portraits 
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Hearthhands Sampler: 6 Free Villager Sprites [200 & 100 px]
-
-Store: https://csaf.itch.io/hearthhands-sampler · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/hearthhands-sampler/ · Free · pay what you want
-
-Want the whole family?
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Hearthhands Side: Town, Keep and Road, Medieval Side Scroller Sprites
 
 Store: https://csaf.itch.io/hearthhands-side-town-keep-road · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/hearthhands-side-town-keep-road/ · Paid
@@ -1272,7 +1272,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/kithfell-sampler · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/kithfell-sampler/ · Free · pay what you want
 
-Want the whole family?
+Three free animal sprites at 128x128, a draught horse, a beagle and a red fox, with Godot 4 SpriteFrames and RPG Maker MZ sheets for the beagle and the fox.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1436,7 +1436,7 @@ Store: https://csaf.itch.io/sparkfall-02-game-feel · Our page: https://onefreem
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Sprite Library: 76 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One
+### Sprite Library: 77 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One
 
 Store: https://csaf.itch.io/sprite-library · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/sprite-library/ · Paid
 
@@ -1590,7 +1590,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 125 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 127 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -1792,6 +1792,14 @@ Want the whole set? Every hold a game climbs, one hand on all of them 648 climbi
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Concourse: 132 Airport Terminal Sound Effects
+
+Store: https://csaf.itch.io/concourse-airport-terminal-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/concourse-airport-terminal-sound-effects/ · Paid
+
+Want the whole set? Concourse is 132 royalty free airport terminal sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 13 seamless loops.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Concrete: Urban and Liminal Place Beds, Ambient Sound Effects
 
 Store: https://csaf.itch.io/concrete-liminal-place-beds · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/concrete-liminal-place-beds/ · Paid
@@ -1920,11 +1928,11 @@ Front Office is 357 royalty free sound effects in 3 kits for Godot, Unity, GameM
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Game Sound Effects Sampler: 350 Free Sounds from 175 Packs
+### Game Sound Effects Sampler: Free Sound Effects Pack of 350
 
 Store: https://csaf.itch.io/game-sound-effects-sampler · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/game-sound-effects-sampler/ · Free · pay what you want
 
-350 free royalty free sound effects in WAV and OGG for Godot, Unity, GameMaker, RPG Maker and any engine, two from each of 175 of the packs in our Sound Library.
+A free sound effects pack for Godot, Unity, GameMaker, RPG Maker and any engine: 350 royalty free sounds in WAV and OGG. Two from each of 175 of the packs in our Sound Library.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1980,7 +1988,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/hearthlight-00-free-cozy-sound-effects-sampler · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/hearthlight-00-free-cozy-sound-effects-sampler/ · Free · pay what you want
 
-Free cozy sound effects for farming, cooking and pet games Free download: 27 cozy sound effects in WAV and OGG for Godot 4, Unity, Unreal, GameMaker, RPG Maker MV and MZ or the web, including 5 seamless loops.
+Free download: 27 cozy sound effects in WAV and OGG for Godot 4, Unity, Unreal, GameMaker, RPG Maker MV and MZ or the web, including 5 seamless loops.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2392,11 +2400,11 @@ Slipstream is 356 royalty free arcade racing sound effects in 3 packs for Godot,
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Sound Library: All 194 Royalty Free Game Sound Effects Packs + Every New One
+### Sound Library: All 198 Royalty Free Game Sound Effects Packs + Every New One
 
 Store: https://csaf.itch.io/sound-library · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/sound-library/ · Paid · free browser demo on the page
 
-CSAF Sound Library is 25,514 royalty free sound effects in 194 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG. Already own it?
+CSAF Sound Library is 26,086 royalty free sound effects in 198 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG. Already own it?
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2493,6 +2501,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/tilt-pinball-and-pachinko-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/tilt-pinball-and-pachinko-sound-effects/ · Paid
 
 Want the whole set? Tilt is 184 pinball and pachinko sound effects for Unity, Unreal, Godot, GameMaker and any game engine: one wooden table and one pachinko machine.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Top Shelf: 164 Bar, Cocktail and Nightclub Sound Effects
+
+Store: https://csaf.itch.io/top-shelf-bar-cocktail-and-nightclub-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/top-shelf-bar-cocktail-and-nightclub-sound-effects/ · Paid
+
+Want the whole set? Top Shelf is 164 royalty free bar, cocktail and nightclub sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 16 seamless loops.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3776,7 +3792,7 @@ Lucidity is 3 RPG Maker MZ plugins for horror games: one sanity value, 5 tiers i
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### MZ Plugin Library: 168 RPG Maker MZ Plugins + Every New One
+### MZ Plugin Library: 172 RPG Maker MZ Plugins + Every New One
 
 Store: https://csaf.itch.io/mz-plugin-library · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-plugin-library/ · Paid · Engines: RPG Maker
 
@@ -7028,6 +7044,14 @@ Four Shade is a strict four-colour UI kit for handheld style games, for Godot 4,
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Free Pixel UI Kit Sampler: 60 Game UI Themes
+
+Store: https://csaf.itch.io/ui-kit-sampler-12-free-pixel-ui-themes · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/ui-kit-sampler-12-free-pixel-ui-themes/ · Free · pay what you want · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+A free pixel UI kit for Godot 4, RPG Maker MZ, Unity, Unreal and GameMaker: 60 pixel art game UI themes, one from each of our 40 paid UI kits.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Iron Bastion: Medieval Strategy UI Kit (Pixel + HD)
 
 Store: https://csaf.itch.io/iron-bastion-medieval-strategy-ui-kit · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/iron-bastion-medieval-strategy-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
@@ -7172,19 +7196,11 @@ Want the whole set? Triple Stack is three UI kits for casual and idle games, for
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### UI Kit Library: All 44 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One
+### UI Kit Library: All 45 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One
 
 Store: https://csaf.itch.io/ui-kit-collection · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/ui-kit-collection/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-UI Kit Library: every CSAF UI kit in one download, 44 kits, 65 themes and 6,024 widgets for Godot 4, Unity and RPG Maker MZ. Royalty free in your games.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### UI Kit Sampler: 60 Free Pixel UI Themes
-
-Store: https://csaf.itch.io/ui-kit-sampler-12-free-pixel-ui-themes · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/ui-kit-sampler-12-free-pixel-ui-themes/ · Free · pay what you want · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
-
-A free sampler of 60 pixel art game UI themes for Godot 4, RPG Maker MZ, Unity, Unreal and GameMaker, one from each of our 40 paid UI kits.
+UI Kit Library: every CSAF UI kit in one download, 45 kits, 66 themes and 6,141 widgets for Godot 4, Unity and RPG Maker MZ. Royalty free in your games.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -7214,7 +7230,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Godot 4 addons
 
-Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page. 33 products.
+Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page. 34 products.
 
 ### Arras for Godot 4: Your Playthrough Woven Into a Tapestry
 
@@ -7343,6 +7359,14 @@ Store: https://csaf.itch.io/godot-collection · Our page: https://onefreeman1337
 Every CSAF addon pack for Godot 4 in one project: 43 packs, 2,231 presets for 2D games, royalty free, and every new pack joins on launch day. The other 21 have no page of their own.
 
 AI disclosure: AI Assisted, Code, Graphics
+
+### Overworlds: 48 Level Select Map Styles for Godot 4
+
+Store: https://csaf.itch.io/overworlds-godot · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/overworlds-godot/ · Paid · Engines: Godot
+
+Want the whole set?
+
+AI disclosure: AI Assisted, Code, Graphics, Text
 
 ### Plinth: 48 Statue Materials for Godot 4
 
@@ -7756,7 +7780,7 @@ Want the whole set? Plaguewick is also sold on the Greyhollow page, together wit
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Character Library: 36 Low Poly Packs + Every New One
+### PSX Character Library: 37 Low Poly Packs + Every New One
 
 Store: https://csaf.itch.io/psx-character-library · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/psx-character-library/ · Paid · Engines: Blender
 
@@ -7764,11 +7788,11 @@ Every new pack we release is added here on its launch day, free for everyone who
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Characters Sampler: 36 Free Low Poly 3D Characters
+### PSX Characters Sampler: 37 Free Low Poly 3D Characters
 
 Store: https://csaf.itch.io/psx-characters-sampler · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/psx-characters-sampler/ · Free · pay what you want · Engines: Blender
 
-Want them all? PSX Characters Sampler is 36 free low poly PS1 style 3D characters for Godot 4, Unity and Unreal, each rigged with 45 animation clips.
+Want them all? PSX Characters Sampler is 37 free low poly PS1 style 3D characters for Godot 4, Unity and Unreal, each rigged with 45 animation clips.
 
 AI disclosure: AI Assisted, Code, Graphics
 
