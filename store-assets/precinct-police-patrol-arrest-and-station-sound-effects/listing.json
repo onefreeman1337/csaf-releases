@@ -1,0 +1,78 @@
+{
+  "title": "Precinct: 143 Police Patrol Sound Effects",
+  "slug": "precinct-police-patrol-arrest-and-station-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/precinct-police-patrol-arrest-and-station-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "143 police sounds: sirens, the light bar, the radio, cuffs, the taser and the station.",
+  "tags": [
+    "sound-effects",
+    "game-audio",
+    "police",
+    "crime",
+    "modern",
+    "urban",
+    "ambience",
+    "wav",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 449,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "name": "Cellblock",
+      "against": [
+        "Cellblock prison (cuffs, radio, baton, buzzed doors, keypad, PA, klaxon)"
+      ],
+      "url": "https://csaf.itch.io/cellblock-prison-sound-effects"
+    },
+    {
+      "name": "Concourse",
+      "against": [
+        "Concourse airport (PA microphone, printer, tray, reader tones, touch keys)"
+      ],
+      "url": "https://csaf.itch.io/concourse-airport-terminal-sound-effects"
+    },
+    {
+      "name": "Servo",
+      "against": [
+        "Servo robots (sparks and shorts, against the taser)"
+      ],
+      "url": "https://csaf.itch.io/servo-robots-mechs-sound-effects"
+    },
+    {
+      "name": "Ship Systems",
+      "against": [
+        "Ship Systems (comm static, comm open and close, keys, against the radio)"
+      ],
+      "url": "https://csaf.itch.io/ship-systems-sci-fi-sfx"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Precinct is 143 royalty free police patrol, arrest and station sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 15 seamless loops.</p>\n<p><img src=\"{{IMG:shot_2_start_run_and_stop.png}}\" alt=\"The wail siren, the light bar, a road flare and the UV torch from start to stop, every state drawn from its shipped file\"></p>\n<p>For a police, crime or open city game. Four things ship as states (12 states), four sets run in measured steps, and a ram grid hits three doors that hold or give. Every siren tone is our own.</p>\n<h3>The cruiser and the radio</h3>\n<p>The light bar on, flashing at two rates and off; the wail siren spun up, wailing and wound down, the yelp, the two tone and a rumbler. Doors, the back seat, the cage partition, the horn, the PA mic, the dash terminal, the radar lock, the trunk and the rifle rack. Radio chirps, the squelch tail on three signals, static, the shoulder mic, the channel knob, dispatch tones and an open channel.</p>\n<p><img src=\"{{IMG:shot_4_the_ordered_runs.png}}\" alt=\"Four ordered runs: handcuffs by clicks, the taser by ride, the radio squelch by signal and crime scene tape by pull\"></p>\n<h3>The stop, the arrest and the raid</h3>\n<p>A knock on the window, the flashlight, a ticket torn out, the citation printer, the breathalyzer, a road flare, cones and the spike strip. Handcuffs ratcheted loose, snug and tight, double locked and keyed off; zip cuffs; the baton; the taser armed, test arced, fired and ejected; pepper spray; the holster and the duty belt. The breaching ram, a door kicked in, riot shields, a shield wall and the flashbang.</p>\n<h3>The station</h3>\n<p>The desk bell, the buzz in door, the property tray, fingerprints in ink and on the livescan, the booking camera, the evidence locker, bags, markers, the UV torch and crime scene tape. Six beds, from the patrol car at night to the evidence room.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, loop points in both, import notes for Godot, Unity, GameMaker, RPG Maker and Unreal, one loudness band (inner 80 percent inside 1.59 dB). Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Synthesised in code with no samples, recordings or generative audio model; AI tools wrote the code and made the cover. No voices, no gunshots and no music.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/precinct-police-patrol-arrest-and-station-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 12 of the 143 sounds, unaltered: the wail siren from start to stop, three middle rungs, two ram grid cells, the patrol car at night and three more.</p>\n<h3>Already own one of our other packs?</h3>\n<p><a href=\"https://csaf.itch.io/cellblock-prison-sound-effects\">Cellblock</a>, <a href=\"https://csaf.itch.io/concourse-airport-terminal-sound-effects\">Concourse</a>, <a href=\"https://csaf.itch.io/servo-robots-mechs-sound-effects\">Servo</a> and <a href=\"https://csaf.itch.io/ship-systems-sci-fi-sfx\">Ship Systems</a>: all 26 roles this pack shares with them were measured against theirs, file against file, and every one is a different sound.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "shot_2_start_run_and_stop.png",
+    "shot_4_the_ordered_runs.png"
+  ],
+  "builtFrom": {
+    "sounds": 143,
+    "loops": 15,
+    "demo": 12,
+    "checks": 1313,
+    "roles": 36,
+    "sibRoles": 26,
+    "gridCells": 6
+  }
+}
