@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 979 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 978 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-11T13:38:54.778Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-11T13:48:07.710Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -930,7 +930,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sprite packs
 
-Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 85 products.
+Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 84 products.
 
 ### 6 Free RPG Maker Character Sprites: Hearthhands Sampler
 
@@ -1441,14 +1441,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/sparkfall-01-status-auras · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/sparkfall-01-status-auras/ · Paid
 
 Sparkfall 01 is 48 looping pixel art status effects for RPG Maker MZ, Godot 4 and GameMaker: 25 ailments and 23 buffs, each an 8 frame loop at 96x96 and 48x48.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Sparkfall 02: Game Feel - 60 Pixel VFX with Anchors for Godot 4 and GameMaker
-
-Store: https://csaf.itch.io/sparkfall-02-game-feel · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/sparkfall-02-game-feel/ · Paid · Engines: Godot
-
-60 pixel-art game-feel effects for 2D games: the dust, hits, pickups and pop-ups that make jumping, fighting and collecting feel good. 51 one-shots and 9 loops, each 8 frames, at 64x64 and 32x32.
 
 AI disclosure: AI Assisted, Code, Graphics
 
