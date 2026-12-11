@@ -1,19 +1,19 @@
-# Godot Collection: All 43 Godot 4 Shader, 2D VFX and Addon Packs + Every New One — Documentation
+# Godot Library: All 44 Godot 4 Shader, 2D VFX and Addon Packs + Every New One — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Godot Collection: All 43 Godot 4 Shader, 2D VFX and Addon Packs + Every New One  
+**Product:** Godot Library: All 44 Godot 4 Shader, 2D VFX and Addon Packs + Every New One  
 **Engine:** Godot 4.7.2 addon packs (Tools/godot, GDScript + .gdshader, 2D-first): Line A1 VFX and shader packs of 40+ runtime-computed presets with exported parameters, compiling under BOTH Forward+ and Compatibility; Line A2 ports of CSAF's SOLD RPG Maker winners (sigil-core, wrack, jigsaw); Line B Chronicle's systems re-shipped with their designed look after the JRPG has played them (M1). PROVEN by Kernel/godot/gd_gate.js (headless import + --check-only parse + demo run, then every preset photographed WINDOWED under forward_plus and gl_compatibility against an empty-stage control, two visibility instruments, dedupe.js + a pixel-level pair check, raw-source, docs, no .godot cache; the agent then LOOKS). See Wings/Godot/CLAUDE.md.  
 **Store page:** https://csaf.itch.io/godot-collection  
-**Docs published:** 2026-12-08
+**Docs published:** 2026-12-11
 
 
 ---
 
-# CSAF Godot Collection - 43 addon packs for Godot 4 in one project
+# CSAF Godot Collection - 44 addon packs for Godot 4 in one project
 
-Every paid Godot addon pack from Core Systems Asset Factory in one download: **43 addons, 2,231 presets**, all loading together in one
+Every paid Godot addon pack from Core Systems Asset Factory in one download: **44 addons, 2,279 presets**, all loading together in one
 Godot 4.7 project. Weather, water, fog of war, lighting, shadows, occlusion, movement dust, combat VFX, spell seals, breakables, doors, small life,
 sea life, journey maps, tapestries, tarot, notices, jigsaw puzzles, battle damage, material ageing, trees that fall and statues struck from your own sprites. 2D only. Every preset is computed at runtime by
 shaders, particles or `_draw()` code, with its parameters exposed.
@@ -36,7 +36,7 @@ The first time a scene opens, the screen says it is drawing while shaders compil
 ## Use one in your game
 
 Copy `godot/addons/<name>/` into your own project's `addons/` folder, as that pack's Readme says. There is no plugin to enable; the classes register themselves. Keep the folder name, because each addon's scenes reference
-`res://addons/<name>/` by path. Copy one, some or all of them: no addon depends on another, none uses `demos/` or `collection/`, and all 43 load together with no class name clash.
+`res://addons/<name>/` by path. Copy one, some or all of them: no addon depends on another, none uses `demos/` or `collection/`, and all 44 load together with no class name clash.
 
 ## Memory
 
@@ -62,7 +62,7 @@ Every addon loads and runs alone and together. One stress case is not safe under
 | `addons/broadsheet/` | Letters, notices and coins drawn from your game data | 48 | only in this collection |
 | `addons/augury/` | 78 tarot cards drawn in code, eight deck styles, upright and reversed | 78 | [its page](https://csaf.itch.io/augury-godot) |
 | `addons/fogbank/` | 2D fog of war with walls, vision cones and explored memory | 48 | only in this collection |
-| `addons/gnomon/` | Sprite shadows cast from your own sprites, y-sorted and non-stacking | 48 | [its page](https://csaf.itch.io/gnomon-godot) |
+| `addons/gnomon/` | Sprite shadows cast from your own sprites, y-sorted and non-stacking | 48 | only in this collection |
 | `addons/glimpse/` | See characters behind trees, walls and roofs, 48 occlusion styles | 48 | only in this collection |
 | `addons/smithereens/` | 2D breakables cut from your own sprite, broken the way their material would | 48 | [its page](https://csaf.itch.io/smithereens-godot) |
 | `addons/kickup/` | Surface aware movement dust: steps, landings, skids, dashes, wall slides | 48 | only in this collection |
@@ -93,8 +93,9 @@ Every addon loads and runs alone and together. One stress case is not safe under
 | `addons/planchette/` | Spirit boards that spell any word: 12 styles, 4 layouts, 48 boards, a reading your game acts on | 48 | in this collection and in the [Soothsay](https://csaf.itch.io/soothsay-godot) volume |
 | `addons/reef/` | Reefs grown on your own TileMapLayer: 12 families in 4 waters, 48 presets, swaying on one current, cut to the open water | 48 | [its page](https://csaf.itch.io/reef-godot) |
 | `addons/worlds/` | World maps generated from a seed: rivers, kingdoms, cities, roads and names, 48 styles | 48 | [its page](https://csaf.itch.io/worlds-godot) |
+| `addons/overworlds/` | Level select maps generated from a seed: trails, run charts, islands and hubs, paths that ink in, 48 styles | 48 | [its page](https://csaf.itch.io/overworlds-godot) |
 
-That is **2,231 presets** in all. Each addon's full preset list and every parameter are in `docs/<name>/Readme_for_Users.md`.
+That is **2,279 presets** in all. Each addon's full preset list and every parameter are in `docs/<name>/Readme_for_Users.md`.
 
 ## New packs
 
