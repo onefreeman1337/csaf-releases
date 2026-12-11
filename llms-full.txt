@@ -1,12 +1,12 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 975 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 976 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-11T07:36:04.395Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-11T07:46:25.149Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
-Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 114 products.
+Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 115 products.
 
 ### Free 16x16 Platformer Tileset: Verdant Side Sampler
 
@@ -797,6 +797,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/verdant-iso-halls-and-homes · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-iso-halls-and-homes/ · Paid · Engines: Tiled, Godot
 
 Want the whole set? Verdant Iso Halls and Homes is 534 isometric pixel art tiles on a 64x32 grid for Godot 4 and Tiled: 9 furnished rooms from 3 Verdant Iso packs.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Verdant Iso Town: 156 Isometric Medieval Town Tiles
+
+Store: https://csaf.itch.io/verdant-iso-town · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-iso-town/ · Paid · Engines: Tiled, Godot
+
+Want the whole set? Verdant Iso Town is 156 isometric pixel art tiles on a 64x32 grid for Godot 4 and Tiled: houses, a castle and a market.
 
 AI disclosure: AI Assisted, Code, Graphics
 
