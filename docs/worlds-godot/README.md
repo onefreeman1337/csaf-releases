@@ -5,7 +5,8 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Worlds: 48 World Map Styles for Godot 4  
 **Engine:** Godot 4.7.2 addon packs (Tools/godot, GDScript + .gdshader, 2D-first): Line A1 VFX and shader packs of 40+ runtime-computed presets with exported parameters, compiling under BOTH Forward+ and Compatibility; Line A2 ports of CSAF's SOLD RPG Maker winners (sigil-core, wrack, jigsaw); Line B Chronicle's systems re-shipped with their designed look after the JRPG has played them (M1). PROVEN by Kernel/godot/gd_gate.js (headless import + --check-only parse + demo run, then every preset photographed WINDOWED under forward_plus and gl_compatibility against an empty-stage control, two visibility instruments, dedupe.js + a pixel-level pair check, raw-source, docs, no .godot cache; the agent then LOOKS). See Wings/Godot/CLAUDE.md.  
-**Docs published:** 2026-12-08
+**Store page:** https://csaf.itch.io/worlds-godot  
+**Docs published:** 2026-12-11
 
 
 ---
@@ -93,9 +94,9 @@ whole map follows. A style is not tied to its preview world: any style draws any
 - `runestone` Runestone: the world cut into grey stone: carved coasts and borders, grey-green lands in shadow. Preview world: seed 179, continent.
 - `monastery_fresco` Monastery Fresco: terracotta lands and a faded blue sea on cracked plaster, towers and ribbons. Preview world: seed 47, continent.
 - `sailing_age_chart` Sailing Age Chart: sixteen rhumb lines over open parchment, a big rose, banded kingdoms and a sea serpent. Preview world: seed 59, continent.
-- `wax_sealed_letter` Wax Sealed Letter: a folded, stained letter: hatched land, red dashed borders, a large italic hand. Preview world: seed 5, pangaea.
+- `wax_sealed_letter` Wax Sealed Letter: a folded, stained letter: hatched land, red dashed borders, a large italic hand. Preview world: seed 197, twin continents.
 - `tapestry` Tapestry: a stitched hanging: mustard lands on a deep blue sea, board-coloured kingdoms, a rope border. Preview world: seed 53, archipelago.
-- `gilt_globe` Gilt Globe: the world wrapped on a lit sphere with a graticule, gilt-ringed. Preview world: seed 59, continent, square.
+- `gilt_globe` Gilt Globe: the world wrapped on a lit sphere with a graticule, gilt-ringed. Preview world: seed 193, archipelago, square.
 
 **Strategy** (12)
 
@@ -103,18 +104,18 @@ whole map follows. A style is not tied to its preview world: any style draws any
 - `war_room_pins` War Room Pins: red string from pin to pin across a washed map on a squared grid. Preview world: seed 83, twin continents.
 - `hex_campaign` Hex Campaign: a hex grid over flat biome colours, banded kingdoms, board tokens for cities. Preview world: seed 97, inland sea.
 - `grand_strategy` Grand Strategy: heavy board fills over muted terrain, a dark banded ocean, big realm names. Preview world: seed 79, twin continents.
-- `tabletop_felt` Tabletop Felt: lands cut from card on a green felt table, banded kingdoms, coloured tokens. Preview world: seed 83, twin continents.
+- `tabletop_felt` Tabletop Felt: lands cut from card on a green felt table, banded kingdoms, coloured tokens. Preview world: seed 211, isles.
 - `conquest_primaries` Conquest Primaries: bright primary kingdoms, thick black borders, a vivid blue sea, nothing else. Preview world: seed 97, inland sea.
 - `chess_wood_inlay` Chess Wood Inlay: maple lands inlaid in a walnut sea, wood-toned kingdoms, a rope frame. Preview world: seed 71, pangaea.
 - `blueprint_ops` Blueprint Ops: white linework on blueprint blue, hatched sectors, a plan title block. Preview world: seed 83, twin continents.
 - `trench_map` Trench Map: contours on squared buff paper, red dash-dot fronts, a survey sheet title. Preview world: seed 97, inland sea.
 - `siege_planner` Siege Planner: dark aged parchment, hatched sectors, red ribbon borders, towers and cased roads. Preview world: seed 71, pangaea.
 - `conquest_card` Conquest Card: vivid kingdoms on black, white borders, coloured tokens and a gilded card frame. Preview world: seed 83, twin continents.
-- `diplomacy_board` Diplomacy Board: soft treaty colours, double borders, atlas cities, a quiet four-point star. Preview world: seed 97, inland sea.
+- `diplomacy_board` Diplomacy Board: soft treaty colours, double borders, atlas cities, a quiet four-point star. Preview world: seed 199, continent.
 
 **Far worlds** (12)
 
-- `planetary_globe` Planetary Globe: a rust-red planet on a lit sphere, layer-tinted highlands, a survey graticule. Preview world: seed 113, continent, square.
+- `planetary_globe` Planetary Globe: a rust-red planet on a lit sphere, layer-tinted highlands, a survey graticule. Preview world: seed 191, isles, square.
 - `orbital_scan` Orbital Scan: green phosphor outlines on a terminal, a radar sweep, scanlines. Preview world: seed 101, archipelago.
 - `holographic_table` Holographic Table: cyan glowing coasts and routes over a dark star field, a hex lattice, bloom. Preview world: seed 131, isles.
 - `infernal_realm` Infernal Realm: scorched black lands, glowing lava rivers and ember borders on a blood sea. Preview world: seed 157, twin continents.
@@ -238,6 +239,22 @@ whole map follows. A style is not tied to its preview world: any style draws any
 - `finish_amount` (0.0 to 1.0)
 - `wobble` (0.0 to 1.0): Hand-drawn wobble on lettering.
 - `seed`
+
+## Changes in 1.1.0
+
+- The inland sea is an off-centre lake with a wobbled rim, a strait out to the open sea and, on some seeds, an island in it
+  (it was a round lake inside a ring of land). An `INLAND_SEA` world from a 1.0.0 seed comes out with a different shape.
+  Worlds of the other five shapes keep the same land, rivers, kingdoms and cities.
+- A generated name word is refused when it spells one of about 800 plain English words ("Full", "Heart", "Skin"), and so is
+  a town or port name built on one ("Trashbury"): `WorldsNames.PLAIN_WORDS`, beside the existing blocked list (add your
+  own). Most 1.0.0 seeds now name some places differently (43 of the 60 test worlds of the other five shapes); their
+  land, rivers, kingdoms and cities stay the same.
+- Names keep more room: a kingdom name keeps clear of the capitals' names above and below it, names keep a gap at their
+  corners too, and no name sits within a letter and a half of the title, the rose or the scale bar. A kingdom name set on
+  two lines breaks evenly ("THE OFLOCK / REACH", never a lone "THE").
+- Snow is drawn with a crisp edge, and the sea's contour lines stop at the edge of the world instead of running to the frame.
+- Preview worlds or colours changed for seven styles: `runestone`, `pocket_gazetteer`, `planetary_globe`,
+  `gilt_globe`, `wax_sealed_letter`, `diplomacy_board`, `tabletop_felt`.
 
 ## Renderers
 
