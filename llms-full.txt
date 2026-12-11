@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 977 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 979 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-11T11:37:31.959Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-11T13:38:54.778Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -930,7 +930,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sprite packs
 
-Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 84 products.
+Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 85 products.
 
 ### 6 Free RPG Maker Character Sprites: Hearthhands Sampler
 
@@ -1385,6 +1385,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/neonward-gangs-corp-security-machines · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/neonward-gangs-corp-security-machines/ · Paid
 
 Want the whole set? Nine top-down cyberpunk pixel art enemies for Godot 4, RPG Maker MZ or any engine that reads PNG sprite sheets.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Orbital 01: 10 Space Station Crew NPC Sprites at Work
+
+Store: https://csaf.itch.io/orbital-01-station-crew-at-work · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/orbital-01-station-crew-at-work/ · Paid · Engines: Godot
+
+Want the whole set? Orbital 01 is 10 sci-fi space station crew NPC sprites for RPG Maker MZ, Godot 4 or any engine, each with an idle, a walk and a job loop in four directions.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2626,7 +2634,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 71 products.
+Game music packs. Formats and track counts are stated on each store page. 72 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -3177,6 +3185,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/wayfarer · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/wayfarer/ · Paid
 
 Want the whole set? Wayfarer is a 42 track JRPG overworld and travel music pack for RPG Maker MZ, Godot, Unity, GameMaker or any engine, as OGG plus editable MIDI.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Wild Encounter: 51 Monster Taming RPG Music Tracks
+
+Store: https://csaf.itch.io/wild-encounter · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/wild-encounter/ · Paid
+
+Want the whole set? Wild Encounter is 51 royalty free music tracks for monster taming and creature collector RPGs in Godot, Unity, GameMaker or RPG Maker.
 
 AI disclosure: AI Assisted, Code, Graphics
 
