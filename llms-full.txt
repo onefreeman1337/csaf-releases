@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 974 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 975 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-11T04:53:02.931Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-11T05:04:47.243Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -922,7 +922,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sprite packs
 
-Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 83 products.
+Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 84 products.
 
 ### 6 Free RPG Maker Character Sprites: Hearthhands Sampler
 
@@ -1449,6 +1449,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/streetlight-01-modern-townsfolk · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/streetlight-01-modern-townsfolk/ · Paid
 
 Want the whole set? Ten present day townsfolk sprites for a modern top down game in RPG Maker MZ, Godot 4 or any engine.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Teahouse Lane 01: 10 East Asian NPC Sprites at Work
+
+Store: https://csaf.itch.io/teahouse-lane-01-townsfolk-at-work · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/teahouse-lane-01-townsfolk-at-work/ · Paid
+
+Want the whole set? Teahouse Lane 01 is 10 East Asian townsfolk NPC sprites for RPG Maker MZ, Godot 4 or any engine, each with an idle, a walk and a job loop in four directions.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3792,7 +3800,7 @@ Lucidity is 3 RPG Maker MZ plugins for horror games: one sanity value, 5 tiers i
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### MZ Plugin Library: 172 RPG Maker MZ Plugins + Every New One
+### MZ Plugin Library: 173 RPG Maker MZ Plugins + Every New One
 
 Store: https://csaf.itch.io/mz-plugin-library · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-plugin-library/ · Paid · Engines: RPG Maker
 
