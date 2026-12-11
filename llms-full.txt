@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 976 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 977 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-11T07:46:25.149Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-11T11:37:31.959Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -1444,7 +1444,7 @@ Store: https://csaf.itch.io/sparkfall-02-game-feel · Our page: https://onefreem
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Sprite Library: 77 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One
+### Sprite Library: 78 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One
 
 Store: https://csaf.itch.io/sprite-library · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/sprite-library/ · Paid
 
@@ -2626,7 +2626,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 70 products.
+Game music packs. Formats and track counts are stated on each store page. 71 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -2881,6 +2881,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/ironmarch · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/ironmarch/ · Paid
 
 Ironmarch is a 42 track RPG battle music pack for RPG Maker MZ, Godot and Unity: OGG plus editable MIDI, loop tagged, with four full tracks free.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Jackpot Floor: 50 Casino and Slot Machine Music Tracks
+
+Store: https://csaf.itch.io/jackpot-floor · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/jackpot-floor/ · Paid
+
+Want the whole set? Jackpot Floor is 50 royalty free music tracks for casino, slot machine and card table games in Godot, Unity, GameMaker or RPG Maker.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -7796,7 +7804,7 @@ Want the whole set? Plaguewick is also sold on the Greyhollow page, together wit
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Character Library: 37 Low Poly Packs + Every New One
+### PSX Character Library: 38 Low Poly Packs + Every New One
 
 Store: https://csaf.itch.io/psx-character-library · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/psx-character-library/ · Paid · Engines: Blender
 
@@ -7804,11 +7812,11 @@ Every new pack we release is added here on its launch day, free for everyone who
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Characters Sampler: 37 Free Low Poly 3D Characters
+### PSX Characters Sampler: 38 Free 3D Low Poly Characters
 
 Store: https://csaf.itch.io/psx-characters-sampler · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/psx-characters-sampler/ · Free · pay what you want · Engines: Blender
 
-Want them all? PSX Characters Sampler is 37 free low poly PS1 style 3D characters for Godot 4, Unity and Unreal, each rigged with 45 animation clips.
+38 free low poly characters in the PS1 style, rigged and animated, one from every pack in the PSX Character Library. Want them all?
 
 AI disclosure: AI Assisted, Code, Graphics
 
