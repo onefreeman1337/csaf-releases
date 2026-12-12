@@ -2,7 +2,7 @@
 
 > Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 995 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-12T17:43:57.033Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-12T17:50:06.278Z. Site: https://csassetfactory.com/
 
 ## Tilesets
 
@@ -4820,14 +4820,6 @@ Grimoire is a spell and casting system for GameMaker that draws 8,064 distinct s
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Halation: 80 Lens Flare Designs for GameMaker
-
-Store: https://csaf.itch.io/halation-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/halation-gamemaker/ · Paid · Engines: GameMaker
-
-Want the whole set? Halation is a lens flare system for GameMaker 2024.14 with 80 designs: 8 lens kits by 10 light kinds, every ghost, spike and ring drawn in pure GML.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Haversack: 48 Container Grid Inventory for GameMaker
 
 Store: https://csaf.itch.io/haversack-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/haversack-gamemaker/ · Paid · Engines: GameMaker
@@ -5091,6 +5083,14 @@ Store: https://csaf.itch.io/scales-gamemaker · Our page: https://csassetfactory
 Want the whole set? Sit your player at a money-changer's counter and give them a weighing puzzle on a brass balance: find the false coin in a hoard in the fewest weighings, or weigh out an exact order with a box of weights.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
+
+### SFX Maker: Free Sound Effect Generator, 24 Types
+
+Store: https://csaf.itch.io/halation-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/halation-gamemaker/ · Paid · free browser demo on the page
+
+SFX Maker is a free sound effect generator that runs in your browser: 6 families, 24 types, and every sound you make downloads as a WAV for any game engine.
+
+AI disclosure: AI Assisted, Code, Graphics
 
 ### Shoal: Fishing System and Drawn Fish for GameMaker
 
