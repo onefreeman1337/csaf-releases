@@ -5,23 +5,166 @@
 <meta name="robots" content="index,follow">
 <meta name="google-site-verification" content="DmtP3MujLoyFralogkwwKEvyVT47SNuVTBnhyxePcLk">
 <link rel="canonical" href="https://csassetfactory.com/unreal-engine-plugins/level-surgeon/">
-<meta property="og:title" content="Project-Wide Level Surgeon — UE5 bulk actor editing across every map · CSAF"><meta property="og:description" content="Your bulk edit stops at the edge of the level you have open. Property Matrix edits the current selection. Replace Selected Actors With replaces the..."><meta property="og:url" content="https://csassetfactory.com/unreal-engine-plugins/level-surgeon/"><meta property="og:type" content="website"><meta property="og:image" content="https://csassetfactory.com/brand/csaf_banner.png"><meta name="twitter:card" content="summary_large_image">
-<style>body{font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:860px;margin:0 auto;padding:24px 18px 60px;color:#1d1f24;background:#fbfaf7}
-a{color:#1a5fb4}h1{font-size:28px;margin:0 0 6px}h2{font-size:22px;margin:40px 0 4px;border-bottom:2px solid #e2ded3;padding-bottom:4px}
-h3{font-size:17px;margin:20px 0 2px}p{margin:4px 0}.meta{font-size:13px;color:#5b5e66}.lede{color:#3b3e45}nav a{margin-right:12px;white-space:nowrap}
-.ai{font-size:14px;background:#f1eee6;padding:10px 12px;border-radius:6px;margin:14px 0}footer{margin-top:48px;font-size:13px;color:#5b5e66}</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Project-Wide Level Surgeon — UE5 bulk actor editing across every map","description":"Your bulk edit stops at the edge of the level you have open. Property Matrix edits the current selection. Replace Selected Actors With replaces the current selection. Both are good tools. Both end at the map boundary. So when the lighting standard changes and every point light in the project needs a different unit, or the placeholder Blueprint finally gets its real version, somebody writes a throwaway Python script. Then somebody writes another one next month, and nobody reviews either. Project-Wide Level Surgeon gives those operations project scope, a preview you can hand to somebody, and an undo. Three operations, every map SET — write a named property on every matched actor. -Property=PointLightComponent.Intensity -Value=4400.0 SWAP — replace every matched actor with another class. Keeps the object name, so soft references and level scripts still resolve. Keeps transform, label, folder, tags and attachments. Carries every actor-level property that exists on both classes with the same name and type. The engine's own replace does none of that. MARK — add and strip actor tags, move actors between editor folders, across the whole project. It previews first. Always.","url":"https://csassetfactory.com/unreal-engine-plugins/level-surgeon/","sameAs":["https://csaf.itch.io/level-surgeon"],"author":{"@type":"Organization","name":"Core Systems Asset Factory"},"publisher":{"@type":"Organization","name":"Core Systems Asset Factory"},"isAccessibleForFree":false,"inLanguage":"en","applicationCategory":"DeveloperApplication","keywords":"Automation, Game engine, Level Editor, pipeline, plugin, sourcecode, tool, ue5, unreal, Unreal Engine"}</script>
-</head><body>
-<article><header><p class="meta"><a href="../../">CSAF catalogue</a> · <a href="../">Unreal Engine 5 plugins</a></p><h1>Project-Wide Level Surgeon — UE5 bulk actor editing across every map</h1><p class="lede">An Unreal Engine 5 plugin from Core Systems Asset Factory. Made with Unreal Engine. Paid.</p></header>
-<p>Project-Wide Level Surgeon — UE5 bulk actor editing across every map is an Unreal Engine 5 plugin for Unreal Engine, paid.</p>
-<p>Its title or description names Unreal Engine 5.</p>
-<p>Your bulk edit stops at the edge of the level you have open. Property Matrix edits the current selection. Replace Selected Actors With replaces the current selection. Both are good tools. Both end at the map boundary. So when the lighting standard changes and every point light in the project needs a different unit, or the placeholder Blueprint finally gets its real version, somebody writes a throwaway Python script.</p>
-<p>Then somebody writes another one next month, and nobody reviews either. Project-Wide Level Surgeon gives those operations project scope, a preview you can hand to somebody, and an undo. Three operations, every map SET — write a named property on every matched actor. -Property=PointLightComponent.Intensity -Value=4400.0 SWAP — replace every matched actor with another class.</p>
-<p>Keeps the object name, so soft references and level scripts still resolve. Keeps transform, label, folder, tags and attachments. Carries every actor-level property that exists on both classes with the same name and type. The engine's own replace does none of that. MARK — add and strip actor tags, move actors between editor folders, across the whole project. It previews first. Always.</p>
-<p class="meta">Tagged Automation, Game engine, Level Editor, pipeline, plugin, sourcecode, tool, ue5, unreal and Unreal Engine.</p>
+<meta property="og:title" content="Project-Wide Level Surgeon — UE5 bulk actor editing across every map · CSAF"><meta property="og:description" content="Your bulk edit stops at the edge of the level you have open. Property Matrix edits the current selection. Replace Selected Actors With replaces the..."><meta property="og:url" content="https://csassetfactory.com/unreal-engine-plugins/level-surgeon/"><meta property="og:type" content="website"><meta property="og:image" content="https://img.itch.zone/aW1nLzI5NTk5MTI3LnBuZw==/original/5jOGqz.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://img.itch.zone/aW1nLzI5NTk5MTI3LnBuZw==/original/5jOGqz.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="/brand/favicon-192.png"><link rel="apple-touch-icon" href="/brand/apple-touch-icon.png"><meta name="theme-color" content="#06090a">
+<link rel="stylesheet" href="../../assets/site.css"><link rel="alternate" type="application/atom+xml" title="New from Core Systems Asset Factory" href="../../feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Project-Wide Level Surgeon — UE5 bulk actor editing across every map","description":"Your bulk edit stops at the edge of the level you have open. Property Matrix edits the current selection. Replace Selected Actors With replaces the current selection. Both are good tools. Both end at the map boundary. So when the lighting standard changes and every point light in the project needs a different unit, or the placeholder Blueprint finally gets its real version, somebody writes a throwaway Python script. Then somebody writes another one next month, and nobody reviews either. Project-Wide Level Surgeon gives those operations project scope, a preview you can hand to somebody, and an undo. Three operations, every map SET — write a named property on every matched actor. -Property=PointLightComponent.Intensity -Value=4400.0 SWAP — replace every matched actor with another class. Keeps the object name, so soft references and level scripts still resolve. Keeps transform, label, folder, tags and attachments. Carries every actor-level property that exists on both classes with the same name and type. The engine's own replace does none of that. MARK — add and strip actor tags, move actors between editor folders, across the whole project. It previews first. Always.","url":"https://csassetfactory.com/unreal-engine-plugins/level-surgeon/","sameAs":["https://csaf.itch.io/level-surgeon"],"author":{"@type":"Organization","name":"Core Systems Asset Factory"},"publisher":{"@type":"Organization","name":"Core Systems Asset Factory"},"isAccessibleForFree":false,"inLanguage":"en","applicationCategory":"DeveloperApplication","keywords":"Automation, Game engine, Level Editor, pipeline, plugin, sourcecode, tool, ue5, unreal, Unreal Engine","image":"https://img.itch.zone/aW1nLzI5NTk5MTI3LnBuZw==/original/5jOGqz.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"CSAF catalogue","item":"https://csassetfactory.com/"},{"@type":"ListItem","position":2,"name":"Unreal Engine 5 plugins","item":"https://csassetfactory.com/unreal-engine-plugins/"},{"@type":"ListItem","position":3,"name":"Project-Wide Level Surgeon — UE5 bulk actor editing across every map","item":"https://csassetfactory.com/unreal-engine-plugins/level-surgeon/"}]}]}</script>
+</head><body class="p prodp">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="top-in"><a class="brand" href="../../" aria-label="Core Systems Asset Factory home"><img src="../../brand/csaf_mark.png" alt="" width="30" height="30"><span>CSAF</span></a><button class="menu" type="button" aria-expanded="false" aria-controls="topnav">Menu</button><nav id="topnav" aria-label="Main"><a href="../../#libraries">Libraries</a><a href="../../free-game-assets-and-games/">Free</a><a href="../../tools/">Free tools</a><a href="../../tilesets/">Tilesets</a><a href="../../sprite-packs/">Sprites</a><a href="../../3d-models/">3D</a><a href="../../sound-effects/">Sound</a><a href="../../game-music/">Music</a><a href="../../rpg-maker-mz-plugins/">Plugins</a><a href="../../ui-kits/">UI kits</a><a href="../../commissions/">Commissions</a></nav><form class="tsearch" role="search" hidden data-root="../../"><label class="vh" for="tq">Search the catalogue</label><input id="tq" type="search" name="q" placeholder="Search packs, plugins, games" autocomplete="off"><ul class="sr"></ul></form></div></header>
+<main id="main">
+<article>
+<p class="crumbs"><a href="../../">CSAF catalogue</a> › <a href="../">Unreal Engine 5 plugins</a> › <span aria-current="page">Project-Wide Level Surgeon — UE5 bulk actor editing across every map</span></p>
+<div class="prod"><figure class="cover"><a class="zoom" href="https://img.itch.zone/aW1nLzI5NTk5MTI3LnBuZw==/original/5jOGqz.png"><img src="https://img.itch.zone/aW1nLzI5NTk5MTI3LnBuZw==/original/5jOGqz.png" alt="Cover image of Project-Wide Level Surgeon — UE5 bulk actor editing across every map, an Unreal Engine 5 plugin" width="630" height="500" fetchpriority="high"></a></figure>
+<header class="info"><h1><span class="nm">Project-Wide Level Surgeon</span><span class="vh"> — </span><span class="sub">UE5 bulk actor editing across every map</span></h1><p class="lede">Project-Wide Level Surgeon is a paid Unreal Engine 5 plugin by Core Systems Asset Factory.</p>
+<p class="pills"><span class="pill paid">Paid</span> <span class="pill">Unreal Engine</span></p>
+<p><a class="btn pri big" href="https://csaf.itch.io/level-surgeon" rel="noopener">Get it on itch.io</a></p>
+<p class="meta">Files, screenshots and the full description are on the store page.</p>
+</header></div>
+<div class="prose lead"><p>Your bulk edit stops at the edge of the level you have open. Property Matrix edits the current selection.</p></div>
+<div class="gallery"><a class="zoom" href="g-f944a72526ee.webp"><img src="g-f944a72526ee.webp" alt="Project-Wide Level Surgeon, picture 1: the verdict" width="560" height="268" loading="lazy" decoding="async"></a><a class="zoom" href="g-f51d96174877.webp"><img src="g-f51d96174877.webp" alt="Project-Wide Level Surgeon, picture 2: reach across the project" width="560" height="194" loading="lazy" decoding="async"></a><a class="zoom" href="g-20432fe5bd2a.webp"><img src="g-20432fe5bd2a.webp" alt="Project-Wide Level Surgeon, picture 3: was and is" width="560" height="236" loading="lazy" decoding="async"></a><a class="zoom" href="g-52ca571bb9d0.webp"><img src="g-52ca571bb9d0.webp" alt="Project-Wide Level Surgeon, picture 4: refused by name" width="560" height="164" loading="lazy" decoding="async"></a></div>
+<div class="prose"><p class="meta">Tagged Automation, Game engine, Level Editor, pipeline, plugin, sourcecode, tool, ue5, unreal and Unreal Engine.</p></div>
 <p class="ai"><strong>AI disclosure</strong>, as the store page states it: AI Assisted, Code, Graphics</p>
-<p><strong>Paid</strong> · <a href="https://csaf.itch.io/level-surgeon" rel="noopener">Get it on itch.io</a>. Files, screenshots and the full description are on the store page.</p>
+<section id="documentation" class="doc"><h2>Documentation</h2>
+<p class="meta">From the Readme that ships in the download: Project-Wide Level Surgeon.</p>
+<p><strong>Bulk actor editing that does not stop at the map boundary.</strong></p>
+<p>Unreal's Property Matrix edits the current selection. <em>Replace Selected Actors With</em> replaces the current selection. Both are excellent, and both end at the edge of the level you have open. A team with 240 maps that needs one property set on every instance of a class, everywhere, writes a throwaway Python script — and then writes another one next month.</p>
+<p>Level Surgeon takes those operations and gives them project scope, a preview you can hand to somebody, and an undo.</p>
+<h3>Install</h3>
+<ol><li>Copy the <code>LevelSurgeon</code> folder into your project's <code>Plugins/</code> folder.</li><li>Open the project. The plugin is enabled by default.</li><li>Confirm it loaded: <strong>Edit → Plugins → Editor</strong>, search &quot;Level Surgeon&quot;.</li></ol>
+<p>Built and verified against <strong>Unreal Engine 5.8 on Windows</strong>. That is the only engine this build has been compiled and run on, and it is the only one claimed.</p>
+<h3>Sixty seconds to your first run</h3>
+<p>Everything runs through one commandlet. <strong>The default mode writes nothing.</strong></p>
+<pre><code>&quot;C:\Program Files\Epic Games\UE_5.8\Engine\Binaries\Win64\UnrealEditor-Cmd.exe&quot; ^
+  &quot;D:\Projects\MyGame\MyGame.uproject&quot; -run=LevelSurgeon ^
+  -Class=/Script/Engine.PointLight -Property=PointLightComponent.IntensityUnits -Value=Candelas</code></pre>
+<p>That opens every map under <code>/Game</code>, finds every point light, and writes an HTML sheet to <code>MyGame/Saved/LevelSurgeon/</code>. <strong>No package is touched.</strong> Open the sheet, read it, then add <code>-Execute</code>.</p>
+<h3>The three operations</h3>
+<div class="tw"><table><thead><tr><th></th><th>What it does</th></tr></thead><tbody><tr><td><strong>SET</strong></td><td>Writes a named property on every matched actor. <code>-Property=Comp.Prop -Value=X</code></td></tr><tr><td><strong>SWAP</strong></td><td>Replaces every matched actor with another class, carrying properties across. <code>-SwapTo=&lt;class&gt;</code></td></tr><tr><td><strong>MARK</strong></td><td>Adds and strips actor tags, and moves actors between editor folders. <code>-AddTags=</code> <code>-RemoveTags=</code> <code>-Folder=</code></td></tr></tbody></table></div>
+<h4>SET</h4>
+<pre><code>-Class=/Game/Props/BP_Torch.BP_Torch_C -Property=PointLightComponent.Intensity -Value=4400.0</code></pre>
+<p><code>Component.Property</code> addresses a component; a bare <code>Property</code> addresses the actor. The component is matched by its name first and by its class second, so both <code>Barrel</code> and <code>StaticMeshComponent</code> work — and if two components share the class name, the tool refuses rather than guessing which barrel you meant.</p>
+<p>The value is the same text the details panel copies to your clipboard. Right-click any property → <strong>Copy</strong>, and paste it straight in.</p>
+<h4>SWAP</h4>
+<pre><code>-Class=/Game/Props/BP_Torch.BP_Torch_C -SwapTo=/Game/Props/BP_TorchV2.BP_TorchV2_C</code></pre>
+<p>The replacement keeps the original's <strong>object name</strong> (so soft references and level scripts still resolve), transform, editor label, folder, tags, the actor it was attached to and the socket, and every actor attached to it.</p>
+<p>It also carries every <strong>actor-level</strong> property that exists on <strong>both</strong> classes with the <strong>same name and the same type</strong> and whose value was not the class default. That is where a Blueprint's own variables live, which is the case this exists for. The engine's own <em>Replace Selected Actors With</em> does not do it at all.</p>
+<p><strong>What it does not carry:</strong> per-component property overrides. A value you changed on the old class's <code>StaticMeshComponent</code> is not copied onto the new class's, because the two components are different objects on different classes and matching them by name would be a guess. Every such value is still <strong>recorded in the undo journal</strong>, so a rollback restores it.</p>
+<p>Anything that cannot be carried is listed by name in the report, with the reason. <code>-NoMigrate</code> turns the property migration off entirely.</p>
+<h4>MARK</h4>
+<pre><code>-Class=/Script/Engine.StaticMeshActor -AddTags=Reviewed -RemoveTags=Blockout -Folder=/Props/Audited</code></pre>
+<h3>Choosing the actors</h3>
+<p>Every switch narrows, and they AND together.</p>
+<div class="tw"><table><thead><tr><th>Switch</th><th>Meaning</th></tr></thead><tbody><tr><td><code>-Class=</code></td><td>Class path or bare name. Blueprints: <code>/Game/BP/BP_Torch</code> and <code>/Game/BP/BP_Torch.BP_Torch_C</code> both work</td></tr><tr><td><code>-ExactClass</code></td><td>Do not include subclasses</td></tr><tr><td><code>-RequireTags=A+B</code></td><td>Actor must carry <strong>all</strong> of these</td></tr><tr><td><code>-ForbidTags=DoNotTouch</code></td><td>Actor must carry <strong>none</strong> of these</td></tr><tr><td><code>-NameContains=Torch</code></td><td>Substring of the actor's name <strong>or</strong> its editor label</td></tr><tr><td><code>-InFolder=/Props</code></td><td>Actor's editor folder must start with this</td></tr><tr><td><code>-Paths=/Game/Maps+/Game/Levels</code></td><td>Which content paths to search. Default: all of <code>/Game</code></td></tr></tbody></table></div>
+<p><strong>Give no conditions at all and the selector means every actor in every map.</strong> That is a legitimate thing to want, and the tool prints it in those words on the report rather than letting you find out afterwards. A <em>swap</em> may not use an unrestricted selector — that one is refused outright.</p>
+<p><code>-ForbidTags</code> is the switch worth adopting as a habit. Tag the handful of actors nobody may touch <code>DoNotTouch</code>, forbid it in every recipe, and the project defends itself.</p>
+<h3>Recipes: the operation as a file</h3>
+<p>Everything above can live in a JSON file that sits in your repository, diffs in code review, and runs identically on a designer's machine and on the build server.</p>
+<pre><code>-Recipe=Tools/LevelRecipes/torches_v2.json</code></pre>
+<pre><code>{
+  &quot;name&quot;: &quot;Torches to the new Blueprint&quot;,
+  &quot;operation&quot;: &quot;swap&quot;,
+  &quot;select&quot;: {
+    &quot;class&quot;: &quot;/Game/Props/BP_Torch.BP_Torch_C&quot;,
+    &quot;includeSubclasses&quot;: true,
+    &quot;requireTags&quot;: [ &quot;Set_Dressing&quot; ],
+    &quot;forbidTags&quot;: [ &quot;DoNotTouch&quot; ],
+    &quot;folder&quot;: &quot;/Props/Lighting&quot;,
+    &quot;where&quot;: [
+      { &quot;property&quot;: &quot;PointLightComponent.Intensity&quot;, &quot;equals&quot;: &quot;1200.000000&quot; }
+    ]
+  },
+  &quot;swap&quot;: { &quot;to&quot;: &quot;/Game/Props/BP_TorchV2.BP_TorchV2_C&quot;, &quot;migrateProperties&quot;: true }
+}</code></pre>
+<p>The other two shapes:</p>
+<pre><code>{ &quot;operation&quot;: &quot;set&quot;,  &quot;select&quot;: { &quot;class&quot;: &quot;/Script/Engine.PointLight&quot; },
+  &quot;set&quot;:  { &quot;property&quot;: &quot;PointLightComponent.Intensity&quot;, &quot;value&quot;: &quot;4400.0&quot; } }
+
+{ &quot;operation&quot;: &quot;mark&quot;, &quot;select&quot;: { &quot;nameContains&quot;: &quot;Placeholder&quot; },
+  &quot;mark&quot;: { &quot;addTags&quot;: [ &quot;Blockout&quot; ], &quot;removeTags&quot;: [ &quot;Final&quot; ], &quot;folder&quot;: &quot;/Blockout&quot; } }</code></pre>
+<p>A file may hold a <strong>single object or an array of them</strong>, run in order. If any entry fails to parse, <strong>the whole file is refused</strong> — nothing runs. A half-understood recipe must not be allowed to write to a project.</p>
+<p><code>&quot;where&quot;</code> compares the property's current value as text, in the same grammar <code>&quot;value&quot;</code> uses. Copy a value out of a report and paste it into a condition.</p>
+<h3>The preview, and the two switches</h3>
+<pre><code>(default)   Reads the project. Writes the report. Touches no package.
+-Execute    Applies it, checks out of revision control, and saves.</code></pre>
+<p>The preview and the write are <strong>the same code path</strong>. <code>-Execute</code> is read at exactly one place per operation, the statement before the value changes. Everything above it — matching, resolving, reading the current value, deciding the new one, classifying refusals — runs identically either way. The dry run is not a simulation of the write; it is the write, stopped one statement short.</p>
+<h3>Undo</h3>
+<p>Every run that writes also writes a journal to <code>Saved/LevelSurgeon/LevelSurgeon-&lt;runid&gt;.json</code>, <strong>before</strong> the packages are saved. If the editor dies half way through 240 maps, the journal already covers the maps that got written.</p>
+<pre><code>-Rollback=Saved/LevelSurgeon/LevelSurgeon-20260828-041500.json            preview the undo
+-Rollback=Saved/LevelSurgeon/LevelSurgeon-20260828-041500.json -Execute   undo it</code></pre>
+<p>Rollback is the same replacement code the swap uses, run in the other direction, and it replays the journal <strong>backwards</strong> so two changes to one actor unmake in the right order. For a swap it restores the original class <strong>and</strong> every authored value recorded before the swap, including the ones the new class had no property for.</p>
+<p>An actor that was renamed, deleted or re-swapped by somebody else since the run is reported as stale and left alone. Delete the journal and you lose the ability to roll back.</p>
+<h3>World Partition and One File Per Actor</h3>
+<p>A commandlet that reads <code>ULevel::Actors</code> sees an <strong>empty level</strong> on a World Partition map — every actor lives in its own package and nothing puts them in the level until streaming does. Tools that do not know this report &quot;0 actors&quot; over an open-world project and call it clean.</p>
+<p>Level Surgeon reads the external actor packages directly. <strong>SET and MARK work normally on partitioned maps.</strong> The report flags each one and says how many actor packages it opened.</p>
+<p><strong>SWAP is refused on partitioned maps</strong>, by name, in the report. Spawning into a One File Per Actor level re-derives the actor's package, and that path is not one this tool will take on your project without having proven it. It is not silently skipped, and it is not attempted.</p>
+<h3>Revision control</h3>
+<p>When revision control is configured, every package is checked out before it is written, and the report says how many files were checked out and names any that failed. A file that will not check out is usually checked out by somebody else, which is the single most useful thing a project-wide run can tell you.</p>
+<p>With no revision control configured, files are written directly, and the report says that too.</p>
+<h3>In CI</h3>
+<p>The exit code is the gate.</p>
+<div class="tw"><table><thead><tr><th>Code</th><th>Meaning</th></tr></thead><tbody><tr><td><code>0</code></td><td>Nothing to change</td></tr><tr><td><code>1</code></td><td>Changes found (preview) or made (<code>-Execute</code>)</td></tr><tr><td><code>2</code></td><td>The run failed</td></tr><tr><td><code>3</code></td><td>The arguments could not be used</td></tr></tbody></table></div>
+<p>So a standards check on a pull request is a preview run that must exit 0:</p>
+<pre><code>UnrealEditor-Cmd.exe MyGame.uproject -run=LevelSurgeon -Recipe=Tools/LevelRecipes/lighting_standard.json
+if errorlevel 1 exit /b 1</code></pre>
+<p>Point <code>-Out=</code> at your artefact directory and the HTML sheet attaches to the build.</p>
+<h3>Reading the report</h3>
+<p>The sheet's spine is the <strong>reach profile</strong>: one column per map opened, height by how many changes landed there, and every map the run did <em>not</em> reach still drawn as a flat tick. It answers &quot;how far did this go&quot; before you read a number.</p>
+<p>Colour carries <strong>mode</strong>, everywhere on the page:</p>
+<ul><li><strong>teal</strong> — planned, nothing written</li><li><strong>green</strong> — written to disk</li><li><strong>violet</strong> — a rollback</li><li><strong>red</strong> — refused by name</li></ul>
+<p>Every actor the selector matched and the operation declined appears under <strong>Refused, by name</strong>, with the reason, grouped. There are no silent skips: a skip you cannot see is indistinguishable from a bug.</p>
+<p>If nothing was examined, the sheet prints <strong>no verdict at all</strong> rather than a reassuring zero.</p>
+<h3>Every switch</h3>
+<pre><code>SCOPE
+  -Paths=/Game/Maps+/Game/Levels   Content paths to search. Default: all of /Game.
+
+THE OPERATION
+  -Recipe=&lt;file.json&gt;              A recipe, or an array of them run in order.
+  -Property=Comp.Prop -Value=X     SET that property on every matched actor.
+  -SwapTo=&lt;class path&gt;             SWAP every matched actor for that class.
+  -AddTags=A+B  -RemoveTags=C      MARK: add and strip actor tags.
+  -Folder=/Props/Audited           MARK: move matched actors to that editor folder.
+
+WHICH ACTORS
+  -Class=&lt;class path or name&gt;      Actors of this class. Required for a swap.
+  -ExactClass                      Do not include subclasses.
+  -RequireTags=A+B                 Actor must carry all of these tags.
+  -ForbidTags=DoNotTouch           Actor must carry none of these.
+  -NameContains=Torch              Substring of the actor name or its editor label.
+  -InFolder=/Props                 Actor's editor folder must start with this.
+
+WRITING
+  (default)                        PREVIEW. Reads the project, writes no package.
+  -Execute                         Apply, check out of revision control, and save.
+  -NoMigrate                       On a swap, do NOT carry matched properties across.
+
+UNDO
+  -Rollback=&lt;journal.json&gt;          Preview undoing a previous run.
+  -Rollback=&lt;journal.json&gt; -Execute Undo it.
+
+OUTPUT
+  -Out=&lt;directory&gt;                 Report and journal. Default: &lt;Project&gt;/Saved/LevelSurgeon.
+  -Help                            The usage text.</code></pre>
+<h3>Working habits worth adopting</h3>
+<ol><li><strong>Preview, read the sheet, then execute.</strong> The sheet is a reviewable artefact — attach it to the ticket.</li><li><strong>Run on a clean working tree</strong> and read the diff. A version-control diff is the one check that does not depend on this tool being right about itself.</li><li><strong>Keep recipes in the repository.</strong> The value of a recipe is that next month's identical job is a file somebody already reviewed.</li><li><strong>Tag what must not move</strong> <code>DoNotTouch</code> and forbid it everywhere.</li><li><strong>Narrow with <code>-Paths</code> while you are experimenting.</strong> One folder of maps is a fast loop; the whole project is not.</li></ol>
+<h3>When something does not work</h3>
+<p><strong>&quot;No maps were found.&quot;</strong> <code>-Paths</code> is wrong, or the asset registry had not finished. The report says which.</p>
+<p><strong>&quot;0 actors examined&quot; on an open-world map.</strong> The external actor packages could not be read. Check that the map's <code>__ExternalActors__</code> folders are present and that the registry finished scanning.</p>
+<p><strong>A property is &quot;not editable on a placed actor&quot;.</strong> It is transient, deprecated, read-only, or hidden from instances. Writing it would not survive a save, so it is refused rather than faked.</p>
+<p><strong>A value &quot;would not parse&quot;.</strong> Copy the value from the details panel — right-click the property → <strong>Copy</strong> — and paste it verbatim. The report shows the current value in exactly the grammar the tool expects.</p>
+<p><strong>A swap was refused on one map.</strong> That map uses One File Per Actor. See above.</p>
+<h3>Support</h3>
+<p class="meta">The full Readme ships in the download.</p></section>
 <p class="meta">Need something we do not make yet? <a href="https://csaf.itch.io/request-desk" rel="noopener">Post it on the Request Desk</a>. A request is a lead, not a promise.</p>
 </article>
-<footer><p>© 2026 Core Systems Asset Factory · Store: <a href="https://csaf.itch.io/">csaf.itch.io</a> · This catalogue is generated from the live store pages, last read 2026-12-12. Prices, files and full descriptions are on each store page.</p></footer>
+<section class="related"><h2>Related Unreal Engine 5 plugins</h2><div class="grid"><div><a class="th" href="../asset-recipes/" tabindex="-1"><img src="https://img.itch.zone/aW1nLzI5NjA1MjkyLnBuZw==/original/cOC%2FOQ.png" alt="Cover image of Asset Recipes, an Unreal Engine 5 plugin" width="630" height="500" loading="lazy" decoding="async"></a><h3><a href="../asset-recipes/">Asset Recipes</a></h3><p class="meta"><span class="pill paid">Paid</span></p></div>
+<div><a class="th" href="../datatable-merge/" tabindex="-1"><img src="https://img.itch.zone/aW1nLzI5NjAzNTc3LnBuZw==/original/IOqWy7.png" alt="Cover image of DataTable Merge — three-way CSV merge for Unreal DataTables, an Unreal Engine 5 plugin" width="630" height="500" loading="lazy" decoding="async"></a><h3><a href="../datatable-merge/">DataTable Merge — three-way CSV merge for Unreal DataTables</a></h3><p class="meta"><span class="pill paid">Paid</span></p></div>
+<div><a class="th" href="../level-instance-forge/" tabindex="-1"><img src="https://img.itch.zone/aW1nLzI5NzEwNjQ3LnBuZw==/original/d3Oj3V.png" alt="Cover image of Level Instance Forge for Unreal Engine 5, an Unreal Engine 5 plugin" width="630" height="500" loading="lazy" decoding="async"></a><h3><a href="../level-instance-forge/">Level Instance Forge for Unreal Engine 5</a></h3><p class="meta"><span class="pill paid">Paid</span></p></div>
+<div><a class="th" href="../niagara-bounds-solver/" tabindex="-1"><img src="https://img.itch.zone/aW1nLzI5NjY1NTU3LnBuZw==/original/Ff0%2Bwu.png" alt="Cover image of Niagara Bounds Solver: Fixed Bounds in Batch, Unreal Engine 5 Plugin, an Unreal Engine 5 plugin" width="630" height="500" loading="lazy" decoding="async"></a><h3><a href="../niagara-bounds-solver/">Niagara Bounds Solver: Fixed Bounds in Batch, Unreal Engine 5 Plugin</a></h3><p class="meta"><span class="pill paid">Paid</span></p></div>
+<div><a class="th" href="../override-rebinder/" tabindex="-1"><img src="https://img.itch.zone/aW1nLzI5NzAxMzE2LnBuZw==/original/ODCaAz.png" alt="Cover image of Override Rebinder for Unreal Engine 5, an Unreal Engine 5 plugin" width="630" height="500" loading="lazy" decoding="async"></a><h3><a href="../override-rebinder/">Override Rebinder for Unreal Engine 5</a></h3><p class="meta"><span class="pill paid">Paid</span></p></div>
+<div><a class="th" href="../plugin-cleaner/" tabindex="-1"><img src="https://img.itch.zone/aW1nLzI5MzA5MTU4LnBuZw==/original/h1sPat.png" alt="Cover image of Plugin Cleaner, an Unreal Engine 5 plugin" width="630" height="500" loading="lazy" decoding="async"></a><h3><a href="../plugin-cleaner/">Plugin Cleaner</a></h3><p class="meta"><span class="pill paid">Paid</span></p></div></div></section>
+<footer class="note"><p>Store: <a href="https://csaf.itch.io/">csaf.itch.io</a> · This catalogue is generated from the live store pages, last read 2026-12-12. Prices, files and full descriptions are on each store page.</p></footer>
+</main>
+<footer class="site"><div class="fgrid"><div class="fbrand"><img src="../../brand/csaf_mark.png" alt="" width="44" height="44"><p>Core Systems Asset Factory (CSAF) is a game development studio. It makes game assets, engine plugins and games.</p><p class="meta">Every CSAF product is made with AI.</p></div><div class="fcol"><p class="fh">Libraries</p><a href="../../tilesets/verdant-library/">Verdant Library</a><a href="../../sprite-packs/sprite-library/">Sprite Library</a><a href="../../sound-effects/sound-library/">Sound Library</a><a href="../../game-music/music-library/">Music Library</a><a href="../../rpg-maker-mz-plugins/mz-plugin-library/">MZ Plugin Library</a><a href="../../gamemaker-assets/gamemaker-library/">GameMaker Library</a><a href="../../games/games-library/">CSAF Games Library</a><a href="../../ui-kits/ui-kit-collection/">UI Kit Library</a><a href="../../godot-addons/godot-collection/">Godot Library</a><a href="../../3d-models/psx-character-library/">PSX Character Library</a></div><div class="fcol"><p class="fh">Browse</p><a href="../../tilesets/">Tilesets</a><a href="../../sprite-packs/">Sprite packs</a><a href="../../sound-effects/">Sound effect packs</a><a href="../../game-music/">Game music packs</a><a href="../../rpg-maker-mz-plugins/">RPG Maker MZ plugins</a><a href="../../gamemaker-assets/">GameMaker assets</a><a href="../../unity-editor-tools/">Unity editor tools</a><a href="../../unreal-engine-plugins/">Unreal Engine 5 plugins</a><a href="../../games/">Games</a><a href="../../free-browser-games/">Free browser games</a><a href="../../voice-packs/">Voice packs</a><a href="../../ui-kits/">UI kits</a><a href="../../godot-addons/">Godot 4 addons</a><a href="../../3d-models/">3D model packs</a></div><div class="fcol"><p class="fh">More</p><a href="../../free-game-assets-and-games/">Free downloads</a><a href="../../tools/">Free tools</a><a href="../../commissions/">Commissions</a><a href="../../studio/">The studio</a><a href="https://csaf.itch.io/request-desk" rel="noopener">Request Desk</a><a href="https://discord.gg/9Q83CBFUd7" rel="noopener">Discord</a><a href="https://csaf.itch.io/" rel="noopener">The store on itch.io</a><a href="../../privacy/">Privacy</a><a href="../../feed.xml">New releases feed</a><a href="../../llms.txt">llms.txt</a><a href="../../llms-full.txt">llms-full.txt</a><a href="../../sitemap.xml">Sitemap</a></div></div><p class="fine">© 2026 Core Systems Asset Factory</p></footer>
+<script src="../../assets/site.js" defer></script>
 </body></html>

@@ -1,28 +1,171 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Chimera Battle: Monster Type Chart and AI for RPG Maker MZ · CSAF</title>
-<meta name="description" content="Want the whole set? Chimera Battle is a creature battle plugin for RPG Maker MZ with 18 editable types, moves with PP, status effects and an AI that...">
+<meta name="description" content="Chimera Battle is a creature battle plugin for RPG Maker MZ with 18 editable types, moves with PP, status effects and an AI that reads the matchup. It...">
 <meta name="robots" content="index,follow">
 <meta name="google-site-verification" content="DmtP3MujLoyFralogkwwKEvyVT47SNuVTBnhyxePcLk">
 <link rel="canonical" href="https://csassetfactory.com/rpg-maker-mz-plugins/chimera-battle/">
-<meta property="og:title" content="Chimera Battle: Monster Type Chart and AI for RPG Maker MZ · CSAF"><meta property="og:description" content="Want the whole set? Chimera Battle is a creature battle plugin for RPG Maker MZ with 18 editable types, moves with PP, status effects and an AI that..."><meta property="og:url" content="https://csassetfactory.com/rpg-maker-mz-plugins/chimera-battle/"><meta property="og:type" content="website"><meta property="og:image" content="https://csassetfactory.com/brand/csaf_banner.png"><meta name="twitter:card" content="summary_large_image">
-<style>body{font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:860px;margin:0 auto;padding:24px 18px 60px;color:#1d1f24;background:#fbfaf7}
-a{color:#1a5fb4}h1{font-size:28px;margin:0 0 6px}h2{font-size:22px;margin:40px 0 4px;border-bottom:2px solid #e2ded3;padding-bottom:4px}
-h3{font-size:17px;margin:20px 0 2px}p{margin:4px 0}.meta{font-size:13px;color:#5b5e66}.lede{color:#3b3e45}nav a{margin-right:12px;white-space:nowrap}
-.ai{font-size:14px;background:#f1eee6;padding:10px 12px;border-radius:6px;margin:14px 0}footer{margin-top:48px;font-size:13px;color:#5b5e66}</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Chimera Battle: Monster Type Chart and AI for RPG Maker MZ","description":"Want the whole set? Chimera Battle is a creature battle plugin for RPG Maker MZ with 18 editable types, moves with PP, status effects and an AI that reads the matchup. It works inside MZ's own battle system, and a skill you have not tagged is left alone. Use it in unlimited commercial or free games with no royalties. What is inside 3 plugin files · 18 types · 6 statuses · stat stages from minus 6 to plus 6 · 4 AI difficulties · RPG Maker MZ · raw source A type chart the player can see. Same type attack bonus, dual types and true immunities, with a live preview of the multiplier while the player picks a target. Moves with their own PP, per creature and separate from MP and TP. The skill list shows the type and PP 12/15 at a glance, with level up learnsets, four slot movesets and the forget a move prompt. Burn, poison, paralysis, sleep, freeze and confusion. Burn cuts physical attack only, and types grant immunity: a Fire creature cannot be burned. Stat stages bounded at x0.25 and x4, applied on top of what MZ already computed, so your traits, buffs and equipment still count. An AI that reads the matchup. Smart maximises expected damage; Expert also prefers the reliable knockout.","url":"https://csassetfactory.com/rpg-maker-mz-plugins/chimera-battle/","sameAs":["https://csaf.itch.io/chimera-battle"],"author":{"@type":"Organization","name":"Core Systems Asset Factory"},"publisher":{"@type":"Organization","name":"Core Systems Asset Factory"},"isAccessibleForFree":false,"inLanguage":"en","applicationCategory":"DeveloperApplication","keywords":"battle-system, Creature Collector, gamedev, javascript, JRPG, Monster Taming, plugin, RPG Maker, RPG Maker MZ, Turn-based"}</script>
-</head><body>
-<article><header><p class="meta"><a href="../../">CSAF catalogue</a> · <a href="../">RPG Maker MZ plugins</a></p><h1>Chimera Battle: Monster Type Chart and AI for RPG Maker MZ</h1><p class="lede">An RPG Maker MZ plugin from Core Systems Asset Factory. Made with RPG Maker. Paid.</p></header>
-<p>Chimera Battle: Monster Type Chart and AI for RPG Maker MZ is an RPG Maker MZ plugin for RPG Maker, paid.</p>
-<p>Its title or description names RPG Maker MZ.</p>
-<p>Want the whole set? Chimera Battle is a creature battle plugin for RPG Maker MZ with 18 editable types, moves with PP, status effects and an AI that reads the matchup. It works inside MZ's own battle system, and a skill you have not tagged is left alone. Use it in unlimited commercial or free games with no royalties.</p>
-<p>What is inside 3 plugin files · 18 types · 6 statuses · stat stages from minus 6 to plus 6 · 4 AI difficulties · RPG Maker MZ · raw source A type chart the player can see. Same type attack bonus, dual types and true immunities, with a live preview of the multiplier while the player picks a target. Moves with their own PP, per creature and separate from MP and TP.</p>
-<p>The skill list shows the type and PP 12/15 at a glance, with level up learnsets, four slot movesets and the forget a move prompt. Burn, poison, paralysis, sleep, freeze and confusion. Burn cuts physical attack only, and types grant immunity: a Fire creature cannot be burned. Stat stages bounded at x0.25 and x4, applied on top of what MZ already computed, so your traits, buffs and equipment still count.</p>
-<p>An AI that reads the matchup. Smart maximises expected damage; Expert also prefers the reliable knockout.</p>
-<p class="meta">Tagged battle-system, Creature Collector, gamedev, javascript, JRPG, Monster Taming, plugin, RPG Maker, RPG Maker MZ and Turn-based.</p>
+<meta property="og:title" content="Chimera Battle: Monster Type Chart and AI for RPG Maker MZ · CSAF"><meta property="og:description" content="Chimera Battle is a creature battle plugin for RPG Maker MZ with 18 editable types, moves with PP, status effects and an AI that reads the matchup. It..."><meta property="og:url" content="https://csassetfactory.com/rpg-maker-mz-plugins/chimera-battle/"><meta property="og:type" content="website"><meta property="og:image" content="https://img.itch.zone/aW1nLzI5MTk0MjIzLnBuZw==/original/Ztjtj0.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://img.itch.zone/aW1nLzI5MTk0MjIzLnBuZw==/original/Ztjtj0.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="/brand/favicon-192.png"><link rel="apple-touch-icon" href="/brand/apple-touch-icon.png"><meta name="theme-color" content="#06090a">
+<link rel="stylesheet" href="../../assets/site.css"><link rel="alternate" type="application/atom+xml" title="New from Core Systems Asset Factory" href="../../feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Chimera Battle: Monster Type Chart and AI for RPG Maker MZ","description":"Chimera Battle is a creature battle plugin for RPG Maker MZ with 18 editable types, moves with PP, status effects and an AI that reads the matchup. It works inside MZ's own battle system, and a skill you have not tagged is left alone. Use it in unlimited commercial or free games with no royalties. What is inside 3 plugin files · 18 types · 6 statuses · stat stages from minus 6 to plus 6 · 4 AI difficulties · RPG Maker MZ · raw source A type chart the player can see. Same type attack bonus, dual types and true immunities, with a live preview of the multiplier while the player picks a target. Moves with their own PP, per creature and separate from MP and TP. The skill list shows the type and PP 12/15 at a glance, with level up learnsets, four slot movesets and the forget a move prompt. Burn, poison, paralysis, sleep, freeze and confusion. Burn cuts physical attack only, and types grant immunity: a Fire creature cannot be burned. Stat stages bounded at x0.25 and x4, applied on top of what MZ already computed, so your traits, buffs and equipment still count. An AI that reads the matchup. Smart maximises expected damage; Expert also prefers the reliable knockout.","url":"https://csassetfactory.com/rpg-maker-mz-plugins/chimera-battle/","sameAs":["https://csaf.itch.io/chimera-battle"],"author":{"@type":"Organization","name":"Core Systems Asset Factory"},"publisher":{"@type":"Organization","name":"Core Systems Asset Factory"},"isAccessibleForFree":false,"inLanguage":"en","applicationCategory":"DeveloperApplication","keywords":"battle-system, Creature Collector, gamedev, javascript, JRPG, Monster Taming, plugin, RPG Maker, RPG Maker MZ, Turn-based","image":"https://img.itch.zone/aW1nLzI5MTk0MjIzLnBuZw==/original/Ztjtj0.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"CSAF catalogue","item":"https://csassetfactory.com/"},{"@type":"ListItem","position":2,"name":"RPG Maker MZ plugins","item":"https://csassetfactory.com/rpg-maker-mz-plugins/"},{"@type":"ListItem","position":3,"name":"Chimera Battle: Monster Type Chart and AI for RPG Maker MZ","item":"https://csassetfactory.com/rpg-maker-mz-plugins/chimera-battle/"}]}]}</script>
+</head><body class="p prodp">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="top-in"><a class="brand" href="../../" aria-label="Core Systems Asset Factory home"><img src="../../brand/csaf_mark.png" alt="" width="30" height="30"><span>CSAF</span></a><button class="menu" type="button" aria-expanded="false" aria-controls="topnav">Menu</button><nav id="topnav" aria-label="Main"><a href="../../#libraries">Libraries</a><a href="../../free-game-assets-and-games/">Free</a><a href="../../tools/">Free tools</a><a href="../../tilesets/">Tilesets</a><a href="../../sprite-packs/">Sprites</a><a href="../../3d-models/">3D</a><a href="../../sound-effects/">Sound</a><a href="../../game-music/">Music</a><a href="../../rpg-maker-mz-plugins/">Plugins</a><a href="../../ui-kits/">UI kits</a><a href="../../commissions/">Commissions</a></nav><form class="tsearch" role="search" hidden data-root="../../"><label class="vh" for="tq">Search the catalogue</label><input id="tq" type="search" name="q" placeholder="Search packs, plugins, games" autocomplete="off"><ul class="sr"></ul></form></div></header>
+<main id="main">
+<article>
+<p class="crumbs"><a href="../../">CSAF catalogue</a> › <a href="../">RPG Maker MZ plugins</a> › <span aria-current="page">Chimera Battle: Monster Type Chart and AI for RPG Maker MZ</span></p>
+<div class="prod"><figure class="cover"><a class="zoom" href="https://img.itch.zone/aW1nLzI5MTk0MjIzLnBuZw==/original/Ztjtj0.png"><img src="https://img.itch.zone/aW1nLzI5MTk0MjIzLnBuZw==/original/Ztjtj0.png" alt="Cover image of Chimera Battle: Monster Type Chart and AI for RPG Maker MZ, an RPG Maker MZ plugin" width="630" height="500" fetchpriority="high"></a></figure>
+<header class="info"><h1><span class="nm">Chimera Battle</span><span class="vh">: </span><span class="sub">Monster Type Chart and AI for RPG Maker MZ</span></h1><p class="lede">Chimera Battle is a paid RPG Maker MZ plugin by Core Systems Asset Factory.</p>
+<p class="pills"><span class="pill paid">Paid</span> <span class="pill">RPG Maker</span></p>
+<p><a class="btn pri big" href="https://csaf.itch.io/chimera-battle" rel="noopener">Get it on itch.io</a></p>
+<p class="meta">Files, screenshots and the full description are on the store page.</p>
+</header></div>
+<div class="prose lead"><p>Chimera Battle is a creature battle plugin for RPG Maker MZ with 18 editable types, moves with PP, status effects and an AI that reads the matchup. It works inside MZ's own battle system, and a skill you have not tagged is left alone.</p></div>
+<div class="gallery"><a class="zoom" href="g-47291f148fc7.webp"><img src="g-47291f148fc7.webp" alt="Chimera Battle, picture 1: super effective" width="560" height="428" loading="lazy" decoding="async"></a><a class="zoom" href="g-eded6ddb09fe.webp"><img src="g-eded6ddb09fe.webp" alt="Chimera Battle, picture 2: not very effective" width="560" height="428" loading="lazy" decoding="async"></a><a class="zoom" href="g-1be8578fada6.webp"><img src="g-1be8578fada6.webp" alt="Chimera Battle, picture 3: move list pp" width="560" height="428" loading="lazy" decoding="async"></a><a class="zoom" href="g-e7fbeac28127.webp"><img src="g-e7fbeac28127.webp" alt="Chimera Battle, picture 4: type chart reads" width="560" height="428" loading="lazy" decoding="async"></a></div>
+<div class="prose"><p class="meta">Tagged battle-system, Creature Collector, gamedev, javascript, JRPG, Monster Taming, plugin, RPG Maker, RPG Maker MZ and Turn-based.</p>
+<p class="libs">Whole sets of RPG Maker MZ plugins on one store page: <a href="../mz-plugin-library/">MZ Plugin Library</a>.</p></div>
 <p class="ai"><strong>AI disclosure</strong>, as the store page states it: AI Assisted, Code, Graphics</p>
-<p><strong>Paid</strong> · <a href="https://csaf.itch.io/chimera-battle" rel="noopener">Get it on itch.io</a>. Files, screenshots and the full description are on the store page.</p>
+<section id="documentation" class="doc"><h2>Documentation</h2>
+<p class="meta">From the Readme that ships in the download: Chimera Battle.</p>
+<p><strong>Type Matrix, Move Sets, Status Effects &amp; Battle AI for RPG Maker MZ</strong> Version 1.1.1</p>
+<p>Every creature-collector runs on the same four systems: a type chart the player learns to read, moves with limited uses, status effects that change how a fight is played, and an opponent that punishes a bad matchup. RPG Maker MZ ships none of them.</p>
+<p>Chimera Battle adds all four, without replacing RPG Maker's battle system and without touching a single skill you have already built.</p>
+<h3>1. The one promise</h3>
+<p><strong>A skill with no <code>&lt;chimera type:&gt;</code> notetag is left completely alone.</strong></p>
+<p>Install this into a finished project and no existing skill changes its damage by a single point. Nothing is replaced — every core method is extended through a saved original, the way plugins are supposed to co-operate. You opt each skill in, one notetag at a time.</p>
+<h3>2. Install</h3>
+<ol><li>Copy <code>js/plugins/ChimeraBattle.js</code>, <code>js/plugins/ChimeraBattleUI.js</code> and <code>js/plugins/CSAF_Theme.js</code> into your project's <code>js/plugins/</code> folder.</li><li>Open the Plugin Manager and add them, in this order:</li></ol>
+<pre><code>ChimeraCore        (optional — only if you own it)
+ChimeraBattle
+ChimeraBattleUI
+CSAF_Theme         (anywhere — order does not matter)</code></pre>
+<p><code>ChimeraBattleUI</code> is purely cosmetic: it draws type labels, PP, and the matchup preview. Turn it off and the engine behaves identically.</p>
+<p><strong><code>CSAF_Theme.js</code> is the custom look, and it is part of what you bought.</strong> It replaces RPG Maker's default windowskin, typography and layout with procedural panels, a type scale, easing and a bloom filter — it is what the store screenshots show, across the whole battle scene rather than one panel. <strong>Its position in the plugin list does not matter:</strong> it is adopted at boot rather than at load, so you can drop it anywhere. Switch it off and every window falls back to your project's normal windowskin with no errors. Recolour it from its parameters: accent, panel gradient top/bottom, corner radius, and motion.</p>
+<h3>3. Setup in one minute</h3>
+<p><strong>Step 1 — type your creatures.</strong> In an Enemy's or Actor's Note box:</p>
+<pre><code>&lt;chimera types: Fire, Flying&gt;</code></pre>
+<p><strong>Step 2 — turn a skill into a move.</strong> In a Skill's Note box:</p>
+<pre><code>&lt;chimera type: Fire&gt;
+&lt;chimera power: 90&gt;
+&lt;chimera category: special&gt;
+&lt;chimera pp: 15&gt;</code></pre>
+<p>Set that skill's <strong>Damage Type</strong> to <code>HP Damage</code> in the database. The formula field is ignored for Chimera moves — leave it as <code>0</code>. For a status move, set Damage Type to <code>None</code>.</p>
+<p>That is already enough for types, STAB, priority, PP and the matchup preview to work.</p>
+<p><strong>Step 3 — wire up the statuses.</strong> RPG Maker ships Poison, Sleep, Paralysis and Confusion, and those four are already selected in the plugin parameters. It ships no <strong>Burn</strong> and no <strong>Freeze</strong>, so:</p>
+<ul><li>Create a state called Burn. Give it an <em>HP Regeneration</em> trait of about −6% if you want it to deal damage each turn (this is how RPG Maker deals slip damage, and it is how the stock Poison state works).</li><li>Create a state called Freeze. Set its <strong>Restriction</strong> to <em>Cannot Move</em>.</li><li>Select both in the plugin's <strong>Status ↔ State Mapping</strong> parameters.</li></ul>
+<p>That's it.</p>
+<h3>4. Notetag reference</h3>
+<h4>Skills</h4>
+<div class="tw"><table><thead><tr><th>Tag</th><th>Meaning</th></tr></thead><tbody><tr><td><code>&lt;chimera type: Fire&gt;</code></td><td><strong>Required.</strong> Its presence is what makes a skill a Chimera move.</td></tr><tr><td><code>&lt;chimera power: 90&gt;</code></td><td>Base power. Default 0.</td></tr><tr><td><code>&lt;chimera category: special&gt;</code></td><td><code>physical</code> (ATK vs DEF), <code>special</code> (MAT vs MDF), or <code>status</code>. Default <code>physical</code>.</td></tr><tr><td><code>&lt;chimera pp: 15&gt;</code></td><td>Uses before it runs dry. Default 10.</td></tr><tr><td><code>&lt;chimera accuracy: 95&gt;</code></td><td>Hit chance as a percentage. Default 100 — and a 100 never misses.</td></tr><tr><td><code>&lt;chimera priority: 1&gt;</code></td><td>Higher goes first, whatever the speed. Default 0. Negative moves go last.</td></tr><tr><td><code>&lt;chimera effect: …&gt;</code></td><td>A secondary effect. See below.</td></tr></tbody></table></div>
+<h4>Effects</h4>
+<p>One move carries one secondary effect, which is the genre convention. Several <code>&lt;chimera effect:&gt;</code> lines <strong>merge into that one effect</strong>, so <code>chance</code> and <code>self</code>/<code>target</code> apply to the whole of it.</p>
+<div class="tw"><table><thead><tr><th>Clause</th><th>Meaning</th></tr></thead><tbody><tr><td><code>status burn</code></td><td>Inflicts Burn. Also <code>poison</code>, <code>paralysis</code>, <code>sleep</code>, <code>freeze</code>.</td></tr><tr><td><code>confuse</code></td><td>Inflicts confusion, which rides alongside a major status.</td></tr><tr><td><code>stages atk -1 def -1</code></td><td>Shifts stat stages. Stats: <code>atk def mat mdf agi luk</code>. Range −6…+6.</td></tr><tr><td><code>heal 50</code></td><td>Restores that percentage of max HP.</td></tr><tr><td><code>chance 30</code></td><td>Percentage chance the whole effect fires. Omit for always.</td></tr><tr><td><code>self</code> / <code>target</code></td><td>Who it lands on. Default <code>target</code>.</td></tr></tbody></table></div>
+<p>Examples:</p>
+<pre><code>&lt;chimera effect: status burn chance 10&gt;          Flamethrower's burn chance
+&lt;chimera effect: stages atk +2 self&gt;             Swords Dance
+&lt;chimera effect: stages atk -1 def -1 target&gt;    Tail Whip
+&lt;chimera effect: heal 50 self&gt;                   Recover
+&lt;chimera effect: confuse&gt;                        Confuse Ray
+&lt;chimera effect: stages agi -1 target&gt;           Icy Wind's rider</code></pre>
+<h4>Enemies, Actors and Classes</h4>
+<div class="tw"><table><thead><tr><th>Tag</th><th>Meaning</th></tr></thead><tbody><tr><td><code>&lt;chimera types: Fire, Flying&gt;</code></td><td>One or two types (or more — the chart compounds).</td></tr><tr><td><code>&lt;chimera level: 25&gt;</code></td><td><strong>Enemies only.</strong> They have no level in RPG Maker; without this they use the Default Enemy Level parameter.</td></tr></tbody></table></div>
+<p>An Actor's own note wins; if it has none, its Class note is used, so you can type a whole class at once.</p>
+<p><strong>Typos are reported, not ignored.</strong> <code>&lt;chimera type: Fyre&gt;</code> raises an error naming <code>Fyre</code> and the skill it came from. A parser that silently skips what it does not understand gives you a move that &quot;just does nothing&quot;, and that is a very bad afternoon.</p>
+<h3>5. Plugin parameters</h3>
+<p><strong>Types</strong> — the full type list, and the same-type attack bonus (default ×1.5).</p>
+<p><strong>Damage</strong> — critical multiplier and rate, the variance floor, and <strong>Damage Scale</strong> (see §9).</p>
+<p><strong>Moves</strong> — how many moves a creature holds at once.</p>
+<p><strong>Skip Empty Battle Log</strong> (default ON) — stops RPG Maker rendering the battle log window while it has no lines to show. It is fully transparent and empty at those moments, so nothing changes visually; it simply removes a full-width, half-height window from the frame. Turn it off only if another plugin draws its own content into the battle log without pushing lines through it.</p>
+<p><strong>Status Effects</strong> — burn and poison damage percentages, burn's attack cut, paralysis' speed cut and skip chance, sleep duration, freeze thaw chance, and confusion's duration, self-hit chance and self-hit power.</p>
+<p><strong>Status ↔ State Mapping</strong> — which database state represents each status, plus <strong>Chimera Drives Burn/Poison Damage</strong>. Leave that off if your states already deal damage through an HP Regeneration trait, which is the RPG Maker way and how the stock Poison state works. Turn it on to use the percentages in this plugin instead — and remove the trait first, or it ticks twice.</p>
+<p><strong>Battle AI</strong> — difficulty, whether the AI picks enemy moves at all, and the default enemy level.</p>
+<p><strong>Presentation</strong> — whether effectiveness is announced, the three lines it announces, and whether the skill list shows types and PP.</p>
+<h4>Replacing the type system entirely</h4>
+<p>Your game has six elements, not eighteen? Call this once at boot, from a script call in an autorun event:</p>
+<pre><code>$chimeraBattle.Types.configure([
+  { name: 'Flame',  superEffective: ['Frost', 'Verdant'], resisted: ['Tide'] },
+  { name: 'Tide',   superEffective: ['Flame'],            resisted: ['Verdant'] },
+  { name: 'Verdant',superEffective: ['Tide'],             resisted: ['Flame'] },
+  { name: 'Frost',  superEffective: ['Verdant'],          resisted: ['Flame'] },
+  { name: 'Spirit', superEffective: ['Spirit'],           immune: ['Mundane'] },
+  { name: 'Mundane',superEffective: [],                   immune: ['Spirit'] }
+]);</code></pre>
+<p>Relationships name the <strong>defending</strong> types, and anything unlisted is neutral. Nothing in the engine assumes the default eighteen exist. Give <code>ChimeraBattleUI</code> the same number of colours in the same order.</p>
+<h3>6. Plugin commands</h3>
+<div class="tw"><table><thead><tr><th>Command</th><th>What it does</th></tr></thead><tbody><tr><td><strong>Change Stat Stage</strong></td><td>Shifts one battler's stage, as a stat-lowering move would.</td></tr><tr><td><strong>Reset Stat Stages</strong></td><td>Clears every stage, as switching out does.</td></tr><tr><td><strong>Restore PP</strong></td><td>Refills one actor's moves, or the whole party's. Inns already do this.</td></tr><tr><td><strong>Set AI Difficulty</strong></td><td>Random / Basic / Smart / Expert — for a boss, or a difficulty setting.</td></tr></tbody></table></div>
+<h3>7. Script calls &amp; full API</h3>
+<p>The engine is exposed as <code>$chimeraBattle</code>, and is fully usable outside battle.</p>
+<h4>Types</h4>
+<pre><code>$chimeraBattle.Types.configure(chart)          // replace the whole type system
+$chimeraBattle.Types.count()                   // how many types exist
+$chimeraBattle.Types.idOf('Fire')              // name -&gt; id, case-insensitive, -1 if unknown
+$chimeraBattle.Types.nameOf(1)                 // id -&gt; name
+$chimeraBattle.Types.multiplier(atk, def)      // one pairing: 0, 0.5, 1 or 2
+$chimeraBattle.effectiveness(atkType, [ids])   // compounded across a defender's types
+$chimeraBattle.stab(moveType, [attackerIds])   // the same-type bonus, or 1</code></pre>
+<h4>Battlers (in RPG Maker)</h4>
+<pre><code>battler.chimeraTypes()                         // resolved type ids
+battler.chimeraLevel()                         // actor level, or the enemy notetag/default
+battler.chimeraStage(paramId)                  // -6..+6
+battler.chimeraChangeStage(paramId, delta)     // true if it actually moved
+battler.chimeraResetStages()
+battler.chimeraHasStatus($chimeraBattle.Status.BURN)
+battler.chimeraPp(skill)                       // uses left
+battler.chimeraMaxPp(skill)                    // full PP, 0 for a non-Chimera skill
+battler.chimeraRestorePp()</code></pre>
+<h4>The engine, headless</h4>
+<p>Everything below works on plain objects with no RPG Maker present, which is how the plugin is tested — 133 automated tests, run outside the engine.</p>
+<pre><code>const b = $chimeraBattle.createBattler({
+  name: 'Emberling', types: [1], level: 25,
+  maxHp: 90, params: [90, 30, 55, 48, 70, 52, 60, 40]
+});
+
+$chimeraBattle.calcDamage(attacker, defender, move, opts, out)
+$chimeraBattle.applyEffect(user, target, move, rng, out)
+$chimeraBattle.turnOrder(actions, rng)
+$chimeraBattle.resolveTurn(actions, { rng, participants })
+$chimeraBattle.AI.chooseMove(attacker, defender, moves, difficulty, rng)
+$chimeraBattle.serializeBattler(b) / deserializeBattler(data)</code></pre>
+<p><code>resolveTurn</code> returns an event log — one entry per thing that happened, oldest first, every entry the same shape:</p>
+<pre><code>{ type, actor, target, move, damage, effectiveness, critical,
+  status, stageChanges, healed, confused }</code></pre>
+<p><code>type</code> is one of <code>hit, missed, immune, effect, residual, faint, asleep, frozen, paralysed, woke, thawed, snappedOut, selfHit, noTarget, noMove, noPp</code>.</p>
+<h4>Determinism</h4>
+<p>Every random decision — damage spread, criticals, status procs, sleep duration, thaw rolls, AI tie-breaks — draws from an injectable generator. <code>Math.random()</code> is never called in battle logic.</p>
+<pre><code>const rng = $chimeraBattle.createRng(12345);
+$chimeraBattle.rng = rng;   // or pass one per call</code></pre>
+<p>The same seed and the same actions always produce the same battle. That is what makes a fight replayable, testable, and identical across a save/load round trip.</p>
+<h4>AI difficulties</h4>
+<div class="tw"><table><thead><tr><th>Level</th><th>Behaviour</th></tr></thead><tbody><tr><td><strong>Random</strong></td><td>Picks uniformly. For an early trainer who should feel careless.</td></tr><tr><td><strong>Basic</strong></td><td>Highest raw power. Ignores the matchup entirely.</td></tr><tr><td><strong>Smart</strong></td><td>Maximises expected damage — respects types, stat stages and status.</td></tr><tr><td><strong>Expert</strong></td><td>As Smart, but given two lethal options takes the <em>reliable</em> one over the flashy one.</td></tr></tbody></table></div>
+<p>Smart and Expert only ever re-pick among actions RPG Maker already judged valid, so your enemies' conditions, ratings and turn restrictions all still hold.</p>
+<h3>8. Working with Chimera Core</h3>
+<p>Chimera Battle is standalone. If <strong>Chimera Core</strong> is also installed, genetics stop being cosmetic and start deciding fights:</p>
+<pre><code>const battler = $chimeraBattle.fromCreature(creature, {
+  name: 'Emberling',
+  types: ['Fire'],
+  baseParams: species.baseParams
+});</code></pre>
+<p>Stats come from Core verbatim — this deliberately does not recompute them, so IVs, training and nature behave in battle exactly as your storage screen shows them. Two creatures of the same species at the same level hit for different amounts, because their natures differ.</p>
+<p><code>$chimeraBattle.hasCore()</code> reports whether Core is present.</p>
+<h3>9. Balancing: the Damage Scale</h3>
+<p>The damage formula is the genre convention, so tuning knowledge transfers:</p>
+<pre><code>base   = floor( ((2 × level / 5 + 2) × power × A / D) / 50 + 2 )
+damage = floor( base × STAB × effectiveness × critical × variance × damageScale )</code></pre>
+<p><code>A</code>/<code>D</code> are ATK/DEF for a physical move and MAT/MDF for a special one, each already carrying stat stages and status modifiers.</p>
+<p><strong>That formula is calibrated for creature-style stats</strong>, where a level-25 creature has roughly 90 HP and stats in the 40–70 range. RPG Maker's default class curves are a different scale entirely — a level-25 stock actor has over 2,000 HP. Drop this plugin onto those curves unchanged and moves land for single digits.</p>
+<p>Two ways to fix that, and both are legitimate:</p>
+<p class="meta">The full Readme ships in the download.</p></section>
 <p class="meta">Need something we do not make yet? <a href="https://csaf.itch.io/request-desk" rel="noopener">Post it on the Request Desk</a>. A request is a lead, not a promise.</p>
 </article>
-<footer><p>© 2026 Core Systems Asset Factory · Store: <a href="https://csaf.itch.io/">csaf.itch.io</a> · This catalogue is generated from the live store pages, last read 2026-12-12. Prices, files and full descriptions are on each store page.</p></footer>
+<section class="related"><h2>Related RPG Maker MZ plugins</h2><div class="grid"><div><a class="th" href="../chimera-core/" tabindex="-1"><img src="https://img.itch.zone/aW1nLzI5MTk0MTU3LnBuZw==/original/y7yAtZ.png" alt="Cover image of Chimera Core: Creature Genetics and Breeding, RPG Maker MZ, an RPG Maker MZ plugin" width="630" height="500" loading="lazy" decoding="async"></a><h3><a href="../chimera-core/">Chimera Core: Creature Genetics and Breeding, RPG Maker MZ</a></h3><p class="meta"><span class="pill free">Free</span> pay what you want</p></div>
+<div><a class="th" href="../chimera-field/" tabindex="-1"><img src="https://img.itch.zone/aW1nLzI5MTk0MjgyLnBuZw==/original/XYTqaG.png" alt="Cover image of Chimera Field: Spawn Tables and Dex for RPG Maker MZ, an RPG Maker MZ plugin" width="630" height="500" loading="lazy" decoding="async"></a><h3><a href="../chimera-field/">Chimera Field: Spawn Tables and Dex for RPG Maker MZ</a></h3><p class="meta"><span class="pill paid">Paid</span></p></div>
+<div><a class="th" href="../mz-cadence/" tabindex="-1"><img src="https://img.itch.zone/aW1nLzMzNTk3OTUxLnBuZw==/original/Ljz76w.png" alt="Cover image of Cadence: Rhythm Battle Combos for RPG Maker MZ, an RPG Maker MZ plugin" width="630" height="500" loading="lazy" decoding="async"></a><h3><a href="../mz-cadence/">Cadence: Rhythm Battle Combos for RPG Maker MZ</a></h3><p class="meta"><span class="pill paid">Paid</span></p></div>
+<div><a class="th" href="../mz-evocation/" tabindex="-1"><img src="https://img.itch.zone/aW1nLzMzNjcwMzYxLnBuZw==/original/Fgowny.png" alt="Cover image of Evocation: Generated Battle Animations for RPG Maker MZ, an RPG Maker MZ plugin" width="630" height="500" loading="lazy" decoding="async"></a><h3><a href="../mz-evocation/">Evocation: Generated Battle Animations for RPG Maker MZ</a></h3><p class="meta"><span class="pill paid">Paid</span></p></div>
+<div><a class="th" href="../mz-lodestone/" tabindex="-1"><img src="https://img.itch.zone/aW1nLzMzNjM4ODA2LnBuZw==/original/OKaWwX.png" alt="Cover image of Lodestone: Match-3 Gem Battles for RPG Maker MZ, an RPG Maker MZ plugin" width="630" height="500" loading="lazy" decoding="async"></a><h3><a href="../mz-lodestone/">Lodestone: Match-3 Gem Battles for RPG Maker MZ</a></h3><p class="meta"><span class="pill paid">Paid</span></p></div>
+<div><a class="th" href="../mz-sunder/" tabindex="-1"><img src="https://img.itch.zone/aW1nLzMzNzM5NzY2LnBuZw==/original/n%2Fn%2FKF.png" alt="Cover image of Sunder: Breakable Boss Parts for RPG Maker MZ, an RPG Maker MZ plugin" width="630" height="500" loading="lazy" decoding="async"></a><h3><a href="../mz-sunder/">Sunder: Breakable Boss Parts for RPG Maker MZ</a></h3><p class="meta"><span class="pill paid">Paid</span></p></div></div></section>
+<footer class="note"><p>Store: <a href="https://csaf.itch.io/">csaf.itch.io</a> · This catalogue is generated from the live store pages, last read 2026-12-12. Prices, files and full descriptions are on each store page.</p></footer>
+</main>
+<footer class="site"><div class="fgrid"><div class="fbrand"><img src="../../brand/csaf_mark.png" alt="" width="44" height="44"><p>Core Systems Asset Factory (CSAF) is a game development studio. It makes game assets, engine plugins and games.</p><p class="meta">Every CSAF product is made with AI.</p></div><div class="fcol"><p class="fh">Libraries</p><a href="../../tilesets/verdant-library/">Verdant Library</a><a href="../../sprite-packs/sprite-library/">Sprite Library</a><a href="../../sound-effects/sound-library/">Sound Library</a><a href="../../game-music/music-library/">Music Library</a><a href="../../rpg-maker-mz-plugins/mz-plugin-library/">MZ Plugin Library</a><a href="../../gamemaker-assets/gamemaker-library/">GameMaker Library</a><a href="../../games/games-library/">CSAF Games Library</a><a href="../../ui-kits/ui-kit-collection/">UI Kit Library</a><a href="../../godot-addons/godot-collection/">Godot Library</a><a href="../../3d-models/psx-character-library/">PSX Character Library</a></div><div class="fcol"><p class="fh">Browse</p><a href="../../tilesets/">Tilesets</a><a href="../../sprite-packs/">Sprite packs</a><a href="../../sound-effects/">Sound effect packs</a><a href="../../game-music/">Game music packs</a><a href="../../rpg-maker-mz-plugins/">RPG Maker MZ plugins</a><a href="../../gamemaker-assets/">GameMaker assets</a><a href="../../unity-editor-tools/">Unity editor tools</a><a href="../../unreal-engine-plugins/">Unreal Engine 5 plugins</a><a href="../../games/">Games</a><a href="../../free-browser-games/">Free browser games</a><a href="../../voice-packs/">Voice packs</a><a href="../../ui-kits/">UI kits</a><a href="../../godot-addons/">Godot 4 addons</a><a href="../../3d-models/">3D model packs</a></div><div class="fcol"><p class="fh">More</p><a href="../../free-game-assets-and-games/">Free downloads</a><a href="../../tools/">Free tools</a><a href="../../commissions/">Commissions</a><a href="../../studio/">The studio</a><a href="https://csaf.itch.io/request-desk" rel="noopener">Request Desk</a><a href="https://discord.gg/9Q83CBFUd7" rel="noopener">Discord</a><a href="https://csaf.itch.io/" rel="noopener">The store on itch.io</a><a href="../../privacy/">Privacy</a><a href="../../feed.xml">New releases feed</a><a href="../../llms.txt">llms.txt</a><a href="../../llms-full.txt">llms-full.txt</a><a href="../../sitemap.xml">Sitemap</a></div></div><p class="fine">© 2026 Core Systems Asset Factory</p></footer>
+<script src="../../assets/site.js" defer></script>
 </body></html>

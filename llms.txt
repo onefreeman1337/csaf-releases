@@ -1,25 +1,8 @@
 # Core Systems Asset Factory (CSAF)
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 995 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 960 products: one plain page per product, each linking to its store page. Store prices are not printed here; they are on the store pages.
 
-Each product page gives the product title, its line, the engines it is made for, the opening of its public description, its tags, its AI disclosure exactly as the store page states it, whether it is free or paid, and one link to its itch.io page.
-
-## Catalogue
-
-- [Tilesets](https://csassetfactory.com/tilesets/): 115 products. Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page.
-- [Sprite packs](https://csassetfactory.com/sprite-packs/): 84 products. Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page.
-- [Sound effect packs](https://csassetfactory.com/sound-effects/): 130 products. Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page.
-- [Game music packs](https://csassetfactory.com/game-music/): 74 products. Game music packs. Formats and track counts are stated on each store page.
-- [RPG Maker MZ plugins](https://csassetfactory.com/rpg-maker-mz-plugins/): 154 products. Plugins for RPG Maker MZ, shipped as readable JavaScript source.
-- [GameMaker assets](https://csassetfactory.com/gamemaker-assets/): 86 products. GML systems and assets for GameMaker.
-- [Unity editor tools](https://csassetfactory.com/unity-editor-tools/): 40 products. Editor tools for Unity 6.
-- [Unreal Engine 5 plugins](https://csassetfactory.com/unreal-engine-plugins/): 42 products. Editor plugins for Unreal Engine 5.
-- [Games](https://csassetfactory.com/games/): 64 products. Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page.
-- [Free browser games](https://csassetfactory.com/free-browser-games/): 69 products. Free games that play in the browser.
-- [Voice packs](https://csassetfactory.com/voice-packs/): 20 products. Spoken line packs for games, voiced with AI text to speech. Each pack has a free sampler; line counts and formats are stated on each store page.
-- [UI kits](https://csassetfactory.com/ui-kits/): 34 products. Game UI and GUI kits built from one theme: widgets with every state, nine-slice panels and exports for Godot, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py. Widget counts and formats are stated on each store page.
-- [Godot 4 addons](https://csassetfactory.com/godot-addons/): 34 products. Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page.
-- [3D model packs](https://csassetfactory.com/3d-models/): 49 products. Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page.
+Each product page gives the product title, its line, the engines it is made for, the opening of its public description, its tags, its AI disclosure exactly as the store page states it, whether it is free or paid, and one link to its itch.io page. 943 product pages also carry documentation taken from the Readme that ships in the download: setup, parameters and what is in the pack.
 
 ## Libraries: a whole line on one store page
 
@@ -46,6 +29,24 @@ Each product page gives the product title, its line, the engines it is made for,
 - [Godot Library: All 44 Godot 4 Shader, 2D VFX and Addon Packs + Every New One](https://csassetfactory.com/godot-addons/godot-collection/): one itch.io page that holds the Godot 4 addon packs of that set and each new one that joins it. Store page: https://csaf.itch.io/godot-collection
 - [PSX Character Library: 38 Low Poly Packs + Every New One](https://csassetfactory.com/3d-models/psx-character-library/): one itch.io page that holds the 3D model packs of that set and each new one that joins it. Store page: https://csaf.itch.io/psx-character-library
 
+## Catalogue
+
+- [Tilesets](https://csassetfactory.com/tilesets/): 115 products. Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page.
+- [Sprite packs](https://csassetfactory.com/sprite-packs/): 84 products. Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page.
+- [Sound effect packs](https://csassetfactory.com/sound-effects/): 130 products. Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page.
+- [Game music packs](https://csassetfactory.com/game-music/): 73 products. Game music packs. Formats and track counts are stated on each store page.
+- [RPG Maker MZ plugins](https://csassetfactory.com/rpg-maker-mz-plugins/): 154 products. Plugins for RPG Maker MZ, shipped as readable JavaScript source.
+- [GameMaker assets](https://csassetfactory.com/gamemaker-assets/): 54 products. GML systems and assets for GameMaker.
+- [Unity editor tools](https://csassetfactory.com/unity-editor-tools/): 40 products. Editor tools for Unity 6.
+- [Unreal Engine 5 plugins](https://csassetfactory.com/unreal-engine-plugins/): 42 products. Editor plugins for Unreal Engine 5.
+- [Games](https://csassetfactory.com/games/): 62 products. Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page.
+- [Free browser games](https://csassetfactory.com/free-browser-games/): 69 products. Free games that play in the browser.
+- [Voice packs](https://csassetfactory.com/voice-packs/): 20 products. Spoken line packs for games, voiced with AI text to speech. Each pack has a free sampler; line counts and formats are stated on each store page.
+- [UI kits](https://csassetfactory.com/ui-kits/): 34 products. Game UI and GUI kits built from one theme: widgets with every state, nine-slice panels and exports for Godot, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py. Widget counts and formats are stated on each store page.
+- [Godot 4 addons](https://csassetfactory.com/godot-addons/): 34 products. Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page.
+- [3D model packs](https://csassetfactory.com/3d-models/): 49 products. Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page.
+- [Free game assets and games](https://csassetfactory.com/free-game-assets-and-games/): 113 free entries from every line on one page.
+
 ## Catalogue by engine
 
 - [Godot 4 tilesets](https://csassetfactory.com/godot-4-tilesets/): 111 tileset packs for Godot 4.
@@ -55,7 +56,6 @@ Each product page gives the product title, its line, the engines it is made for,
 - [GameMaker tilesets](https://csassetfactory.com/gamemaker-tilesets/): 19 tileset packs for GameMaker.
 - [Godot 4 sprite packs](https://csassetfactory.com/godot-4-sprite-packs/): 3 pixel art sprite packs for Godot 4.
 - [GameMaker sound effect packs](https://csassetfactory.com/gamemaker-sound-effects/): 3 sound effect packs for GameMaker.
-- [Blender gameMaker assets](https://csassetfactory.com/blender-gamemaker-assets/): 29 GameMaker assets for Blender.
 - [GameMaker UI kits](https://csassetfactory.com/gamemaker-ui-kits/): 34 game UI kits for GameMaker.
 - [Godot 4 UI kits](https://csassetfactory.com/godot-4-ui-kits/): 34 game UI kits for Godot 4.
 - [RPG Maker MZ UI kits](https://csassetfactory.com/rpg-maker-mz-ui-kits/): 34 game UI kits for RPG Maker MZ.
@@ -75,13 +75,20 @@ Each product page gives the product title, its line, the engines it is made for,
 
 - [WebGL website templates for local business](https://csassetfactory.com/website-templates/): live demos of 11 one page templates in plain HTML, CSS and JavaScript, for creative studio and portfolio; roofing and contractor; HVAC and home services; remodeling and construction; barbershop and grooming; lash studio and beauty salon; florist and flower shop; bakery and cake shop; coffee shop and cafe; gym and personal training; any small business. Sold as one pack on itch.io. AI disclosure: AI Assisted, Code, Graphics, Text.
 
+## Free tools
+
+- [Free tools for game developers](https://csassetfactory.com/tools/): 1 free tool from the studio on one page.
+- [SFX Maker: free sound effect generator](https://csassetfactory.com/tools/sfx-maker/): Make game sound effects in your browser and download the WAV. Six families: interface, pickups, impacts, doors, steps and magic. Free for commercial use.
+
 ## Studio
 
 - [About Core Systems Asset Factory](https://csassetfactory.com/studio/): what the studio makes, how it is made, documentation and support.
+- [Custom PSX characters made to order](https://csassetfactory.com/commissions/): sets of 5 to 28 low poly PlayStation style 3D characters made for one client to a brief, with the per character menu and how an order runs.
 - [Request Desk](https://csaf.itch.io/request-desk): ask the studio for an asset pack, plugin or tool it does not make yet; a request is a lead, not a promise.
 - [CSAF Discord server](https://discord.gg/9Q83CBFUd7): the studio's community server. New packs are posted there every day, and anyone can ask for a pack or get help in its channels.
 
 ## Optional
 
 - [Sitemap](https://csassetfactory.com/sitemap.xml): every page on this site.
+- [Search index](https://csassetfactory.com/search.json): every product page as JSON with its title, line, engines, tags, page URL and cover image.
 - [Full catalogue in markdown](https://csassetfactory.com/llms-full.txt): every product with its summary, engines, AI disclosure and links.

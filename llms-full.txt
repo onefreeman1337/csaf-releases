@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 995 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 960 products: one plain page per product, each linking to its store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-12T18:24:23.535Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-12T19:08:48.467Z. Site: https://csassetfactory.com/
 
 ## Tilesets
 
@@ -2650,7 +2650,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 74 products.
+Game music packs. Formats and track counts are stated on each store page. 73 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -2889,14 +2889,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/hedgewitch · Our page: https://csassetfactory.com/game-music/hedgewitch/ · Paid
 
 Want the whole set? Hedgewitch is 45 royalty free music tracks for cozy witch games and life sims in Godot, Unity, GameMaker or RPG Maker. It holds 40 full pieces and 5 jingles, each as OGG and editable MIDI, all one soundtrack.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Hold The Line: 44 Tower Defense and Strategy Music Tracks
-
-Store: https://csaf.itch.io/compliance · Our page: https://csassetfactory.com/game-music/compliance/ · Paid
-
-Want the whole set? Hold The Line is 44 royalty free music tracks for tower defense and strategy games in Godot, Unity, GameMaker or RPG Maker.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4482,7 +4474,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## GameMaker assets
 
-GML systems and assets for GameMaker. 86 products.
+GML systems and assets for GameMaker. 54 products.
 
 ### Affliction: Status Effects and 960 Icons for GameMaker
 
@@ -4516,27 +4508,11 @@ Armoury is a GameMaker weapon system in pure GML: 37 sword, axe, mace, hammer an
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
-### Ashfall: 14 Animated PSX Wasteland Raiders and Survivors
-
-Store: https://csaf.itch.io/intertitle-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/intertitle-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Ashfall is also sold on the Fort Vale page, together with 14 PSX modern soldiers on the same skeleton.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Athanor: Crafting System With Generated Art for GameMaker
 
 Store: https://csaf.itch.io/athanor-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/athanor-gamemaker/ · Paid · Engines: GameMaker
 
 Athanor is a crafting system for GameMaker in pure GML that draws its own art: 144 reagent glyphs, 20 result vessel families and a seal for every recipe.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Backwoods: 14 Animated PSX Hunters and Woods Characters
-
-Store: https://csaf.itch.io/battalia-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/battalia-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Backwoods is 14 low poly PS1-style characters of the American backwoods, the hunters, the woods workers and the family in the hollow, for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4553,38 +4529,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/beacon-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/beacon-gamemaker/ · Paid · Engines: GameMaker
 
 Beacon is a GML renderer with 5 energy effects for GameMaker: lightning, beams, tethers, chains and trails, drawn as geometry every frame. One licence covers as many of your games as you like, commercial or free, with no royalties.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Black Bell: 138 Plague Town Sound Effects
-
-Store: https://csaf.itch.io/masque-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/masque-gamemaker/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
-
-Want the whole set? Black Bell is 138 royalty free plague town sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 15 seamless loops.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Black Site: 14 Animated PSX Containment Facility Staff
-
-Store: https://csaf.itch.io/neon-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/neon-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Black Site is also sold on the Deep Station page, together with the Deep Station space horror crew on the same skeleton.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Blackwater: 14 Animated PSX Zombies and Infected
-
-Store: https://csaf.itch.io/tether-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/tether-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Blackwater is also sold on the Last Shift page, together with 13 PSX survivors on the same skeleton.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Bloom: 14 Animated PSX Space Horror Infected Characters
-
-Store: https://csaf.itch.io/tray-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/tray-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Bloom is 14 low poly PS1-style infected crew of a deep space station, the enemies for a science fiction survival horror game, for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4609,22 +4553,6 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 Store: https://csaf.itch.io/branchwork-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/branchwork-gamemaker/ · Paid · Engines: GameMaker
 
 Want the whole set? Your branching story already has a shape. Branchwork draws it.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Butcher's Night: 14 Animated PSX Slasher Villains
-
-Store: https://csaf.itch.io/almanac-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/almanac-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Butcher's Night is 14 low poly PS1-style masked villains for a 1980s small town horror game, for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Camp Redfern: 14 Animated PSX Summer Camp Cast
-
-Store: https://csaf.itch.io/arras-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/arras-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Camp Redfern is also sold on the Last Shift page, together with 13 PSX survival horror survivors on the same skeleton.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4676,35 +4604,11 @@ Want the whole set? Cloudshadow is a GameMaker package that reads your room and 
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Coilfire: 42 PSX Sci-Fi Weapons + FPS Arms
-
-Store: https://csaf.itch.io/muster-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/muster-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Coilfire is 42 low poly PS1-style sci-fi weapons for Godot 4, Unity and Unreal, plus a rigged pair of first-person arms in space crew sleeves with 40 animation clips.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Colosseum: Tournament Brackets and Crests for GameMaker
 
 Store: https://csaf.itch.io/colosseum-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/colosseum-gamemaker/ · Paid · Engines: GameMaker
 
 Colosseum runs tournaments for GameMaker 2024 in pure GML: it seeds a field by rating, draws a single elimination bracket or a league, and draws the board, royalty free in commercial games.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Cordon: 14 Animated PSX Exclusion Zone Characters
-
-Store: https://csaf.itch.io/strata-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/strata-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Cordon is 14 low poly PS1-style characters of a Soviet era nuclear exclusion zone, for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Courtyard: 14 Animated PSX Post-Soviet Residents
-
-Store: https://csaf.itch.io/escapement-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/escapement-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Courtyard is 14 low poly PS1-style residents of a 1990s post-Soviet apartment block courtyard, for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4716,27 +4620,11 @@ Crest is a faction and reputation system for GameMaker in pure GML that draws a 
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Crosstown: 14 Animated PSX City Civilians
-
-Store: https://csaf.itch.io/song-sheets-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/song-sheets-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Crosstown is also sold on the Fort Vale page, together with 14 PSX modern soldiers on the same skeleton.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Derby: Snail Racing Betting Minigame for GameMaker
 
 Store: https://csaf.itch.io/derby-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/derby-gamemaker/ · Paid · Engines: GameMaker
 
 Want the whole set?
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Derelict Station: 70 PSX Space Station Props
-
-Store: https://csaf.itch.io/voyage-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/voyage-gamemaker/ · Paid · Engines: Blender
-
-Want our characters too? The PSX Character Library holds every CSAF PSX character pack on one page, plus every new one. Derelict Station is 70 low poly PS1-style props for an abandoned space station, for Godot 4, Unity and Unreal.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4753,22 +4641,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/drawn-in-code-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/drawn-in-code-gamemaker/ · Free · pay what you want · Engines: GameMaker
 
 Drawn in Code is a free GameMaker sampler (GameMaker 2024.14 and later, built and gated on runtime 2024.14.4.268), written in pure GML, with three working systems that draw their own art: a Meridian skill tree (15 motifs in 8 disciplines, the constellation layout), Trove item icons with an...
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Eight Angles: 14 Retro FPS Enemy Sprites and PSX Models
-
-Store: https://csaf.itch.io/hallmark-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/hallmark-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Eight Angles is also sold on the Hollow Congregation page, together with the Hollow Congregation cultists and the Saint Oswin asylum cast on the same skeleton.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Elder Folk: 14 Animated PSX Elves and Dwarves
-
-Store: https://csaf.itch.io/fairway-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/fairway-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Elder Folk is 14 low poly PS1-style fantasy characters, 7 elves and 7 dwarves, for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4793,14 +4665,6 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 Store: https://csaf.itch.io/forage-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/forage-gamemaker/ · Paid · Engines: GameMaker
 
 Every mushroom, herb and berry in this package is drawn at run time from a species recipe and one integer.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Foxhole: 14 Animated PSX WW2 Soldiers, Allied and Axis
-
-Store: https://csaf.itch.io/bracket-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/bracket-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Foxhole is also sold on the Fort Vale page, together with the Fort Vale modern soldiers and three more PSX packs on the same skeleton.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4836,22 +4700,6 @@ You tell Hearth what a room is FOR and WHO LIVES IN IT. It furnishes the room. I
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Highcourt: 14 Animated PSX Royal Court and Nobles
-
-Store: https://csaf.itch.io/frontispiece-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/frontispiece-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Highcourt is also sold on the Ironvale page, together with the Ironvale fantasy adventurers and the Oathfall dark knights on the same skeleton.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Hollyfrost: 14 Animated PSX Christmas Characters
-
-Store: https://csaf.itch.io/bivouac-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/bivouac-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Hollyfrost is also sold on the Greyhollow page, together with 14 PSX medieval townsfolk.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Horologe: Clockwork Mechanisms Drawn in GML for GameMaker
 
 Store: https://csaf.itch.io/horologe-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/horologe-gamemaker/ · Paid · Engines: GameMaker
@@ -4881,14 +4729,6 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 Store: https://csaf.itch.io/kinetic-ui · Our page: https://csassetfactory.com/gamemaker-assets/kinetic-ui/ · Paid · Engines: GameMaker
 
 Want the whole set? Kinetic UI is 8 spring animated interface widgets for GameMaker, drawn at runtime from 14 primitives in pure GML, with 4 themes and a runnable demo room.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Kombinat: 14 Animated PSX Soviet Worker Characters
-
-Store: https://csaf.itch.io/touchpaper-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/touchpaper-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Kombinat is 14 low poly PS1-style workers of a Soviet era industrial town, for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4940,27 +4780,11 @@ Want the whole set? Meridian is a skill tree system for GameMaker that draws its
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Midway: 14 Animated PSX Carnival Characters
-
-Store: https://csaf.itch.io/wanted-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/wanted-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set?
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Missive - Letters Written in Their Senders' Hands, for GameMaker
 
 Store: https://csaf.itch.io/missive-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/missive-gamemaker/ · Paid · Engines: GameMaker
 
 Handwritten letters for GameMaker: 6 hands, 8 papers, 10 wax seals, folded and opened Missive writes every letter your GameMaker game delivers in its sender's own hand.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Oathfall: 14 Animated PSX Dark Fantasy Knights and Undead
-
-Store: https://csaf.itch.io/adversary-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/adversary-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Oathfall is also sold on the Ironvale page, together with the Ironvale fantasy adventurers and the Highcourt royal court on the same skeleton.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4988,43 +4812,11 @@ Any picture in your game becomes a spot-the-difference puzzle, hung as a pair of
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Plaguewick: 14 Animated PSX Plague Village Characters
-
-Store: https://csaf.itch.io/colophon-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/colophon-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Plaguewick is also sold on the Greyhollow page, together with the Greyhollow medieval townsfolk and the Hollyfrost Christmas characters on the same skeleton.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Pliant: 12 Sprite Mesh Deformers for GameMaker
 
 Store: https://csaf.itch.io/pliant · Our page: https://csassetfactory.com/gamemaker-assets/pliant/ · Paid · Engines: GameMaker
 
 Pliant is 12 sprite mesh deformers for GameMaker, in pure GML: flags ripple, jellies wobble, grass sways and a struck sprite shatters into its own pieces.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Precinct: 143 Police Patrol Sound Effects
-
-Store: https://csaf.itch.io/vestige-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/vestige-gamemaker/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
-
-Want the whole set? Precinct is 143 royalty free police patrol, arrest and station sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 15 seamless loops.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### PSX Dark Americana: 42 Characters for Horror Games
-
-Store: https://csaf.itch.io/repast-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/repast-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? PSX Dark Americana bundles our three PS1-style horror packs, Roadside, Backwoods and Midway, in one purchase: 42 low poly characters for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### PSX Wildlands: 42 Animated Fantasy Characters
-
-Store: https://csaf.itch.io/jigsaw-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/jigsaw-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? PSX Wildlands is 42 low poly PS1-style fantasy characters for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -5052,22 +4844,6 @@ Raiment draws the whole person.
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Roadside: 14 Animated PSX Gas Station and Motel Characters
-
-Store: https://csaf.itch.io/vivarium-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/vivarium-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Roadside is 14 low poly PS1-style characters of the American roadside at night, the gas station, the motel, the diner and the highway, for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Saint Oswin: 14 Animated PSX Asylum Staff and Patients
-
-Store: https://csaf.itch.io/unveil-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/unveil-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Saint Oswin is also sold on the Hollow Congregation page, together with 14 PSX cultists on the same skeleton.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Sampler: Picross in an Embroidery Hoop for GameMaker
 
 Store: https://csaf.itch.io/sampler-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/sampler-gamemaker/ · Paid · Engines: GameMaker
@@ -5084,35 +4860,11 @@ Want the whole set? Sit your player at a money-changer's counter and give them a
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
-### SFX Maker: Free Sound Effect Generator, 24 Types
-
-Store: https://csaf.itch.io/halation-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/halation-gamemaker/ · Paid · free browser demo on the page
-
-SFX Maker is a free sound effect generator that runs in your browser: 6 families, 24 types, and every sound you make downloads as a WAV for any game engine.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Shoal: Fishing System and Drawn Fish for GameMaker
 
 Store: https://csaf.itch.io/shoal-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/shoal-gamemaker/ · Paid · Engines: GameMaker
 
 Shoal is a GameMaker fishing system that draws all 9,600 of its fish in pure GML, with no sprites. It rolls what is in the water, runs the fight on the line and keeps a log of every catch.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Showa Dusk: 14 Animated PSX Japanese Horror Townsfolk
-
-Store: https://csaf.itch.io/table-service-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/table-service-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Showa Dusk is 14 low poly PS1-style residents of a small rural Japanese town after dark, for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Spent Brass: 43 PSX Firearms + FPS Arms
-
-Store: https://csaf.itch.io/liege-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/liege-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Spent Brass is 43 low poly PS1-style firearms for Godot 4, Unity and Unreal, plus a rigged pair of first-person arms with 40 animation clips.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -5124,14 +4876,6 @@ Want the whole set? Swing, Smash and Soar is 3 action-adventure systems for Game
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Syndicate: 14 Animated PSX Gangsters, Hitmen and Enforcers
-
-Store: https://csaf.itch.io/loopwork-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/loopwork-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set? Syndicate is also sold on the Fort Vale page, together with the Fort Vale modern soldiers and three more PSX packs on the same skeleton.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Taproom: 4 Tavern Board Games with AI for GameMaker
 
 Store: https://csaf.itch.io/taproom-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/taproom-gamemaker/ · Paid · Engines: GameMaker
@@ -5139,14 +4883,6 @@ Store: https://csaf.itch.io/taproom-gamemaker · Our page: https://csassetfactor
 Taproom puts 4 old board games into GameMaker 2024: Nine Men's Morris, Fox and Geese, Oware and Fanorona, played at a drawn tavern table against an opponent at five strengths, royalty free in commercial games.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
-
-### The House: 14 Animated PSX Casino Staff Characters
-
-Store: https://csaf.itch.io/effigy-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/effigy-gamemaker/ · Paid · Engines: Blender
-
-Want the whole set?
-
-AI disclosure: AI Assisted, Code, Graphics
 
 ### Trove: 900 Item Icons and Inventory for GameMaker
 
@@ -5838,7 +5574,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Games
 
-Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 64 products.
+Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 62 products.
 
 ### ANATOMIST II: GRAFT, a Game Boy roguelike, free demo in your browser
 
@@ -5852,7 +5588,7 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 
 Store: https://csaf.itch.io/anatomist · Our page: https://csassetfactory.com/games/anatomist/ · Paid · free browser demo on the page
 
-Play it on your Android phone: join the test. ANATOMIST is in a closed test on Google Play, free and without ads.
+Play it on your Android phone: join the test. ANATOMIST is in a closed test on Google Play, free and without ads. The free browser demo on this page is floors 1 to 4, with no download and no account.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -5925,14 +5661,6 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 Store: https://csaf.itch.io/cryptmarch · Our page: https://csassetfactory.com/games/cryptmarch/ · Paid · free browser demo on the page
 
 Want the whole set? CRYPTMARCH is a top-down, real-time dungeon crawler for one or two players on one screen, written in HTML5.
-
-AI disclosure: AI Assisted, Code, Graphics, Text
-
-### CSAF Game Boy Library: 13 Original ROMs, Plus Every New One
-
-Store: https://csaf.itch.io/festoon · Our page: https://csassetfactory.com/games/festoon/ · Paid · free browser demo on the page
-
-13 original Game Boy and Game Boy Color games as.gb ROM files, built with GBDK-2020: deduction cases, proved puzzles, two roguelikes and more, in one download.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -6173,14 +5901,6 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 Store: https://csaf.itch.io/proofmark · Our page: https://csassetfactory.com/games/proofmark/ · Paid · free browser demo on the page
 
 PROOFMARK is a real 32 KB Game Boy deduction game: work out each day's hidden rule from 5,760 generated coins. The free browser demo is days one and two.
-
-AI disclosure: AI Assisted, Code, Graphics, Text
-
-### RAMBACK: a PS1-style ram charge through five eras
-
-Store: https://csaf.itch.io/sidelong · Our page: https://csassetfactory.com/games/sidelong/ · Paid · free browser demo on the page · Engines: Three.js
-
-Made for the PS1 Aesthetic Game Jam (theme "Bash to the Past"), November 2026, and built in Bash.tv.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
