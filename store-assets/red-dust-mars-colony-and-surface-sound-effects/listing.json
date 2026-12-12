@@ -1,0 +1,81 @@
+{
+  "title": "Red Dust: 103 Mars Colony Sound Effects",
+  "slug": "red-dust-mars-colony-and-surface-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/red-dust-mars-colony-and-surface-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "103 Mars sounds in two airs: the rover, the drill, steps, the dust storm and the hab.",
+  "tags": [
+    "sound-effects",
+    "game-audio",
+    "mars",
+    "sci-fi",
+    "space",
+    "survival",
+    "ambience",
+    "wav",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 449,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "name": "Squall",
+      "against": [
+        "Squall weather (the sandstorm: dry wind, grit, the wall, the gust, the onset, the sand tick)"
+      ],
+      "url": "https://csaf.itch.io/squall-weather-systems"
+    },
+    {
+      "name": "Hullward",
+      "against": [
+        "Hullward hardsuit (regolith steps, the drill, the helmet)",
+        "Hullward station (fans, beds, lockers, bulkheads, the generator, a crate)"
+      ],
+      "url": "https://csaf.itch.io/hullward"
+    },
+    {
+      "name": "Farside",
+      "against": [
+        "Farside space travel (the retro burn, a touchdown, a strut extending)"
+      ],
+      "url": "https://csaf.itch.io/farside-space-travel-sound-effects"
+    },
+    {
+      "name": "Haulage",
+      "against": [
+        "Haulage engines (a motor started and stopped, a brake, tyres on gravel, a skid, a bump)"
+      ],
+      "url": "https://csaf.itch.io/haulage-vehicle-motor-machine-sfx"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Red Dust is 103 royalty free Mars colony sound effects in 147 files for Godot, Unity, GameMaker, RPG Maker and any engine, with 31 loops.</p>\n<p><img src=\"{{IMG:shot_2_two_airs.png}}\" alt=\"One event heard twice: the rover, the drill, a step, a gust, the lander and the storm, each in the suit and in the thin air, drawn from the shipped files\"></p>\n<p>For a Mars, survival or colony game. Every outdoor sound ships in two airs from one event: <b>_suit</b>, close and low as the helmet hears it, and <b>_air</b>, late and dark as the thin air carries it, the highs rolled off above about 1.5 kHz. 44 sounds come both ways, and the air render is the darker one in all 44, measured.</p>\n<h3>The surface</h3>\n<p>The pressurised rover started, cruising slow and fast, powered down, its wheels on regolith, gravel and an ice crust, a slip in fine dust, the suspension bottoming out and the brake. The core drill spun up and boring shallow, half a metre and a full core, into ice, the core sealed, a sample sieved. Boot steps on three grounds at three weights. The dust storm light, strong and severe, a gust rocking the rover, grit on the visor and the suit radio.</p>\n<p><img src=\"{{IMG:shot_3_the_step_grid.png}}\" alt=\"The step grid: a boot on regolith, gravel and an ice crust, light, walking and heavy, each in the suit and in the thin air\"></p>\n<h3>The habitat and the colony</h3>\n<p>The oxygen plant, the water extractor and the 3D printer each start, run and stop (12 states in four lifecycles). Three life support fans, deeper as the module grows. Hydroponics, the pressure door, the medbay scanner and its tones, the hull ticking at night. Outside: solar panels, the dust brushing robot, the comms dish, the antenna mast, a cargo lander, a supply crate, a construction drone and the battery bank. Eight beds, from the hab to the open surface at night.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, loop points in both, import notes for Godot, Unity, GameMaker, RPG Maker and Unreal, one loudness band (inner 80 percent inside 0.85 dB). Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Synthesised in code with no samples, recordings or generative audio model; AI tools wrote the code and made the cover. No voices, no weapons and no music; every alarm tone is our own.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/red-dust-mars-colony-and-surface-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 10 of the 147 files, unaltered: the rover starting and a walking step on regolith in both airs, the strong storm in both airs and four more.</p>\n<h3>Already own one of our other packs?</h3>\n<p><a href=\"https://csaf.itch.io/squall-weather-systems\">Squall</a>, <a href=\"https://csaf.itch.io/hullward\">Hullward</a>, <a href=\"https://csaf.itch.io/farside-space-travel-sound-effects\">Farside</a> and <a href=\"https://csaf.itch.io/haulage-vehicle-motor-machine-sfx\">Haulage</a>: all 31 roles this pack shares with them were measured against theirs, file against file, and every one is a different sound.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "shot_2_two_airs.png",
+    "shot_3_the_step_grid.png"
+  ],
+  "builtFrom": {
+    "sounds": 147,
+    "designed": 103,
+    "pairs": 44,
+    "loops": 31,
+    "demo": 10,
+    "checks": 1366,
+    "roles": 31,
+    "sibRoles": 31,
+    "gridCells": 9
+  }
+}
