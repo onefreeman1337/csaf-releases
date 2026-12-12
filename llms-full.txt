@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 990 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 991 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-12T11:56:00.957Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-12T11:57:19.528Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -930,7 +930,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sprite packs
 
-Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 83 products.
+Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 84 products.
 
 ### 6 Free RPG Maker Character Sprites: Hearthhands Sampler
 
@@ -1385,6 +1385,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/neonward-gangs-corp-security-machines · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/neonward-gangs-corp-security-machines/ · Paid
 
 Want the whole set? Nine top-down cyberpunk pixel art enemies for Godot 4, RPG Maker MZ or any engine that reads PNG sprite sheets.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Nile Quarter 01: 10 Ancient Egyptian Townsfolk Sprites
+
+Store: https://csaf.itch.io/nile-quarter-01-townsfolk-at-work · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/nile-quarter-01-townsfolk-at-work/ · Paid
+
+Want the whole set? Nile Quarter 01 is 10 ancient Egyptian townsfolk NPC sprites for RPG Maker MZ, Godot 4 or any engine, each with an idle, a walk and a job loop in four directions.
 
 AI disclosure: AI Assisted, Code, Graphics
 
