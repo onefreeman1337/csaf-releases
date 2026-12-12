@@ -5,7 +5,8 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Cartography: 48 Journey Map Styles for Godot 4  
 **Engine:** Godot 4.7.2 addon packs (Tools/godot, GDScript + .gdshader, 2D-first): Line A1 VFX and shader packs of 40+ runtime-computed presets with exported parameters, compiling under BOTH Forward+ and Compatibility; Line A2 ports of CSAF's SOLD RPG Maker winners (sigil-core, wrack, jigsaw); Line B Chronicle's systems re-shipped with their designed look after the JRPG has played them (M1). PROVEN by Kernel/godot/gd_gate.js (headless import + --check-only parse + demo run, then every preset photographed WINDOWED under forward_plus and gl_compatibility against an empty-stage control, two visibility instruments, dedupe.js + a pixel-level pair check, raw-source, docs, no .godot cache; the agent then LOOKS). See Wings/Godot/CLAUDE.md.  
-**Docs published:** 2026-11-03
+**Store page:** https://csaf.itch.io/cartography-godot  
+**Docs published:** 2026-12-12
 
 
 ---
@@ -26,7 +27,8 @@ the map changes. Every colour and every choice is a parameter of a `CartographyS
 - **Godot version:** built and tested on **Godot 4.7.2**, under **both renderers: Forward+ and Compatibility**
   (Compatibility is the one web exports use). Older 4.x versions were NOT run, so they are not claimed.
 - **What is in the box:** 48 styles (`styles/<family>/<id>.tres`) with a preview scene each
-  (`presets/<family>/<id>.tscn`), in four families of twelve; eight classes (`CartographyJourney`, `CartographyRecorder`,
+  (`presets/<family>/<id>.tscn`; run one alone with F6 and it centres itself and fills the window), in four families
+  of twelve; eight classes (`CartographyJourney`, `CartographyRecorder`,
   `CartographyMap`, `CartographyStyle`, `CartographyLettering`, `CartographyDraw`, `CartographySample`, and the
   `Cartography` catalogue); two shaders; a demo with an island and a dungeon to explore.
 
@@ -92,6 +94,15 @@ not re-zoom as the journey grows.
 **Place kinds** (`CartographyJourney.Place`): `TOWN`, `CASTLE`, `CAVE`, `RUIN`, `CAMP`, `PORT`, `SHRINE`, `TREASURE`, `PEAK`,
 `DANGER`, `DOOR`, `STAIRS`, each with its own drawn icon.
 
+**Region names** (`journey.add_area(name, position)`) are lettered once the cell under them is revealed, and only where the
+whole name fits inside its own ground: a land name on explored land, a sea name on explored water, a dungeon wing's name
+in its room or on the unexplored paper beside it, never across a coast or a wall. A name too long for one line is broken
+onto two; a small island's name with no room on the island goes on the sea beside it; a name with nowhere to sit is left
+off rather than printed over something. A name keeps a clear gap from every place name and from the title, compass and
+scale bar, so it never runs on into a neighbour, and it stays within a few lines of its position. Region names always
+carry a soft halo, even in styles that letter place names bare, so they stay readable across mountains and the route.
+Put the position inside the region it names.
+
 ## Performance
 
 Measured on this pack's test machine (Godot 4.7.2, AMD Radeon integrated graphics, both renderers), with the
@@ -109,7 +120,7 @@ sheet redrawing during play, or use a small FOLLOW minimap.
 
 - `explorers_parchment`: pen hatching on stained parchment, ripple coasts, a red dashed route
 - `royal_atlas`: watercolour washes, painted mountains, a graduated checker border, a fleur-de-lis rose
-- `field_notebook`: pencil on a ruled notebook page, zoomed to the walk, a north arrow
+- `field_notebook`: pencil on a ruled notebook page, a dotted walk, a north arrow
 - `woodcut`: black engraved sea lines, bold carved mountains, a white land
 - `sepia_engraving`: stippled land, eight ripple lines, rope border, all in sepia
 - `topographic`: contour lines every rise, a graticule, a modern compass ring
@@ -126,8 +137,8 @@ sheet redrawing during play, or use a small FOLLOW minimap.
 - `portolan`: rhumb lines radiating from five points across bare vellum seas, a wind rose
 - `pirate_chart`: a dark teal sea with a serpent in it, singed corners, a ship
 - `night_navigator`: pale cyan coasts on a navy sheet, lantern-gold route
-- `whalers_log`: grey-blue paper, engraved swell lines, a whaler's loose hand, zoomed to the strait
-- `coastal_pilot`: ten ripple lines hugging every coast, dense hatching, a pilot's close view
+- `whalers_log`: a slate grey page, engraved swell lines, a whaler's loose hand, a whale in the strait
+- `coastal_pilot`: ten ripple lines hugging every coast, dense hatching, a pilot's soundings
 - `arctic_chart`: snow-white land, pale ice-blue sea, dark blue coasts and frost hatching
 - `tropic_isles`: turquoise shallows falling to deep navy, green islands, sand rings
 - `storm_chart`: slate sheet, dark land, white wave marks, red route of warnings
@@ -156,11 +167,11 @@ sheet redrawing during play, or use a small FOLLOW minimap.
 - `holo_scan`: a cyan hologram: filled land, dot grid, scanlines
 - `terminal_green`: phosphor-green contour lines on black, a CRT scanline finish
 - `neon_grid`: synthwave: a magenta grid, cyan coasts, glowing everything
-- `dreamscape`: pastel washes on blush paper, soft edges, a sun rose
+- `dreamscape`: pastel washes on dusky lilac paper, soft edges, a sun rose
 - `infernal`: black-red land cracked with fire, a molten sea
-- `fae_glade`: luminous greens and gold under drifting cloud, close in on the wood
+- `fae_glade`: luminous greens and gold under drifting cloud, a gilded walk
 - `pixel_overworld`: 8-bit overworld: pixel symbols, pixel lettering, a pixelated sheet
-- `crayon`: a child's crayon map: thick wobbly coasts, bright flat colour, close in
+- `crayon`: a child's crayon map: thick wobbly coasts, bright flat colour
 - `stained_glass`: jewel-toned panes set in black lead lines
 - `recon`: olive-drab military sheet, lettered map squares, contour relief
 - `cyber_wire`: magenta wireframe coasts over a cyan dot field, nothing filled
@@ -238,7 +249,7 @@ Each style is a `CartographyStyle` resource; these are its properties, in inspec
 - `route_mode` (default `1`, range 0..8): 0 hidden, 1 dashed, 2 dotted, 3 solid with arrows, 4 footprints, 5 double line, 6 glowing, 7 pixel steps, 8 constellation (straight lines from place to place, a star on each)
 - `route_color` (default `Color("a3322a")`): see the inspector.
 - `route_width` (default `2.6`, range 0.5..6.0): see the inspector.
-- `marker_mode` (default `0`, range 0..5): Where the player is now: 0 cross, 1 ship, 2 figure, 3 flag, 4 pin, 5 radar blip
+- `marker_mode` (default `6`, range 0..6): Where the player is now: 0 cross (reads as "the goal": for a treasure map), 1 ship, 2 figure, 3 flag, 4 pin, 5 radar blip, 6 traveller token (a filled ring)
 - `marker_color` (default `Color("a3322a")`): see the inspector.
 
 **Places and lettering**
@@ -278,6 +289,23 @@ Each style is a `CartographyStyle` resource; these are its properties, in inspec
 Open `godot/` as a project and press Play. An explorer walks the island and the map fills in. **Left / Right:** style ·
 **Tab:** island / dungeon · **W A S D:** walk the explorer yourself · **Space:** pause · **R:** set out again ·
 **E:** export the map as a PNG (the path is shown on screen).
+
+## Version 1.1.0
+
+- Region names sit inside the region they name (two lines when one does not fit), never across a coast or a wall, with
+  a clear gap from place names and the sheet's furniture.
+- The title, the compass and the scale bar move off the route and the traveller when the style's own corner is taken.
+- The walker is drawn as a traveller token by default (`marker_mode` 6); the cross (mode 0) now means the goal and is
+  kept only on `treasure_map`, whose road ends at the prize.
+- The seven close-in styles (`field_notebook`, `watercolour_journal`, `whalers_log`, `coastal_pilot`, `terminal_green`,
+  `fae_glade`, `crayon`) now frame the whole journey instead of cropping it (`zoom_cells` still crops if you set it).
+- Washed-out and low-contrast styles redrawn: `fae_glade`, `dreamscape` (a dusky lilac page, darker names and
+  coasts, a sea of its own value), `treasure_map`, `sepia_engraving`, `charcoal_rubbing`, `portolan`, `ruin_rubbing`, `star_chart`,
+  `cyber_wire` (a clearer land and sea step, a heavier route), `whalers_log` (a darker slate page); `ghost_sea`,
+  `neon_grid`, `infernal`, `terminal_green` keep a dark halo under their names (`terminal_green` also lights its land),
+  and the glow is softer; the scanline finish's colour fringe is narrower so small lettering stays sharp.
+- The sample dungeon's walk follows its corridors (`CartographySample.dungeon_route()`), so the plan draws the halls.
+- A preview scene run alone (F6) centres its sheet and fills the window; before, it sat on the window's corner.
 
 ## Renderers
 
