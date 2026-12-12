@@ -5,7 +5,8 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Overworlds: 48 Level Select Map Styles for Godot 4  
 **Engine:** Godot 4.7.2 addon packs (Tools/godot, GDScript + .gdshader, 2D-first): Line A1 VFX and shader packs of 40+ runtime-computed presets with exported parameters, compiling under BOTH Forward+ and Compatibility; Line A2 ports of CSAF's SOLD RPG Maker winners (sigil-core, wrack, jigsaw); Line B Chronicle's systems re-shipped with their designed look after the JRPG has played them (M1). PROVEN by Kernel/godot/gd_gate.js (headless import + --check-only parse + demo run, then every preset photographed WINDOWED under forward_plus and gl_compatibility against an empty-stage control, two visibility instruments, dedupe.js + a pixel-level pair check, raw-source, docs, no .godot cache; the agent then LOOKS). See Wings/Godot/CLAUDE.md.  
-**Docs published:** 2026-12-11
+**Store page:** https://csaf.itch.io/overworlds-godot  
+**Docs published:** 2026-12-12
 
 
 ---
@@ -83,10 +84,10 @@ recolour: change them and the whole map follows. A style is not tied to its prev
 - `crayon` Crayon: wobbly crayon strokes on white paper, star stages and a red marker road. Preview map: seed 14, hub, 16 stages asked.
 - `chalkboard` Chalkboard: chalk lines on a green board in a wood-brown double frame, hatched lands. Preview map: seed 21, trail, 20 stages asked.
 - `stained_glass` Stained Glass: dark glass ground inside gold leading, gem stages on a gold double path. Preview map: seed 22, run, 30 stages asked.
-- `embroidery` Embroidery: stitched islands on linen, rope paths and a rope border. Preview map: seed 23, isles, 16 stages asked.
+- `embroidery` Embroidery: cross-stitched islands on linen, rope paths and badge stages. Preview map: seed 23, isles, 16 stages asked.
 - `confectionery` Confectionery: pink sugar paper, cased candy roads and round sweet stages. Preview map: seed 24, hub, 16 stages asked.
 - `toy_box` Toy Box: cut-paper lands on a wooden table, rail-track paths and block stages. Preview map: seed 31, trail, 20 stages asked.
-- `pop_up_book` Pop Up Book: a cut-out land with a drop shadow on a cream page, flag-pin stages. Preview map: seed 32, run, 30 stages asked.
+- `pop_up_book` Pop Up Book: a cut-out land with a drop shadow on a sky-blue page, medallion rooms. Preview map: seed 32, run, 30 stages asked.
 - `clay` Clay: clay islands on a pixel-foamed sea, thick marker paths and bead stages. Preview map: seed 33, isles, 16 stages asked.
 - `watercolour` Watercolour: soft wet-edged washes, italic names and a pencil frame. Preview map: seed 34, hub, 16 stages asked.
 
@@ -97,43 +98,43 @@ recolour: change them and the whole map follows. A style is not tied to its prev
 - `pocket_green` Pocket Green: four greens of a pocket handheld screen, pixel islands. Preview map: seed 43, isles, 16 stages asked.
 - `four_colour_pc` Four Colour PC: black, cyan, magenta and white of an early PC, pixel lettering on black halos. Preview map: seed 44, hub, 16 stages asked.
 - `arcade_neon` Arcade Neon: neon outlines on a starfield, glowing paths and ring stages. Preview map: seed 51, trail, 20 stages asked.
-- `vector_monitor` Vector Monitor: green vector lines on a CRT, glowing run paths. Preview map: seed 52, run, 30 stages asked.
+- `vector_monitor` Vector Monitor: green vector lines on a CRT: a glowing outlined field and glowing run paths. Preview map: seed 52, run, 30 stages asked.
 - `handheld_lcd` Handheld LCD: a grey-green LCD with ruled islands and plain dot stages. Preview map: seed 53, isles, 16 stages asked.
 - `pixel_night` Pixel Night: pixel lands under a night sky, gold pixel-step paths. Preview map: seed 54, hub, 16 stages asked.
 - `sprite_parade` Sprite Parade: a sky-blue console overworld with pixel hills, trees and castles. Preview map: seed 61, trail, 20 stages asked.
-- `cartridge_label` Cartridge Label: a printed cartridge label: bold lands, marker paths, a printed scanline finish. Preview map: seed 62, run, 30 stages asked.
+- `cartridge_label` Cartridge Label: a printed cartridge label: a yellow label, bold lands, marker paths, a printed scanline finish. Preview map: seed 62, run, 30 stages asked.
 - `glow_grid` Glow Grid: neon islands over a glowing grid, magenta crossings. Preview map: seed 63, isles, 16 stages asked.
-- `thirty_two_bit` Thirty Two Bit: a 32-bit era world select, gem stages on a cased road. Preview map: seed 64, hub, 16 stages asked.
+- `thirty_two_bit` Thirty Two Bit: a 32-bit era world select over a blue sea, gem stages on a cased road. Preview map: seed 64, hub, 16 stages asked.
 
 **Runs and dungeons** (12)
 
-- `torchlit_descent` Torchlit Descent: a stained parchment run chart lit from the middle. Preview map: seed 71, run, 30 stages asked.
+- `torchlit_descent` Torchlit Descent: a stained parchment run chart lit from the middle, hex rooms on a hatched stone floor. Preview map: seed 71, run, 30 stages asked.
 - `bone_ledger` Bone Ledger: ruled ledger paper, shield stages and an engraved title block. Preview map: seed 72, trail, 20 stages asked.
 - `ashen_spire` Ashen Spire: grey ash islands on a dark sea, orange dashed paths. Preview map: seed 73, isles, 16 stages asked.
 - `crypt_rubbing` Crypt Rubbing: a grave rubbing: pale lines raised on black stone. Preview map: seed 74, hub, 16 stages asked.
-- `star_run` Star Run: a constellation: star stops along faint threads on deep night. Preview map: seed 81, run, 30 stages asked.
+- `star_run` Star Run: a constellation: star stops along faint threads over a faint nebula on deep night. Preview map: seed 81, run, 30 stages asked.
 - `net_run` Net Run: cyan circuitry lands, hex stages and a scanline screen. Preview map: seed 82, trail, 20 stages asked.
 - `frozen_expedition` Frozen Expedition: icy islands on a pale sea, footprint paths and pin stages. Preview map: seed 83, isles, 16 stages asked.
 - `abyss` Abyss: glowing outlines in the deep, ring stages on a black sea floor. Preview map: seed 84, hub, 16 stages asked.
-- `blood_moon` Blood Moon: a crimson run chart with shield stages and a pale route. Preview map: seed 91, run, 30 stages asked.
+- `blood_moon` Blood Moon: a crimson run chart: shield stages on a hatched blood-red field and a pale route. Preview map: seed 91, run, 30 stages asked.
 - `merchant_ledger` Merchant Ledger: graph paper, arrowed ink paths and a surveyed title block. Preview map: seed 92, trail, 20 stages asked.
 - `war_camp` War Camp: a campaign table: hatched islands, red dashed advances, flag stages. Preview map: seed 93, isles, 16 stages asked.
 - `temple_steps` Temple Steps: a golden temple world select, cased stone roads and block stages. Preview map: seed 94, hub, 16 stages asked.
 
 **Journeys** (12)
 
-- `board_game` Board Game: a board game track: thick marker paths, badge stages and a game piece. Preview map: seed 101, trail, 20 stages asked.
-- `travel_poster` Travel Poster: a flat-colour travel poster with arrowed routes. Preview map: seed 102, run, 30 stages asked.
+- `board_game` Board Game: a board game track: cut-out lands, thick marker paths, hex spaces and a game piece. Preview map: seed 101, trail, 20 stages asked.
+- `travel_poster` Travel Poster: a flat-colour sunset travel poster with arrowed routes. Preview map: seed 102, run, 30 stages asked.
 - `metro_line` Metro Line: a transit diagram: bold coloured lines, white stations, no scenery. Preview map: seed 103, isles, 16 stages asked.
 - `theme_park` Theme Park: a park map on green lawn, cased paths and pin stages. Preview map: seed 104, hub, 16 stages asked.
 - `treasure_hunt` Treasure Hunt: a stained treasure map with dashed trails and a compass rose. Preview map: seed 111, trail, 20 stages asked.
-- `campaign_scroll` Campaign Scroll: an inked scroll: double-line routes, flag stages and pen-sketched scenery. Preview map: seed 112, run, 30 stages asked.
+- `campaign_scroll` Campaign Scroll: an inked scroll: double-line routes, shield stages on a sand wash and pen-sketched scenery. Preview map: seed 112, run, 30 stages asked.
 - `trek_trail` Trek Trail: a hiking map: footprint trails, pin stages and a compass. Preview map: seed 113, isles, 16 stages asked.
-- `caravan` Caravan: desert kraft paper, footprint trails and button stages. Preview map: seed 114, hub, 16 stages asked.
+- `caravan` Caravan: desert kraft paper in sunset sand, footprint trails and button stages. Preview map: seed 114, hub, 16 stages asked.
 - `sky_route` Sky Route: cloud lands in a blue sky, arrowed flight paths and gem stages. Preview map: seed 121, trail, 20 stages asked.
-- `rail_tour` Rail Tour: a railway survey: rail-track paths and a ruled title block. Preview map: seed 122, run, 30 stages asked.
+- `rail_tour` Rail Tour: a railway survey: rail-track paths, station-board stages on a green wash and a ruled title block. Preview map: seed 122, run, 30 stages asked.
 - `festival` Festival: bright festival islands, star stages and hatched bridges. Preview map: seed 123, isles, 16 stages asked.
-- `post_road` Post Road: the classic parchment overworld with cased roads and a compass. Preview map: seed 124, hub, 16 stages asked.
+- `post_road` Post Road: a cool survey sheet: hatched pastel lands, red cased roads, pin stages and a compass. Preview map: seed 124, hub, 16 stages asked.
 
 ## Every style parameter (`OverworldsStyle`)
 
@@ -216,6 +217,19 @@ recolour: change them and the whole map follows. A style is not tied to its prev
 - `finish_amount` (0.0 to 1.0)
 - `wobble` (0.0 to 1.0): Hand-drawn wobble on lettering and shores.
 - `style_seed`
+
+## Changes in 1.1.0
+
+- A run chart numbers every floor (1.0.0 numbered every other one, so the even columns looked unlabelled).
+- A fight room is one sword on the diagonal (1.0.0 drew crossed swords, which read as an X: "locked" or "cancelled").
+  The pixel styles' fight sprite is a sword too.
+- On a trail map a stage number no longer hangs half off the end of its land: the label finds room inside the land, or
+  wholly beside it, before it may cross the coast. Land names keep a letter's height of air from the edge of the map.
+- Every route, stage, link and land comes out exactly as in 1.0.0 for the same seed: only the drawing changed.
+- Styles redrawn so no two in a family look alike, and so every run chart stands on a ground: `torchlit_descent`,
+  `campaign_scroll`, `rail_tour`, `vector_monitor`, `star_run`, `blood_moon`, `board_game`, `embroidery`,
+  `thirty_two_bit`, `post_road`, `caravan`, `cartridge_label`, `pop_up_book`, `travel_poster`. Clearer locked
+  paths and stages on `handheld_lcd`, `bone_ledger`, `stained_glass`, `pocket_green` and `blood_moon`.
 
 ## Speed
 
