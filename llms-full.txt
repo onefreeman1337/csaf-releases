@@ -2,7 +2,7 @@
 
 > Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 869 products: one plain page per product, each linking to its store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-12T20:02:28.967Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-12T20:38:41.064Z. Site: https://csassetfactory.com/
 
 ## Tilesets
 
@@ -1438,7 +1438,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 106 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 107 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -1861,6 +1861,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/kickoff-ball-sports-sound-effects · Our page: https://csassetfactory.com/sound-effects/kickoff-ball-sports-sound-effects/ · Paid
 
 Want the whole set? Kickoff is 103 ball sports sound effects in WAV and OGG for Unity, Godot or any engine: four ladders your game can raise, plus a free demo.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Leeward 00: 40 Free Ship and Naval Battle Sound Effects
+
+Store: https://csaf.itch.io/leeward-00-free-ships-and-sea-sound-effects-sampler · Our page: https://csassetfactory.com/sound-effects/leeward-00-free-ships-and-sea-sound-effects-sampler/ · Free · pay what you want
+
+Leeward 00 is 40 free ship, naval battle and steamship sound effects in WAV and OGG for Godot, Unity, GameMaker and any engine.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3882,7 +3890,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## GameMaker assets
 
-GML systems and assets for GameMaker. 54 products.
+GML systems and assets for GameMaker. 53 products.
 
 ### Affliction: Status Effects and 960 Icons for GameMaker
 
@@ -4201,14 +4209,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/panoply-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/panoply-gamemaker/ · Paid · Engines: GameMaker
 
 Panoply is a loot and gear system for GameMaker that draws its own item cards: 900 base variants, 40 affix glyphs and seeded rolls, in pure GML with no sprites.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Pastime: A Cabinet Of Minigames, Each One Drawing Its Own Board, for GameMaker
-
-Store: https://csaf.itch.io/pastime-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/pastime-gamemaker/ · Paid · Engines: GameMaker
-
-Eight minigames for GameMaker, and not one of them ships a picture. Every trace, pad, wedge, pip, wall, pin, cup, segment and cut piece you see is computed from a seed at run time.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -6372,11 +6372,11 @@ Want the whole set? Triple Stack is three UI kits for casual and idle games, for
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### UI Kit Library: All 45 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One
+### UI Kit Library: All 46 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One
 
 Store: https://csaf.itch.io/ui-kit-collection · Our page: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-UI Kit Library: every CSAF UI kit in one download, 45 kits, 66 themes and 6,141 widgets for Godot 4, Unity and RPG Maker MZ. Royalty free in your games.
+UI Kit Library: every CSAF UI kit in one download, 46 kits, 67 themes and 6,267 widgets for Godot 4, Unity and RPG Maker MZ. Royalty free in your games.
 
 AI disclosure: AI Assisted, Code, Graphics
 
