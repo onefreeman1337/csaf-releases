@@ -11,13 +11,13 @@ Every product is made with AI assistance, and each page says so.
 
 ## RPG Maker MZ
 
-- [MZ Plugin Library: 149 RPG Maker MZ Plugins + Every New One](https://csaf.itch.io/mz-plugin-library)
-- **Free:** [Your Own Art Sampler: Free RPG Maker MZ Plugins: Doors, Breakable Pots and Sitting Poses From Your Own Art](https://csaf.itch.io/your-own-art-sampler)
+- [MZ Plugin Library: 164 RPG Maker MZ Plugins + Every New One](https://csaf.itch.io/mz-plugin-library)
+- **Free:** [RPG Maker MZ Plugin Sampler: 6 Free Plugins, Doors, Breakable Pots, Sitting and Minigames](https://csaf.itch.io/your-own-art-sampler)
 - **Free:** [Any Picture Minigames Sampler: Free RPG Maker MZ Jigsaw, Spot the Difference and Picture Reveal Plugins](https://csaf.itch.io/any-picture-minigames-sampler)
 
 ## Godot 4
 
-- [Godot Collection: All 40 Godot 4 Shader, 2D VFX and Addon Packs + Every New One](https://csaf.itch.io/godot-collection)
+- [Godot Collection: All 43 Godot 4 Shader, 2D VFX and Addon Packs + Every New One](https://csaf.itch.io/godot-collection)
 - **Free:** [Godot 4 Shader and VFX Sampler: 132 Free Presets](https://csaf.itch.io/godot-sampler)
 
 ## GameMaker
@@ -27,12 +27,12 @@ Every product is made with AI assistance, and each page says so.
 
 ## PSX low poly 3D characters
 
-- [PSX Character Library: 29 Low Poly Packs + Every New One](https://csaf.itch.io/psx-character-library)
-- **Free:** [PSX Characters Sampler: 29 Free Low Poly 3D Characters](https://csaf.itch.io/psx-characters-sampler)
+- [PSX Character Library: 33 Low Poly Packs + Every New One](https://csaf.itch.io/psx-character-library)
+- **Free:** [PSX Characters Sampler: 32 Free Low Poly 3D Characters](https://csaf.itch.io/psx-characters-sampler)
 
 ## Pixel art tilesets
 
-- [Verdant Library: All 111 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One](https://csaf.itch.io/verdant-library)
+- [Verdant Library: All 112 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One](https://csaf.itch.io/verdant-library)
 - **Free:** [Verdant 00: Free Tileset Sampler, 878 Tiles [16x16]](https://csaf.itch.io/verdant-00-sample)
 - **Free:** [Verdant Side Sampler: 214 Free Platformer Tiles [16x16]](https://csaf.itch.io/verdant-side-sampler)
 - [Verdant Overworld Library: 7 Town & Castle Tilesets](https://csaf.itch.io/verdant-overworld-library)
@@ -41,10 +41,10 @@ Every product is made with AI assistance, and each page says so.
 
 ## Pixel art sprites
 
-- [Sprite Library: 69 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One](https://csaf.itch.io/sprite-library)
+- [Sprite Library: 76 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One](https://csaf.itch.io/sprite-library)
 - [Wildmark Library: 10 Fantasy Hero Sprite Packs + New Ones](https://csaf.itch.io/wildmark-collection)
 - **Free:** [Wildmark Sampler: 4 Free Fantasy Hero Sprites [128 & 64 px]](https://csaf.itch.io/wildmark-sampler)
-- [Hearthhands Library: 9 Villager Sprite Packs, Every New One](https://csaf.itch.io/hearthhands-collection)
+- [Hearthhands Library: 10 Villager Sprite Packs, Every New One](https://csaf.itch.io/hearthhands-collection)
 - **Free:** [Hearthhands Sampler: 6 Free Villager Sprites [200 & 100 px]](https://csaf.itch.io/hearthhands-sampler)
 - [Mourncrest Library: 7 Undead Sprite Packs, Every New One](https://csaf.itch.io/mourncrest-collection)
 - [Kithfell Library: 6 Animal Sprite Packs, Every New One](https://csaf.itch.io/kithfell-collection)
@@ -55,16 +55,16 @@ Every product is made with AI assistance, and each page says so.
 
 ## UI kits, icons and fonts
 
-- [UI Kit Collection: All 40 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One](https://csaf.itch.io/ui-kit-collection)
-- **Free:** [UI Kit Sampler: 56 Free Pixel UI Themes](https://csaf.itch.io/ui-kit-sampler-12-free-pixel-ui-themes)
+- [UI Kit Collection: All 41 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One](https://csaf.itch.io/ui-kit-collection)
+- **Free:** [UI Kit Sampler: 60 Free Pixel UI Themes](https://csaf.itch.io/ui-kit-sampler-12-free-pixel-ui-themes)
 - [Pixel Icon Library: 4 Packs, 1,758 Item, UI and Prompt Icons](https://csaf.itch.io/ui-glyphs-pixel-game-icons)
 - [Pixel Font Library: 21 Pixel Fonts + Every New One](https://csaf.itch.io/pixel-font-library)
 
 ## Sound effects, music and voices
 
-- [Sound Library: All 160 Royalty Free Game Sound Effects Packs + Every New One](https://csaf.itch.io/sound-library)
+- [Sound Library: All 184 Royalty Free Game Sound Effects Packs + Every New One](https://csaf.itch.io/sound-library)
 - **Free:** [Hearthlight 00: Free Cozy Sound Effects Sampler](https://csaf.itch.io/hearthlight-00-free-cozy-sound-effects-sampler)
-- [Music Library: 66 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One](https://csaf.itch.io/music-library)
+- [Music Library: 69 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One](https://csaf.itch.io/music-library)
 - [Blip Library: 13 Dialogue Sound Effects Packs, Plus New Ones](https://csaf.itch.io/blip-library)
 - **Free:** [Blip 00: Free Dialogue Voices Sampler](https://csaf.itch.io/blip-00-free-dialogue-voices-sampler)
 - **Free:** [Voices 00: Free AI Voice Line Sampler (100 Lines, 25 Characters)](https://csaf.itch.io/voices-00-free-voice-line-sampler)
@@ -77,9 +77,9 @@ Every product is made with AI assistance, and each page says so.
 ## Browse everything
 
 - The itch.io creator page, every product: https://csaf.itch.io/
-- The catalogue by engine and kind: https://onefreeman1337.github.io/csaf-releases/
+- The catalogue by engine and kind: https://csassetfactory.com/
 
-Titles and counts above are the pages' own titles as read on 2026-11-29; the live pages are always current.
+Titles and counts above are the pages' own titles as read on 2026-12-08; the live pages are always current.
 
 ## About this repository
 
