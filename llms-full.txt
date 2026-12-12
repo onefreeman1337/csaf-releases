@@ -1,12 +1,12 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 961 products: one plain page per product, each linking to its store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 869 products: one plain page per product, each linking to its store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-12T19:40:30.619Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-12T20:02:28.967Z. Site: https://csassetfactory.com/
 
 ## Tilesets
 
-Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 115 products.
+Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 105 products.
 
 ### Free 16x16 Platformer Tileset: Verdant Side Sampler
 
@@ -496,14 +496,6 @@ Want the whole set? Verdant 58 is a 616 tile 16x16 ruined castle tileset for RPG
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Verdant 59 — Frost Ruins: Snowy Ruins Tileset, Verdant 23 Ruins Under Snow, Frozen Cistern, Tile for Tile [16x16]
-
-Store: https://csaf.itch.io/verdant-59-frost-ruins · Our page: https://csassetfactory.com/tilesets/verdant-59-frost-ruins/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
-
-Want the whole set? Your ruins, in deep winter: 698 tiles at 16x16 in one 45-colour palette.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Verdant 60 — Arcane Academy: Library Tileset, Bookcases, Alchemy Hall & Observatory, RPG Maker, Godot [16x16]
 
 Store: https://csaf.itch.io/verdant-60-arcane-academy · Our page: https://csassetfactory.com/tilesets/verdant-60-arcane-academy/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
@@ -520,22 +512,6 @@ Want the whole set? Verdant 61 is a 644 tile 16x16 bridge tileset for RPG Maker 
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Verdant 63: Ice Palace Winter Castle Tileset [16x16]
-
-Store: https://csaf.itch.io/verdant-63-ice-palace · Our page: https://csassetfactory.com/tilesets/verdant-63-ice-palace/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
-
-Want the whole set? Verdant 63 is a 587 tile 16x16 ice palace tileset for RPG Maker MZ, Tiled, Godot 4 and Unity.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Verdant 65 — Alien Planet Tileset for RPG Maker MZ, Tiled, Godot & Unity: Sludge Marsh, Craters & Xeno Jungle [16x16]
-
-Store: https://csaf.itch.io/verdant-65-alien-worlds · Our page: https://csassetfactory.com/tilesets/verdant-65-alien-worlds/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
-
-Want the whole set? An alien planet for your map: 296 tiles at 16x16 in one 41-colour palette: a cratered plain of dusty mauve regolith where a ship came down, an acid sludge marsh, and a teal xeno jungle of bulb stalks and glow fronds.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Verdant 66 Bounds: Connecting Fence Tileset with Gates on Every Side [16x16]
 
 Store: https://csaf.itch.io/verdant-66-bounds · Our page: https://csassetfactory.com/tilesets/verdant-66-bounds/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
@@ -544,59 +520,11 @@ Want the whole set? Connecting fences for a 16x16 map: 729 tiles in one 55-colou
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Verdant 67 — Scarp Slopes: Diagonal Cliffs, Cliff Stairs & Ramps for Verdant 12 Scarp [16x16]
-
-Store: https://csaf.itch.io/verdant-67-scarp-slopes · Our page: https://csassetfactory.com/tilesets/verdant-67-scarp-slopes/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
-
-Want the whole set? An add-on for Verdant 12 — Scarp: 72 pieces at 16x16 in Scarp's own 21-colour palette that turn its cliffs, roads, bracken and scree on a 45 degree diagonal, plus stairs and ramps cut into the scarp.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Verdant 68 — Storeys: Stairs, Stairwells, Banisters, Ladders & Cellars for Verdant 07 Interiors [16x16]
-
-Store: https://csaf.itch.io/verdant-68-storeys · Our page: https://csassetfactory.com/tilesets/verdant-68-storeys/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
-
-Want the whole set? An add-on for Verdant 07 — Interiors: 255 tiles at 16x16 that give its one-storey rooms a way up and a way down.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Verdant 70 — Sweetlands: Candy Tileset with Chocolate River & Frosted Peaks for RPG Maker MZ & Godot [16x16]
-
-Store: https://csaf.itch.io/verdant-70-sweetlands · Our page: https://csassetfactory.com/tilesets/verdant-70-sweetlands/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
-
-A candy world you can build a level from: 550 tiles at 16x16 in one 59-colour palette: a mint sugar-grass meadow under gumdrop trees, pink candyfloss thickets standing up out of it, a chocolate river that flows through its cocoa-crumb bank, a biscuit path, and frosted peaks of lavender icing...
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Verdant 71: Tamer Interiors Tileset for Monster RPGs [16x16]
 
 Store: https://csaf.itch.io/verdant-71-tamer-interiors · Our page: https://csassetfactory.com/tilesets/verdant-71-tamer-interiors/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
 
 The rooms of a monster tamer town, at 16x16: 694 tiles in one 92-colour palette. Commercial use permitted in unlimited projects, no attribution required; you may not resell the tiles themselves as an asset pack.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Verdant 72 — Domes: Arabian City Tileset with Domes, Minarets, Covered Bazaar & Palace Court [16x16]
-
-Store: https://csaf.itch.io/verdant-72-domes · Our page: https://csassetfactory.com/tilesets/verdant-72-domes/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
-
-A domed desert city you can build a level from: 535 tiles at 16x16 in one 81-colour palette: whitewashed houses that stand up from the street, 9 domes in three sizes and three finishes, three minarets, a covered bazaar, market stalls and a palace court with a pool that moves.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Verdant 73: Tavern and Inn Tileset [16x16]
-
-Store: https://csaf.itch.io/verdant-73-tavern · Our page: https://csassetfactory.com/tilesets/verdant-73-tavern/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
-
-Want the whole set? The tavern every RPG town needs, at 16x16: 428 tiles in one 98 colour palette. Commercial use permitted in unlimited projects, no attribution required; you may not resell the tiles themselves as an asset pack.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Verdant 74: Dungeon Charts, Parchment Map Tileset [16x16]
-
-Store: https://csaf.itch.io/verdant-74-dungeon-charts · Our page: https://csassetfactory.com/tilesets/verdant-74-dungeon-charts/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
-
-The dungeon half of a map, at 16x16: 760 tiles in two locked palettes. Commercial use permitted in unlimited projects, no attribution required; you may not resell the tiles themselves as an asset pack.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -872,14 +800,6 @@ Store: https://csaf.itch.io/verdant-seasons · Our page: https://csassetfactory.
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Verdant Showground: Three Town Venue Tilesets [16x16]
-
-Store: https://csaf.itch.io/verdant-showground · Our page: https://csassetfactory.com/tilesets/verdant-showground/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
-
-Want the whole set? Verdant Showground is a 16x16 pixel art tileset volume for RPG Maker MZ, Tiled, Godot 4 and Unity: three town venues in one download, the Sports Grounds, the Playhouse and Big Top, and the Aquarium.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Verdant Side Depths: Lava, Tomb and Crypt Platformer Tileset
 
 Store: https://csaf.itch.io/verdant-side-depths · Our page: https://csassetfactory.com/tilesets/verdant-side-depths/ · Paid · Engines: Tiled, Godot
@@ -930,7 +850,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sprite packs
 
-Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 84 products.
+Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 73 products.
 
 ### 6 Free RPG Maker Character Sprites: Hearthhands Sampler
 
@@ -1060,14 +980,6 @@ Farmstead 00 is a free pack of 4 farm bird sprites for Godot 4, RPG Maker MZ and
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Farmstead 01 Actions: Rest, Graze and Run, Farm Animal Sprites [144 & 72 px]
-
-Store: https://csaf.itch.io/farmstead-01-actions-rest-graze-and-run · Our page: https://csassetfactory.com/sprite-packs/farmstead-01-actions-rest-graze-and-run/ · Paid
-
-Farmstead 01 gave the farmyard its animals standing and walking. This pack gives them everything else.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Farmstead 01: Byre and Barn — 144x144 & 72x72 farm animal sprites
 
 Store: https://csaf.itch.io/farmstead-01-byre-and-barn · Our page: https://csassetfactory.com/sprite-packs/farmstead-01-byre-and-barn/ · Paid
@@ -1081,22 +993,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/farmstead-02-coop-and-paddock · Our page: https://csassetfactory.com/sprite-packs/farmstead-02-coop-and-paddock/ · Paid
 
 Farmstead 02 is 8 farmyard sprites, 6 animals and 2 farmhands, in 4 directions at 144x144 and 72x72, with RPG Maker MZ sheets and Godot 4 files.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Farmstead 03: Spring Young — 144x144 & 72x72 young farm animal sprites
-
-Store: https://csaf.itch.io/farmstead-03-spring-young · Our page: https://csassetfactory.com/sprite-packs/farmstead-03-spring-young/ · Paid
-
-Farmstead 03 is 8 young farm animal sprites for RPG Maker MZ, Godot 4 and any engine: a calf, foal, kid, lamb, piglet, gosling, duckling and chick. Commercial use, no credit needed.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Greenskin 01: 10 Goblin and Orc Sprites [144 & 72 px]
-
-Store: https://csaf.itch.io/greenskin-01-the-muster · Our page: https://csassetfactory.com/sprite-packs/greenskin-01-the-muster/ · Paid
-
-Greenskin 01 is 10 top down goblin and orc sprites for RPG Maker MZ, Godot 4 or any engine: one warband, one palette, one true scale. Commercial use is allowed and no credit is needed.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1124,27 +1020,11 @@ Hearthhands 01 is 9 villager sprites at 200 and 100 px with idle, walk and a wor
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Hearthhands 02: Market and Craft — 200x200 & 100x100 villager sprites
-
-Store: https://csaf.itch.io/hearthhands-02-market-and-craft · Our page: https://csassetfactory.com/sprite-packs/hearthhands-02-market-and-craft/ · Paid
-
-10 animated village tradesfolk for RPG Maker MZ, Godot 4 and any engine Hearthhands 02 is 10 villager sprites at 200 and 100 px, each with an idle, a walk and the job they are named for.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Hearthhands 03: 10 Townsfolk Sprites [200 & 100 px]
 
 Store: https://csaf.itch.io/hearthhands-03-watch-and-ward · Our page: https://csassetfactory.com/sprite-packs/hearthhands-03-watch-and-ward/ · Paid
 
 Hearthhands 03 is a pack of 10 villager sprites for RPG Maker MZ, Godot 4 and any 2D engine: the town watch, and the townsfolk who can fight. Commercial use in as many projects as you like, no credit required.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Hearthhands 04: Hearth and Kin — 200x200 & 100x100 village family sprites
-
-Store: https://csaf.itch.io/hearthhands-04-hearth-and-kin · Our page: https://csassetfactory.com/sprite-packs/hearthhands-04-hearth-and-kin/ · Paid
-
-The Hearthhands village at home.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1252,14 +1132,6 @@ Want the whole family? Kithfell 03 is 8 top down woodland animal sprites for RPG
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Kithfell Companions: 16 Animal Battlers for RPG Maker MZ
-
-Store: https://csaf.itch.io/kithfell-companions-mz-battlers · Our page: https://csassetfactory.com/sprite-packs/kithfell-companions-mz-battlers/ · Paid · Engines: RPG Maker
-
-Want the whole family? Kithfell Companions is 16 animal side-view battlers for RPG Maker MZ, each with all 18 battle motions, ready for img/sv_actors with no plugin.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Kithfell Library: 6 Animal Sprite Packs, Every New One
 
 Store: https://csaf.itch.io/kithfell-collection · Our page: https://csassetfactory.com/sprite-packs/kithfell-collection/ · Paid
@@ -1348,27 +1220,11 @@ Royalty free in commercial games, no credit required.
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Mourncrest Portraits: 44 Dialogue Face Sprites [64 & 128 px]
-
-Store: https://csaf.itch.io/mourncrest-portraits · Our page: https://csassetfactory.com/sprite-packs/mourncrest-portraits/ · Paid
-
-Mourncrest Portraits is 44 pixel art dialogue portraits for RPG Maker MZ and any other engine: 22 dark fantasy characters, each in neutral and fury. Licence below, no credit needed.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Mourncrest Reforged 01: The Restless Dead — undead sprites, combat-complete (160x160 & 80x80)
 
 Store: https://csaf.itch.io/mourncrest-reforged-01-restless-dead · Our page: https://csassetfactory.com/sprite-packs/mourncrest-reforged-01-restless-dead/ · Paid
 
 Want the whole family? Mourncrest Reforged 01 is 8 undead sprites at 160 and 80 px with idle, walk, strike, hurt and death, plus RPG Maker MZ and Godot 4 files.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Mourncrest Reforged: The Pale Choir, Barrow Beasts and Iron Wardens (160x160 & 80x80)
-
-Store: https://csaf.itch.io/mourncrest-reforged-choir-beasts-wardens · Our page: https://csassetfactory.com/sprite-packs/mourncrest-reforged-choir-beasts-wardens/ · Paid
-
-11 top-down pixel art characters for RPG Maker MZ, Godot 4 or any engine that reads PNG sprite sheets.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1425,14 +1281,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/shroud-and-sallow-horror-pixel-fonts · Our page: https://csassetfactory.com/sprite-packs/shroud-and-sallow-horror-pixel-fonts/ · Paid
 
 Want every pair? Two original pixel fonts drawn as a pair for horror games. Sallow is the dialogue face: a narrow hand for notes, diary pages, dialogue, item text and menus that stays readable over a whole page (native 14 px).
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Sigilcast 01: Ember School - 47 fire ability icons, 64x64 & 32x32
-
-Store: https://csaf.itch.io/sigilcast-01-ember-school · Our page: https://csassetfactory.com/sprite-packs/sigilcast-01-ember-school/ · Paid
-
-47 fire ability and spell icons in one style and one 32-colour palette, for skill bars, spell books, item menus and tooltips.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1548,14 +1396,6 @@ Want the whole family? Wildmark 02 The Second Rank is four fantasy adventurer sp
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Wildmark 04: Dragonkin — 128x128 & 64x64 character sprites
-
-Store: https://csaf.itch.io/wildmark-04-dragonkin · Our page: https://csassetfactory.com/sprite-packs/wildmark-04-dragonkin/ · Paid
-
-Want the whole family? Six dragonborn adventurers for the same company. A knight, a brawler, an archer, a warden, a sorcerer and a priest of the dragon folk, each with a scaled dragon's head in a different lineage colour.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Wildmark Actions 01: 204 Strike, Hurt and Death Sprites
 
 Store: https://csaf.itch.io/wildmark-actions-01 · Our page: https://csassetfactory.com/sprite-packs/wildmark-actions-01/ · Paid
@@ -1569,14 +1409,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/wildmark-actions-02 · Our page: https://csassetfactory.com/sprite-packs/wildmark-actions-02/ · Paid
 
 Wildmark Actions 02 adds 68 combat animation cycles to the 8 Wildmark characters: PNG sheets at 64 and 128 px for any engine, with Godot 4 SpriteFrames ready.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Wildmark Actions 03: Everyday Verbs — pick up, interact, knockdown & get up, 128x128 & 64x64 sprites
-
-Store: https://csaf.itch.io/wildmark-actions-03 · Our page: https://csassetfactory.com/sprite-packs/wildmark-actions-03/ · Paid
-
-64 top down action cycles for 4 RPG heroes at 128 and 64 px, ready for Godot 4 and RPG Maker Wildmark Actions 03 gives the four Wildmark 01 heroes their everyday verbs: pick up, interact, knocked down and get up, in all four facings.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1606,21 +1438,13 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 130 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 106 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
 Store: https://csaf.itch.io/akatsuki-anime-jrpg-sfx · Our page: https://csassetfactory.com/sound-effects/akatsuki-anime-jrpg-sfx/ · Paid
 
 Want the whole set? Akatsuki is 112 anime and JRPG sound effects in WAV and OGG for Unity, Godot, Unreal, GameMaker and RPG Maker: menus, steel, magic, summons and shrines.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Alembic: Alchemy and Potion Making Sound Effects
-
-Store: https://csaf.itch.io/alembic-alchemy-potion-sound-effects · Our page: https://csassetfactory.com/sound-effects/alembic-alchemy-potion-sound-effects/ · Paid
-
-Potion making in sound: pours by viscosity, a brew you set by heat, and the alchemist's whole bench 114 alchemy sound effects: glassware, a tincture, a syrup and quicksilver poured into a vial, a flask and a cauldron, a brew at 4 heats from a simmer to a rolling boil, the mortar on four...
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1688,22 +1512,6 @@ Blip 02 is 104 dialogue sound effects in 13 new voices, in WAV and OGG for RPG M
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Blip 03 — Dialogue Voices, a Third Cast
-
-Store: https://csaf.itch.io/blip-03-dialogue-voices · Our page: https://csassetfactory.com/sound-effects/blip-03-dialogue-voices/ · Paid
-
-A third cast of dialogue voices 104 dialogue sounds. 13 new speakers, each a different synthesis method.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Blip 04: Dialogue Voices, a Village Cast
-
-Store: https://csaf.itch.io/blip-04-dialogue-voices · Our page: https://csassetfactory.com/sound-effects/blip-04-dialogue-voices/ · Paid
-
-A village cast of dialogue voices 104 dialogue sounds. 13 new speakers, each a different synthesis method.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Blip Casts: 312 Dialogue Voice Sound Effects
 
 Store: https://csaf.itch.io/blip-casts-dialogue-voice-sound-effects · Our page: https://csassetfactory.com/sound-effects/blip-casts-dialogue-voice-sound-effects/ · Paid
@@ -1728,22 +1536,6 @@ Blip is 104 dialogue sound effects in 13 voices for text boxes, in WAV and OGG f
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Bonbon: 185 Candy World Sound Effects
-
-Store: https://csaf.itch.io/bonbon-candy-world-sound-effects · Our page: https://csassetfactory.com/sound-effects/bonbon-candy-world-sound-effects/ · Paid
-
-Want the whole set? Bonbon is 185 candy world sound effects for Unity, Unreal, Godot, GameMaker and any game engine, with 14 seamless loops in WAV and OGG.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Brass and Pressure: Steampunk Combat Sound Effects
-
-Store: https://csaf.itch.io/brass-and-pressure-steampunk-combat-sound-effects · Our page: https://csassetfactory.com/sound-effects/brass-and-pressure-steampunk-combat-sound-effects/ · Paid
-
-Want the whole set?
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Cartridge: 133 16-bit RPG World Sounds and BGS Loops
 
 Store: https://csaf.itch.io/cartridge-16-bit-rpg-world-sounds · Our page: https://csassetfactory.com/sound-effects/cartridge-16-bit-rpg-world-sounds/ · Paid
@@ -1752,27 +1544,11 @@ Cartridge is 133 retro RPG world sound effects and background loops for RPG Make
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Casebook: Detective and Investigation Sound Effects
-
-Store: https://csaf.itch.io/casebook-detective-investigation-sound-effects · Our page: https://csassetfactory.com/sound-effects/casebook-detective-investigation-sound-effects/ · Paid
-
-Want the whole set?
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Cellblock: 127 Prison Sound Effects
 
 Store: https://csaf.itch.io/cellblock-prison-sound-effects · Our page: https://csassetfactory.com/sound-effects/cellblock-prison-sound-effects/ · Paid
 
 Want the whole set? Cellblock is 127 royalty free prison sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 11 seamless loops. For a prison escape game, a prison management sim, a stealth breakout or a crime drama.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Chokepoint — Tower Defense Lane Command
-
-Store: https://csaf.itch.io/chokepoint-tower-defense-lane-command · Our page: https://csassetfactory.com/sound-effects/chokepoint-tower-defense-lane-command/ · Paid
-
-132 sounds for tower defense, lane strategy and autobattlers — built as a state language, not a bag of impacts. A tower defense player learns the lane by ear.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1845,14 +1621,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/cryptlight · Our page: https://csassetfactory.com/sound-effects/cryptlight/ · Paid
 
 Want the whole set? Cryptlight is 457 royalty free PSX style sound effects for dark fantasy games in Godot, Unity, GameMaker and any engine, in three packs.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Descent: Roguelike Run and Meta Loop Sound Effects
-
-Store: https://csaf.itch.io/descent-roguelike-run-and-meta-loop-sfx · Our page: https://csassetfactory.com/sound-effects/descent-roguelike-run-and-meta-loop-sfx/ · Paid
-
-119 sound effects for the part of a roguelike no dungeon pack covers: the run itself. A generic dungeon pack sells the door and the chest.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1973,22 +1741,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/glimmerwood-fantasy-world-sound-effects · Our page: https://csassetfactory.com/sound-effects/glimmerwood-fantasy-world-sound-effects/ · Paid
 
 Glimmerwood is 354 royalty free sound effects in 3 kits for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Grindline: 149 Skateboard Sound Effects
-
-Store: https://csaf.itch.io/grindline-skateboard-sound-effects · Our page: https://csassetfactory.com/sound-effects/grindline-skateboard-sound-effects/ · Paid
-
-Want the whole set? Grindline is 149 skateboard sound effects for Unity, Unreal, Godot, GameMaker and any game engine, with 29 seamless loops in WAV and OGG.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Harness: Cloth, Armour and Gear Movement Sound Effects
-
-Store: https://csaf.itch.io/harness-cloth-armour-gear-movement-sfx · Our page: https://csassetfactory.com/sound-effects/harness-cloth-armour-gear-movement-sfx/ · Paid
-
-Want the whole set? Harness is 152 cloth, armour and gear movement sound effects in WAV and OGG for Godot, Unity, GameMaker or any engine, royalty free, with a free demo.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2208,14 +1960,6 @@ On the Beat is 402 royalty free sound effects in 3 kits for Godot, Unity, GameMa
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Overdub II: RPG Maker MZ Event Sounds and BGS Loops
-
-Store: https://csaf.itch.io/overdub-ii-rpg-maker-mz-event-sounds-and-bgs · Our page: https://csassetfactory.com/sound-effects/overdub-ii-rpg-maker-mz-event-sounds-and-bgs/ · Paid
-
-Want the whole set? Overdub II is 208 sound effects and 29 background loops for RPG Maker MZ, named exactly like the defaults they replace, so copying two folders re-voices every default sound Overdub left playing.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Overdub Voices: 411 Sound Effects for RPG Maker MZ and MV
 
 Store: https://csaf.itch.io/overdub-voices-rpg-maker-mz-default-sound-replacement · Our page: https://csassetfactory.com/sound-effects/overdub-voices-rpg-maker-mz-default-sound-replacement/ · Paid
@@ -2237,14 +1981,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/pit-lane-racing-sound-effects · Our page: https://csassetfactory.com/sound-effects/pit-lane-racing-sound-effects/ · Paid
 
 Want the whole set? Pit Lane is 110 racing sound effects for Unity, Godot, GameMaker or any engine: five cars, plus tyres, crashes, boost, the race and the pit stop.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Pithead: The Working Mine Sound Effects
-
-Store: https://csaf.itch.io/pithead-working-mine-sound-effects · Our page: https://csassetfactory.com/sound-effects/pithead-working-mine-sound-effects/ · Paid
-
-One working mine, heard as one place 108 mine sounds built from one set of rock, iron, oak and water models: picks ranked by rock hardness, the minecart, the winch and the cave-in as whole lifecycles, footsteps on four grounds in three rooms, and 13 seamless loops.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2368,14 +2104,6 @@ SFX Maker is a free sound effect generator that runs in your browser: 6 families
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Shatterworks: Breakable and Destruction Sound Effects
-
-Store: https://csaf.itch.io/shatterworks-breakable-destruction-sound-effects · Our page: https://csassetfactory.com/sound-effects/shatterworks-breakable-destruction-sound-effects/ · Paid
-
-Breakables that tell the whole story: strain, crack, break, settle 110 breakable sound effects: 10 materials, and every one ships the same 6 stages, from the strain before it gives to the debris coming to rest.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Shelf Life: 324 Store Simulator Sound Effects
 
 Store: https://csaf.itch.io/shelf-life-store-simulator-sound-effects · Our page: https://csassetfactory.com/sound-effects/shelf-life-store-simulator-sound-effects/ · Paid
@@ -2400,27 +2128,11 @@ Store: https://csaf.itch.io/shuffle-and-tell-deckbuilder-sfx · Our page: https:
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Sixfold: 108 Elemental Spell Sound Effects, 12 Stage Chains
-
-Store: https://csaf.itch.io/sixfold-elemental-casting-chains · Our page: https://csassetfactory.com/sound-effects/sixfold-elemental-casting-chains/ · Paid
-
-Sixfold is 108 spell sound effects for Unity, Godot, Unreal, GameMaker and RPG Maker: 6 elements, each shipping the same 12 stage casting chain. Royalty free in commercial games, no credit required, with a free demo below.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Sixgun: Western Sound Effects
 
 Store: https://csaf.itch.io/sixgun-western-sound-effects · Our page: https://csassetfactory.com/sound-effects/sixgun-western-sound-effects/ · Paid
 
 Want the whole set? Sixgun is a pack of 145 western sound effects for any game engine: three period guns in three places, horses at four gaits, the saloon and the town.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Skald: Norse and Viking Sound Effects
-
-Store: https://csaf.itch.io/skald-norse-viking-sound-effects · Our page: https://csassetfactory.com/sound-effects/skald-norse-viking-sound-effects/ · Paid
-
-Want the whole set? Skald is 125 Norse and viking sound effects in WAV and OGG for any engine.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2445,14 +2157,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/sound-library · Our page: https://csassetfactory.com/sound-effects/sound-library/ · Paid · free browser demo on the page
 
 CSAF Sound Library is 26,229 royalty free sound effects in 199 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG. Already own it?
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Sounding: Underwater and Deep Sea Sound Effects
-
-Store: https://csaf.itch.io/sounding-underwater-deep-sea-sound-effects · Our page: https://csassetfactory.com/sound-effects/sounding-underwater-deep-sea-sound-effects/ · Paid
-
-Want the whole set? A dive your game can take deeper 102 underwater sound effects built around four ladders: the water gets darker, the sonar contact closes, the diver breathes faster and the hull groans longer, one rung at a time.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2528,35 +2232,11 @@ Teebox is 330 royalty free golf sound effects in 3 packs for Godot, Unity, GameM
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Threshold: Metroidvania Ability Gate Sound Effects
-
-Store: https://csaf.itch.io/threshold-metroidvania-ability-gate-sound-effects · Our page: https://csassetfactory.com/sound-effects/threshold-metroidvania-ability-gate-sound-effects/ · Paid
-
-Every ability gate, from refusal to the way through 104 metroidvania sound effects: 8 ability gates, and every one ships the same 5 stage chain, from the barrier waiting for you to the barrier gone, plus the ability that opens it.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Tilt: 184 Pinball and Pachinko Sound Effects
-
-Store: https://csaf.itch.io/tilt-pinball-and-pachinko-sound-effects · Our page: https://csassetfactory.com/sound-effects/tilt-pinball-and-pachinko-sound-effects/ · Paid
-
-Want the whole set? Tilt is 184 pinball and pachinko sound effects for Unity, Unreal, Godot, GameMaker and any game engine: one wooden table and one pachinko machine.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Top Shelf: 164 Bar, Cocktail and Nightclub Sound Effects
 
 Store: https://csaf.itch.io/top-shelf-bar-cocktail-and-nightclub-sound-effects · Our page: https://csassetfactory.com/sound-effects/top-shelf-bar-cocktail-and-nightclub-sound-effects/ · Paid
 
 Want the whole set? Top Shelf is 164 royalty free bar, cocktail and nightclub sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 16 seamless loops.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Trail, Ranch and Fort: Western Sound Effects
-
-Store: https://csaf.itch.io/trail-ranch-and-fort-western-sound-effects · Our page: https://csassetfactory.com/sound-effects/trail-ranch-and-fort-western-sound-effects/ · Paid
-
-Trail, Ranch and Fort is 117 western sound effects in WAV and OGG for any engine. It covers the frontier outside town: the ranch and the cattle drive, the gold rush placer camp and the frontier fort, with 6 place loops.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2584,14 +2264,6 @@ Want the whole set? Tuath is 315 royalty free Celtic myth sound effects for Godo
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Tumbler: Puzzle Feedback Sound Effects
-
-Store: https://csaf.itch.io/tumbler-puzzle-feedback-sound-effects · Our page: https://csassetfactory.com/sound-effects/tumbler-puzzle-feedback-sound-effects/ · Paid
-
-Want the whole set? Hear the move without looking at the screen 101 puzzle sound effects: 8 piece materials, and every one answers the same 6 ways: picked up, set down, correct, wrong, nearly right and taken back.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Typeset: Typewriter and Handwriting Text Sounds
 
 Store: https://csaf.itch.io/typeset-typewriter-handwriting-text-sounds · Our page: https://csassetfactory.com/sound-effects/typeset-typewriter-handwriting-text-sounds/ · Paid
@@ -2600,43 +2272,11 @@ Typewriter and handwriting text sounds 143 text sounds for dialogue that is writ
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Undertow: Fishing Horror Sound Effects
-
-Store: https://csaf.itch.io/undertow-fishing-horror-sound-effects · Our page: https://csassetfactory.com/sound-effects/undertow-fishing-horror-sound-effects/ · Paid
-
-Undertow is 112 fishing horror sound effects in WAV and OGG for any engine.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Unseen: Stealth Sound Effects
-
-Store: https://csaf.itch.io/unseen-stealth-sound-effects · Our page: https://csassetfactory.com/sound-effects/unseen-stealth-sound-effects/ · Paid
-
-Want the whole set?
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Upheaval: Natural Disaster Sound Effects, Layered and Rampable
-
-Store: https://csaf.itch.io/upheaval-natural-disaster-sound-effects · Our page: https://csassetfactory.com/sound-effects/upheaval-natural-disaster-sound-effects/ · Paid
-
-Natural disasters you drive with one value 104 sounds for eight disasters.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Wade: Liquid, Wet and Submerged Movement Sound Effects
 
 Store: https://csaf.itch.io/wade-liquid-and-submerged-movement · Our page: https://csassetfactory.com/sound-effects/wade-liquid-and-submerged-movement/ · Paid
 
 Want the whole set? Wade is 135 water sound effects for Unity, Godot, RPG Maker and GameMaker, with every movement sound authored at 5 depths. Royalty free for commercial games, with a free demo.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Whelp to Elder: Monster Voices at Three Sizes
-
-Store: https://csaf.itch.io/whelp-to-elder-monster-voice-sound-effects · Our page: https://csassetfactory.com/sound-effects/whelp-to-elder-monster-voice-sound-effects/ · Paid
-
-One monster, three sizes, one throat 360 monster voice sound effects in WAV and OGG for any game engine (Unity, Unreal, Godot, GameMaker, RPG Maker and HTML5): 12 fantasy creatures, each at 3 sizes (whelp, adult, elder), and every creature size has the same 6 states: an idle loop, alert, attack...
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2650,7 +2290,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 73 products.
+Game music packs. Formats and track counts are stated on each store page. 62 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -2708,14 +2348,6 @@ Want the whole set? Ashen Realm is a 44 track soulslike music pack in OGG and MI
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Astral Grimoire: 44 Track PC-98 Fantasy RPG Music Pack
-
-Store: https://csaf.itch.io/astral-grimoire · Our page: https://csassetfactory.com/game-music/astral-grimoire/ · Paid
-
-Want the whole set? Astral Grimoire is a 44 track fantasy RPG music pack for any game engine, written to the sound budget of a late 1980s PC-98 computer.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Attract Mode: 46 Track 1983 Arcade Music Pack
 
 Store: https://csaf.itch.io/attract-mode · Our page: https://csassetfactory.com/game-music/attract-mode/ · Paid
@@ -2764,14 +2396,6 @@ Want the whole set? Dark Fantasy Music is 130 royalty free game music tracks in 
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Deep Space - A Sci-Fi Space Game Music Pack - 44 Tracks
-
-Store: https://csaf.itch.io/deep-space · Our page: https://csassetfactory.com/game-music/deep-space/ · Paid
-
-Deep Space is a 44 track score for space games: the bridge and the engine room, a station and its cantina, drift and the nebula, planetfall and alien ruins, a derelict to board, ship battles, two bosses and the cues a game fires all day.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Dramatis Personae - JRPG Character Theme Music Pack - 50 Tracks
 
 Store: https://csaf.itch.io/dramatis-personae · Our page: https://csassetfactory.com/game-music/dramatis-personae/ · Paid
@@ -2817,22 +2441,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/four-greens · Our page: https://csassetfactory.com/game-music/four-greens/ · Paid
 
 Want the whole set?
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Four Riders: 44 Track Western Music Pack
-
-Store: https://csaf.itch.io/four-riders · Our page: https://csassetfactory.com/game-music/four-riders/ · Paid
-
-Want the whole set? Four Riders is a 44 track western music pack for any game engine: a frontier score cast like a film, with one instrument for each of four riders.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Frostfall - The White North - Winter Fantasy RPG Game Music Pack - 44 Tracks
-
-Store: https://csaf.itch.io/frostfall · Our page: https://csassetfactory.com/game-music/frostfall/ · Paid
-
-Frostfall is a 44 track score for one winter biome in a fantasy game, gone deep rather than wide: the first snow, the white road, the tundra by day and by night, the aurora, a frontier hold, a trapper's camp, a village of ice fishers, the frozen lake, the pine forest, the glacier and the high...
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2964,14 +2572,6 @@ Want the whole set? Lofi Takes is 132 lofi game music tracks for idle, shop and 
 
 AI disclosure: AI Assisted, Code, Graphics The music is composed by code written with AI assistance and rendered from MIDI through FluidSynth and the GeneralUser GS soundfont. No generative audio model is used. The cover and store images are made with AI tools.
 
-### Longships - A Norse Saga Music Pack - 44 Tracks
-
-Store: https://csaf.itch.io/longships · Our page: https://csassetfactory.com/game-music/longships/ · Paid
-
-Longships is a 44 track Norse saga score for RPGs: the longhall and the whale road, the barrow and the ice, a battle set, the jarl, the sea serpent and Ragnarok.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Lost Cities: 132 Desert, Jungle and Egypt Game Music Tracks
 
 Store: https://csaf.itch.io/lost-cities · Our page: https://csassetfactory.com/game-music/lost-cities/ · Paid
@@ -3044,14 +2644,6 @@ Want the whole set? Saltline is a 42 track voyage and harbour music pack for any
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Sengoku - A Samurai Score - Japanese Fantasy Game Music Pack - 44 Tracks
-
-Store: https://csaf.itch.io/sengoku · Our page: https://csassetfactory.com/game-music/sengoku/ · Paid
-
-Want the whole set?
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Solano: 44 Mediterranean Village Music Tracks
 
 Store: https://csaf.itch.io/solano · Our page: https://csassetfactory.com/game-music/solano/ · Paid
@@ -3076,27 +2668,11 @@ Spooky Season is a 44 track Halloween score for games: the trick-or-treat lane a
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Storybook: 44 Track Fairy Tale Music Pack
-
-Store: https://csaf.itch.io/storybook · Our page: https://csassetfactory.com/game-music/storybook/ · Paid
-
-Want the whole set? Storybook is a 44 track fairy tale music pack for any game engine: one book in five chapters, and a music box storyteller opens every full piece.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Synthwave Music: 130 Cyberpunk and 80s Night Drive Tracks
 
 Store: https://csaf.itch.io/synthwave-music · Our page: https://csassetfactory.com/game-music/synthwave-music/ · Paid
 
 Want the whole set? Synthwave Music is 130 royalty free synthwave game music tracks: three complete scores for a neon city at night, a dystopian megacorp and an 80s night drive.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### The Blight: 44 Track Folk Horror Music Pack
-
-Store: https://csaf.itch.io/the-blight · Our page: https://csassetfactory.com/game-music/the-blight/ · Paid
-
-Want the whole set? The Blight is a 44 track folk horror music pack for any game engine: a plague village and a witch trial, from May Day to the ashes, in five acts.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3140,14 +2716,6 @@ Want the whole set? The Long Campaign is a 50 track European high fantasy music 
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### The Run - Layered Roguelike Score with Stems - Dungeon Game Music Pack - 44 Tracks
-
-Store: https://csaf.itch.io/the-run · Our page: https://csassetfactory.com/game-music/the-run/ · Paid
-
-The Run is a 44 track score for a roguelike or dungeon crawler, from the hub between runs to the way out: the title, the hub, the armoury, choosing a runner, the first door, 12 layered depths and skirmishes across four acts (the catacombs, the drowned works, the furnace and the heart), the...
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### The Sunken Choir: 42 Track Gothic Dungeon Music Pack
 
 Store: https://csaf.itch.io/the-sunken-choir · Our page: https://csassetfactory.com/game-music/the-sunken-choir/ · Paid
@@ -3164,27 +2732,11 @@ Want the whole set? The Turning Sky is a 44 track exploration score for open wor
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Throne and Shadow: Medieval Court Intrigue Music, 44 Tracks
-
-Store: https://csaf.itch.io/throne-and-shadow · Our page: https://csassetfactory.com/game-music/throne-and-shadow/ · Paid
-
-Want the whole set? Throne and Shadow is a 44 track court intrigue music pack for kingdom, strategy and RPG games in Godot, Unity, GameMaker or RPG Maker.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Townbell: 49 RPG Town Music Tracks
 
 Store: https://csaf.itch.io/townbell · Our page: https://csassetfactory.com/game-music/townbell/ · Paid
 
 Want the whole set? Townbell is 49 royalty free music tracks for the towns of a fantasy RPG or JRPG in Godot, Unity, GameMaker or RPG Maker. It holds 46 full pieces and 3 jingles, each as OGG and editable MIDI, all one soundtrack.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Unfathomed: Cosmic Horror Music Pack with Choir, 44 Tracks
-
-Store: https://csaf.itch.io/unfathomed · Our page: https://csassetfactory.com/game-music/unfathomed/ · Paid
-
-Want the whole set? Unfathomed is a 44 track cosmic horror music pack for investigation, exploration and survival horror games in Godot, Unity, GameMaker or RPG Maker.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3238,7 +2790,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## RPG Maker MZ plugins
 
-Plugins for RPG Maker MZ, shipped as readable JavaScript source. 155 products.
+Plugins for RPG Maker MZ, shipped as readable JavaScript source. 136 products.
 
 ### After Dark: 3 Horror Scenes for RPG Maker MZ
 
@@ -3253,14 +2805,6 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 Store: https://csaf.itch.io/ajar · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/ajar/ · Paid · Engines: RPG Maker
 
 Ajar is a 2 file RPG Maker MZ plugin that makes the drawers, barrels, jars, sacks and shelves in your own tileset open when searched. Royalty free in commercial games, with no art files to draw.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Aloft - Floating Sky Islands From Your Own Maps for RPG Maker MZ: Rock Undersides and a Sea of Clouds
-
-Store: https://csaf.itch.io/aloft · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/aloft/ · Paid · Engines: RPG Maker
-
-Want the whole set? Aloft is an RPG Maker MZ plugin that turns any of your maps into islands in the sky: 5 dressings, 49 kinds of art, a rock underside cut from your own edge tiles and a sea of clouds below.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3320,22 +2864,6 @@ Want the whole set? Every weapon in your database swings its own battle sprite.
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Ascent - Climbing Minigames for RPG Maker MZ: Six Painted Faces, 36 Holds, a Real Rope, Your Own Hero
-
-Store: https://csaf.itch.io/ascent · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/ascent/ · Paid · Engines: RPG Maker
-
-Want the whole set? Climbing minigames for RPG Maker MZ, climbed by your own hero. What this is, in plain words: Ascent is an RPG Maker MZ plugin (three JavaScript files, MZ 1.x) that adds a climbing minigame to your game.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Askew - Exit 8-Style Anomaly Loops Made From Your Own Maps, Tiles and Characters, for RPG Maker MZ
-
-Store: https://csaf.itch.io/askew · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/askew/ · Paid · Engines: RPG Maker
-
-Want the whole set? Walk the corridor again. Something is wrong. Or is it? What this is, in plain words: Askew is an RPG Maker MZ plugin (two JavaScript files, MZ 1.x) that turns any map you already made into an Exit 8-style anomaly loop.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Asterism: Constellation Skill Tree for RPG Maker MZ
 
 Store: https://csaf.itch.io/asterism · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/asterism/ · Paid · Engines: RPG Maker
@@ -3376,27 +2904,11 @@ Bazaar Core is a free RPG Maker MZ plugin with 9 commands: finite shop stock, pr
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Bivouac — every enemy band stages its own ground, for RPG Maker MZ
-
-Store: https://csaf.itch.io/bivouac · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/bivouac/ · Paid · Engines: RPG Maker
-
-Battle ground for every enemy troop in RPG Maker MZ: 10 grounds, 14 marks, 28 pieces of furniture Bivouac is an RPG Maker MZ plugin that reads the troops you already made and draws the ground each band holds.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Bout - One-on-One Fighting Game Scene for RPG Maker MZ: Your Actors, Specials From Their Skills
 
 Store: https://csaf.itch.io/bout · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/bout/ · Paid · Engines: RPG Maker
 
 Want the whole set? Bout is a 3 file RPG Maker MZ plugin: a real-time 1v1 fighting game where your actors fight in 5 arenas with specials made from their own skills.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Bracket: Shop Signs From What Each Shop Sells, RPG Maker MZ Plugin
-
-Store: https://csaf.itch.io/bracket · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/bracket/ · Paid · Engines: RPG Maker
-
-Every shop in your town already knows what it sells. None of them has a sign. A shop in RPG Maker MZ is an event with a Shop Processing command in it.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3560,14 +3072,6 @@ Elytra is a plugin for RPG Maker MZ that draws an insect specimen for each creat
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Emaki: 10 Painted Scroll Scenes for RPG Maker MZ
-
-Store: https://csaf.itch.io/emaki · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/emaki/ · Paid · Engines: RPG Maker
-
-Want the whole set? Emaki is an RPG Maker MZ plugin that paints what the player did as a Japanese handscroll: 16 figures, 10 compositions and 6 pigment sets, all drawn in code.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Embrace: Hug, Kiss and Carry Character Poses for RPG Maker MZ
 
 Store: https://csaf.itch.io/embrace · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/embrace/ · Paid · Engines: RPG Maker
@@ -3680,27 +3184,11 @@ Frontispiece is a plugin for RPG Maker MZ that generates your title screen: 6 ho
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Gargoyle - Living Statues That Move When You Look Away, Struck From Your Own Monsters, for RPG Maker MZ
-
-Store: https://csaf.itch.io/gargoyle · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/gargoyle/ · Paid · Engines: RPG Maker
-
-Want the whole set? They move when you look away.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Glaze: every consumable is thrown its own vessel, Item Icon Plugin for RPG Maker MZ
 
 Store: https://csaf.itch.io/glaze · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/glaze/ · Paid · Engines: RPG Maker
 
 Generated potion and item icons for RPG Maker MZ: 14 pot forms, 12 glazes, 8 kiln marks Glaze is an RPG Maker MZ plugin that reads your item database and draws a piece of pottery for every consumable, reagent and container in it.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Goose: Party Board Game Plugin for RPG Maker MZ
-
-Store: https://csaf.itch.io/goose · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/goose/ · Paid · Engines: RPG Maker
-
-Want the whole set? Goose is a party board game plugin for RPG Maker MZ: a dice race across 6 generated landscapes, laid out and drawn by the plugin, against up to 3 rivals.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3768,22 +3256,6 @@ Your studio's animated ident, before your title screen. Type your studio name an
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Incantation - Typing Battles for RPG Maker MZ (Words From Your Own Database)
-
-Store: https://csaf.itch.io/incantation · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/incantation/ · Paid · Engines: RPG Maker
-
-Incantation is a typing battle plugin for RPG Maker MZ with 3 drawn stages and 3 difficulties, and every word comes from your own skills, enemies and items.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Inscribe - Name Entry and Riddle Answers for RPG Maker MZ: Six Rites, Drawn Keys, Generated Sigils
-
-Store: https://csaf.itch.io/inscribe · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/inscribe/ · Paid · Engines: RPG Maker
-
-Names and answers, written onto an object. Inscribe replaces RPG Maker MZ's name screen.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Intertitle: Map and Boss Title Cards for RPG Maker MZ
 
 Store: https://csaf.itch.io/intertitle · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/intertitle/ · Paid · Engines: RPG Maker
@@ -3837,14 +3309,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/liturgy · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/liturgy/ · Paid · Engines: RPG Maker
 
 Want the whole set? Liturgy is a 9 file RPG Maker MZ plugin that redraws the main menu, item list and status page as one printed ledger, in 6 house styles.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Living Icons - Animated Menu Icons for RPG Maker MZ (glint, twinkle, bubble, flicker, pulse)
-
-Store: https://csaf.itch.io/living-icons · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/living-icons/ · Paid · Engines: RPG Maker
-
-Every icon in your menus moves by what it is. Blades glint, gems twinkle, potions bubble, fire flickers with embers, key items pulse.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3936,14 +3400,6 @@ Want the whole set? Pendant is a spot the difference plugin for RPG Maker MZ and
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Pennant - Capture the Flag Minigame for RPG Maker MZ: Your Party vs Any Troop, Abilities From Skills
-
-Store: https://csaf.itch.io/pennant · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/pennant/ · Paid · Engines: RPG Maker
-
-Want the whole set? Capture the flag, played by your own party. What this is, in plain words: Pennant is an RPG Maker MZ plugin (three JavaScript files, MZ 1.x) that adds a real-time capture-the-flag minigame to your game.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Picross Cross-Stitch Minigame for RPG Maker MZ
 
 Store: https://csaf.itch.io/sampler · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/sampler/ · Paid · Engines: RPG Maker
@@ -3957,14 +3413,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/mz-picture-parlour · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-picture-parlour/ · Paid · Engines: RPG Maker
 
 Also inside the MZ Plugin Library: every CSAF MZ plugin in one download, and every new one joins it.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Pinfall - Generated Pachinko and Plinko Boards for RPG Maker MZ
-
-Store: https://csaf.itch.io/pinfall · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/pinfall/ · Paid · Engines: RPG Maker
-
-A tavern pin board for your RPG. The player slides the launcher along the rail, stakes gold and drops a steel ball through brass pins and jewelled bumpers into a row of prize pockets, each paying a multiple of the stake.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4024,14 +3472,6 @@ Want the whole set? Picture word puzzles for your RPG, built from the art your g
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Rebuttal: Danganronpa Style Debates for RPG Maker MZ
-
-Store: https://csaf.itch.io/rebuttal · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/rebuttal/ · Paid · Engines: RPG Maker
-
-Want the whole set? Rebuttal is a class trial debate plugin for RPG Maker MZ: statements fly past as big moving type, with 8 entrances and 7 paths, and the player shoots the lie.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Refectory: Plated Food and Dishes for RPG Maker MZ
 
 Store: https://csaf.itch.io/refectory · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/refectory/ · Paid · Engines: RPG Maker
@@ -4061,14 +3501,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/your-own-art-sampler · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/your-own-art-sampler/ · Free · pay what you want · Engines: RPG Maker
 
 Six free RPG Maker MZ plugins in two downloads: three that work from your own art, three minigames from any picture. This RPG Maker MZ Plugin Sampler is six free plugins for RPG Maker MZ (1.x core scripts) in two downloads.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Rummage - I Spy and Seek-and-Find Scenes for RPG Maker MZ, Made From Your Own Items and Characters
-
-Store: https://csaf.itch.io/rummage · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/rummage/ · Paid · Engines: RPG Maker
-
-Want the whole set? I Spy scenes for RPG Maker MZ from your own database: 8 surfaces, 3 crowd grounds Rummage is an RPG Maker MZ plugin that builds seek and find scenes out of what your project already has.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4176,14 +3608,6 @@ Song Sheets is an RPG Maker MZ plugin that turns every song your player collects
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Specie — Your Realm Strikes Its Own Money, for RPG Maker MZ
-
-Store: https://csaf.itch.io/specie · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/specie/ · Paid · Engines: RPG Maker
-
-Your party's gold is a number. Specie is the coin.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Spellwright - In-Game Spell Crafting With Generated Magic Circles, for RPG Maker MZ
 
 Store: https://csaf.itch.io/spellwright · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/spellwright/ · Paid · Engines: RPG Maker
@@ -4205,14 +3629,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/mz-storied-systems · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-storied-systems/ · Paid · Engines: RPG Maker
 
 Also inside the MZ Plugin Library: every CSAF MZ plugin in one download, and every new one joins it.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Strata - Generated Excavation Digs for RPG Maker MZ
-
-Store: https://csaf.itch.io/strata · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/strata/ · Paid · Engines: RPG Maker
-
-Strata is a dig minigame plugin for RPG Maker MZ: chip back 5 kinds of rock with a pick and a hammer to free fossils and relics before the face collapses.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4271,14 +3687,6 @@ Store: https://csaf.itch.io/taproom · Our page: https://csassetfactory.com/rpg-
 Taproom is a plugin for RPG Maker MZ with 4 tavern board games your player plays against NPCs for gold: Morris, Oware, Fanorona, Fox and Geese.
 
 AI disclosure: AI Assisted, Code, Graphics
-
-### Temperament - Personality Quizzes for RPG Maker MZ (Sort the Player Into Your Own Classes, Heroes or Houses)
-
-Store: https://csaf.itch.io/temperament · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/temperament/ · Paid · Engines: RPG Maker
-
-Want the whole set? Ask the player who they are, and let the answer choose. Temperament is a personality quiz for RPG Maker MZ, the kind of opening the Mystery Dungeon games made famous.
-
-AI disclosure: AI Assisted, Code, Graphics, Text
 
 ### Tension: 3 Part Party Battle System for RPG Maker MZ
 
@@ -4397,14 +3805,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/verdict-core · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/verdict-core/ · Paid · Engines: RPG Maker
 
 Want the whole set? Verdict Core is an investigation plugin for RPG Maker MZ and MV with 4 scenes: a case file, a cross examination, a corkboard and a deduction sheet.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Vigil - Souls-like Rest Shrines for RPG Maker MZ: Bonfires, Respawning Enemies, Echoes Where You Fell
-
-Store: https://csaf.itch.io/vigil · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/vigil/ · Paid · Engines: RPG Maker
-
-Vigil brings the Souls loop to RPG Maker MZ in 3 plugin files: rest at a shrine, fall, and walk back to the echo that holds what you dropped. Royalty free, with no image files and no common events to author.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4918,7 +4318,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Unity editor tools
 
-Editor tools for Unity 6. 40 products.
+Editor tools for Unity 6. 39 products.
 
 ### Almanac: The Illustrated Year, a Farming Calendar Generator for Unity
 
@@ -5133,14 +4533,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/provenance-atlas · Our page: https://csassetfactory.com/unity-editor-tools/provenance-atlas/ · Paid · Engines: Unity
 
 Armoury plates that know where your equipment came from. You never pick an icon for a piece of equipment.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### PSX Character Library: 29 Low Poly Packs + Every New One
-
-Store: https://csaf.itch.io/rekey · Our page: https://csassetfactory.com/unity-editor-tools/rekey/ · Paid · Engines: Blender
-
-Every new pack we release is added here on its launch day, free for everyone who owns the Library. Royalty free for commercial games. New here first: Bloom: 14 PSX Space Horror Infected Crew, added in v1.15.0 (2026-11-27).
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -5582,7 +4974,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Games
 
-Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 62 products.
+Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 57 products.
 
 ### ANATOMIST II: GRAFT, a Game Boy roguelike, free demo in your browser
 
@@ -5720,14 +5112,6 @@ DOWNSAMPLE is a free browser action game where your health is the screen's resol
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
-### Dowser: Minesweeper With No Numbers, Free Demo
-
-Store: https://csaf.itch.io/dowser · Our page: https://csassetfactory.com/games/dowser/ · Paid · free browser demo on the page
-
-Dowser is minesweeper with no numbers, in 15 fields and 3 digs. The first 4 fields are free in your browser. Nobody hands you a count here.
-
-AI disclosure: AI Assisted, Code, Graphics, Text
-
 ### EMBERWALK: a winter horror walk
 
 Store: https://csaf.itch.io/emberwalk · Our page: https://csassetfactory.com/games/emberwalk/ · Free
@@ -5765,14 +5149,6 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 Store: https://csaf.itch.io/hedgemage · Our page: https://csassetfactory.com/games/hedgemage/ · Paid · free browser demo on the page
 
 HEDGEMAGE is a short top-down wizard action game for Windows, with a free demo you can play in your browser on this page: the first area, THE RILL, and its boss.
-
-AI disclosure: AI Assisted, Code, Graphics, Text
-
-### HOLLOWAY: a top down action adventure for Windows with a free browser demo
-
-Store: https://csaf.itch.io/holloway · Our page: https://csassetfactory.com/games/holloway/ · Paid · free browser demo on the page
-
-Want the whole set? HOLLOWAY is a top-down adventure on a hand-built highland: a sword, four tools and three barrows. Every new game reshuffles which chest holds which tool or key, and which barrow sits behind which mouth.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -5832,14 +5208,6 @@ Want the whole set? LIVEWIRE is a top-down cyberpunk action game for Windows wit
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
-### LODESTONE: A Cave Descent Platformer, Free Demo
-
-Store: https://csaf.itch.io/lodestone · Our page: https://csassetfactory.com/games/lodestone/ · Paid · free browser demo on the page
-
-LODESTONE is a cave descent platformer with 12 shafts and 12 marks, where the dungeon does what the stones you carry add up to. The first 4 shafts are free in your browser.
-
-AI disclosure: AI Assisted, Code, Graphics, Text
-
 ### MILLWRIGHT: A Windmill Placement Puzzle, Free Demo
 
 Store: https://csaf.itch.io/millwright · Our page: https://csassetfactory.com/games/millwright/ · Paid · free browser demo on the page
@@ -5861,14 +5229,6 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 Store: https://csaf.itch.io/moonwort · Our page: https://csassetfactory.com/games/moonwort/ · Paid · free browser demo on the page
 
 MOONWORT is a short single-player narrative RPG for Windows, with a free demo you can play in your browser on this page.
-
-AI disclosure: AI Assisted, Code, Graphics, Text
-
-### NIGHT PLOUGH: A Snow Plough Route Puzzle, Free Demo
-
-Store: https://csaf.itch.io/night-plough · Our page: https://csassetfactory.com/games/night-plough/ · Paid · free browser demo on the page
-
-Clear every street. Double back as little as you can. It snowed all night. Before dawn you take the village's one plough out of the depot, and every street has to be clear by the time people wake up.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -5973,14 +5333,6 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 Store: https://csaf.itch.io/sounder · Our page: https://csassetfactory.com/games/sounder/ · Paid · free browser demo on the page
 
 SOUNDER is a Game Boy railway game with 12 night shifts: you are the operator at a small telegraph office, keying orders before two trains meet. The first 2 shifts are free in your browser.
-
-AI disclosure: AI Assisted, Code, Graphics, Text
-
-### STRAYWOOD: A Witch and Kittens Route Puzzle, Free Demo
-
-Store: https://csaf.itch.io/straywood · Our page: https://csassetfactory.com/games/straywood/ · Paid · free browser demo on the page
-
-STRAYWOOD is a puzzle game with 40 woods: fly a witch on her broom and carry every lost kitten home, three at a time. Free in the browser for the first 10.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -6802,7 +6154,7 @@ AI disclosure: AI Assisted, Code, Graphics, Sounds, Text
 
 ## UI kits
 
-Game UI and GUI kits built from one theme: widgets with every state, nine-slice panels and exports for Godot, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py. Widget counts and formats are stated on each store page. 34 products.
+Game UI and GUI kits built from one theme: widgets with every state, nine-slice panels and exports for Godot, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py. Widget counts and formats are stated on each store page. 29 products.
 
 ### App Drawer: Dating App + Social Feed Phone UI Kit, 6 Looks
 
@@ -6860,27 +6212,11 @@ Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Dusk, Mint and Contrast: Dark Mode and High Contrast UI Kit
-
-Store: https://csaf.itch.io/dusk-mint-and-contrast-modern-minimal-ui-kit-volume · Our page: https://csassetfactory.com/ui-kits/dusk-mint-and-contrast-modern-minimal-ui-kit-volume/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
-
-Dusk, Mint and Contrast is a UI kit volume for Godot 4, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py: three complete modern themes, a dark mode, a soft pastel and a high contrast theme.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Faience: Ancient Egypt UI Kit
 
 Store: https://csaf.itch.io/faience-ancient-egypt-ui-kit · Our page: https://csassetfactory.com/ui-kits/faience-ancient-egypt-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
 Want the whole set? Faience is an ancient Egypt UI kit for Godot 4 and five more engines: 87 widgets in 166 widget state images, pixel and HD, with a free sampler on this page.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Felt Table: Card Game and Deckbuilder UI Kit (Pixel + HD)
-
-Store: https://csaf.itch.io/felt-table-card-game-and-deckbuilder-ui-kit · Our page: https://csassetfactory.com/ui-kits/felt-table-card-game-and-deckbuilder-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
-
-Felt Table is a card game and deckbuilder UI kit for Godot 4, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py: 88 widgets on mahogany rails and green baize.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -6897,14 +6233,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/ui-kit-sampler-12-free-pixel-ui-themes · Our page: https://csassetfactory.com/ui-kits/ui-kit-sampler-12-free-pixel-ui-themes/ · Free · pay what you want · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
 A free pixel UI kit for Godot 4, RPG Maker MZ, Unity, Unreal and GameMaker: 60 pixel art game UI themes from 40 of our paid UI kits.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Iron Bastion: Medieval Strategy UI Kit (Pixel + HD)
-
-Store: https://csaf.itch.io/iron-bastion-medieval-strategy-ui-kit · Our page: https://csassetfactory.com/ui-kits/iron-bastion-medieval-strategy-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
-
-Iron Bastion is a castle UI kit for strategy games, for Godot 4, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py: 58 widgets with stone wall frames and turret corners.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -7052,22 +6380,6 @@ UI Kit Library: every CSAF UI kit in one download, 45 kits, 66 themes and 6,141 
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Unfurl: 79 Widget Animated Scroll and Map UI Kit
-
-Store: https://csaf.itch.io/unfurl-animated-scroll-map-and-letter-ui-kit · Our page: https://csassetfactory.com/ui-kits/unfurl-animated-scroll-map-and-letter-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
-
-Unfurl is a scroll, map and letter UI kit for Godot 4 and five more engines: 79 widgets in pixel and HD, and scrolls that unroll on screen at any size.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Verdant Frame: UI Kit for the Verdant Tilesets (Pixel + HD)
-
-Store: https://csaf.itch.io/verdant-frame-ui-kit-for-the-verdant-tilesets · Our page: https://csassetfactory.com/ui-kits/verdant-frame-ui-kit-for-the-verdant-tilesets/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
-
-Verdant Frame is a UI kit drawn in the Verdant tileset palette, for Godot 4, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py: 58 widgets with mossy stone frames and leaf tufts.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Weekday: Dating Sim Planner UI Kit, Three Looks
 
 Store: https://csaf.itch.io/weekday-dating-sim-planner-ui-kit · Our page: https://csassetfactory.com/ui-kits/weekday-dating-sim-planner-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
@@ -7078,15 +6390,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Godot 4 addons
 
-Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page. 34 products.
-
-### Arras for Godot 4: Your Playthrough Woven Into a Tapestry
-
-Store: https://csaf.itch.io/arras-godot · Our page: https://csassetfactory.com/godot-addons/arras-godot/ · Paid · Engines: Godot
-
-Arras is a Godot 4 addon with 48 woven scenes: it turns a playthrough into a Bayeux style tapestry your players can open and scroll. Royalty free in your games.
-
-AI disclosure: AI Assisted, Code, Graphics, Text
+Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page. 30 products.
 
 ### Augury for Godot 4: 78 Tarot Cards Drawn in Code
 
@@ -7181,14 +6485,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/faultline-godot · Our page: https://csassetfactory.com/godot-addons/faultline-godot/ · Paid · Engines: Godot
 
 Want the whole set? Faultline is a Godot 4.7 volume of four 2D destruction addons with 148 presets, working on your own TileMapLayers and sprites under Forward+ and Compatibility.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Gnomon: 2D Sprite Shadows for Godot 4, 48 Styles
-
-Store: https://csaf.itch.io/gnomon-godot · Our page: https://csassetfactory.com/godot-addons/gnomon-godot/ · Paid · Engines: Godot
-
-Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -7304,14 +6600,6 @@ Want the whole set? Timber is a Godot 4.7 addon that makes the trees on your Til
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Township: 50 Working Places and NPC Routines for Godot 4
-
-Store: https://csaf.itch.io/township-godot · Our page: https://csassetfactory.com/godot-addons/township-godot/ · Paid · Engines: Godot
-
-Want the whole set? Township is a Godot 4.7 addon for NPC daily routines on your own TileMapLayer, with 50 working places drawn in code that wake when their people arrive.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Undertow: 144 Water Presets for Godot 4
 
 Store: https://csaf.itch.io/undertow-godot · Our page: https://csassetfactory.com/godot-addons/undertow-godot/ · Paid · Engines: Godot
@@ -7325,14 +6613,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/verdigris-godot · Our page: https://csassetfactory.com/godot-addons/verdigris-godot/ · Paid · Engines: Godot
 
 48 material ageing shaders for Godot 4, each grown by one age slider Verdigris ages your own 2D art while the game runs: rust blooming out of the rivets, copper going green, frost creeping in from the edges, snow settling on top, moss and ivy taking a wall, paint peeling, soot rising, a statue...
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Weatherglass: 48 2D Weather and Atmosphere Shaders for Godot 4
-
-Store: https://csaf.itch.io/weatherglass-godot · Our page: https://csassetfactory.com/godot-addons/weatherglass-godot/ · Paid · Engines: Godot
-
-Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -7354,7 +6634,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## 3D model packs
 
-Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 49 products.
+Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 47 products.
 
 ### Ashfall: 14 Animated PSX Wasteland Raiders and Survivors
 
@@ -7532,14 +6812,6 @@ Want the whole set? Grimewall is 132 seamless PS1-style horror textures for Godo
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Grimsnout: 14 Animated PSX Orcs, Goblins and Brutes
-
-Store: https://csaf.itch.io/grimsnout-psx-orcs-goblins · Our page: https://csassetfactory.com/3d-models/grimsnout-psx-orcs-goblins/ · Paid · Engines: Blender
-
-Want the whole set? Grimsnout is a pack of 14 low poly PS1-style orcs, goblins and an ogre for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Hardsuit: 14 Animated PSX Space Suit Characters
 
 Store: https://csaf.itch.io/hardsuit-psx-space-suit-characters · Our page: https://csassetfactory.com/3d-models/hardsuit-psx-space-suit-characters/ · Paid · Engines: Blender
@@ -7625,14 +6897,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/oathfall-psx-dark-knights · Our page: https://csassetfactory.com/3d-models/oathfall-psx-dark-knights/ · Paid · Engines: Blender
 
 Want the whole set? Oathfall is also sold on the Ironvale page, together with the Ironvale fantasy adventurers and the Highcourt royal court on the same skeleton.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Outpost: 14 Animated PSX Sci-Fi Marines and Crew
-
-Store: https://csaf.itch.io/outpost-psx-sci-fi-marines · Our page: https://csassetfactory.com/3d-models/outpost-psx-sci-fi-marines/ · Paid · Engines: Blender
-
-Want the whole set? Outpost is a pack of 14 low poly PS1-style sci-fi characters for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
 
 AI disclosure: AI Assisted, Code, Graphics
 

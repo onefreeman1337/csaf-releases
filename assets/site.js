@@ -53,6 +53,14 @@ var b=d.createElement('div'),im=d.createElement('img'),src=a.querySelector('img'
 im.src=a.getAttribute('href');im.alt=src?src.alt:'';b.appendChild(im);
 function close(){if(b.parentNode)b.parentNode.removeChild(b);d.removeEventListener('keydown',key);a.focus()}function key(ev){if(ev.key==='Escape')close()}
 b.addEventListener('click',close);d.addEventListener('keydown',key);d.body.appendChild(b);b.focus()});
+function nf(i){if(!i||i.nf||(i.getAttribute('src')||'').indexOf('img.itch.zone')<0)return;i.nf=1;var t=i.alt||'',p=i.parentNode,k;
+if(t.indexOf('Cover image of ')===0)t=t.slice(15);k=t.lastIndexOf(', a');if(k>0)t=t.slice(0,k);k=t.indexOf(':');if(k>0)t=t.slice(0,k);k=t.indexOf(' - ');if(k>0)t=t.slice(0,k);k=t.indexOf(' — ');if(k>0)t=t.slice(0,k);
+if(!t||!p){i.style.visibility='hidden';return}
+var s=d.createElement('span');s.textContent=t;
+if(p.classList&&p.classList.contains('th')){p.classList.add('tool');p.replaceChild(s,i)}
+else{s.className='th tool nf';p.replaceChild(s,i);if(p.classList&&p.classList.contains('zoom')){p.classList.remove('zoom');p.removeAttribute('href')}}}
+d.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='IMG')nf(t)},true);
+each('img',function(i){if(i.complete&&i.naturalWidth===0)nf(i)});
 var SM=function shouldMeasure(nav, tz) {
   var n = nav || {};
   if (n.globalPrivacyControl === true) return false;
