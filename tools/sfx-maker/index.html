@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SFX Maker: free sound effect generator | Core Systems Asset Factory</title>
+<meta name="description" content="Make game sound effects in your browser and download the WAV. Six families: interface, pickups, impacts, doors, steps and magic. Free for commercial use.">
+<link rel="canonical" href="https://csassetfactory.com/tools/sfx-maker/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/brand/favicon-192.png">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+<meta name="theme-color" content="#0c1214">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Core Systems Asset Factory">
+<meta property="og:title" content="SFX Maker: free sound effect generator">
+<meta property="og:description" content="Make game sound effects in your browser and download the WAV. Six families: interface, pickups, impacts, doors, steps and magic. Free for commercial use.">
+<meta property="og:url" content="https://csassetfactory.com/tools/sfx-maker/">
+<meta property="og:image" content="https://csassetfactory.com/brand/csaf_link_card_2026-12-12.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"SFX Maker","url":"https://csassetfactory.com/tools/sfx-maker/","applicationCategory":"MultimediaApplication","operatingSystem":"Any (runs in the browser)","description":"Make game sound effects in your browser and download the WAV. Six families: interface, pickups, impacts, doors, steps and magic. Free for commercial use.","isAccessibleForFree":true,"publisher":{"@type":"Organization","name":"Core Systems Asset Factory","url":"https://csassetfactory.com/"}}</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap" id="app">
+
+  <aside class="door" id="door-top" aria-label="More sounds from the same studio">
+    <p class="door-line">Need finished sounds? The <b>CSAF Sound Library</b> holds every sound effect pack we make, and every new one joins it.</p>
+    <div class="door-btns">
+      <a class="btn btn-door" href="https://csaf.itch.io/sound-library" target="_blank" rel="noopener">Sound Library</a>
+      <a class="btn btn-ghost" href="https://csaf.itch.io/game-sound-effects-sampler" target="_blank" rel="noopener">Free sampler</a>
+    </div>
+  </aside>
+
+  <header class="top">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 48 32" aria-hidden="true"><path d="M2 16h6l3-10 5 22 5-26 5 26 4-18 3 6h13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h1>SFX<span>MAKER</span></h1>
+    </div>
+    <p class="tag">Game sound effects, made in your browser. Shape it, hear it, download the WAV.</p>
+  </header>
+
+  <nav class="fams" id="fams" aria-label="Sound families"></nav>
+
+  <main class="panel" id="panel">
+    <section class="controls">
+      <p class="blurb" id="blurb"></p>
+      <div class="types" id="types" role="radiogroup" aria-label="Sound type"></div>
+      <div class="sliders" id="sliders"></div>
+    </section>
+    <section class="stage">
+      <div class="scope"><canvas id="wave" width="560" height="200" aria-label="Waveform of the current sound"></canvas></div>
+      <div class="readout" id="readout"></div>
+      <div class="actions">
+        <button class="btn btn-play" id="play" title="Play (Space)"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z" fill="currentColor"/></svg>Play <kbd>Space</kbd></button>
+        <button class="btn btn-vary" id="vary" title="A new take (V)"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 5a6 6 0 1 0 1 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M14 1v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Vary <kbd>V</kbd></button>
+        <button class="btn btn-dl" id="download" title="Download WAV (D)"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 7L8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>WAV <kbd>D</kbd></button>
+      </div>
+      <p class="hint"><span class="keys">Keys: <kbd>1</kbd>-<kbd>6</kbd> family, <kbd>&larr;</kbd> <kbd>&rarr;</kbd> type, <kbd>Space</kbd> play, <kbd>V</kbd> vary, <kbd>D</kbd> download.</span> <a href="#" id="open-wav">Open the WAV in a new tab</a></p>
+    </section>
+  </main>
+
+  <section class="licence" id="licence">
+    <h2>Licence, in plain words</h2>
+    <p>Every sound you make here is yours to use in any game, video or app, free or commercial. No credit needed (welcome, though: <i>Sound: SFX Maker by CSAF</i>). Please do not sell or share the sounds as a sound pack or sound library.</p>
+  </section>
+
+  <aside class="door" id="door-bottom" aria-label="More sounds from the same studio">
+    <p class="door-line">Want a whole matched set instead of one sound at a time? Every CSAF pack is in the <b>Sound Library</b>; the free sampler lets you hear them first.</p>
+    <div class="door-btns">
+      <a class="btn btn-door" href="https://csaf.itch.io/sound-library" target="_blank" rel="noopener">Sound Library</a>
+      <a class="btn btn-ghost" href="https://csaf.itch.io/game-sound-effects-sampler" target="_blank" rel="noopener">Free sampler</a>
+    </div>
+  </aside>
+
+  <footer class="foot">Every sound is synthesised by this page's own code: no samples, no recordings, no AI audio model. &copy; Core Systems Asset Factory. <a href="/">csassetfactory.com</a> &middot; <a href="/sound-effects/">all sound effect packs</a></footer>
+</div>
+<script src="js/engine.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
