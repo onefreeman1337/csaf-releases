@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 991 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 990 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-12T06:30:19.255Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-12T11:56:00.957Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
@@ -930,7 +930,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sprite packs
 
-Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 84 products.
+Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 83 products.
 
 ### 6 Free RPG Maker Character Sprites: Hearthhands Sampler
 
@@ -1569,14 +1569,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/wildmark-actions-03 · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/wildmark-actions-03/ · Paid
 
 64 top down action cycles for 4 RPG heroes at 128 and 64 px, ready for Godot 4 and RPG Maker Wildmark Actions 03 gives the four Wildmark 01 heroes their everyday verbs: pick up, interact, knocked down and get up, in all four facings.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Wildmark Actions 04: Roll and Guard — dodge roll & block sprites, 4 directions, 128x128 & 64x64
-
-Store: https://csaf.itch.io/wildmark-actions-04 · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/wildmark-actions-04/ · Paid
-
-Want the whole family? A dodge roll and a block for the Wildmark 01 party, in every facing.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2432,11 +2424,11 @@ Slipstream is 356 royalty free arcade racing sound effects in 3 packs for Godot,
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Sound Library: All 198 Royalty Free Game Sound Effects Packs + Every New One
+### Sound Library: All 199 Royalty Free Game Sound Effects Packs + Every New One
 
 Store: https://csaf.itch.io/sound-library · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/sound-library/ · Paid · free browser demo on the page
 
-CSAF Sound Library is 26,086 royalty free sound effects in 198 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG. Already own it?
+CSAF Sound Library is 26,229 royalty free sound effects in 199 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG. Already own it?
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2860,6 +2852,14 @@ Want the whole set? Gumshoe is a 44 track noir detective music pack for games: 3
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Halftime: 48 Retro Sports Game Music Tracks
+
+Store: https://csaf.itch.io/halftime · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/halftime/ · Paid
+
+Want the whole set? Halftime is 48 royalty free music tracks for retro 90s console sports games in Godot, Unity, GameMaker or RPG Maker. It holds 42 full pieces and 6 stingers, each as OGG and editable MIDI, for one season of ten sports.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Hearthmoot: A Folk Village & Market Score, Music Pack of 42 Tracks
 
 Store: https://csaf.itch.io/hearthmoot · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/hearthmoot/ · Paid
@@ -3081,14 +3081,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/the-blight · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/the-blight/ · Paid
 
 Want the whole set? The Blight is a 44 track folk horror music pack for any game engine: a plague village and a witch trial, from May Day to the ashes, in five acts.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### The Common Route - Visual Novel Music Pack, Slice of Life BGM in Major and Minor - 44 Tracks
-
-Store: https://csaf.itch.io/the-common-route · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/the-common-route/ · Paid
-
-Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -7144,7 +7136,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/ui-kit-sampler-12-free-pixel-ui-themes · Our page: https://onefreeman1337.github.io/csaf-releases/ui-kits/ui-kit-sampler-12-free-pixel-ui-themes/ · Free · pay what you want · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-A free pixel UI kit for Godot 4, RPG Maker MZ, Unity, Unreal and GameMaker: 60 pixel art game UI themes, one from each of our 40 paid UI kits.
+A free pixel UI kit for Godot 4, RPG Maker MZ, Unity, Unreal and GameMaker: 60 pixel art game UI themes from 40 of our paid UI kits.
 
 AI disclosure: AI Assisted, Code, Graphics
 
