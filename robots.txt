@@ -31,4 +31,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://onefreeman1337.github.io/csaf-releases/sitemap.xml
+Sitemap: https://csassetfactory.com/sitemap.xml
