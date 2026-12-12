@@ -1,12 +1,12 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 978 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 990 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-11T20:46:47.732Z. Site: https://onefreeman1337.github.io/csaf-releases/
+Generated from the live store pages, last read 2026-12-12T06:20:20.675Z. Site: https://onefreeman1337.github.io/csaf-releases/
 
 ## Tilesets
 
-Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 115 products.
+Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 114 products.
 
 ### Free 16x16 Platformer Tileset: Verdant Side Sampler
 
@@ -768,14 +768,6 @@ Want the whole set? Verdant Hex 01 is a 32x32 pointy top hex tileset in pixel ar
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Verdant Hex 02: Lava, Jungle and Swamp Hex Tileset [32x32]
-
-Store: https://csaf.itch.io/verdant-hex-02-volcanic-jungle-wetland · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-hex-02-volcanic-jungle-wetland/ · Paid · Engines: Tiled, Godot
-
-Want the whole set? Verdant Hex 02 is a 32x32 pointy top hex tileset in pixel art for Godot 4 and Tiled: ash, lava, jungle and swamp for strategy maps and overworlds.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Verdant Interiors Library: All 8 Interior Tileset Packs
 
 Store: https://csaf.itch.io/verdant-interiors-library · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-interiors-library/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
@@ -808,11 +800,11 @@ Want the whole set? Verdant Iso Town is 156 isometric pixel art tiles on a 64x32
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Verdant Library: All 115 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One
+### Verdant Library: All 116 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One
 
 Store: https://csaf.itch.io/verdant-library · Our page: https://onefreeman1337.github.io/csaf-releases/tilesets/verdant-library/ · Paid · Engines: Unity, Tiled, Godot
 
-Verdant Library is every paid Verdant tileset in one download: 115 packs and 75,408 tiles for RPG Maker MZ, Tiled and Godot 4. Commercial use permitted, no attribution required; you may not resell the tiles as a tile pack.
+Verdant Library is every paid Verdant tileset in one download: 116 packs and 75,612 tiles for RPG Maker MZ, Tiled and Godot 4. Commercial use permitted, no attribution required; you may not resell the tiles as a tile pack.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1444,7 +1436,7 @@ Sparkfall 01 is 48 looping pixel art status effects for RPG Maker MZ, Godot 4 an
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Sprite Library: 78 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One
+### Sprite Library: 80 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One
 
 Store: https://csaf.itch.io/sprite-library · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/sprite-library/ · Paid
 
@@ -1508,6 +1500,14 @@ Want the whole set? Tidewell is 48 animated pixel-art fish and water creatures a
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Underworld Faces: 24 Noir Pixel Art Dialogue Portraits
+
+Store: https://csaf.itch.io/underworld-faces-noir-portraits · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/underworld-faces-noir-portraits/ · Paid
+
+Want the whole set? Underworld Faces is 24 crime noir dialogue portraits for RPG Maker MZ, Ren'Py or any engine: five expressions and a talk frame each, at 128 and 64 px.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Wayfarer 01: 4 Top Down Traveller Sprites [128 & 64 px]
 
 Store: https://csaf.itch.io/wayfarer-01-the-green-road · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/wayfarer-01-the-green-road/ · Paid
@@ -1529,14 +1529,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/wildmark-02-the-second-rank · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/wildmark-02-the-second-rank/ · Paid
 
 Want the whole family? Wildmark 02 The Second Rank is four fantasy adventurer sprites for RPG Maker MZ, Godot 4 and any top down RPG. Commercial use in unlimited games, no royalty and no attribution required.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Wildmark 03: The Far Kin — 128x128 & 64x64 character sprites
-
-Store: https://csaf.itch.io/wildmark-03-the-far-kin · Our page: https://onefreeman1337.github.io/csaf-releases/sprite-packs/wildmark-03-the-far-kin/ · Paid
-
-4 top down fantasy hero sprites at 128 and 64 px, for RPG Maker MZ and Godot 4 Wildmark 03 is four adventurers of other folk for the Wildmark party: a dwarf smith, a halfling burglar, a monk of the cat folk and a warlock of the horned folk.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1606,7 +1598,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 127 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 129 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -1661,6 +1653,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/big-top-circus-carnival-amusement-park-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/big-top-circus-carnival-amusement-park-sound-effects/ · Paid
 
 Want the whole set? Big Top is 333 royalty free circus, carnival and amusement park sound effects for Godot, Unity, GameMaker and any engine, in 3 packs.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Black Bell: 138 Plague Town Sound Effects
+
+Store: https://csaf.itch.io/black-bell-plague-town-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/black-bell-plague-town-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole set? Black Bell is 138 royalty free plague town sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 15 seamless loops.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2248,6 +2248,14 @@ Portcullis is 123 dungeon mechanism sound effects in WAV and OGG for Godot, Unit
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Precinct: 143 Police Patrol Sound Effects
+
+Store: https://csaf.itch.io/precinct-police-patrol-arrest-and-station-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/precinct-police-patrol-arrest-and-station-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole set? Precinct is 143 royalty free police patrol, arrest and station sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 15 seamless loops.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Primeval: 314 Dinosaur Sound Effects
 
 Store: https://csaf.itch.io/primeval-dinosaur-sound-effects · Our page: https://onefreeman1337.github.io/csaf-releases/sound-effects/primeval-dinosaur-sound-effects/ · Paid
@@ -2626,7 +2634,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 72 products.
+Game music packs. Formats and track counts are stated on each store page. 73 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -2852,6 +2860,14 @@ Want the whole set? Hearthmoot is a 42 track folk village music pack for RPG Mak
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Hedgewitch: 45 Cozy Witch Music Tracks
+
+Store: https://csaf.itch.io/hedgewitch · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/hedgewitch/ · Paid
+
+Want the whole set? Hedgewitch is 45 royalty free music tracks for cozy witch games and life sims in Godot, Unity, GameMaker or RPG Maker. It holds 40 full pieces and 5 jingles, each as OGG and editable MIDI, all one soundtrack.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Hold The Line: 44 Tower Defense and Strategy Music Tracks
 
 Store: https://csaf.itch.io/compliance · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/compliance/ · Paid
@@ -2940,11 +2956,11 @@ Want the whole set? Lost Cities is 132 royalty free adventure game music tracks:
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Music Library: 75 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One
+### Music Library: 79 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One
 
 Store: https://csaf.itch.io/music-library · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/music-library/ · Paid
 
-CSAF Music Library is 75 royalty free game music albums, 3,380 tracks as OGG and MIDI, for Godot, Unity, GameMaker, RPG Maker and any engine.
+CSAF Music Library is 79 royalty free game music albums, 3,575 tracks as OGG and MIDI, for Godot, Unity, GameMaker, RPG Maker and any engine. Already own it?
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3100,14 +3116,6 @@ Forty-two tracks. The same road, walked back. This is the companion to The Lante
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### The Lantern Road: Eastern Fantasy Score, Music Pack of 42 Tracks On One Theme
-
-Store: https://csaf.itch.io/the-lantern-road · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/the-lantern-road/ · Paid
-
-Want the whole set? Forty-two tracks. One road.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### The Long Campaign: European High Fantasy Score, Music Pack of 50 Tracks On One Theme
 
 Store: https://csaf.itch.io/the-long-campaign · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/the-long-campaign/ · Paid
@@ -3145,6 +3153,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/throne-and-shadow · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/throne-and-shadow/ · Paid
 
 Want the whole set? Throne and Shadow is a 44 track court intrigue music pack for kingdom, strategy and RPG games in Godot, Unity, GameMaker or RPG Maker.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Townbell: 49 RPG Town Music Tracks
+
+Store: https://csaf.itch.io/townbell · Our page: https://onefreeman1337.github.io/csaf-releases/game-music/townbell/ · Paid
+
+Want the whole set? Townbell is 49 royalty free music tracks for the towns of a fantasy RPG or JRPG in Godot, Unity, GameMaker or RPG Maker. It holds 46 full pieces and 3 jingles, each as OGG and editable MIDI, all one soundtrack.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3206,7 +3222,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## RPG Maker MZ plugins
 
-Plugins for RPG Maker MZ, shipped as readable JavaScript source. 148 products.
+Plugins for RPG Maker MZ, shipped as readable JavaScript source. 153 products.
 
 ### After Dark: 3 Horror Scenes for RPG Maker MZ
 
@@ -3584,6 +3600,14 @@ Want the whole set? Escutcheon is an RPG Maker MZ plugin that draws your party H
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Evocation: Generated Battle Animations for RPG Maker MZ
+
+Store: https://csaf.itch.io/mz-evocation · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-evocation/ · Paid · Engines: RPG Maker
+
+Want the whole set? Every skill in your database plays its own battle animation, drawn from the skill's own row. Evocation is a royalty-free plugin for RPG Maker MZ, for commercial and non-commercial games.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Facet: Cut and Lit Gemstones for RPG Maker MZ
 
 Store: https://csaf.itch.io/facet · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/facet/ · Paid · Engines: RPG Maker
@@ -3808,6 +3832,14 @@ Every icon in your menus moves by what it is. Blades glint, gems twinkle, potion
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Lodestone: Match-3 Gem Battles for RPG Maker MZ
+
+Store: https://csaf.itch.io/mz-lodestone · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-lodestone/ · Paid · Engines: RPG Maker
+
+Want the whole set? Match-3 battles built from your own database. Lodestone is a royalty-free plugin for RPG Maker MZ, for commercial and non-commercial games.
+
+AI disclosure: AI Assisted, Code, Graphics, Text
+
 ### Loop Core: Time Loop Engine for RPG Maker MZ
 
 Store: https://csaf.itch.io/loop-core · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/loop-core/ · Paid · Engines: RPG Maker
@@ -3853,6 +3885,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/over-the-shoulder · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/over-the-shoulder/ · Paid · Engines: RPG Maker
 
 Want the whole set? Over the Shoulder is an RPG Maker MZ plugin that shows your party from behind in battle, from your own walk sheets, with 3 stagings and 50 floors.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Paddle: Swimming Sprites for RPG Maker MZ
+
+Store: https://csaf.itch.io/mz-paddle · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-paddle/ · Paid · Engines: RPG Maker
+
+Want the whole set? Your party walks off the shore and swims. Paddle is a royalty-free plugin for RPG Maker MZ, for commercial and non-commercial games.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4064,6 +4104,14 @@ Want the whole set? Schuss is a downhill minigame plugin for RPG Maker MZ: 5 way
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Second Sight: A Seeing Mode for RPG Maker MZ
+
+Store: https://csaf.itch.io/mz-second-sight · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-second-sight/ · Paid · Engines: RPG Maker
+
+Want the whole set? Press one key and your map shows what it knows. Second Sight is a royalty-free plugin for RPG Maker MZ, for commercial and non-commercial games.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Sentiment - Omori-Style Emotion Battles for RPG Maker MZ
 
 Store: https://csaf.itch.io/sentiment · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/sentiment/ · Paid · Engines: RPG Maker
@@ -4272,13 +4320,21 @@ Want the whole set? Township is an NPC daily routine plugin for RPG Maker MZ and
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Townwright: 6 Kinds of Generated Town for RPG Maker MZ
+### Townwright: Town and Village Generator for RPG Maker MZ
 
 Store: https://csaf.itch.io/townwright · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/townwright/ · Paid · Engines: RPG Maker
 
-Also inside the MZ Plugin Library: every CSAF MZ plugin in one download, and every new one joins it. Townwright is an RPG Maker MZ plugin that lays out 6 kinds of town from a seed and draws them with your own tileset.
+Also inside the MZ Plugin Library: every CSAF MZ plugin in one download, and every new one joins it.
 
 AI disclosure: AI Assisted, Code, Graphics
+
+### Tracery: Trace-to-Cast Spell Runes for RPG Maker MZ
+
+Store: https://csaf.itch.io/mz-tracery · Our page: https://onefreeman1337.github.io/csaf-releases/rpg-maker-mz-plugins/mz-tracery/ · Paid · Engines: RPG Maker
+
+Want the whole set? Cast spells by tracing their rune. Tracery is a royalty-free plugin for RPG Maker MZ, for commercial and non-commercial games. When a player picks a spell in battle, a casting circle opens with that skill's own rune.
+
+AI disclosure: AI Assisted, Code, Graphics, Text
 
 ### Trailblazer: 3 Bomb, Cut and Hop Plugins for RPG Maker MZ
 
@@ -4468,6 +4524,14 @@ Beacon is a GML renderer with 5 energy effects for GameMaker: lightning, beams, 
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Black Bell: 138 Plague Town Sound Effects
+
+Store: https://csaf.itch.io/masque-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/masque-gamemaker/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole set? Black Bell is 138 royalty free plague town sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 15 seamless loops.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Black Site: 14 Animated PSX Containment Facility Staff
 
 Store: https://csaf.itch.io/neon-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/neon-gamemaker/ · Paid · Engines: Blender
@@ -4628,6 +4692,14 @@ Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Derelict Station: 70 PSX Space Station Props
+
+Store: https://csaf.itch.io/voyage-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/voyage-gamemaker/ · Paid · Engines: Blender
+
+Want our characters too? The PSX Character Library holds every CSAF PSX character pack on one page, plus every new one. Derelict Station is 70 low poly PS1-style props for an abandoned space station, for Godot 4, Unity and Unreal.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Dossier: Detective Case Generator for GameMaker, 44 Exhibits
 
 Store: https://csaf.itch.io/dossier-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/dossier-gamemaker/ · Paid · Engines: GameMaker
@@ -4641,14 +4713,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/drawn-in-code-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/drawn-in-code-gamemaker/ · Free · pay what you want · Engines: GameMaker
 
 Drawn in Code is a free GameMaker sampler (GameMaker 2024.14 and later, built and gated on runtime 2024.14.4.268), written in pure GML, with three working systems that draw their own art: a Meridian skill tree (15 motifs in 8 disciplines, the constellation layout), Trove item icons with an...
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Effigy: Generated NPC Portraits for GameMaker
-
-Store: https://csaf.itch.io/effigy-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/effigy-gamemaker/ · Paid · Engines: GameMaker
-
-Effigy is a GameMaker library that draws a portrait for every NPC from its own traits: 12 head forms, 10 hair masses and 120 silhouettes, in pure GML.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4804,14 +4868,6 @@ Want the whole set? Lexicon is a GameMaker system that invents a 36 glyph writin
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Liege: The NPC Day, Townspeople Who Walk To Work And Do It, for GameMaker
-
-Store: https://csaf.itch.io/liege-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/liege-gamemaker/ · Paid · Engines: GameMaker
-
-Your townspeople walk to a station, adopt a real work pose there with a generated tool in hand, and the town visibly changes shift across the day.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Livery: Generated Interface Theme Corpus for GameMaker
 
 Store: https://csaf.itch.io/livery-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/livery-gamemaker/ · Paid · Engines: GameMaker
@@ -4836,14 +4892,6 @@ Loom is a free GameMaker library: capes, hair, tails, ropes, chains and pennants
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Masque - Every Creature Carves Its Own Mask, for GameMaker
-
-Store: https://csaf.itch.io/masque-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/masque-gamemaker/ · Paid · Engines: GameMaker
-
-Every creature carves its own mask. Masque reads the enemy and character records you already wrote and carves each one a mask - lit, painted, worn, inlaid and broken in its own way - in pure GML.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Menagerie: Companion Breeding System for GameMaker
 
 Store: https://csaf.itch.io/menagerie-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/menagerie-gamemaker/ · Paid · Engines: GameMaker
@@ -4857,6 +4905,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/meridian-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/meridian-gamemaker/ · Paid · Engines: GameMaker
 
 Want the whole set? Meridian is a skill tree system for GameMaker that draws its own 480 icons, from 60 motifs in 8 discipline palettes, with 4 layouts and full progression.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Midway: 14 Animated PSX Carnival Characters
+
+Store: https://csaf.itch.io/wanted-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/wanted-gamemaker/ · Paid · Engines: Blender
+
+Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4924,6 +4980,22 @@ Pliant is 12 sprite mesh deformers for GameMaker, in pure GML: flags ripple, jel
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Precinct: 143 Police Patrol Sound Effects
+
+Store: https://csaf.itch.io/vestige-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/vestige-gamemaker/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole set? Precinct is 143 royalty free police patrol, arrest and station sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 15 seamless loops.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### PSX Dark Americana: 42 Characters for Horror Games
+
+Store: https://csaf.itch.io/repast-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/repast-gamemaker/ · Paid · Engines: Blender
+
+Want the whole set? PSX Dark Americana bundles our three PS1-style horror packs, Roadside, Backwoods and Midway, in one purchase: 42 low poly characters for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### PSX Wildlands: 42 Animated Fantasy Characters
 
 Store: https://csaf.itch.io/jigsaw-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/jigsaw-gamemaker/ · Paid · Engines: Blender
@@ -4953,14 +5025,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/raiment-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/raiment-gamemaker/ · Paid · Engines: GameMaker
 
 Raiment draws the whole person.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Repast: Cooking System and Drawn Dishes for GameMaker
-
-Store: https://csaf.itch.io/repast-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/repast-gamemaker/ · Paid · Engines: GameMaker
-
-Repast is a cooking system for GameMaker that draws every dish it makes from 46 ingredient forms, 24 substances and 12 cook states, in pure GML. Use it in as many games as you like, commercial or free.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -5012,6 +5076,14 @@ Want the whole set? Showa Dusk is 14 low poly PS1-style residents of a small rur
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Spent Brass: 43 PSX Firearms + FPS Arms
+
+Store: https://csaf.itch.io/liege-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/liege-gamemaker/ · Paid · Engines: Blender
+
+Want the whole set? Spent Brass is 43 low poly PS1-style firearms for Godot 4, Unity and Unreal, plus a rigged pair of first-person arms with 40 animation clips.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Swing, Smash and Soar: 3 Action Systems for GameMaker
 
 Store: https://csaf.itch.io/swing-smash-soar-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/swing-smash-soar-gamemaker/ · Paid · Engines: GameMaker
@@ -5036,6 +5108,14 @@ Taproom puts 4 old board games into GameMaker 2024: Nine Men's Morris, Fox and G
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
+### The House: 14 Animated PSX Casino Staff Characters
+
+Store: https://csaf.itch.io/effigy-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/effigy-gamemaker/ · Paid · Engines: Blender
+
+Want the whole set?
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Trove: 900 Item Icons and Inventory for GameMaker
 
 Store: https://csaf.itch.io/trove-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/trove-gamemaker/ · Paid · Engines: GameMaker
@@ -5051,30 +5131,6 @@ Store: https://csaf.itch.io/verdure-gamemaker · Our page: https://onefreeman133
 Verdure is a plant growth system for GameMaker with 48 species in 8 families, each one growing on screen through 6 named stages. Royalty free in commercial games.
 
 AI disclosure: AI Assisted, Code, Graphics
-
-### Vestige: Achievement System and Medals for GameMaker
-
-Store: https://csaf.itch.io/vestige-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/vestige-gamemaker/ · Paid · Engines: GameMaker
-
-Vestige is an achievement system for GameMaker that strikes a medal for every award from 42 devices, 12 blanks, 6 rims and 7 alloys, in pure GML. Use it in as many games as you like, commercial or free.
-
-AI disclosure: AI Assisted, Code, Graphics, Text
-
-### Voyage: Sailing System and Drawn Sea Charts for GameMaker
-
-Store: https://csaf.itch.io/voyage-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/voyage-gamemaker/ · Paid · Engines: GameMaker
-
-Voyage is a GameMaker sailing system that draws its own sea chart in pure GML, in 4 styles with 6 ship rigs.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Wanted - Every Bounty Prints Its Own Poster, for GameMaker
-
-Store: https://csaf.itch.io/wanted-gamemaker · Our page: https://onefreeman1337.github.io/csaf-releases/gamemaker-assets/wanted-gamemaker/ · Paid · Engines: GameMaker
-
-Every bounty in your game prints its own wanted poster.
-
-AI disclosure: AI Assisted, Code, Graphics, Text
 
 ### Welkin: Skies And Weather That Draw Themselves, GameMaker Sky Generator
 
@@ -7384,13 +7440,13 @@ Godot 4 Shader and VFX Sampler: 132 free presets from 11 addons A free download 
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Godot Collection: All 43 Godot 4 Shader, 2D VFX and Addon Packs + Every New One
+### Godot Library: All 44 Godot 4 Shader, 2D VFX and Addon Packs + Every New One
 
 Store: https://csaf.itch.io/godot-collection · Our page: https://onefreeman1337.github.io/csaf-releases/godot-addons/godot-collection/ · Paid · Engines: Godot
 
-Every CSAF addon pack for Godot 4 in one project: 43 packs, 2,231 presets for 2D games, royalty free, and every new pack joins on launch day. The other 21 have no page of their own.
+The Godot Library: every CSAF addon pack for Godot 4 in one project, 44 packs, 2,279 presets for 2D games, royalty free, and every new pack joins on launch day.
 
-AI disclosure: AI Assisted, Code, Graphics
+AI disclosure: AI Assisted, Code, Graphics, Text
 
 ### Overworlds: 48 Level Select Map Styles for Godot 4
 
@@ -7538,7 +7594,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## 3D model packs
 
-Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 43 products.
+Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 48 products.
 
 ### Ashfall: 14 Animated PSX Wasteland Raiders and Survivors
 
@@ -7641,6 +7697,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/deep-station-psx-space-horror-crew · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/deep-station-psx-space-horror-crew/ · Paid · Engines: Blender
 
 Want the whole set? Deep Station and Black Site are 28 low poly PS1-style horror characters for Godot 4, Unity and Unreal: 14 crew of a deep space mining station and 14 staff, guards and test subjects of an underground containment facility.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Derelict Station: 70 PSX Space Station Props
+
+Store: https://csaf.itch.io/derelict-station-psx-space-station-props · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/derelict-station-psx-space-station-props/ · Paid · Engines: Blender
+
+Want our characters too? The PSX Character Library holds every CSAF PSX character pack on one page, plus every new one. Derelict Station is 70 low poly PS1-style props for an abandoned space station, for Godot 4, Unity and Unreal.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -7764,6 +7828,14 @@ Want the whole set? 41 low poly PS1-style horror characters for Godot 4, Unity a
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Midway: 14 Animated PSX Carnival Characters
+
+Store: https://csaf.itch.io/midway-psx-carnival-characters · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/midway-psx-carnival-characters/ · Paid · Engines: Blender
+
+Want the whole set?
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Night Beat: 14 Animated PSX Police, Detectives and SWAT
 
 Store: https://csaf.itch.io/night-beat-psx-police · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/night-beat-psx-police/ · Paid · Engines: Blender
@@ -7828,6 +7900,14 @@ Store: https://csaf.itch.io/psx-characters-sampler · Our page: https://onefreem
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### PSX Dark Americana: 42 Characters for Horror Games
+
+Store: https://csaf.itch.io/psx-dark-americana-characters · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/psx-dark-americana-characters/ · Paid · Engines: Blender
+
+Want the whole set? PSX Dark Americana bundles our three PS1-style horror packs, Roadside, Backwoods and Midway, in one purchase: 42 low poly characters for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### PSX Wildlands: 42 Animated Fantasy Characters
 
 Store: https://csaf.itch.io/psx-wildlands-fantasy-characters · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/psx-wildlands-fantasy-characters/ · Paid · Engines: Blender
@@ -7868,6 +7948,14 @@ Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Spent Brass: 43 PSX Firearms + FPS Arms
+
+Store: https://csaf.itch.io/spent-brass-psx-firearms-fps-arms · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/spent-brass-psx-firearms-fps-arms/ · Paid · Engines: Blender
+
+Want the whole set? Spent Brass is 43 low poly PS1-style firearms for Godot 4, Unity and Unreal, plus a rigged pair of first-person arms with 40 animation clips.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Sublevel: 73 PSX Horror Facility Props
 
 Store: https://csaf.itch.io/sublevel-psx-horror-facility-props · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/sublevel-psx-horror-facility-props/ · Paid · Engines: Blender
@@ -7881,5 +7969,13 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/syndicate-psx-gangsters · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/syndicate-psx-gangsters/ · Paid · Engines: Blender
 
 Want the whole set? Syndicate is also sold on the Fort Vale page, together with the Fort Vale modern soldiers and three more PSX packs on the same skeleton.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### The House: 14 Animated PSX Casino Staff Characters
+
+Store: https://csaf.itch.io/the-house-psx-casino-staff · Our page: https://onefreeman1337.github.io/csaf-releases/3d-models/the-house-psx-casino-staff/ · Paid · Engines: Blender
+
+Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
