@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 993 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 995 products: one plain page per product, each linking to its store page. No prices are printed here; prices are on the store pages.
 
-Generated from the live store pages, last read 2026-12-12T16:06:14.859Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-12T17:43:57.033Z. Site: https://csassetfactory.com/
 
 ## Tilesets
 
@@ -1606,7 +1606,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 129 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 130 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -2360,6 +2360,14 @@ This app is sold on its own and is not part of it.
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### SFX Maker: Free Sound Effect Generator, 24 Types
+
+Store: https://csaf.itch.io/sfx-maker · Our page: https://csassetfactory.com/sound-effects/sfx-maker/ · Free · Engines: GameMaker
+
+SFX Maker is a free sound effect generator that runs in your browser: 6 families, 24 types, and every sound you make downloads as a WAV for any game engine.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Shatterworks: Breakable and Destruction Sound Effects
 
 Store: https://csaf.itch.io/shatterworks-breakable-destruction-sound-effects · Our page: https://csassetfactory.com/sound-effects/shatterworks-breakable-destruction-sound-effects/ · Paid
@@ -2642,7 +2650,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 73 products.
+Game music packs. Formats and track counts are stated on each store page. 74 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -2937,6 +2945,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/kemet · Our page: https://csassetfactory.com/game-music/kemet/ · Paid
 
 Want the whole set? Kemet is 44 royalty free music tracks for an Ancient Egypt game in Godot, Unity, GameMaker or RPG Maker. It holds 38 full pieces and 6 stingers, each as OGG and editable MIDI.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Lagoa: 48 Bossa Nova and Lounge Music Tracks for Games
+
+Store: https://csaf.itch.io/lagoa · Our page: https://csassetfactory.com/game-music/lagoa/ · Paid
+
+Want the whole set? Lagoa is 48 royalty free music tracks in a bossa nova and lounge style for cafe, beach and hotel games in Godot, Unity, GameMaker or RPG Maker.
 
 AI disclosure: AI Assisted, Code, Graphics
 
