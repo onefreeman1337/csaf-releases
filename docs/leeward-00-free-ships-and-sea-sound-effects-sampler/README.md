@@ -1,10 +1,11 @@
-# Leeward 00: 40 Free Ship and Naval Battle Sound Effects — Documentation
+# Leeward 00: Free Ships and Sea Sound Effects Sampler — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Leeward 00: 40 Free Ship and Naval Battle Sound Effects  
+**Product:** Leeward 00: Free Ships and Sea Sound Effects Sampler  
 **Engine:** Procedural audio synthesis from Node (ZzFX-class oscillators/noise + layered DSP, deterministic, licence-clean - NO third-party samples) rendered to WAV + OGG via ffmpeg - engine-agnostic sound-effect packs. Inherits the music wing’s cannot-hear discipline and signal gates; see Wings/SoundFX/CLAUDE.md.  
+**Store page:** https://csaf.itch.io/leeward-00-free-ships-and-sea-sound-effects-sampler  
 **Docs published:** 2026-12-12
 
 
