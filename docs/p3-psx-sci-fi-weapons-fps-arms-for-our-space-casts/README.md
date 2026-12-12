@@ -53,7 +53,7 @@ Copy `models/` (and `godot/`, `shaders/` for Godot) into your project.
 | `cf_pulse_pistol` | Pulse Pistol | pistol | 1 | 224 | 128 px | grip, muzzle |
 | `cf_flechette_pistol` | Flechette Pistol | pistol | 1 | 248 | 128 px | grip, muzzle |
 | `cf_stun_pistol` | Stun Pistol | pistol | 1 | 216 | 128 px | grip, muzzle |
-| `cf_heavy_blaster` | Heavy Blaster Pistol | pistol | 1 | 284 | 128 px | grip, muzzle |
+| `cf_heavy_blaster` | Heavy Blaster Pistol | pistol | 1 | 268 | 128 px | grip, muzzle |
 | `cf_rivet_gun` | Rivet Gun | pistol | 1 | 212 | 128 px | grip, muzzle |
 | `cf_cell_revolver` | Cell Revolver | revolver | 1 | 232 | 128 px | grip, muzzle |
 | `cf_snub_ion_revolver` | Snub Ion Revolver | revolver | 1 | 212 | 128 px | grip, muzzle |
@@ -76,12 +76,12 @@ Copy `models/` (and `godot/`, `shaders/` for Godot) into your project.
 | `cf_riot_stunner` | Riot Stunner | shotgun | 2 | 254 | 128 px | grip, grip_off, muzzle |
 | `cf_breach_blaster` | Breach Blaster | shotgun | 2 | 242 | 128 px | grip, grip_off, muzzle |
 | `cf_twin_scatter` | Twin Cell Scatter Gun | shotgun | 2 | 298 | 128 px | grip, grip_off, muzzle |
-| `cf_auto_scatter` | Auto Scatter Gun | shotgun | 2 | 302 | 128 px | grip, grip_off, muzzle |
+| `cf_auto_scatter` | Auto Scatter Gun | shotgun | 2 | 346 | 128 px | grip, grip_off, muzzle |
 | `cf_rail_gun` | Rail Gun | sniper | 2 | 392 | 128 px | grip, grip_off, muzzle |
 | `cf_lance_rifle` | Lance Rifle | sniper | 2 | 384 | 128 px | grip, grip_off, muzzle |
 | `cf_marksman_laser` | Marksman Laser | sniper | 2 | 352 | 128 px | grip, grip_off, muzzle |
 | `cf_ion_marksman` | Ion Marksman Rifle | sniper | 2 | 260 | 128 px | grip, grip_off, muzzle |
-| `cf_rotary_laser` | Rotary Laser Cannon | heavy | 2 | 372 | 128 px | grip, grip_off, muzzle |
+| `cf_rotary_laser` | Rotary Laser Cannon | heavy | 2 | 376 | 128 px | grip, grip_off, muzzle |
 | `cf_plasma_cannon` | Plasma Cannon | heavy | 2 | 314 | 128 px | grip, grip_off, muzzle |
 | `cf_heavy_pulse` | Heavy Pulse Gun | heavy | 2 | 296 | 128 px | grip, grip_off, muzzle |
 | `cf_arc_thrower` | Arc Thrower | heavy | 2 | 240 | 128 px | grip, grip_off, muzzle |
