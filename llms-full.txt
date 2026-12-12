@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 960 products: one plain page per product, each linking to its store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 961 products: one plain page per product, each linking to its store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-12T19:08:48.467Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-12T19:40:30.619Z. Site: https://csassetfactory.com/
 
 ## Tilesets
 
@@ -3238,7 +3238,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## RPG Maker MZ plugins
 
-Plugins for RPG Maker MZ, shipped as readable JavaScript source. 154 products.
+Plugins for RPG Maker MZ, shipped as readable JavaScript source. 155 products.
 
 ### After Dark: 3 Horror Scenes for RPG Maker MZ
 
@@ -4375,6 +4375,14 @@ Store: https://csaf.itch.io/tray · Our page: https://csassetfactory.com/rpg-mak
 Want the whole set? Tray is an RPG Maker MZ plugin that adds a packing puzzle minigame: 6 tray shapes cut into 4 to 10 marquetry pieces, and every puzzle can be solved.
 
 AI disclosure: AI Assisted, Code, Graphics
+
+### Underfoot: 48 Battle Terrains for RPG Maker MZ
+
+Store: https://csaf.itch.io/mz-underfoot · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-underfoot/ · Paid · Engines: RPG Maker
+
+Want the whole set? Underfoot lets a skill in RPG Maker MZ change the ground the fight stands on: 48 battle terrains in 8 families, painted into the battleback you already use.
+
+AI disclosure: AI Assisted, Code, Graphics, Text
 
 ### Unveil - Qix-Style Picture Reveal Minigame for RPG Maker MZ (Your Own Pictures)
 
