@@ -33,10 +33,10 @@ Each product page gives the product title, its line, the engines it is made for,
 
 - [Tilesets](https://csassetfactory.com/tilesets/): 126 products. Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page.
 - [Sprite packs](https://csassetfactory.com/sprite-packs/): 100 products. Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page.
-- [Sound effect packs](https://csassetfactory.com/sound-effects/): 131 products. Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page.
+- [Sound effect packs](https://csassetfactory.com/sound-effects/): 132 products. Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page.
 - [Game music packs](https://csassetfactory.com/game-music/): 94 products. Game music packs. Formats and track counts are stated on each store page.
 - [RPG Maker MZ plugins](https://csassetfactory.com/rpg-maker-mz-plugins/): 195 products. Plugins for RPG Maker MZ, shipped as readable JavaScript source.
-- [GameMaker assets](https://csassetfactory.com/gamemaker-assets/): 60 products. GML systems and assets for GameMaker.
+- [GameMaker assets](https://csassetfactory.com/gamemaker-assets/): 59 products. GML systems and assets for GameMaker.
 - [Unity editor tools](https://csassetfactory.com/unity-editor-tools/): 39 products. Editor tools for Unity 6.
 - [Unreal Engine 5 plugins](https://csassetfactory.com/unreal-engine-plugins/): 42 products. Editor plugins for Unreal Engine 5.
 - [Games](https://csassetfactory.com/games/): 65 products. Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page.
@@ -47,6 +47,23 @@ Each product page gives the product title, its line, the engines it is made for,
 - [3D model packs](https://csassetfactory.com/3d-models/): 49 products. Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page.
 - [Free game assets and games](https://csassetfactory.com/free-game-assets-and-games/): 114 free entries from every line on one page.
 
+## Guides
+
+- [How to add sound effects and music in RPG Maker MZ](https://csassetfactory.com/guides/rpg-maker-mz-sound-effects-and-music/): Put.ogg music, sound effects and looping background sounds in the right RPG Maker MZ audio folders, play them from events, and replace default sounds safely. (2026-12-12)
+- [How to add sound effects to a Godot 4 game](https://csassetfactory.com/guides/godot-4-sound-effects/): Import sound effects into Godot 4, play them from AudioStreamPlayer nodes, loop ambience, vary repeated sounds and send every effect through its own bus. (2026-12-12)
+- [How to import a tileset into Godot 4](https://csassetfactory.com/guides/godot-4-import-tileset/): Load a tileset into Godot 4, paint it on a TileMapLayer with terrains and collision, and keep pixel art sharp with the Nearest texture filter. (2026-12-12)
+- [How to import a tileset into Unity](https://csassetfactory.com/guides/unity-import-tileset/): Import a pixel art tileset into Unity with sharp Point filtering, slice it into sprites, build a Tile Palette and paint it on a Tilemap. (2026-12-12)
+- [How to import PS1 style low poly characters into Godot 4](https://csassetfactory.com/guides/godot-4-psx-low-poly-characters/): Bring rigged low poly GLB characters into Godot 4, play their animation clips, and give them the PS1 look with a PSX shader and Nearest textures. (2026-12-12)
+- [How to install an RPG Maker MZ plugin](https://csassetfactory.com/guides/rpg-maker-mz-install-plugin/): Copy a plugin into js/plugins, switch it on in the Plugin Manager in the right order, set its parameters and run its plugin commands from an event. (2026-12-12)
+- [How to loop game music cleanly](https://csassetfactory.com/guides/loop-game-music/): Loop game music without a gap or a click: read the LOOPSTART tag, turn it into seconds, and set the loop in RPG Maker, Godot 4, GameMaker or Unity. (2026-12-12)
+- [How to set up a 9 slice sprite in Unity UI and GameMaker](https://csassetfactory.com/guides/unity-gamemaker-nine-slice-sprite/): Give a UI sprite a 9 slice border in Unity and GameMaker so panels and buttons stretch to any size while the corners keep their drawn shape. (2026-12-12)
+- [How to set up a 9 slice UI panel in Godot 4](https://csassetfactory.com/guides/godot-4-nine-slice-ui-panel/): Stretch a pixel art UI panel to any size in Godot 4 with a NinePatchRect or a StyleBoxTexture theme, so the corners stay exactly as drawn. (2026-12-12)
+- [How to use a character sprite sheet in Godot 4 and RPG Maker MZ](https://csassetfactory.com/guides/character-sprite-sheet-godot-4-rpg-maker-mz/): Play a pixel art character sheet in Godot 4 with AnimatedSprite2D and SpriteFrames, and in RPG Maker MZ with the 3x4 layout and the $ and! file prefixes. (2026-12-12)
+- [How to use a pixel font or a UI kit in Ren'Py](https://csassetfactory.com/guides/renpy-ui-kit-and-pixel-font/): Swap a UI kit's gui images and Borders into a Ren'Py 8 game, and set a pixel font at whole sizes with antialiasing off so every pixel stays square. (2026-12-12)
+- [How to use a tileset in RPG Maker MZ](https://csassetfactory.com/guides/rpg-maker-mz-tileset/): Copy tileset sheets into img/tilesets, assign them to the A1 to A5 and B to E slots in the Database, and set passage so your RPG Maker MZ maps paint. (2026-12-12)
+- [How to use a tileset in Tiled](https://csassetfactory.com/guides/tiled-use-tileset/): Open a TSX tileset in the Tiled map editor, set the right map tile size, paint with the stamp tool or the Terrain Brush, and keep animations and collision. (2026-12-12)
+- [How to use low poly GLB or FBX characters in Unity](https://csassetfactory.com/guides/unity-low-poly-glb-fbx-characters/): Import rigged low poly FBX characters into Unity, set the rig to Humanoid or Generic, keep 256 px textures sharp with Point filtering, and play the clips. (2026-12-12)
+
 ## Catalogue by engine
 
 - [Godot 4 tilesets](https://csassetfactory.com/godot-4-tilesets/): 101 tileset packs for Godot 4.
@@ -55,7 +72,11 @@ Each product page gives the product title, its line, the engines it is made for,
 - [Unity tilesets](https://csassetfactory.com/unity-tilesets/): 52 tileset packs for Unity.
 - [GameMaker tilesets](https://csassetfactory.com/gamemaker-tilesets/): 19 tileset packs for GameMaker.
 - [Godot 4 sprite packs](https://csassetfactory.com/godot-4-sprite-packs/): 3 pixel art sprite packs for Godot 4.
-- [GameMaker sound effect packs](https://csassetfactory.com/gamemaker-sound-effects/): 3 sound effect packs for GameMaker.
+- [GameMaker sound effect packs](https://csassetfactory.com/gamemaker-sound-effects/): 4 sound effect packs for GameMaker.
+- [Godot sound effect packs](https://csassetfactory.com/godot-sound-effects/): 3 sound effect packs for Godot.
+- [RPG Maker sound effect packs](https://csassetfactory.com/rpg-maker-sound-effects/): 3 sound effect packs for RPG Maker.
+- [Unity sound effect packs](https://csassetfactory.com/unity-sound-effects/): 3 sound effect packs for Unity.
+- [Unreal Engine sound effect packs](https://csassetfactory.com/unreal-engine-sound-effects/): 3 sound effect packs for Unreal Engine.
 - [GameMaker UI kits](https://csassetfactory.com/gamemaker-ui-kits/): 29 game UI kits for GameMaker.
 - [Godot 4 UI kits](https://csassetfactory.com/godot-4-ui-kits/): 29 game UI kits for Godot 4.
 - [RPG Maker MZ UI kits](https://csassetfactory.com/rpg-maker-mz-ui-kits/): 29 game UI kits for RPG Maker MZ.
