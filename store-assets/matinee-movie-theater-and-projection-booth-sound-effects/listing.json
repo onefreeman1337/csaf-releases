@@ -1,0 +1,73 @@
+{
+  "title": "Matinee: 121 Movie Theater Sound Effects",
+  "slug": "matinee-movie-theater-and-projection-booth-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/matinee-movie-theater-and-projection-booth-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "121 movie theater sounds, working and closed: the booth, seats, popcorn and the lobby.",
+  "tags": [
+    "sound-effects",
+    "game-audio",
+    "cinema",
+    "movie",
+    "horror",
+    "simulation",
+    "ambience",
+    "wav",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 447,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "name": "Escapement",
+      "against": [
+        "Escapement clockwork (a mechanism running, a gear train, a wind down, a machine dying, bells, a grind, a switch, a latch, a plate, a governor)"
+      ],
+      "url": "https://csaf.itch.io/escapement-clockwork-sfx"
+    },
+    {
+      "name": "Shelf Life",
+      "against": [
+        "Shelf Life checkout (the till drawer, a receipt printed and torn, a paper bag filled)"
+      ],
+      "url": "https://csaf.itch.io/shelf-life-store-simulator-sound-effects"
+    },
+    {
+      "name": "Prize Floor",
+      "against": [
+        "Prize Floor ticket alley (a ticket torn, a receipt printed, a prize bag rustled, a glass case opened and shut)"
+      ],
+      "url": "https://csaf.itch.io/prize-floor-arcade-prize-machine-sound-effects"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Matinee is 121 royalty free movie theater sound effects in 154 files for Godot, Unity, GameMaker, RPG Maker and any engine, with 28 loops.</p>\n<p><img src=\"{{IMG:shot_2_two_theaters.png}}\" alt=\"One event heard twice: the projector, a film snap, the cue bell, the fire shutter, a seat, the curtain and the house lights, each in the working theater and in the theater that closed, drawn from the shipped files\"></p>\n<p>For a cinema management, horror or exploration game. Every booth and auditorium sound ships twice from one event: <b>_open</b>, the working theater, short and dry, the seats taking the highs above about 6.5 kHz; and <b>_dead</b>, the theater after it closed, bare walls and a long bright tail. 33 sounds come both ways; the closed render is brighter in all 33 and longer in all 25 one shots, measured.</p>\n<h3>The projection booth</h3>\n<p>The xenon lamp and lamphouse fan; the 35mm projector started, running at two speeds and run down; the changeover bell and douser; film threaded, snapped and burning in the gate; the fire shutter, the platter, the rewind bench by reel size, the splicer and a digital projector.</p>\n<h3>The auditorium</h3>\n<p>Three seats (plush, wood and broken) folded down and let spring up; the curtain, the house lights, the exit and padded doors, the screen speaker buzz, a sticky floor, popcorn underfoot, the usher's flashlight and a spilled cup.</p>\n<p><img src=\"{{IMG:shot_3_the_seat_grid.png}}\" alt=\"The seat grid: a new plush seat, an old wooden seat and a broken seat, folded down and let spring up, each in both theaters\"></p>\n<h3>The concession stand, the lobby and the drive in</h3>\n<p>The popcorn kettle from switch on through three stages to its last pops, butter, soda in three cup sizes, ice, lids, straws, candy, the hot dog roller and the till. In the lobby: tickets, the rope line, posters, marquee letters and the glass door. At the drive in: the window speaker, the car radio and a car on gravel.</p>\n<h3>The theater that closed</h3>\n<p>A projector that will not catch, a seat falling off its bracket, the curtain motor grinding, a failing ballast, roof drips, wind through the broken door, a reel rolling and film unspooling. Seven bed loops.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG with loop points, engine import notes, one loudness band (inner 80 percent inside 2.28 dB). Royalty free for commercial games, no credit required; do not resell as a pack. Synthesised in code, no samples, recordings or generative audio; AI tools wrote the code and made the cover.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/matinee-movie-theater-and-projection-booth-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 10 of the 154 files, unaltered: the projector started and a seat let up in both theaters, and six more.</p>\n<h3>Already own one of our other packs?</h3>\n<p><a href=\"https://csaf.itch.io/escapement-clockwork-sfx\">Escapement</a>, <a href=\"https://csaf.itch.io/shelf-life-store-simulator-sound-effects\">Shelf Life</a> and <a href=\"https://csaf.itch.io/prize-floor-arcade-prize-machine-sound-effects\">Prize Floor</a>: all 21 roles this pack shares with them were measured file against file; every one is a different sound.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "shot_2_two_theaters.png",
+    "shot_3_the_seat_grid.png"
+  ],
+  "builtFrom": {
+    "sounds": 154,
+    "designed": 121,
+    "pairs": 33,
+    "loops": 28,
+    "demo": 10,
+    "checks": 1426,
+    "roles": 21,
+    "sibRoles": 21,
+    "gridCells": 6
+  }
+}
