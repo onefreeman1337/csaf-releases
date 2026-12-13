@@ -1,0 +1,58 @@
+{
+  "title": "Ringside: 140 Boxing and MMA Sound Effects",
+  "slug": "ringside-boxing-and-cage-fighting-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/ringside-boxing-and-cage-fighting-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "140 boxing and MMA sounds: gloved punches, bags, the speed bag, the cage and the corner.",
+  "tags": [
+    "sound-effects",
+    "game-audio",
+    "boxing",
+    "mma",
+    "fighting",
+    "sports",
+    "combat",
+    "wav",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 437,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "name": "Haymaker",
+      "against": [
+        "Haymaker fighting game (hits by weight and target, kicks, swings, guards, parries, the knockdown, footwork, the throw, the wall, the training beds)"
+      ],
+      "url": "https://csaf.itch.io/haymaker-fighting-game-sound-effects"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Ringside is 140 royalty free boxing and cage fighting sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 12 seamless loops.</p>\n<p><img src=\"{{IMG:shot_2_the_punch_cube.png}}\" alt=\"Four gloved punches to the head and the body at three weight classes, every hit drawn from its shipped file\"></p>\n<p>For a boxing, MMA or fighting game. Four punches land on two targets at three weight classes (24 gloved hits), three bags take all four punches, eleven sets run in measured steps, and the speed bag, the jump rope and the cage door ship as states.</p>\n<h3>The gym</h3>\n<p>Three bags under four punches, the heavy bag chain and a combination burst. The speed bag from its first raps through three rhythms to a stop, the double end bag, focus mitts, the jump rope at three speeds, the medicine ball and the gym timer.</p>\n<p><img src=\"{{IMG:shot_3_the_bag_grid.png}}\" alt=\"The bag grid: a canvas, a leather and a water bag each hit with a jab, a cross, a hook and an uppercut\"></p>\n<h3>The bout</h3>\n<p>Every gloved hit is padded: a head rings short and high, a body thumps long and low, and a heavier class is the same hit darker and longer. Whiffs, blocks, a parry, the glove touch, footwork and bouncing on the toes. The ropes, the clinch, kicks and knees, the cage fence by how hard the body arrives, the cage door, takedowns from a trip to a slam, ground and pound, the tap out and the knockdown.</p>\n<h3>The corner</h3>\n<p>The stool in and out, the bucket, the sponge, the water bottle, the enswell and the ice bag; hand wraps, tape, laces and the glove strap; gloves on and off, the mouthguard and the towel thrown in. Four beds: a boxing gym, an MMA mat room, a locker room and the arena before the doors open.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, loop points in both, import notes for Godot, Unity, GameMaker, RPG Maker and Unreal, one loudness band (inner 80 percent inside 2.96 dB). Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Synthesised in code with no samples, recordings or generative audio model; AI tools wrote the code and made the cover. No bells, no crowd, no voices and no music.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/ringside-boxing-and-cage-fighting-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 13 of the 140 sounds, unaltered: the speed bag from start to stop, one jab at two weight classes, one cross on two bags, the boxing gym bed and five more.</p>\n<h3>Already own one of our other packs?</h3>\n<p><a href=\"https://csaf.itch.io/haymaker-fighting-game-sound-effects\">Haymaker</a>: all 27 roles this pack shares with it were measured against its, file against file, and every one is a different sound.</p>\n<p>Made by Core Systems Asset Factory.</p>",
+  "imagePlaceholders": [
+    "shot_2_the_punch_cube.png",
+    "shot_3_the_bag_grid.png"
+  ],
+  "builtFrom": {
+    "sounds": 140,
+    "loops": 12,
+    "demo": 13,
+    "checks": 1284,
+    "roles": 32,
+    "sibRoles": 27,
+    "gridCells": 12,
+    "cubeCells": 24
+  }
+}
