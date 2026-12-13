@@ -211,6 +211,9 @@ Everything in this pack is AI-generated. The meshes were built by scripts an AI 
 (OpenAI image model) made over the prop's own grey three-quarter views and projected back onto the mesh. No third-party models or textures
 are included.
 
+More packs, guides and free tools: https://csassetfactory.com/
+Credit is appreciated, never required: "Assets: Core Systems Asset Factory, csassetfactory.com"
+
 
 ---
 
