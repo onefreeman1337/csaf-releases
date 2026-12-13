@@ -21,7 +21,7 @@ and its lids, doors, gate and stocks boards are separate parts with their pivots
 ## What is inside
 
 - **70 props** in 7 groups: 10 market stalls, 10 wares, 10 carts and storage, 10 the well and the yard, 10 the smithy yard, 10 the square, 10 the tavern.
-- **58 to 572 triangles** per prop, one texture each at 128 or 256 px. Use nearest filtering (no smoothing):
+- **58 to 424 triangles** per prop, one texture each at 128 or 256 px. Use nearest filtering (no smoothing):
   the square texels are the PS1 look.
 - **A simple collider on every prop** (one or more boxes, see below).
 - **Formats**: per prop `.glb`, `.fbx`, `.obj` + `.mtl` and the texture; a Blender source for every prop in `blender_source/`.
@@ -60,7 +60,7 @@ you want.
 | `md_stall_fish` | Fishmonger's stall | 94 | 256 px | 1.96 x 0.96 x 2.14 | 1 |
 | `md_stall_draper` | Draper's stall | 108 | 256 px | 1.87 x 0.70 x 2.20 | 1 |
 | `md_bread_barrow` | Baker's barrow | 276 | 256 px | 2.02 x 1.00 x 0.93 | 1 |
-| `md_stall_potter` | Potter's stall | 572 | 256 px | 1.80 x 0.80 x 1.53 | 1 |
+| `md_stall_basket` | Basket weaver's stall | 156 | 256 px | 1.80 x 0.80 x 1.09 | 1 |
 | `md_stall_greengrocer` | Greengrocer's table | 216 | 256 px | 1.80 x 0.80 x 1.07 | 1 |
 | `md_stall_chandler` | Chandler's booth | 84 | 256 px | 1.70 x 1.54 x 2.50 | 1 |
 | `md_stall_herbalist` | Herbalist's stall | 84 | 256 px | 1.70 x 0.77 x 2.05 | 1 |
@@ -118,7 +118,7 @@ you want.
 | `md_forge` | Stone forge | 76 | 256 px | 1.40 x 0.90 x 2.80 | 1 |
 | `md_bellows` | Smith's bellows | 116 | 128 px | 1.28 x 0.45 x 0.90 | 1 |
 | `md_quench_trough` | Quenching trough | 84 | 128 px | 1.07 x 0.49 x 0.51 | 1 |
-| `md_grindstone` | Grindstone | 164 | 128 px | 0.90 x 0.59 x 0.99 | 1 |
+| `md_tool_chest` | Smith's tool chest | 96 | 128 px | 0.84 x 0.56 x 0.61 | 1 |
 | `md_weapon_rack` | Weapon rack (empty) | 96 | 256 px | 1.52 x 0.60 x 1.40 | 1 |
 | `md_tool_board` | Smith's tool board | 72 | 128 px | 1.30 x 0.25 x 1.09 | 1 |
 | `md_coal_bin` | Coal bin | 108 | 128 px | 0.81 x 0.61 x 0.69 | 1 |
