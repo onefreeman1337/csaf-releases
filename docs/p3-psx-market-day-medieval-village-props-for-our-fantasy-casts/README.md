@@ -99,7 +99,7 @@ you want.
 
 | id | name | triangles | texture | size W x D x H (m) | collider boxes |
 | --- | --- | --- | --- | --- | --- |
-| `md_well` | Village well | 192 | 256 px | 1.60 x 1.36 x 2.19 | 1 |
+| `md_well` | Village well | 112 | 256 px | 1.50 x 1.30 x 2.19 | 1 |
 | `md_well_bucket` | Well bucket | 180 | 128 px | 0.39 x 0.35 x 0.43 | 1 |
 | `md_water_trough` | Water trough | 96 | 256 px | 1.66 x 0.56 x 0.51 | 1 |
 | `md_fence` | Rail fence | 60 | 128 px | 1.90 x 0.10 x 1.10 | 1 |
@@ -116,7 +116,7 @@ you want.
 | --- | --- | --- | --- | --- | --- |
 | `md_anvil` | Anvil on stump | 148 | 128 px | 0.63 x 0.49 x 0.82 | 1 |
 | `md_forge` | Stone forge | 76 | 256 px | 1.40 x 0.90 x 2.80 | 1 |
-| `md_bloomery` | Clay bloomery furnace | 144 | 128 px | 0.81 x 0.81 x 1.14 | 1 |
+| `md_bloomery` | Clay bloomery furnace | 132 | 128 px | 0.81 x 0.81 x 1.14 | 1 |
 | `md_quench_trough` | Quenching trough | 84 | 128 px | 1.07 x 0.49 x 0.51 | 1 |
 | `md_tool_chest` | Smith's tool chest | 96 | 128 px | 0.84 x 0.56 x 0.61 | 1 |
 | `md_weapon_rack` | Weapon rack (empty) | 96 | 256 px | 1.52 x 0.60 x 1.40 | 1 |
