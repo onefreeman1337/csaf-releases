@@ -1,0 +1,71 @@
+{
+  "title": "Brawl Street: 124 Beat 'em Up Sound Effects",
+  "slug": "brawl-street-beat-em-up-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/brawl-street-beat-em-up-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "124 beat 'em up sounds: street weapons, the fight, breakables, the bonus car and pickups.",
+  "tags": [
+    "sound-effects",
+    "game-audio",
+    "beat-em-up",
+    "brawler",
+    "fighting",
+    "combat",
+    "arcade",
+    "wav",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 446,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "name": "Haymaker",
+      "against": [
+        "Haymaker fighting game (hits, swings, kicks, the grab and the throw, the knockdown, getting up, jumps, landings, dashes, steps, walls, the stage beds, timers and the round flow)"
+      ],
+      "url": "https://csaf.itch.io/haymaker-fighting-game-sound-effects"
+    },
+    {
+      "name": "Ringside",
+      "against": [
+        "Ringside boxing and cage fighting (knees, the clinch, the fence, the mat, the jab, the hook, the knockdown, footwork, the whiff, the gym bed)"
+      ],
+      "url": "https://csaf.itch.io/ringside-boxing-and-cage-fighting-sound-effects"
+    },
+    {
+      "name": "Treasury",
+      "against": [
+        "Treasury coins (coins handled and dropped)"
+      ],
+      "url": "https://csaf.itch.io/treasury-coin-money-and-treasure-sound-effects"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Brawl Street is 124 royalty free beat 'em up sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 8 seamless loops.</p>\n<p><img src=\"{{IMG:shot_2_the_weapon_grid.png}}\" alt=\"Six street weapons, each swung at air, landed on an enemy and dropped on the asphalt, every sound drawn from its shipped file\"></p>\n<p>For a side scrolling brawler: six street weapons in a grid of 18 sounds, five ordered runs, and six breakables plus an elevator.</p>\n<h3>The weapons</h3>\n<p>A knife, a glass bottle, a bike chain, a lead pipe, a baseball bat and a sledgehammer, each swung at air, landed on an enemy and dropped on the asphalt; each swing is longer than the last, knife to sledgehammer. Plus every weapon picked up, two throws, a snapped bat, a dragged pipe and a whirled chain.</p>\n<h3>The fight</h3>\n<p>A four hit combo that gets darker with every punch, the grab, knees and a headbutt in the hold, the shoulder throw, the jump kick, the dash charge, the elbow drop and a spin special. Three knockdowns by force, getting up, and bodies thrown into six kinds of scenery.</p>\n<h3>Breakables, pickups and the stage</h3>\n<p>Six breakables, from a barrel to an arcade cabinet, each with a dent and a wreck. The bonus car in five stages of damage, a tyre burst and its alarm loop. Food by health and cash by value, a soda, an extra life and a token.</p>\n<p><img src=\"{{IMG:shot_4_hit_it_then_break_it.png}}\" alt=\"Six breakables each dented and then wrecked, and an elevator that starts, rides and stops\"></p>\n<p>The go arrow, four enemy entrances, the boss warning, the final hit, stage clear, the score tally, the continue, game over and player two dropping in. Footsteps, running, a jump and landings; a backup special. Four beds: a back alley, a subway car, a factory floor and the docks at night.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both, import notes for Godot, Unity, GameMaker, RPG Maker and Unreal, one loudness band (inner 80 percent inside 1.18 dB). Royalty free for commercial games, no credit required; never resell or give away the sounds themselves (LICENSE.txt). Synthesised in code, no samples, recordings or generative audio; AI tools wrote the code and made the cover. No voices, no music.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/brawl-street-beat-em-up-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 12 of the 124 sounds, unaltered: a lead pipe swung and landed, both ends of the combo, a barrel hit then smashed, the back alley bed and five more.</p>\n<h3>Already own one of our other packs?</h3>\n<p>All 54 roles this pack shares with <a href=\"https://csaf.itch.io/haymaker-fighting-game-sound-effects\">Haymaker</a>, <a href=\"https://csaf.itch.io/ringside-boxing-and-cage-fighting-sound-effects\">Ringside</a>, <a href=\"https://csaf.itch.io/treasury-coin-money-and-treasure-sound-effects\">Treasury</a> and Shatterworks (our breakables pack) were measured file against file, and every one measurably differs.</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_the_weapon_grid.png",
+    "shot_4_hit_it_then_break_it.png"
+  ],
+  "builtFrom": {
+    "sounds": 124,
+    "loops": 8,
+    "demo": 12,
+    "checks": 1135,
+    "roles": 54,
+    "sibRoles": 54,
+    "gridCells": 18
+  }
+}
