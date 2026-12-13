@@ -56,7 +56,7 @@ you want.
 | --- | --- | --- | --- | --- | --- |
 | `md_stall_striped` | Striped awning stall | 132 | 256 px | 2.20 x 1.05 x 2.34 | 1 |
 | `md_stall_peaked` | Peaked canvas stall | 144 | 256 px | 2.04 x 0.87 x 2.28 | 1 |
-| `md_stall_butcher` | Butcher's stall | 108 | 256 px | 1.96 x 0.99 x 2.24 | 1 |
+| `md_stall_butcher` | Butcher's stall | 84 | 256 px | 1.96 x 1.00 x 2.27 | 1 |
 | `md_stall_fish` | Fishmonger's stall | 94 | 256 px | 1.96 x 0.96 x 2.14 | 1 |
 | `md_stall_draper` | Draper's stall | 108 | 256 px | 1.87 x 0.70 x 2.20 | 1 |
 | `md_bread_barrow` | Baker's barrow | 276 | 256 px | 2.02 x 1.00 x 0.93 | 1 |
@@ -116,7 +116,7 @@ you want.
 | --- | --- | --- | --- | --- | --- |
 | `md_anvil` | Anvil on stump | 148 | 128 px | 0.63 x 0.49 x 0.82 | 1 |
 | `md_forge` | Stone forge | 76 | 256 px | 1.40 x 0.90 x 2.80 | 1 |
-| `md_bellows` | Smith's bellows | 116 | 128 px | 1.28 x 0.45 x 0.90 | 1 |
+| `md_bloomery` | Clay bloomery furnace | 144 | 128 px | 0.81 x 0.81 x 1.14 | 1 |
 | `md_quench_trough` | Quenching trough | 84 | 128 px | 1.07 x 0.49 x 0.51 | 1 |
 | `md_tool_chest` | Smith's tool chest | 96 | 128 px | 0.84 x 0.56 x 0.61 | 1 |
 | `md_weapon_rack` | Weapon rack (empty) | 96 | 256 px | 1.52 x 0.60 x 1.40 | 1 |
@@ -130,7 +130,7 @@ you want.
 | id | name | triangles | texture | size W x D x H (m) | collider boxes |
 | --- | --- | --- | --- | --- | --- |
 | `md_stocks` | Stocks | 58 | 256 px | 1.60 x 0.40 x 1.00 | 1 |
-| `md_pillory` | Pillory | 60 | 256 px | 1.20 x 1.20 x 2.06 | 1 |
+| `md_pillory` | Pillory | 60 | 256 px | 1.20 x 1.50 x 1.83 | 1 |
 | `md_signpost` | Crossroads signpost | 92 | 128 px | 1.30 x 0.83 x 2.20 | 1 |
 | `md_hanging_sign` | Hanging tavern sign | 60 | 128 px | 0.10 x 0.80 x 0.73 | 1 |
 | `md_market_cross` | Market cross | 60 | 256 px | 1.60 x 1.60 x 2.60 | 1 |
