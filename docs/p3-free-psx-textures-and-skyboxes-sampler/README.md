@@ -31,7 +31,7 @@ same name, so anything you build on these keeps working when you add the full pa
 | `gw_tile_01` | Ceramic tile | seamless, tiles both ways | white bathroom tile with dark grout |
 | `gw_floor_01` | Floors and carpet | seamless, tiles both ways | worn grey floor tiles |
 | `gw_wood_01` | Wood | seamless, tiles both ways | dark floorboards |
-| `gw_metal_01` | Metal | seamless, tiles both ways | rusted corrugated sheet |
+| `gw_metal_01` | Metal | seamless, tiles both ways | rusted riveted sheet metal |
 | `gw_ceiling_01` | Ceilings | seamless, tiles both ways | stained drop ceiling |
 | `gw_grime_01` | Grime and organic | seamless, tiles both ways | dark mould and grime |
 | `gw_ground_01` | Outdoor ground | seamless, tiles both ways | dead leaves and mud |
@@ -48,9 +48,9 @@ same name, so anything you build on these keeps working when you add the full pa
   (about 1 m x 2 m, UV 0..1) and it stretches to door proportions, the way PS1 games used square texture pages.
 - `decals/128x128/<id>.png` and `decals/64x64/<id>.png` - RGBA with alpha that is fully on or fully off.
 - `skyboxes/gw_sky_01/px.png nx.png py.png ny.png pz.png nz.png` - six 256 x 256 faces (+X, -X, +Y, -Y, +Z, -Z, the
-  OpenGL / Godot cube-map order). Nothing here is larger than 256 px. The sky painting covers half a turn and repeats
-  once as you turn around: the face ahead matches the face behind, and the left face matches the right. Every sky in
-  Grimewall is built the same way. It suits a game that faces one way; a free look shows the landmark twice.
+  OpenGL / Godot cube-map order). Nothing here is larger than 256 px. The sky's painting covers 180 degrees and
+  is shown twice around the horizon: the face ahead matches the face behind, and the left face matches the right, so a
+  landmark on the horizon appears in both directions. Every sky in Grimewall is built the same way.
 - `shaders/godot_psx_surface.gdshader` - vertex snapping, affine texture mapping, nearest filtering, 15-bit colour with
   ordered dither, distance fog, `uv_scale` (repeat a texture across a face) and `alpha_cutout` (decals).
 - `shaders/godot_psx_sky.gdshader` - the sky shader (nearest-filtered cube map, 15-bit colour).
