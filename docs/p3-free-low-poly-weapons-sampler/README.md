@@ -1,0 +1,80 @@
+# Free Low Poly Weapons: 12 PSX Melee, Guns and Blasters — Documentation
+
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+
+
+**Product:** Free Low Poly Weapons: 12 PSX Melee, Guns and Blasters  
+**Engine:** Low-poly PSX-era 3D model packs (Blender 5.2.3 headless under Tools/blender + MPFB/MakeHuman, CC0 output): rigged, animated character packs of 12-14 bodies x 3 palette skins (40+ entities), 300-1,575 tris each, ONE 256 px RGB555 texture per skin, the CC0 Quaternius humanoid skeleton with its 45 CC0 clips, GLB per skin + FBX + OBJ + .blend, the shipped PSX shader; bodies are built from code and PAINTED by OpenAI over their own orthographic renders (Kernel/capture/image_gen.js --ref, ~$0.16 per character), projected back and baked (Kernel/poly3d/build_pack.js). PROVEN by Kernel/poly3d/psx_gate.js (sha256, GLB containers, PNG sizes, tri budgets, distinct skins, look sheets, pack law, --break-test) + fresh_install.js (blank Godot 4 import); the agent then LOOKS at every sheet and a fresh subagent on Fable reviews (operator 2026-10-23). Themes: everything the itch top-sellers shelf shows transacting, never one genre. Creatures and props open at Roadmap M1. See Wings/Poly3D/CLAUDE.md.  
+**Docs published:** 2026-12-13
+
+
+---
+
+# Free Low Poly Weapons - 12 PSX weapons, free
+
+Twelve painted low-poly weapons in the PlayStation 1 look, four from each of our three PSX weapon packs: medieval and fantasy (Bladewright), modern firearms (Spent Brass) and sci-fi (Coilfire). They are the same files the paid packs ship. Use them in commercial and non-commercial games, no attribution required.
+
+| id | name | class | from | triangles | texture | nodes |
+| --- | --- | --- | --- | --- | --- | --- |
+| `bw_arming_sword` | Arming Sword | sword | Bladewright | 134 | 128 px | grip |
+| `bw_bearded_axe` | Bearded Axe | axe | Bladewright | 94 | 128 px | grip |
+| `bw_morning_star` | Morning Star | mace | Bladewright | 124 | 128 px | grip |
+| `bw_short_bow` | Short Bow | bow | Bladewright | 114 | 128 px | grip, nock |
+| `sb_service_pistol` | Service Pistol | pistol | Spent Brass | 144 | 128 px | grip, muzzle |
+| `sb_stamped_smg` | Stamped Steel SMG | smg | Spent Brass | 196 | 128 px | grip, grip_off, muzzle |
+| `sb_pump_shotgun` | Pump Shotgun | shotgun | Spent Brass | 184 | 128 px | grip, grip_off, muzzle |
+| `sb_hunting_rifle` | Scoped Hunting Rifle | sniper | Spent Brass | 260 | 128 px | grip, grip_off, muzzle |
+| `cf_laser_pistol` | Laser Pistol | pistol | Coilfire | 224 | 128 px | grip, muzzle |
+| `cf_pulse_smg` | Pulse SMG | smg | Coilfire | 268 | 128 px | grip, grip_off, muzzle |
+| `cf_plasma_rifle` | Plasma Rifle | rifle | Coilfire | 256 | 128 px | grip, grip_off, muzzle |
+| `cf_scatter_blaster` | Scatter Blaster | shotgun | Coilfire | 262 | 128 px | grip, grip_off, muzzle |
+
+9 classes (sword, axe, mace, bow, pistol, smg, shotgun, sniper, rifle), 94 to 268 triangles each.
+
+## What each weapon comes as
+
+- `models/<id>/<id>.glb` (glTF 2), `<id>.fbx`, `<id>.obj` + `<id>.mtl`, and `models/<id>/textures/<id>.png` (128 px, use nearest filtering)
+- `blender_source/<id>.blend` (kept outside `models/` so Godot does not try to import it)
+- the origin at the centre of the main grip, with a `grip` node there; two-handed weapons add `grip_off` where the other hand goes; guns add `muzzle` where a flash, a beam or a projectile starts; the bow adds `nock` where the arrow sits
+
+## Godot 4
+
+Copy `models/`, `godot/` and `shaders/` into your project. `godot/csaf_weapon_attach.gd` puts a weapon in a hand bone in one call:
+
+```gdscript
+var Attach = load("res://godot/csaf_weapon_attach.gd")
+var gun = load("res://models/cf_laser_pistol/cf_laser_pistol.glb").instantiate()
+# a character from our PSX packs (or the free PSX Characters Sampler): its right hand bone is DEF-hand.R
+Attach.attach($Character/Skeleton3D, "DEF-hand.R", gun, Attach.CHARACTER_GRIP_R)
+var muzzle: Node3D = Attach.muzzle(gun)   # spawn your flash or cast your ray from muzzle.global_transform
+```
+
+`CHARACTER_GRIP_R` and `CHARACTER_GRIP_L` fit the hands of our PSX character packs; `FPS_GRIP_R` and `FPS_GRIP_L` fit the first-person arms in the paid weapon packs. `shaders/godot_psx.gdshader` gives the PS1 look (vertex snap, affine textures, 15-bit colour, dither, fog).
+
+## Unity and Unreal
+
+Import the `.fbx` (or the `.glb` with a glTF importer). Set each texture to Point (Unity) or Nearest (Unreal) filtering and no mipmaps. Parent the weapon to your character's hand bone: the weapon's origin is already the grip, so it needs only a rotation to sit in the hand.
+
+## The full packs
+
+- **Bladewright** (medieval and fantasy, $7.99): all 44 weapons plus rigged first-person arms in 3 sleeve skins with 40 clips. https://csaf.itch.io/bladewright-psx-medieval-weapons-fps-hands
+- **Spent Brass** (modern firearms, $7.99): all 43 weapons plus rigged first-person arms in 3 sleeve skins with 40 clips. https://csaf.itch.io/spent-brass-psx-firearms-fps-arms
+- **Coilfire** (sci-fi, $7.99): all 42 weapons plus rigged first-person arms in 3 sleeve skins with 40 clips. https://csaf.itch.io/coilfire-psx-sci-fi-weapons-fps-arms
+- **PSX Characters Sampler** (free): rigged, animated PSX characters these weapons mount on. https://csaf.itch.io/psx-characters-sampler
+- **PSX Character Library**: every PSX character pack on one page. https://csaf.itch.io/psx-character-library
+
+## Licence and how it was made
+
+Free to use in any number of commercial and non-commercial projects; not to be resold or redistributed as assets. Full text: `LICENSE.txt`.
+Everything here is AI-generated: the meshes were built in Blender by scripts an AI system wrote, and every texture is an AI painting made over the weapon's own silhouette and projected back onto the mesh.
+
+More packs, guides and free tools: https://csassetfactory.com/
+
+Credit is appreciated, never required: "Assets: Core Systems Asset Factory, csassetfactory.com"
+
+
+---
+
+## Support
+
+Questions or a problem with this product? Open an issue on the release repository and we will answer.
