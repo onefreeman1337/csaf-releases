@@ -2,7 +2,7 @@
 
 > Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1097 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-13T03:34:33.488Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-13T05:37:18.395Z. Site: https://csassetfactory.com/
 
 ## Tilesets
 
@@ -1818,7 +1818,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 133 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 134 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -2097,6 +2097,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/free-monster-sound-effects-sampler · Our page: https://csassetfactory.com/sound-effects/free-monster-sound-effects-sampler/ · Free · pay what you want
 
 Free monster sound effects for Godot, Unity, GameMaker, RPG Maker and any engine: 44 royalty free creature and dinosaur sounds in WAV and OGG. Hear our creature voices in your own game before you buy.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Free RPG Maker MZ Sound Effects: 40 Default SFX Replacements
+
+Store: https://csaf.itch.io/free-rpg-maker-mz-sound-effects-sampler · Our page: https://csassetfactory.com/sound-effects/free-rpg-maker-mz-sound-effects-sampler/ · Free · pay what you want
+
+Free RPG Maker MZ sound effects: 40 royalty free default sound replacements under the stock file names, in WAV and OGG for Godot, Unity and any engine.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -5206,7 +5214,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## GameMaker assets
 
-GML systems and assets for GameMaker. 58 products.
+GML systems and assets for GameMaker. 57 products.
 
 ### Affliction: Status Effects and 960 Icons for GameMaker
 
@@ -5493,14 +5501,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/meridian-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/meridian-gamemaker/ · Paid · Engines: GameMaker
 
 Want the whole set? Meridian is a skill tree system for GameMaker that draws its own 480 icons, from 60 motifs in 8 discipline palettes, with 4 layouts and full progression.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Missive - Letters Written in Their Senders' Hands, for GameMaker
-
-Store: https://csaf.itch.io/missive-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/missive-gamemaker/ · Paid · Engines: GameMaker
-
-Handwritten letters for GameMaker: 6 hands, 8 papers, 10 wax seals, folded and opened Missive writes every letter your GameMaker game delivers in its sender's own hand.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -7884,8 +7884,6 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 Part of the Library "UI Kit Library: All 46 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ember-court-pixel-rpg-dialogue-and-menu-ui-kit/ · Paid (the Library's store page)
 
-One theme, rendered from one specification into every format below.
-
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
 ### Feed Line: 140 Widget Social Feed Phone UI Kit
@@ -8728,11 +8726,11 @@ Every new pack is added here on its launch day, free for everyone who owns the L
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Characters Sampler: 38 Free 3D Low Poly Characters
+### PSX Characters Sampler: 39 Free 3D Low Poly Characters
 
 Store: https://csaf.itch.io/psx-characters-sampler · Our page: https://csassetfactory.com/3d-models/psx-characters-sampler/ · Free · pay what you want · Engines: Blender
 
-38 free low poly characters in the PS1 style, rigged and animated, one from every pack in the PSX Character Library. Want them all?
+39 free low poly characters in the PS1 style, rigged and animated, one from every pack in the PSX Character Library. Want them all?
 
 AI disclosure: AI Assisted, Code, Graphics
 
