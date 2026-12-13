@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Palette Extractor: free colour palette from an image | Core Systems Asset Factory</title>
+<meta name="description" content="Pull the colour palette out of an image in your browser: exact colours or 2 to 64 by median cut, with counts. Copy hex, download GIMP .gpl, .hex or JASC .pal.">
+<link rel="canonical" href="https://csassetfactory.com/tools/palette-extractor/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/brand/favicon-192.png">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+<meta name="theme-color" content="#06090a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Core Systems Asset Factory">
+<meta property="og:title" content="Palette Extractor: free colour palette from an image">
+<meta property="og:description" content="Pull the colour palette out of an image in your browser: exact colours or 2 to 64 by median cut, with counts. Copy hex, download GIMP .gpl, .hex or JASC .pal.">
+<meta property="og:url" content="https://csassetfactory.com/tools/palette-extractor/">
+<meta property="og:image" content="https://csassetfactory.com/brand/csaf_link_card_2026-12-12.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Palette Extractor","url":"https://csassetfactory.com/tools/palette-extractor/","applicationCategory":"DesignApplication","operatingSystem":"Any (runs in the browser)","description":"Pull the colour palette out of an image in your browser: exact colours or 2 to 64 by median cut, with counts. Copy hex, download GIMP .gpl, .hex or JASC .pal.","isAccessibleForFree":true,"publisher":{"@type":"Organization","name":"Core Systems Asset Factory","url":"https://csassetfactory.com/"}}</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap" id="app">
+
+  <aside class="door" id="door-top" aria-label="Sprite packs from the same studio">
+    <p class="door-line">Need sprites for your game? The <b>CSAF Sprite Library</b> holds every sprite pack we make, and every new pack joins it.</p>
+    <div class="door-btns">
+      <a class="btn btn-door" href="https://csaf.itch.io/sprite-library" target="_blank" rel="noopener">Sprite Library</a>
+      <a class="btn btn-ghost" href="https://csaf.itch.io/wildmark-sampler" target="_blank" rel="noopener">Free sampler</a>
+    </div>
+  </aside>
+
+  <header class="top">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="3" width="11" height="11" rx="2" fill="currentColor"/><rect x="18" y="3" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2.2"/><rect x="3" y="18" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2.2"/><rect x="18" y="18" width="11" height="11" rx="2" fill="currentColor" opacity=".55"/></svg>
+      <h1>PALETTE<span>EXTRACTOR</span></h1>
+    </div>
+    <p class="tag">Open an image, get its colour palette with counts, download it for your art program, try the image in another palette.</p>
+  </header>
+
+  <main class="panel" id="panel">
+    <section class="controls" aria-label="Palette settings and downloads">
+      <div class="filebar">
+        <input type="file" id="file" class="vh" accept="image/png,image/gif,image/webp,image/bmp,image/jpeg">
+        <label for="file" class="btn btn-main"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 11V3M4.5 6.5L8 3l3.5 3.5M3 13.5h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Open an image</label>
+        <button type="button" class="btn btn-quiet" id="demo">Demo image</button>
+        <span class="fileinfo" id="fileinfo" aria-live="polite"></span>
+      </div>
+
+      <div class="ncount">
+        <label for="n">Colours</label>
+        <input type="range" id="n-range" min="2" max="64" step="1" value="16" aria-label="Colours (slider)">
+        <input type="number" id="n" min="2" max="64" step="1" value="16" inputmode="numeric">
+      </div>
+      <p class="method" id="method" aria-live="polite"></p>
+
+      <div class="sel">
+        <label for="sort">Order</label>
+        <select id="sort"><option value="count" selected>Most used first</option><option value="light">Dark to light</option><option value="hue">By hue</option></select>
+      </div>
+
+      <div class="exports">
+        <p class="sub-h">Take the palette</p>
+        <div class="row-btns">
+          <button type="button" class="btn btn-main" id="copyhex">Copy hex list</button>
+          <button type="button" class="btn btn-quiet" id="dl-gpl">Download .gpl</button>
+          <button type="button" class="btn btn-quiet" id="dl-hex">Download .hex</button>
+          <button type="button" class="btn btn-quiet" id="dl-pal">Download .pal</button>
+        </div>
+        <p class="hint">.gpl is the GIMP palette format, .hex is one colour a line as on Lospec, .pal is the JASC format.</p>
+      </div>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="stage" aria-label="Palette and previews">
+      <div class="box">
+        <p class="sub-h">Palette <span id="pal-sub">Click a colour to copy its hex code.</span></p>
+        <div class="swatches" id="swatches" role="list"></div>
+      </div>
+
+      <div class="views">
+        <figure class="view">
+          <figcaption class="sub-h">Original</figcaption>
+          <div class="viewwrap bg-checker" id="imgwrap"><canvas id="img" width="64" height="64" aria-label="The image you opened"></canvas></div>
+        </figure>
+        <figure class="view">
+          <figcaption class="sub-h">Recoloured</figcaption>
+          <div class="viewwrap bg-checker"><canvas id="recol" width="64" height="64" aria-label="The image recoloured with the chosen palette"></canvas></div>
+        </figure>
+      </div>
+
+      <div class="box recolour">
+        <p class="sub-h">Recolour with another palette <span>Every pixel takes the nearest colour.</span></p>
+        <div class="recol-row">
+          <div class="sel">
+            <label for="target">Palette</label>
+            <select id="target">
+              <option value="extracted" selected>The extracted palette</option>
+              <option value="greys">Four greys</option>
+              <option value="dusk">Dusk 8</option>
+              <option value="swamp">Swamp 6</option>
+              <option value="ink">Ink and paper 2</option>
+              <option value="own">Your own palette</option>
+            </select>
+          </div>
+          <div class="targetstrip" id="targetstrip" aria-hidden="true"></div>
+        </div>
+        <div class="own" id="own" hidden>
+          <label for="custom">Your palette: hex codes, or the text of a .gpl, .hex or .pal file</label>
+          <textarea id="custom" rows="4" spellcheck="false" placeholder="#141218 #EFE6D2 #E08A5A"></textarea>
+          <div class="row-btns">
+            <input type="file" id="palfile" class="vh" accept=".gpl,.hex,.pal,.txt,text/plain">
+            <label for="palfile" class="btn btn-quiet">Open a palette file</label>
+            <span class="owninfo" id="owninfo" aria-live="polite"></span>
+          </div>
+        </div>
+        <div class="zipbar">
+          <button type="button" class="btn btn-quiet" id="dl-png">Download recoloured PNG</button>
+          <span class="zipinfo" id="pnginfo" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="licence" id="licence">
+    <h2>Private and free</h2>
+    <p>Files you open here stay in your browser: nothing is uploaded, and the page makes no network calls. The palettes and images you make are yours to use in any project, free or commercial.</p>
+  </section>
+
+  <aside class="door" id="door-bottom" aria-label="Sprite packs from the same studio">
+    <p class="door-line">Every pack in the <b>Sprite Library</b> ships plain PNG files, so you can open one here and read its palette. The free sampler has four fantasy heroes to try.</p>
+    <div class="door-btns">
+      <a class="btn btn-door" href="https://csaf.itch.io/sprite-library" target="_blank" rel="noopener">Sprite Library</a>
+      <a class="btn btn-ghost" href="https://csaf.itch.io/wildmark-sampler" target="_blank" rel="noopener">Free sampler</a>
+    </div>
+  </aside>
+
+  <footer class="foot">This tool, like every CSAF product, was made with AI. The demo image and the built in palettes are made by the page's own code. &copy; Core Systems Asset Factory. <a href="/">csassetfactory.com</a> &middot; <a href="/tools/">all free tools</a> &middot; <a href="/sprite-packs/">all sprite packs</a></footer>
+  <pre id="selftest-out" hidden></pre>
+</div>
+<script src="js/core.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

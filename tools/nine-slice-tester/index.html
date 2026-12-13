@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nine Slice Tester: free 9 slice and 9 patch preview | Core Systems Asset Factory</title>
+<meta name="description" content="Check a nine slice UI panel in your browser: drag the four margins, watch it stretch at five sizes, copy the numbers for Godot 4, Unity, GameMaker and CSS.">
+<link rel="canonical" href="https://csassetfactory.com/tools/nine-slice-tester/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/brand/favicon-192.png">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+<meta name="theme-color" content="#06090a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Core Systems Asset Factory">
+<meta property="og:title" content="Nine Slice Tester: free 9 slice and 9 patch preview">
+<meta property="og:description" content="Check a nine slice UI panel in your browser: drag the four margins, watch it stretch at five sizes, copy the numbers for Godot 4, Unity, GameMaker and CSS.">
+<meta property="og:url" content="https://csassetfactory.com/tools/nine-slice-tester/">
+<meta property="og:image" content="https://csassetfactory.com/brand/csaf_link_card_2026-12-12.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Nine Slice Tester","url":"https://csassetfactory.com/tools/nine-slice-tester/","applicationCategory":"DesignApplication","operatingSystem":"Any (runs in the browser)","description":"Check a nine slice UI panel in your browser: drag the four margins, watch it stretch at five sizes, copy the numbers for Godot 4, Unity, GameMaker and CSS.","isAccessibleForFree":true,"publisher":{"@type":"Organization","name":"Core Systems Asset Factory","url":"https://csassetfactory.com/"}}</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap" id="app">
+
+  <aside class="door" id="door-top" aria-label="Finished UI kits from the same studio">
+    <p class="door-line">Need finished UI? The <b>CSAF UI Kit Library</b> has panels and frames already cut as nine slices, with files for Godot, Unity and GameMaker, and every new kit joins it.</p>
+    <div class="door-btns">
+      <a class="btn btn-door" href="https://csaf.itch.io/ui-kit-collection" target="_blank" rel="noopener">UI Kit Library</a>
+      <a class="btn btn-ghost" href="https://csaf.itch.io/ui-kit-sampler-12-free-pixel-ui-themes" target="_blank" rel="noopener">Free sampler</a>
+    </div>
+  </aside>
+
+  <header class="top">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="3" width="26" height="26" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M11 3v26M21 3v26M3 11h26M3 21h26" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 2"/></svg>
+      <h1>NINE SLICE<span>TESTER</span></h1>
+    </div>
+    <p class="tag">Open a UI panel, set its four margins, see it stretch, copy the numbers for your engine.</p>
+  </header>
+
+  <main class="panel" id="panel">
+    <section class="controls" aria-label="Source image and margins">
+      <div class="filebar">
+        <input type="file" id="file" class="vh" accept="image/png,image/gif,image/webp,image/bmp,image/jpeg">
+        <label for="file" class="btn btn-main"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 11V3M4.5 6.5L8 3l3.5 3.5M3 13.5h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Open a PNG</label>
+        <button type="button" class="btn btn-quiet" id="demo">Demo panel</button>
+        <span class="fileinfo" id="fileinfo" aria-live="polite"></span>
+      </div>
+      <div class="source drop" id="drop">
+        <canvas id="src" width="240" height="240" aria-label="Your image with the four slice guides. Drag a guide to move it, or type the numbers below."></canvas>
+        <p class="drophint">Drop a PNG anywhere on this box. Drag the dashed guides to set the margins.</p>
+      </div>
+      <fieldset class="margins">
+        <legend>Margins in pixels</legend>
+        <div class="mgrid">
+          <label for="m-left">Left</label><input type="number" id="m-left" min="0" step="1" inputmode="numeric">
+          <label for="m-top">Top</label><input type="number" id="m-top" min="0" step="1" inputmode="numeric">
+          <label for="m-right">Right</label><input type="number" id="m-right" min="0" step="1" inputmode="numeric">
+          <label for="m-bottom">Bottom</label><input type="number" id="m-bottom" min="0" step="1" inputmode="numeric">
+        </div>
+        <div class="row-btns">
+          <button type="button" class="btn btn-quiet" id="guess" title="Find the longest run of identical columns and rows and use it as the middle">Guess from pixels</button>
+          <button type="button" class="btn btn-quiet" id="same" title="Copy the left value to all four sides">All sides = left</button>
+        </div>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </fieldset>
+    </section>
+
+    <section class="stage" aria-label="Stretched previews">
+      <div class="opts">
+        <fieldset class="seg">
+          <legend>Pixels</legend>
+          <input type="radio" name="smooth" id="px-nearest" value="nearest" checked><label for="px-nearest">Pixel perfect</label>
+          <input type="radio" name="smooth" id="px-smooth" value="smooth"><label for="px-smooth">Smooth</label>
+        </fieldset>
+        <fieldset class="seg">
+          <legend>Edges and middle</legend>
+          <input type="radio" name="mode" id="mode-stretch" value="stretch" checked><label for="mode-stretch">Stretch</label>
+          <input type="radio" name="mode" id="mode-tile" value="tile"><label for="mode-tile">Tile</label>
+        </fieldset>
+        <div class="sel">
+          <label for="zoom">Zoom</label>
+          <select id="zoom"><option value="1">1x</option><option value="2" selected>2x</option><option value="3">3x</option><option value="4">4x</option><option value="6">6x</option></select>
+        </div>
+        <div class="sel">
+          <label for="backdrop">Backdrop</label>
+          <select id="backdrop"><option value="checker" selected>Checker</option><option value="dark">Dark</option><option value="light">Light</option></select>
+        </div>
+        <label class="chk"><input type="checkbox" id="lines" checked> Show slice lines</label>
+      </div>
+      <div class="targets" id="targets"></div>
+      <div class="custom">
+        <span class="custom-t">Your own size</span>
+        <span class="pair"><label for="cw">Width</label><input type="number" id="cw" min="1" max="2000" step="1" value="160" inputmode="numeric"></span>
+        <span class="pair"><label for="ch">Height</label><input type="number" id="ch" min="1" max="2000" step="1" value="72" inputmode="numeric"></span>
+        <span class="unit">game pixels</span>
+      </div>
+      <div class="target" id="custom-box"><div class="cv bg-checker"><canvas id="custom-cv" width="10" height="10" aria-label="Your panel stretched to your own size"></canvas></div><p class="cap" id="custom-cap"></p></div>
+    </section>
+  </main>
+
+  <section class="codes" aria-label="Margin numbers for each engine">
+    <h2>Copy the margins</h2>
+    <div class="codegrid" id="codes"></div>
+    <p class="copied" id="copied" role="status" aria-live="polite"></p>
+  </section>
+
+  <section class="licence" id="licence">
+    <h2>Private and free</h2>
+    <p>Files you open here stay in your browser: nothing is uploaded, and the page makes no network calls. The numbers and pictures you make are yours to use in any project, free or commercial.</p>
+  </section>
+
+  <aside class="door" id="door-bottom" aria-label="Finished UI kits from the same studio">
+    <p class="door-line">Kits in the <b>UI Kit Library</b> ship with their slice borders already filled in: Unity .meta files, GameMaker nine slice JSON and a Godot 4 project. The free sampler lets you try the themes first.</p>
+    <div class="door-btns">
+      <a class="btn btn-door" href="https://csaf.itch.io/ui-kit-collection" target="_blank" rel="noopener">UI Kit Library</a>
+      <a class="btn btn-ghost" href="https://csaf.itch.io/ui-kit-sampler-12-free-pixel-ui-themes" target="_blank" rel="noopener">Free sampler</a>
+    </div>
+  </aside>
+
+  <footer class="foot">This tool, like every CSAF product, was made with AI. The demo panel is drawn by the page's own code. &copy; Core Systems Asset Factory. <a href="/">csassetfactory.com</a> &middot; <a href="/tools/">all free tools</a> &middot; <a href="/ui-kits/">all UI kits</a></footer>
+  <pre id="selftest-out" hidden></pre>
+</div>
+<script src="js/core.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tileset Viewer: free tileset grid and seam checker | Core Systems Asset Factory</title>
+<meta name="description" content="Open a tileset in your browser: set tile size, margin and spacing, see every tile index, paint a small test map, check seams on a 5 x 5 repeat, export the map as PNG.">
+<link rel="canonical" href="https://csassetfactory.com/tools/tileset-viewer/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/brand/favicon-192.png">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+<meta name="theme-color" content="#06090a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Core Systems Asset Factory">
+<meta property="og:title" content="Tileset Viewer: free tileset grid and seam checker">
+<meta property="og:description" content="Open a tileset in your browser: set tile size, margin and spacing, see every tile index, paint a small test map, check seams on a 5 x 5 repeat, export the map as PNG.">
+<meta property="og:url" content="https://csassetfactory.com/tools/tileset-viewer/">
+<meta property="og:image" content="https://csassetfactory.com/brand/csaf_link_card_2026-12-12.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Tileset Viewer","url":"https://csassetfactory.com/tools/tileset-viewer/","applicationCategory":"DesignApplication","operatingSystem":"Any (runs in the browser)","description":"Open a tileset in your browser: set tile size, margin and spacing, see every tile index, paint a small test map, check seams on a 5 x 5 repeat, export the map as PNG.","isAccessibleForFree":true,"publisher":{"@type":"Organization","name":"Core Systems Asset Factory","url":"https://csassetfactory.com/"}}</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap" id="app">
+
+  <aside class="door" id="door-top" aria-label="Tilesets from the same studio">
+    <p class="door-line">Need tiles to test? The <b>CSAF Verdant Library</b> is every paid Verdant tileset in one download, with files for RPG Maker MZ, Tiled and Godot 4, and every new pack joins it.</p>
+    <div class="door-btns">
+      <a class="btn btn-door" href="https://csaf.itch.io/verdant-library" target="_blank" rel="noopener">Verdant Library</a>
+      <a class="btn btn-ghost" href="https://csaf.itch.io/verdant-00-sample" target="_blank" rel="noopener">Free sampler</a>
+    </div>
+  </aside>
+
+  <header class="top">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="3" width="26" height="26" rx="2" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M3 11.7h26M3 20.3h26M11.7 3v26M20.3 3v26" stroke="currentColor" stroke-width="1.4"/><rect x="12.5" y="12.5" width="7" height="7" fill="currentColor"/></svg>
+      <h1>TILESET<span>VIEWER</span></h1>
+    </div>
+    <p class="tag">Open a tileset, cut it into tiles, paint a test map, check the seams, copy the settings for your engine.</p>
+  </header>
+
+  <main class="panel" id="panel">
+    <section class="controls" aria-label="Tileset settings and seam check">
+      <div class="filebar">
+        <input type="file" id="file" class="vh" accept="image/png,image/gif,image/webp,image/bmp,image/jpeg">
+        <label for="file" class="btn btn-main"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 11V3M4.5 6.5L8 3l3.5 3.5M3 13.5h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Open a tileset</label>
+        <button type="button" class="btn btn-quiet" id="demo">Demo tileset</button>
+        <span class="fileinfo" id="fileinfo" aria-live="polite"></span>
+      </div>
+
+      <div class="fgrid">
+        <label for="tw">Tile width</label><input type="number" id="tw" min="1" step="1" inputmode="numeric">
+        <label for="th">Tile height</label><input type="number" id="th" min="1" step="1" inputmode="numeric">
+        <label for="margin">Margin</label><input type="number" id="margin" min="0" step="1" value="0" inputmode="numeric">
+        <label for="spacing">Spacing</label><input type="number" id="spacing" min="0" step="1" value="0" inputmode="numeric">
+      </div>
+      <p class="gridinfo" id="gridinfo" aria-live="polite"></p>
+
+      <div class="opts">
+        <div class="sel">
+          <label for="zoom">Zoom</label>
+          <select id="zoom"><option value="fit" selected>Fit</option><option value="1">1x</option><option value="2">2x</option><option value="3">3x</option><option value="4">4x</option><option value="6">6x</option></select>
+        </div>
+        <label class="chk"><input type="checkbox" id="gridlines" checked> Grid lines</label>
+        <label class="chk"><input type="checkbox" id="numbers" checked> Tile numbers</label>
+      </div>
+
+      <div class="brush">
+        <canvas id="brush-cv" width="48" height="48" aria-hidden="true"></canvas>
+        <p class="brush-t" id="brush-t" aria-live="polite"></p>
+      </div>
+
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="stage" aria-label="Tileset and test map">
+      <div class="box">
+        <p class="sub-h">The tileset <span>Click a tile to paint with it. Arrow keys move the selection.</span></p>
+        <div class="scrollwrap bg-checker" id="setwrap"><canvas id="set" width="64" height="64" tabindex="0" aria-label="The tileset with its grid and tile numbers. Click a tile, or use the arrow keys, to choose the tile to paint with."></canvas></div>
+      </div>
+      <div class="box">
+        <p class="sub-h">Test map <span>Click or drag to paint. Right click, or Erase, clears a cell.</span></p>
+        <div class="maptools">
+          <fieldset class="seg">
+            <legend class="vh">Map tool</legend>
+            <input type="radio" name="tool" id="tool-paint" value="paint" checked><label for="tool-paint">Paint</label>
+            <input type="radio" name="tool" id="tool-erase" value="erase"><label for="tool-erase">Erase</label>
+          </fieldset>
+          <span class="pair"><label for="mapw">Map width</label><input type="number" id="mapw" min="1" max="64" step="1" value="12" inputmode="numeric"></span>
+          <span class="pair"><label for="maph">Height</label><input type="number" id="maph" min="1" max="64" step="1" value="8" inputmode="numeric"></span>
+          <button type="button" class="btn btn-quiet" id="fill">Fill with tile</button>
+          <button type="button" class="btn btn-quiet" id="clear">Clear map</button>
+        </div>
+        <div class="scrollwrap bg-checker" id="mapwrap"><canvas id="map" width="64" height="64" tabindex="0" aria-label="The test map. Click or drag to paint. With the keyboard: arrow keys move the cursor, Enter or Space paints, Delete clears."></canvas></div>
+        <div class="zipbar">
+          <button type="button" class="btn btn-quiet" id="export">Export map as PNG</button>
+          <span class="zipinfo" id="exportinfo" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="seambox" aria-label="Seam check">
+      <p class="sub-h">Seam check <span>The selected tile, repeated 5 x 5.</span></p>
+      <div class="seamwrap bg-checker"><canvas id="seam" width="80" height="80" aria-label="The selected tile repeated five by five"></canvas></div>
+      <label class="chk"><input type="checkbox" id="seamlines"> Mark where the tiles meet</label>
+      <dl class="seamfacts" id="seamfacts"></dl>
+      <p class="seamnote">Join: the average colour step across the join. Inside: the strongest step between neighbouring columns (or rows) inside the tile. Both run from 0 to 255; a join no harsher than the inside edges reads as part of the pattern.</p>
+    </section>
+  </main>
+
+  <section class="codes" aria-label="Settings for each engine">
+    <h2>Copy the settings</h2>
+    <div class="codegrid" id="codes"></div>
+    <p class="copied" id="copied" role="status" aria-live="polite"></p>
+  </section>
+
+  <section class="licence" id="licence">
+    <h2>Private and free</h2>
+    <p>Files you open here stay in your browser: nothing is uploaded, and the page makes no network calls. The maps and settings you make are yours to use in any project, free or commercial.</p>
+  </section>
+
+  <aside class="door" id="door-bottom" aria-label="Tilesets from the same studio">
+    <p class="door-line">Try the free <b>Verdant 00</b> sampler here first: a 16 x 16 top down tileset. Nearly every pack in the <b>Verdant Library</b> comes with a Godot 4 TileSet already set up.</p>
+    <div class="door-btns">
+      <a class="btn btn-door" href="https://csaf.itch.io/verdant-library" target="_blank" rel="noopener">Verdant Library</a>
+      <a class="btn btn-ghost" href="https://csaf.itch.io/verdant-00-sample" target="_blank" rel="noopener">Free sampler</a>
+    </div>
+  </aside>
+
+  <footer class="foot">This tool, like every CSAF product, was made with AI. The demo tiles are drawn by the page's own code. &copy; Core Systems Asset Factory. <a href="/">csassetfactory.com</a> &middot; <a href="/tools/">all free tools</a> &middot; <a href="/tilesets/">all tilesets</a></footer>
+  <pre id="selftest-out" hidden></pre>
+</div>
+<script src="js/core.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

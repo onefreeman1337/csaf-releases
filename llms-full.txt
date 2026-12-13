@@ -2,7 +2,7 @@
 
 > Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1097 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-12T23:10:52.982Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-13T00:06:18.481Z. Site: https://csassetfactory.com/
 
 ## Tilesets
 
@@ -8720,11 +8720,11 @@ Want the whole set? Plaguewick is also sold on the Greyhollow page, together wit
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Character Library: 38 Low Poly Packs + Every New One
+### PSX Character Library: 39 Low Poly Packs + Every New One
 
 Store: https://csaf.itch.io/psx-character-library · Our page: https://csassetfactory.com/3d-models/psx-character-library/ · Paid · Engines: Blender
 
-Every new pack we release is added here on its launch day, free for everyone who owns the Library. Royalty free for commercial games. Already own it? A rating on this page helps the next developer decide.
+Every new pack is added here on its launch day, free for everyone who owns the Library. Royalty free for commercial games. Already own it? A rating on this page helps the next developer decide.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -8818,7 +8818,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ### Grimsnout: 14 Animated PSX Orcs, Goblins and Brutes
 
-Part of the Library "PSX Character Library: 38 Low Poly Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-character-library · Library page here: https://csassetfactory.com/3d-models/psx-character-library/ · Our page: https://csassetfactory.com/3d-models/grimsnout-psx-orcs-goblins/ · Paid (the Library's store page)
+Part of the Library "PSX Character Library: 39 Low Poly Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-character-library · Library page here: https://csassetfactory.com/3d-models/psx-character-library/ · Our page: https://csassetfactory.com/3d-models/grimsnout-psx-orcs-goblins/ · Paid (the Library's store page)
 
 Core Systems Asset Factory - low-poly PlayStation-era 3D character pack.
 
@@ -8826,8 +8826,122 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Outpost: 14 Animated PSX Sci-Fi Marines and Crew
 
-Part of the Library "PSX Character Library: 38 Low Poly Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-character-library · Library page here: https://csassetfactory.com/3d-models/psx-character-library/ · Our page: https://csassetfactory.com/3d-models/outpost-psx-sci-fi-marines/ · Paid (the Library's store page)
+Part of the Library "PSX Character Library: 39 Low Poly Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-character-library · Library page here: https://csassetfactory.com/3d-models/psx-character-library/ · Our page: https://csassetfactory.com/3d-models/outpost-psx-sci-fi-marines/ · Paid (the Library's store page)
 
 Core Systems Asset Factory - low-poly PlayStation-era 3D character pack.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
+## Guides
+
+### How to add sound effects and music in RPG Maker MZ
+
+Our page: https://csassetfactory.com/guides/rpg-maker-mz-sound-effects-and-music/ · Published 2026-12-12
+
+Put .ogg music, sound effects and looping background sounds in the right RPG Maker MZ audio folders, play them from events, and replace default sounds safely.
+
+Packs used: https://csassetfactory.com/sound-effects/overdub-rpg-maker-mz-default-sound-replacement/ · https://csassetfactory.com/sound-effects/hearthlight-00-free-cozy-sound-effects-sampler/ · https://csassetfactory.com/sound-effects/game-sound-effects-sampler/ · https://csassetfactory.com/game-music/free-game-music-sampler/ · https://csassetfactory.com/game-music/music-library/
+
+### How to add sound effects to a Godot 4 game
+
+Our page: https://csassetfactory.com/guides/godot-4-sound-effects/ · Published 2026-12-12
+
+Import sound effects into Godot 4, play them from AudioStreamPlayer nodes, loop ambience, vary repeated sounds and send every effect through its own bus.
+
+Packs used: https://csassetfactory.com/sound-effects/game-sound-effects-sampler/ · https://csassetfactory.com/sound-effects/hearthlight-00-free-cozy-sound-effects-sampler/ · https://csassetfactory.com/sound-effects/sfx-family-forge/ · https://csassetfactory.com/sound-effects/sound-library/
+
+### How to import a tileset into Godot 4
+
+Our page: https://csassetfactory.com/guides/godot-4-import-tileset/ · Published 2026-12-12
+
+Load a tileset into Godot 4, paint it on a TileMapLayer with terrains and collision, and keep pixel art sharp with the Nearest texture filter.
+
+Packs used: https://csassetfactory.com/tilesets/verdant-side-sampler/ · https://csassetfactory.com/tilesets/verdant-side/ · https://csassetfactory.com/tilesets/verdant-iso-town/ · https://csassetfactory.com/tilesets/verdant-28-deep-forest/ · https://csassetfactory.com/tilesets/verdant-library/
+
+### How to import a tileset into Unity
+
+Our page: https://csassetfactory.com/guides/unity-import-tileset/ · Published 2026-12-12
+
+Import a pixel art tileset into Unity with sharp Point filtering, slice it into sprites, build a Tile Palette and paint it on a Tilemap.
+
+Packs used: https://csassetfactory.com/tilesets/verdant-00-sample/ · https://csassetfactory.com/tilesets/verdant-02-elevation/ · https://csassetfactory.com/tilesets/verdant-01-overworld/ · https://csassetfactory.com/tilesets/verdant-04-tidewater/ · https://csassetfactory.com/tilesets/verdant-library/
+
+### How to import PS1 style low poly characters into Godot 4
+
+Our page: https://csassetfactory.com/guides/godot-4-psx-low-poly-characters/ · Published 2026-12-12
+
+Bring rigged low poly GLB characters into Godot 4, play their animation clips, and give them the PS1 look with a PSX shader and Nearest textures.
+
+Packs used: https://csassetfactory.com/3d-models/psx-characters-sampler/ · https://csassetfactory.com/3d-models/psx-character-library/ · https://csassetfactory.com/3d-models/the-house-psx-casino-staff/ · https://csassetfactory.com/3d-models/gravewild-psx-horror-beasts/
+
+### How to install an RPG Maker MZ plugin
+
+Our page: https://csassetfactory.com/guides/rpg-maker-mz-install-plugin/ · Published 2026-12-12
+
+Copy a plugin into js/plugins, switch it on in the Plugin Manager in the right order, set its parameters and run its plugin commands from an event.
+
+Packs used: https://csassetfactory.com/rpg-maker-mz-plugins/your-own-art-sampler/ · https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · https://csassetfactory.com/rpg-maker-mz-plugins/threshold/ · https://csassetfactory.com/rpg-maker-mz-plugins/mz-sunder/ · https://csassetfactory.com/rpg-maker-mz-plugins/mz-arsenal/
+
+### How to loop game music cleanly
+
+Our page: https://csassetfactory.com/guides/loop-game-music/ · Published 2026-12-12
+
+Loop game music without a gap or a click: read the LOOPSTART tag, turn it into seconds, and set the loop in RPG Maker, Godot 4, GameMaker or Unity.
+
+Packs used: https://csassetfactory.com/game-music/free-game-music-sampler/ · https://csassetfactory.com/game-music/halftime/ · https://csassetfactory.com/game-music/music-library/
+
+### How to set up a 9 slice sprite in Unity UI and GameMaker
+
+Our page: https://csassetfactory.com/guides/unity-gamemaker-nine-slice-sprite/ · Published 2026-12-12
+
+Give a UI sprite a 9 slice border in Unity and GameMaker so panels and buttons stretch to any size while the corners keep their drawn shape.
+
+Packs used: https://csassetfactory.com/ui-kits/ui-kit-sampler-12-free-pixel-ui-themes/ · https://csassetfactory.com/ui-kits/ui-kit-collection/ · https://csassetfactory.com/ui-kits/clean-slate-modern-minimal-ui-kit/ · https://csassetfactory.com/ui-kits/casual-pop-chunky-bright-game-ui-kit/
+
+### How to set up a 9 slice UI panel in Godot 4
+
+Our page: https://csassetfactory.com/guides/godot-4-nine-slice-ui-panel/ · Published 2026-12-12
+
+Stretch a pixel art UI panel to any size in Godot 4 with a NinePatchRect or a StyleBoxTexture theme, so the corners stay exactly as drawn.
+
+Packs used: https://csassetfactory.com/ui-kits/ui-kit-sampler-12-free-pixel-ui-themes/ · https://csassetfactory.com/ui-kits/ui-kit-collection/ · https://csassetfactory.com/ui-kits/clean-slate-modern-minimal-ui-kit/ · https://csassetfactory.com/ui-kits/night-terminal-sci-fi-hud-kit/ · https://csassetfactory.com/ui-kits/codex-pages-book-and-journal-ui-kit/
+
+### How to use a character sprite sheet in Godot 4 and RPG Maker MZ
+
+Our page: https://csassetfactory.com/guides/character-sprite-sheet-godot-4-rpg-maker-mz/ · Published 2026-12-12
+
+Play a pixel art character sheet in Godot 4 with AnimatedSprite2D and SpriteFrames, and in RPG Maker MZ with the 3x4 layout and the $ and! file prefixes.
+
+Packs used: https://csassetfactory.com/sprite-packs/hearthhands-sampler/ · https://csassetfactory.com/sprite-packs/wildmark-sampler/ · https://csassetfactory.com/sprite-packs/wildmark-02-the-second-rank/ · https://csassetfactory.com/sprite-packs/grovekeep-01-trees-and-flora/ · https://csassetfactory.com/sprite-packs/hearthhands-collection/
+
+### How to use a pixel font or a UI kit in Ren'Py
+
+Our page: https://csassetfactory.com/guides/renpy-ui-kit-and-pixel-font/ · Published 2026-12-12
+
+Swap a UI kit's gui images and Borders into a Ren'Py 8 game, and set a pixel font at whole sizes with antialiasing off so every pixel stays square.
+
+Packs used: https://csassetfactory.com/ui-kits/ui-kit-collection/ · https://csassetfactory.com/ui-kits/phone-line-visual-novel-phone-and-chat-ui-kit/ · https://csassetfactory.com/ui-kits/weekday-dating-sim-planner-ui-kit/ · https://csassetfactory.com/ui-kits/slate-type-pixel-ui-fonts/ · https://csassetfactory.com/sprite-packs/pixel-font-library/
+
+### How to use a tileset in RPG Maker MZ
+
+Our page: https://csassetfactory.com/guides/rpg-maker-mz-tileset/ · Published 2026-12-12
+
+Copy tileset sheets into img/tilesets, assign them to the A1 to A5 and B to E slots in the Database, and set passage so your RPG Maker MZ maps paint.
+
+Packs used: https://csassetfactory.com/tilesets/verdant-00-sample/ · https://csassetfactory.com/tilesets/verdant-04-tidewater/ · https://csassetfactory.com/tilesets/verdant-45-walls-roofs/ · https://csassetfactory.com/tilesets/verdant-8bit/ · https://csassetfactory.com/tilesets/verdant-overworld-library/
+
+### How to use a tileset in Tiled
+
+Our page: https://csassetfactory.com/guides/tiled-use-tileset/ · Published 2026-12-12
+
+Open a TSX tileset in the Tiled map editor, set the right map tile size, paint with the stamp tool or the Terrain Brush, and keep animations and collision.
+
+Packs used: https://csassetfactory.com/tilesets/verdant-side-sampler/ · https://csassetfactory.com/tilesets/verdant-00-sample/ · https://csassetfactory.com/tilesets/verdant-8bit/ · https://csassetfactory.com/tilesets/verdant-iso-town/ · https://csassetfactory.com/tilesets/verdant-library/
+
+### How to use low poly GLB or FBX characters in Unity
+
+Our page: https://csassetfactory.com/guides/unity-low-poly-glb-fbx-characters/ · Published 2026-12-12
+
+Import rigged low poly FBX characters into Unity, set the rig to Humanoid or Generic, keep 256 px textures sharp with Point filtering, and play the clips.
+
+Packs used: https://csassetfactory.com/3d-models/psx-characters-sampler/ · https://csassetfactory.com/3d-models/psx-character-library/ · https://csassetfactory.com/3d-models/the-house-psx-casino-staff/ · https://csassetfactory.com/3d-models/gravewild-psx-horror-beasts/

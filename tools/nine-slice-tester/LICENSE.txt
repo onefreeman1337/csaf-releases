@@ -1,0 +1,24 @@
+Nine Slice Tester - licence
+Copyright (c) 2026 Core Systems Asset Factory. All rights reserved except as granted below.
+
+1. WHAT YOU MAKE
+The margin numbers, code lines and pictures you make with Nine Slice Tester are yours to use, royalty
+free, in any game, app or other project, free or commercial. No credit is required.
+
+2. YOUR FILES
+Images you open in Nine Slice Tester stay in your browser. The page uploads nothing and makes no
+network calls. Your images remain yours; this licence grants us nothing in them.
+
+3. THE PAGE AND ITS CODE
+You may use Nine Slice Tester free of charge at csassetfactory.com, or from a copy saved for your
+own use. You may not put the page or its code on another site, resell it, or redistribute it.
+
+4. HOW IT IS MADE
+The code was written with AI assistance. The built in demo panel is drawn pixel by pixel by the
+page's own code; it is not taken from any product.
+
+5. NO WARRANTY
+Nine Slice Tester is provided as is, without warranty of any kind. The engine lines it prints follow
+each engine's documentation as read on 2026-12-12; engines change, so check them in your engine. In
+no event shall Core Systems Asset Factory be liable for any claim, damages or other liability
+arising from its use.

@@ -1,0 +1,24 @@
+Palette Extractor - licence
+Copyright (c) 2026 Core Systems Asset Factory. All rights reserved except as granted below.
+
+1. WHAT YOU MAKE
+The palettes, palette files and recoloured images you make with Palette Extractor are yours to use,
+royalty free, in any game, app or other project, free or commercial. No credit is required.
+
+2. YOUR FILES
+Images and palettes you open in Palette Extractor stay in your browser. The page uploads nothing and
+makes no network calls. Your art remains yours; this licence grants us nothing in it.
+
+3. THE PAGE AND ITS CODE
+You may use Palette Extractor free of charge at csassetfactory.com, or from a copy saved for your
+own use. You may not put the page or its code on another site, resell it, or redistribute it.
+
+4. HOW IT IS MADE
+The code was written with AI assistance. The built in demo image is drawn pixel by pixel by the
+page's own code, and the built in palettes are our own picks; neither is taken from any product
+or from anyone else's palette.
+
+5. NO WARRANTY
+Palette Extractor is provided as is, without warranty of any kind. The palette files follow the
+formats as GIMP's source code and Lospec's own downloads show them on 2026-12-12. In no event shall
+Core Systems Asset Factory be liable for any claim, damages or other liability arising from its use.
