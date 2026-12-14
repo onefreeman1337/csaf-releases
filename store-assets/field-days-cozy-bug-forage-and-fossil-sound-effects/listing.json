@@ -1,0 +1,78 @@
+{
+  "title": "Field Days: 135 Cozy Bug, Forage and Fossil Sound Effects",
+  "slug": "field-days-cozy-bug-forage-and-fossil-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/field-days-cozy-bug-forage-and-fossil-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "135 cozy outdoor sounds: nine bugs to catch, foraging, the shore and a fossil dig.",
+  "tags": [
+    "sound-effects",
+    "game-audio",
+    "cozy",
+    "nature",
+    "insects",
+    "fossils",
+    "life-simulation",
+    "wav",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 447,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "cozy-casual-sfx",
+      "name": "Hearthlight",
+      "what": "our cozy farming pack",
+      "keys": [
+        "Hearthlight cozy farming"
+      ],
+      "url": "https://csaf.itch.io/hearthlight-cozy-farming-sound-effects"
+    },
+    {
+      "id": "sfx-sweep-metal-detecting-and-treasure-hunting-sound-effects",
+      "name": "Sweep",
+      "what": "our metal detecting pack",
+      "keys": [
+        "Sweep metal detecting"
+      ],
+      "url": "https://csaf.itch.io/sweep-metal-detecting-sound-effects"
+    },
+    {
+      "id": "sfx-vol-glimmerwood-mushroom-crystal-fairy-worlds",
+      "name": "Glimmerwood",
+      "what": "our fairy world volume of three kits: Dewglade, Sporewood and Shardlight",
+      "keys": [
+        "Glimmerwood Dewglade",
+        "Glimmerwood Sporewood",
+        "Glimmerwood Shardlight"
+      ],
+      "url": "https://csaf.itch.io/glimmerwood-fantasy-world-sound-effects"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Field Days is 135 royalty free cozy sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 6 seamless loops. Use them in commercial games, with no credit required.</p>\n<p><img src=\"{{IMG:shot_2_the_catch_chain.png}}\" alt=\"Nine insects, each spotted, caught in the net, tipped into the jar and released, every sound drawn from its shipped file\"></p>\n<h3>Bug catching</h3>\n<p>Nine insects in a grid of 36 sounds: a beetle, a ladybug, a dragonfly, a bumblebee, a grasshopper, a cricket, a moth, a butterfly and a cicada, each spotted, caught in the net, tipped into a glass jar and released, and every bug uses the same four file names. The net swinging and snagging, the jar and its lid, a bug that got away, and a catch reveal that holds longer for a rarer bug.</p>\n<h3>Foraging and the shore</h3>\n<p>Berries, a mushroom, an herb, a wildflower and an acorn picked, a root dug up; fruit and pinecones falling, a tree shaken at four strengths, and the basket by what goes in it. On the shore: shells, a sand dollar, sea glass, a crab, the bucket, driftwood and a wave.</p>\n<h3>The fossil dig</h3>\n<p>Six fossils in a grid of 18 sounds: an ammonite, a trilobite, a fern leaf, a shark tooth, a drop of amber and a dinosaur bone, each chiselled, brushed and lifted free of its own rock, and harder rock takes longer to work. Plus a reveal by rarity up to a perfect specimen, and the dig site's tools.</p>\n<p><img src=\"{{IMG:shot_3_the_dig_chain.png}}\" alt=\"Six fossils, each chiselled, brushed and lifted free of its own rock, drawn to scale from loose sand to sandstone\"></p>\n<p>Six beds, from a sunny meadow to a summer night field, and interface sounds for the field guide and museum.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both, per engine import notes. Every file plays at about the same volume: the middle 80 percent sit within 1.74 dB of each other. Never resell or give away the sounds themselves (LICENSE.txt). Synthesised in code: no samples, recordings or generative audio. AI tools wrote the code (including the code that draws the store charts) and made the cover illustration. No birds, no voices, no music.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/field-days-cozy-bug-forage-and-fossil-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 13 of the 135 sounds, unaltered: a butterfly's whole catch chain, both ends of the catch reveal, an ammonite chiselled and lifted, the sunny meadow bed and four more.</p>\n<h3>Already own one of our packs?</h3>\n<p>All 60 roles this pack shares with <a href=\"https://csaf.itch.io/hearthlight-cozy-farming-sound-effects\">Hearthlight</a> (our cozy farming pack), <a href=\"https://csaf.itch.io/sweep-metal-detecting-sound-effects\">Sweep</a> (our metal detecting pack) and <a href=\"https://csaf.itch.io/glimmerwood-fantasy-world-sound-effects\">Glimmerwood</a> (our fairy world volume of three kits: Dewglade, Sporewood and Shardlight) were measured file against file: every one differs.</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_the_catch_chain.png",
+    "shot_3_the_dig_chain.png"
+  ],
+  "builtFrom": {
+    "sounds": 135,
+    "loops": 6,
+    "demo": 13,
+    "checks": 1232,
+    "roles": 60,
+    "gridCells": 54
+  }
+}
