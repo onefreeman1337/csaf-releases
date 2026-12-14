@@ -1,0 +1,91 @@
+/* CSAF Asset Finder page - Core Systems Asset Factory. The look of the free browser tools: the site's black theme, mint for the tool, amber for the doors. */
+:root {
+  --bg: #06090a; --sf: #0d1314; --rs: #131c1e; --rs2: #182426; --ln: rgba(255, 255, 255, .08); --ln2: rgba(255, 255, 255, .16);
+  --tx: #e6eaec; --mu: #9fb0b4; --mint: #6fdcbf; --mint-ink: #04201a; --amb: #f0a94e; --amb-ink: #2a1600;
+  --mono: "Cascadia Mono", "Consolas", "SF Mono", "Menlo", monospace;
+  --sans: "Segoe UI", "Helvetica Neue", "Arial", sans-serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { margin: 0; min-height: 100%; background: var(--bg); }
+body {
+  margin: 0; min-height: 100vh; color: var(--tx); font: 14px/1.5 var(--sans); -webkit-font-smoothing: antialiased;
+  background: radial-gradient(1100px 480px at 75% -12%, #6fdcbf14, transparent 60%), radial-gradient(900px 420px at -10% 110%, #f0a94e10, transparent 60%), var(--bg);
+}
+.wrap { max-width: 1100px; margin: 0 auto; padding: 10px 12px 14px; display: flex; flex-direction: column; gap: 10px; }
+a { color: var(--mint); }
+:focus-visible { outline: 2px solid var(--mint); outline-offset: 2px; }
+/* inline code never breaks at its own hyphens (a name split as "game-" / "music" reads as two words); every inline token here fits a phone line */
+code { font: 12.5px var(--mono); color: #cfe9e2; background: #ffffff0d; padding: 1px 4px; border-radius: 4px; white-space: nowrap; font-variant-ligatures: none; }
+
+/* door bar (amber, like every CSAF tool) */
+.door { display: flex; align-items: center; gap: 12px; padding: 8px 10px 8px 14px; border-radius: 10px; background: linear-gradient(90deg, #241a0b, #0d1314 70%); border: 1px solid #f0a94e40; }
+.door-line { margin: 0; flex: 1; font-size: 13px; color: #f3e6cf; }
+.door-line b { color: var(--amb); }
+.door-btns { display: flex; gap: 8px; flex-shrink: 0; }
+
+/* buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 0; border-radius: 8px; padding: 7px 12px; font: 600 13px var(--sans); cursor: pointer; text-decoration: none; transition: transform .06s, filter .12s, background .12s; color: var(--tx); }
+.btn:active { transform: translateY(1px); }
+.btn svg { width: 15px; height: 15px; flex-shrink: 0; }
+.btn-door { background: var(--amb); color: var(--amb-ink); }
+.btn-door:hover { filter: brightness(1.08); }
+.btn-ghost { background: transparent; color: var(--amb); box-shadow: inset 0 0 0 1.5px #f0a94e90; }
+.btn-ghost:hover { background: #f0a94e18; }
+.btn-main { background: var(--mint); color: var(--mint-ink); }
+.btn-main:hover { filter: brightness(1.08); }
+
+/* header */
+.top { display: flex; align-items: center; gap: 16px; padding: 2px 4px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--mint); }
+.logo { width: 30px; height: 30px; filter: drop-shadow(0 0 6px #6fdcbf80); }
+h1 { margin: 0; font: 800 24px/1 var(--mono); letter-spacing: 2px; color: var(--tx); white-space: nowrap; }
+h1 span { color: var(--mint); margin-left: 8px; }
+.tag { margin: 0; color: var(--mu); font-size: 13px; }
+
+/* main panel: what it is, beside the download */
+.panel { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 16px; padding: 14px; border-radius: 14px; background: linear-gradient(180deg, var(--rs), var(--sf)); border: 1px solid var(--ln); box-shadow: 0 10px 30px -18px #000; }
+.about { min-width: 0; }
+.about p { margin: 0 0 12px; color: #d6dee0; }
+.sub-h { margin: 0 0 6px; font: 700 11px var(--mono); text-transform: uppercase; letter-spacing: 1.5px; color: var(--mint); }
+.tools-list { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 8px; }
+.tools-list li { padding: 8px 10px; border-radius: 10px; background: var(--bg); border: 1px solid var(--ln); color: #d6dee0; }
+.tools-list li > code:first-child { color: var(--mint); font-weight: 600; background: none; padding: 0; }
+.about .note { margin: 0; font-size: 12.5px; color: var(--mu); }
+.get { align-self: start; display: flex; flex-direction: column; gap: 10px; padding: 12px; border-radius: 12px; background: var(--bg); border: 1px solid var(--ln2); min-width: 0; }
+.get .btn-main { padding: 10px 14px; font-size: 13.5px; overflow-wrap: anywhere; }
+.facts { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 7px 12px; font-size: 12.5px; }
+.facts dt { color: var(--mu); }
+.facts dd { margin: 0; color: var(--tx); min-width: 0; overflow-wrap: anywhere; }
+.facts .sha { display: block; line-height: 1.45; white-space: normal; overflow-wrap: anywhere; }
+
+/* install */
+.codes { padding: 12px; border-radius: 14px; background: var(--sf); border: 1px solid var(--ln); }
+.codes h2, .licence h2 { margin: 0 0 8px; font: 700 11px var(--mono); text-transform: uppercase; letter-spacing: 2px; color: var(--mint); }
+.codegrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.code { position: relative; border-radius: 10px; background: var(--bg); border: 1px solid var(--ln); min-width: 0; }
+.code.wide { grid-column: 1 / -1; }
+.code-h { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 7px 12px; border-bottom: 1px solid var(--ln); }
+.code-h h3 { margin: 0; font: 600 13px var(--sans); color: var(--tx); }
+.code p { margin: 0; padding: 9px 12px 0; font-size: 13px; color: #cfdadc; }
+.code p:last-child { padding-bottom: 10px; }
+.code ol { margin: 0; padding: 9px 12px 0 32px; font-size: 13px; color: #cfdadc; }
+.code ol li + li { margin-top: 4px; }
+.code pre { margin: 9px 12px 0; padding: 9px 11px; overflow-x: auto; font: 12px/1.5 var(--mono); font-variant-ligatures: none; color: #cfe9e2; white-space: pre; tab-size: 2; -moz-tab-size: 2; border-radius: 8px; background: #0b1213; border: 1px solid var(--ln); }
+.code pre:last-child { margin-bottom: 10px; }
+
+/* privacy, licence, footer */
+.licence { padding: 9px 14px; border-radius: 10px; background: #0a1011; border: 1px dashed #6fdcbf40; }
+.licence p { margin: 0; font-size: 12.5px; color: #cfdadc; }
+.foot { text-align: center; font-size: 11.5px; color: var(--mu); }
+.foot a { color: var(--mu); }
+
+/* narrow screens (phones) */
+@media (max-width: 760px) {
+  .panel { grid-template-columns: minmax(0, 1fr); }
+  .codegrid { grid-template-columns: minmax(0, 1fr); }
+  .door { flex-direction: column; align-items: stretch; gap: 8px; }
+  .door-btns .btn { flex: 1; }
+  .top { flex-direction: column; align-items: flex-start; gap: 4px; }
+  h1 { font-size: 21px; }
+}

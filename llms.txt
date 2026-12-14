@@ -14,7 +14,7 @@ Each product page gives the product title, its line, the engines it is made for,
 - [Kithfell Library: 6 Animal Sprite Packs, Every New One](https://csassetfactory.com/sprite-packs/kithfell-collection/): one itch.io page that holds the pixel art sprite packs of that set and each new one that joins it. Store page: https://csaf.itch.io/kithfell-collection
 - [Mourncrest Library: 7 Undead Sprite Packs, Every New One](https://csassetfactory.com/sprite-packs/mourncrest-collection/): one itch.io page that holds the pixel art sprite packs of that set and each new one that joins it. Store page: https://csaf.itch.io/mourncrest-collection
 - [Pixel Font Library: 21 Pixel Fonts + Every New One](https://csassetfactory.com/sprite-packs/pixel-font-library/): one itch.io page that holds the pixel art sprite packs of that set and each new one that joins it. Store page: https://csaf.itch.io/pixel-font-library
-- [Sprite Library: 80 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One](https://csassetfactory.com/sprite-packs/sprite-library/): one itch.io page that holds the pixel art sprite packs of that set and each new one that joins it. Store page: https://csaf.itch.io/sprite-library
+- [Sprite Library: 81 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One](https://csassetfactory.com/sprite-packs/sprite-library/): one itch.io page that holds the pixel art sprite packs of that set and each new one that joins it. Store page: https://csaf.itch.io/sprite-library
 - [The Deepwarren Collection - 23 dungeon monster sprites, 160 & 176 px](https://csassetfactory.com/sprite-packs/deepwarren-collection/): one itch.io page that holds the pixel art sprite packs of that set and each new one that joins it. Store page: https://csaf.itch.io/deepwarren-collection
 - [The Farmstead Collection - 24 farm animal & farmhand sprites, 144x144 & 72x72](https://csassetfactory.com/sprite-packs/farmstead-collection/): one itch.io page that holds the pixel art sprite packs of that set and each new one that joins it. Store page: https://csaf.itch.io/farmstead-collection
 - [Wildmark Library: 10 Fantasy Hero Sprite Packs + New Ones](https://csassetfactory.com/sprite-packs/wildmark-collection/): one itch.io page that holds the pixel art sprite packs of that set and each new one that joins it. Store page: https://csaf.itch.io/wildmark-collection
@@ -27,7 +27,7 @@ Each product page gives the product title, its line, the engines it is made for,
 - [CSAF Games Library: All 49 Paid Games, Plus Every New One](https://csassetfactory.com/games/games-library/): one itch.io page that holds the games of that set and each new one that joins it. Store page: https://csaf.itch.io/games-library
 - [UI Kit Library: All 47 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One](https://csassetfactory.com/ui-kits/ui-kit-collection/): one itch.io page that holds the game UI kits of that set and each new one that joins it. Store page: https://csaf.itch.io/ui-kit-collection
 - [Godot Library: All 44 Godot 4 Shader, 2D VFX and Addon Packs + Every New One](https://csassetfactory.com/godot-addons/godot-collection/): one itch.io page that holds the Godot 4 addon packs of that set and each new one that joins it. Store page: https://csaf.itch.io/godot-collection
-- [PSX Character Library: 39 Low Poly Packs + Every New One](https://csassetfactory.com/3d-models/psx-character-library/): one itch.io page that holds the 3D model packs of that set and each new one that joins it. Store page: https://csaf.itch.io/psx-character-library
+- [PSX Character Library: 40 Low Poly Packs + Every New One](https://csassetfactory.com/3d-models/psx-character-library/): one itch.io page that holds the 3D model packs of that set and each new one that joins it. Store page: https://csaf.itch.io/psx-character-library
 
 ## Catalogue
 
@@ -135,9 +135,14 @@ Each product page gives the product title, its line, the engines it is made for,
 
 - [WebGL website templates for local business](https://csassetfactory.com/website-templates/): live demos of 11 one page templates in plain HTML, CSS and JavaScript, for creative studio and portfolio; roofing and contractor; HVAC and home services; remodeling and construction; barbershop and grooming; lash studio and beauty salon; florist and flower shop; bakery and cake shop; coffee shop and cafe; gym and personal training; any small business. Sold as one pack on itch.io. AI disclosure: AI Assisted, Code, Graphics, Text.
 
+## Search this catalogue from an AI assistant
+
+- [CSAF Asset Finder](https://csassetfactory.com/tools/asset-finder/): a free MCP server that lets an AI coding assistant search this catalogue by words, kind and engine. Three read only tools (search_assets, get_asset, list_kinds); every result links to a page on this site. It is listed in the official MCP Registry as com.csassetfactory/asset-finder. Its page has the download and the install steps for Claude Desktop, Claude Code, Cursor and VS Code.
+
 ## Free tools
 
-- [Free tools for game developers](https://csassetfactory.com/tools/): 5 free tools from the studio on one page.
+- [Free tools for game developers](https://csassetfactory.com/tools/): 6 free tools from the studio on one page.
+- [CSAF Asset Finder: free catalogue search for AI coding assistants](https://csassetfactory.com/tools/asset-finder/): A free MCP server that lets an AI coding assistant search this catalogue of game assets by words, kind and engine. Three read only tools; every result is a page on this site.
 - [Nine Slice Tester: free 9 slice and 9 patch preview](https://csassetfactory.com/tools/nine-slice-tester/): Check a nine slice UI panel in your browser: drag the four margins, watch it stretch at five sizes, copy the numbers for Godot 4, Unity, GameMaker and CSS.
 - [Palette Extractor: free colour palette from an image](https://csassetfactory.com/tools/palette-extractor/): Pull the colour palette out of an image in your browser: exact colours or 2 to 64 by median cut, with counts. Copy hex, download GIMP .gpl, .hex or JASC .pal.
 - [SFX Maker: free sound effect generator](https://csassetfactory.com/tools/sfx-maker/): Make game sound effects in your browser and download the WAV. Six families: interface, pickups, impacts, doors, steps and magic. Free for commercial use.

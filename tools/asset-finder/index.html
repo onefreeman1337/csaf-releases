@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSAF Asset Finder: free catalogue search for AI coding assistants | Core Systems Asset Factory</title>
+<meta name="description" content="A free MCP server that lets an AI coding assistant search this catalogue of game assets by words, kind and engine. Three read only tools; every result is a page on this site.">
+<link rel="canonical" href="https://csassetfactory.com/tools/asset-finder/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/brand/favicon-192.png">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+<meta name="theme-color" content="#06090a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Core Systems Asset Factory">
+<meta property="og:title" content="CSAF Asset Finder: free catalogue search for AI coding assistants">
+<meta property="og:description" content="A free MCP server that lets an AI coding assistant search this catalogue of game assets by words, kind and engine. Three read only tools; every result is a page on this site.">
+<meta property="og:url" content="https://csassetfactory.com/tools/asset-finder/">
+<meta property="og:image" content="https://csassetfactory.com/brand/csaf_link_card_2026-12-12.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"CSAF Asset Finder","url":"https://csassetfactory.com/tools/asset-finder/","applicationCategory":"DeveloperApplication","operatingSystem":"Any (needs Node.js 20 or newer)","softwareVersion":"1.0.0","softwareRequirements":"Node.js 20 or newer","downloadUrl":"https://github.com/onefreeman1337/csaf-releases/releases/download/csaf-asset-finder-v1.0.0/csaf-asset-finder-1.0.0.mcpb","license":"https://opensource.org/licenses/MIT","description":"A free MCP server that lets an AI coding assistant search this catalogue of game assets by words, kind and engine. Three read only tools; every result is a page on this site.","isAccessibleForFree":true,"publisher":{"@type":"Organization","name":"Core Systems Asset Factory","url":"https://csassetfactory.com/"}}</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="13" cy="13" r="9.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M8.6 9.8h8.8M8.6 13h8.8M8.6 16.2h5.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M20.3 20.3l8.2 8.2" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg>
+      <h1>ASSET<span>FINDER</span></h1>
+    </div>
+    <p class="tag">CSAF Asset Finder lets your AI coding assistant search this catalogue while you build your game.</p>
+  </header>
+
+  <main class="panel">
+    <section class="about" aria-label="What it is">
+      <h2 class="sub-h">What it is</h2>
+      <p>CSAF Asset Finder is a free MCP server. It lets an AI coding assistant search the Core Systems Asset Factory catalogue on this site by words, kind and engine. Ask your assistant for "a top down tileset for Godot 4" or "boss music" and it gets back the matching pages from csassetfactory.com. Every result links to a page on this site.</p>
+      <h2 class="sub-h">Who it is for</h2>
+      <p>Game developers who work with an AI coding assistant, such as Claude Desktop, Claude Code, Cursor or GitHub Copilot in VS Code, and want it to find tilesets, sprites, sound, music, plugins and other game assets for the game they are making.</p>
+      <h2 class="sub-h">Three read only tools</h2>
+      <ul class="tools-list">
+        <li><code>search_assets</code> finds pages by words, with an optional kind (such as <code>tilesets</code> or <code>game-music</code>), engine (such as <code>godot</code> or <code>rpg-maker</code>) and limit (1 to 20).</li>
+        <li><code>get_asset</code> returns everything the index holds for one page: title, kind and its hub page, engines, tags, cover image and address.</li>
+        <li><code>list_kinds</code> lists the kinds of page, the number of pages in each, the engines they name and each kind's hub page.</li>
+      </ul>
+      <p class="note">The tools read this site's public catalogue index. It holds no prices, descriptions or licence text, so the tools never state them. Each product page they return shows the opening of its description, its AI disclosure, whether it is free or paid, and a link to its store page.</p>
+    </section>
+
+    <aside class="get" aria-label="Download">
+      <h2 class="sub-h">Download</h2>
+      <a class="btn btn-main" href="https://github.com/onefreeman1337/csaf-releases/releases/download/csaf-asset-finder-v1.0.0/csaf-asset-finder-1.0.0.mcpb"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 7L8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>csaf-asset-finder-1.0.0.mcpb</a>
+      <dl class="facts">
+        <dt>Version</dt><dd>1.0.0</dd>
+        <dt>sha256</dt><dd><code class="sha">fb26074ac42555f2d5fdbd2be53c4f37f38ea77d6c12401b5a882a39f37b76b2</code></dd>
+        <dt>Registry</dt><dd><code>com.csassetfactory/asset-finder</code> in the official MCP Registry</dd>
+        <dt>Needs</dt><dd>Node.js 20 or newer (Claude Desktop runs it with its own)</dd>
+        <dt>Licence</dt><dd>MIT</dd>
+        <dt>Release</dt><dd><a href="https://github.com/onefreeman1337/csaf-releases/releases/tag/csaf-asset-finder-v1.0.0">the release page on GitHub</a></dd>
+      </dl>
+    </aside>
+  </main>
+
+  <section class="codes" aria-label="Install">
+    <h2>Install</h2>
+    <div class="codegrid">
+      <div class="code wide">
+        <div class="code-h"><h3>Claude Desktop</h3></div>
+        <ol>
+          <li>Download <code>csaf-asset-finder-1.0.0.mcpb</code>.</li>
+          <li>Open Settings &gt; Desktop app and select "Manage" next to Extensions (or Settings &gt; Extensions in the older layout).</li>
+          <li>Click "Advanced settings", find the Extension Developer section, click "Install Extension..." and select the <code>.mcpb</code> file.</li>
+        </ol>
+        <p>Claude Desktop runs it with its own Node.js.</p>
+      </div>
+      <div class="code wide">
+        <div class="code-h"><h3>Claude Code, Cursor and VS Code: unpack it first</h3></div>
+        <p>These clients start the server with Node.js 20 or newer from your PATH. An <code>.mcpb</code> file is a ZIP archive, so unpack it first:</p>
+        <pre>mkdir csaf-asset-finder
+tar -xf csaf-asset-finder-1.0.0.mcpb -C csaf-asset-finder</pre>
+        <p><code>tar</code> ships with Windows 10 and later, macOS and Linux. This works too:</p>
+        <pre>unzip csaf-asset-finder-1.0.0.mcpb -d csaf-asset-finder</pre>
+        <p>In the lines below, replace <code>/path/to/csaf-asset-finder</code> with the full path of that folder.</p>
+      </div>
+      <div class="code wide">
+        <div class="code-h"><h3>Claude Code</h3></div>
+        <pre>claude mcp add --transport stdio csaf-asset-finder -- node /path/to/csaf-asset-finder/server/index.js</pre>
+        <p>Add <code>--scope user</code> to have it in every project, or <code>--scope project</code> to share it through the project's <code>.mcp.json</code>.</p>
+      </div>
+      <div class="code">
+        <div class="code-h"><h3>Cursor</h3></div>
+        <p>In <code>~/.cursor/mcp.json</code> (every project) or <code>.cursor/mcp.json</code> (one project):</p>
+        <pre>{
+  "mcpServers": {
+    "csaf-asset-finder": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/path/to/csaf-asset-finder/server/index.js"]
+    }
+  }
+}</pre>
+      </div>
+      <div class="code">
+        <div class="code-h"><h3>VS Code (GitHub Copilot)</h3></div>
+        <p>In the <code>.mcp.json</code> at the workspace root, or in <code>~/.copilot/mcp-config.json</code> for every workspace:</p>
+        <pre>{
+  "mcpServers": {
+    "csafAssetFinder": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/path/to/csaf-asset-finder/server/index.js"],
+      "tools": ["*"]
+    }
+  }
+}</pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="licence" aria-label="Privacy">
+    <h2>Private by design</h2>
+    <p>The server contacts one address: <code>https://csassetfactory.com/search.json</code>, this site's public catalogue index. It downloads it the first time a tool is used and keeps it in memory for one hour. Your queries are never sent anywhere: the search runs on your machine over that downloaded index. There is no telemetry, no account, no cookie, and nothing is written to disk.</p>
+  </section>
+
+  <section class="licence" aria-label="Licence and how it was made">
+    <h2>Licence and how it was made</h2>
+    <p>MIT licence, copyright Core Systems Asset Factory. This tool was written with AI assistance. Its source is plain, unminified JavaScript in the <code>server</code> folder of the bundle, and the third party packages in the bundle keep their own licences (<code>THIRD_PARTY_NOTICES.md</code>). It is listed in the official MCP Registry as <code>com.csassetfactory/asset-finder</code>.</p>
+  </section>
+
+  <aside class="door" aria-label="The catalogue it searches">
+    <p class="door-line">Prefer to browse? Every page the finder returns is in the <b>CSAF catalogue</b> on this site.</p>
+    <div class="door-btns">
+      <a class="btn btn-door" href="/">Browse the catalogue</a>
+      <a class="btn btn-ghost" href="/tools/">All free tools</a>
+    </div>
+  </aside>
+
+  <footer class="foot">This tool was written with AI assistance, like every CSAF product. &copy; Core Systems Asset Factory. <a href="/">csassetfactory.com</a> &middot; <a href="/tools/">all free tools</a></footer>
+</div>
+</body>
+</html>
