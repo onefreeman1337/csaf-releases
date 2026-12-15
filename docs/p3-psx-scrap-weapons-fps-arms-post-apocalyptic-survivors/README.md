@@ -1,21 +1,22 @@
-# Junkwright - PSX Scrap Weapons + FPS Arms — Documentation
+# Junkwright: 40 PSX Scrap Weapons + FPS Arms — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Junkwright - PSX Scrap Weapons + FPS Arms  
+**Product:** Junkwright: 40 PSX Scrap Weapons + FPS Arms  
 **Engine:** Low-poly PSX-era 3D model packs (Blender 5.2.3 headless under Tools/blender + MPFB/MakeHuman, CC0 output): rigged, animated character packs of 12-14 bodies x 3 palette skins (40+ entities), 300-1,575 tris each, ONE 256 px RGB555 texture per skin, the CC0 Quaternius humanoid skeleton with its 45 CC0 clips, GLB per skin + FBX + OBJ + .blend, the shipped PSX shader; bodies are built from code and PAINTED by OpenAI over their own orthographic renders (Kernel/capture/image_gen.js --ref, ~$0.16 per character), projected back and baked (Kernel/poly3d/build_pack.js). PROVEN by Kernel/poly3d/psx_gate.js (sha256, GLB containers, PNG sizes, tri budgets, distinct skins, look sheets, pack law, --break-test) + fresh_install.js (blank Godot 4 import); the agent then LOOKS at every sheet and a fresh subagent on Fable reviews (operator 2026-10-23). Themes: everything the itch top-sellers shelf shows transacting, never one genre. Creatures and props open at Roadmap M1. See Wings/Poly3D/CLAUDE.md.  
-**Docs published:** 2026-12-14
+**Store page:** https://csaf.itch.io/junkwright-psx-scrap-weapons-fps-arms  
+**Docs published:** 2026-12-15
 
 
 ---
 
 # Junkwright - PSX Scrap Weapons + FPS Arms
 
-Core Systems Asset Factory · version 1.0.0
+Core Systems Asset Factory · version 1.0.1
 
 Low poly PlayStation 1 style post-apocalyptic weapons built from scrap (pipe guns, taped revolvers, sheet metal SMGs, nail guns,
-crossbows and launchers) with hand painted textures, every one ready to drop into a character's hand, plus a rigged pair of
+crossbows and launchers) with AI painted textures, every one ready to drop into a character's hand, plus a rigged pair of
 first-person arms in 3 survivors' sleeves that hold them. Every design is an original homemade weapon:
 no real maker, model name, brand or marking.
 
@@ -161,6 +162,10 @@ Apply `shaders/godot_psx.gdshader` as a `ShaderMaterial` (material override) and
 `snap_resolution` (vertex snapping grid), `affine_strength` (texture warp), `colour_levels` (32 = 15-bit colour), `dither`, `fog_colour`,
 `fog_start`, `fog_end`, `brightness`. In Unity or Unreal, set the textures to Point / Nearest filtering with no mipmaps for the same
 crisp texels.
+
+## Changes
+
+- 1.0.1 (2026-12-15): the Readme now says plainly that the textures are AI painted, which they always were. No model, texture or shader changed.
 
 ## Licence
 
