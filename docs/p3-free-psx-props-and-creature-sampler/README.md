@@ -5,14 +5,15 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Free PSX Props: 21 Low Poly Props and a Rigged Hellhound  
 **Engine:** Low-poly PSX-era 3D model packs (Blender 5.2.3 headless under Tools/blender + MPFB/MakeHuman, CC0 output): rigged, animated character packs of 12-14 bodies x 3 palette skins (40+ entities), 300-1,575 tris each, ONE 256 px RGB555 texture per skin, the CC0 Quaternius humanoid skeleton with its 45 CC0 clips, GLB per skin + FBX + OBJ + .blend, the shipped PSX shader; bodies are built from code and PAINTED by OpenAI over their own orthographic renders (Kernel/capture/image_gen.js --ref, ~$0.16 per character), projected back and baked (Kernel/poly3d/build_pack.js). PROVEN by Kernel/poly3d/psx_gate.js (sha256, GLB containers, PNG sizes, tri budgets, distinct skins, look sheets, pack law, --break-test) + fresh_install.js (blank Godot 4 import); the agent then LOOKS at every sheet and a fresh subagent on Fable reviews (operator 2026-10-23). Themes: everything the itch top-sellers shelf shows transacting, never one genre. Creatures and props open at Roadmap M1. See Wings/Poly3D/CLAUDE.md.  
-**Docs published:** 2026-12-14
+**Store page:** https://csaf.itch.io/free-psx-props  
+**Docs published:** 2026-12-15
 
 
 ---
 
 # Free PSX Props - 21 low poly PSX props and a rigged hellhound (free sampler)
 
-Core Systems Asset Factory · version 1.0.0
+Core Systems Asset Factory · version 1.0.1
 
 A free sampler of our PlayStation 1 style 3D packs: 21 props, 3 settings (horror facility, derelict space station, medieval village),
 and one rigged, animated creature, the hellhound, in 3 skins with 6 animations. These are the same files
@@ -99,6 +100,9 @@ The front (the hellhound's head) faces **+Z** in Godot and glTF, which is **-Y**
 4 of the props have 4 moving parts. Each is a separate child of the prop named `<id>_<part>` whose ORIGIN is on
 its hinge, so rotating that child about one local axis opens it. The prop ships closed.
 
+The insides are not modelled: opened, each of these props shows a solid face carrying part of the closed painting. Open them for a
+moment of motion, or cover that face with a dark panel of your own.
+
 | prop | part (node) | hinge axis (Godot / glTF) | hinge axis (Blender) |
 | --- | --- | --- | --- |
 | `ds_cargo_crate` | `ds_cargo_crate_lid` | X | X |
@@ -158,6 +162,10 @@ Unity and Unreal were NOT run; the steps above are their standard import setting
 - Market Day: 70 PSX Medieval Village Props, https://csaf.itch.io/market-day-psx-medieval-village-props
 - Gravewild: 14 Animated PSX Horror Creatures, https://csaf.itch.io/gravewild-psx-horror-beasts
 - For characters to stand among them: PSX Character Library: 40 Low Poly Packs + Every New One, https://csaf.itch.io/psx-character-library
+
+## Changes
+
+- 1.0.1 (2026-12-15): it says the insides of the opening props are not modelled. No model, texture or shader changed.
 
 ## Licence
 
