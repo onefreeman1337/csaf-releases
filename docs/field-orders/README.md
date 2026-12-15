@@ -5,6 +5,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Field Orders: A Second World War Game Score, Ten Theatres in a March, a Battle and an Aftermath Version  
 **Engine:** MIDI composition from Node (deterministic, theory-checkable) + rendered OGG via a redistribution-cleared soundfont - engine-agnostic music packs. Renderer + soundfont licence gate is the wing's first architecture decision; see Wings/Music/CLAUDE.md 3.  
+**Store page:** https://csaf.itch.io/field-orders  
 **Docs published:** 2026-12-15
 
 
