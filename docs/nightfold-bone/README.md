@@ -143,7 +143,6 @@ Bone.isBusy();              // true while deriving or while a change plays (its 
   `Game_Switches.prototype.onChange`, `Game_Interpreter.prototype.updateWaitMode`.
 - MZ's own weather (Set Weather Effect) and screen tints (Tint Screen) draw over both states as usual, checked in the
   real engine. Weather and lighting plugins by other authors have not been tested with Bone.
-- Map scenes only; battles are not touched.
 - Saves: one small record per map you set a state on. Saves made before you installed the plugin load normally.
 
 ## Measured
