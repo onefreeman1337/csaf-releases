@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1104 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1106 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-14T17:01:03.703Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-15T00:00:36.642Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -14,7 +14,7 @@ A free MCP server that lets an AI coding assistant search this catalogue by word
 
 ## Tilesets
 
-Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 126 products.
+Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 127 products.
 
 ### Free 16x16 Platformer Tileset: Verdant Side Sampler
 
@@ -29,6 +29,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/verdant-00-sample · Our page: https://csassetfactory.com/tilesets/verdant-00-sample/ · Free · pay what you want
 
 A free 16x16 tileset for top-down maps in RPG Maker MZ, Tiled and Godot 4, with 16 complete 47 mask autotile sets.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Free Top Down Town Tileset: 4 Town Blocks [16x16]
+
+Store: https://csaf.itch.io/free-top-down-town-tileset · Our page: https://csassetfactory.com/tilesets/free-top-down-town-tileset/ · Free · pay what you want · Engines: RPG Maker, Tiled, Godot
+
+Want the whole family? A free top down town tileset for RPG Maker MZ, Tiled and Godot 4, at 16x16: four town blocks in 148 tiles, each block cut from a different paid Verdant overworld pack.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1026,7 +1034,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## Sprite packs
 
-Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 102 products.
+Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 103 products.
 
 ### 6 Free RPG Maker Character Sprites: Hearthhands Sampler
 
@@ -1129,6 +1137,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/dreadmark-six-bosses · Our page: https://csassetfactory.com/sprite-packs/dreadmark-six-bosses/ · Paid
 
 Want the whole set? Dreadmark: Six Bosses is six side-view pixel art boss sprites for platformers and action games, each with eight animations, a hit flash and a phase 2 palette.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Dust and Spur 01: Ten Wild West Townsfolk Sprites
+
+Store: https://csaf.itch.io/dust-and-spur-01-townsfolk-at-work · Our page: https://csassetfactory.com/sprite-packs/dust-and-spur-01-townsfolk-at-work/ · Paid
+
+Want the whole set? Dust and Spur 01 is 10 Wild West townsfolk NPC sprites for RPG Maker MZ, Godot 4 or any engine, each with an idle, a walk and a job loop in four directions.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1580,14 +1596,6 @@ Want the whole family? Wildmark Actions 01 is 204 strike, hurt and death frames 
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Wildmark Actions 02: Four Facings — strike, hurt, death & cast, 128x128 & 64x64 sprites
-
-Store: https://csaf.itch.io/wildmark-actions-02 · Our page: https://csassetfactory.com/sprite-packs/wildmark-actions-02/ · Paid
-
-Wildmark Actions 02 adds 68 combat animation cycles to the 8 Wildmark characters: PNG sheets at 64 and 128 px for any engine, with Godot 4 SpriteFrames ready.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Wildmark Battlers: Side-View Sprites for RPG Maker MZ
 
 Store: https://csaf.itch.io/wildmark-battlers-mz · Our page: https://csassetfactory.com/sprite-packs/wildmark-battlers-mz/ · Paid
@@ -1815,6 +1823,14 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "Sprite Library: 81 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-04-dragonkin/ · Paid (the Library's store page)
 
 Six dragonborn adventurers. Four directions each. A standing pose and a six-frame walk cycle in every direction. Two grid sizes.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
+### Wildmark Actions 02 — Strike, Cast, Hurt, Death for the Second Rank, in FOUR facings, plus the missing north for the first party (128x128 & 64x64)
+
+Part of the Library "Sprite Library: 81 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-actions-02/ · Paid (the Library's store page)
+
+Combat states for the whole Wildmark company, in every facing. 68 new animation cycles, 388 frames per grid, at 64×64 and 128×128. It is built to drop onto sprites you already own:
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
