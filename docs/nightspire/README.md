@@ -5,6 +5,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Nightspire: 45 Gothic Castle Music Tracks with MIDI  
 **Engine:** MIDI composition from Node (deterministic, theory-checkable) + rendered OGG via a redistribution-cleared soundfont - engine-agnostic music packs. Renderer + soundfont licence gate is the wing's first architecture decision; see Wings/Music/CLAUDE.md 3.  
+**Store page:** https://csaf.itch.io/nightspire  
 **Docs published:** 2026-12-15
 
 
