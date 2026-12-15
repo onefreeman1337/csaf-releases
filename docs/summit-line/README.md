@@ -77,6 +77,10 @@ and from high to summit; as the player drops, fade back. Because the shared note
 restart. Or load one version at a time and switch at the same playback position. Each version is also a complete piece on its own. Layered music is
 an old habit in games and is not claimed as new here; what this record adds is that the shared notes are identical in the shipped files, and checked.
 
+In Godot 4 the folder `godot/` does this for you: attach `height_music.gd` to an AudioStreamPlayer, pick the climb, point it at the node that
+climbs and set the bottom and the top of the climb (`godot/README.md`). It was run in a blank Godot 4.7.2 project on the .ogg files in this
+download, for all ten climbs, with a 2D and a 3D climber.
+
 ### The fall
 
 "The Fall" is a short cue for the moment a climber loses the height. It is written to console, not to scold: a major key, a cello over piano and
