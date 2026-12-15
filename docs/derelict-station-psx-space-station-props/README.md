@@ -5,18 +5,19 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Derelict Station: 70 PSX Space Station Props  
 **Engine:** Low-poly PSX-era 3D model packs (Blender 5.2.3 headless under Tools/blender + MPFB/MakeHuman, CC0 output): rigged, animated character packs of 12-14 bodies x 3 palette skins (40+ entities), 300-1,575 tris each, ONE 256 px RGB555 texture per skin, the CC0 Quaternius humanoid skeleton with its 45 CC0 clips, GLB per skin + FBX + OBJ + .blend, the shipped PSX shader; bodies are built from code and PAINTED by OpenAI over their own orthographic renders (Kernel/capture/image_gen.js --ref, ~$0.16 per character), projected back and baked (Kernel/poly3d/build_pack.js). PROVEN by Kernel/poly3d/psx_gate.js (sha256, GLB containers, PNG sizes, tri budgets, distinct skins, look sheets, pack law, --break-test) + fresh_install.js (blank Godot 4 import); the agent then LOOKS at every sheet and a fresh subagent on Fable reviews (operator 2026-10-23). Themes: everything the itch top-sellers shelf shows transacting, never one genre. Creatures and props open at Roadmap M1. See Wings/Poly3D/CLAUDE.md.  
-**Docs published:** 2026-12-11
+**Store page:** https://csaf.itch.io/derelict-station-psx-space-station-props  
+**Docs published:** 2026-12-15
 
 
 ---
 
 # Derelict Station - PSX Sci-Fi Horror Station Props
 
-Core Systems Asset Factory · version 1.0.0
+Core Systems Asset Factory · version 1.0.1
 
 Low poly PlayStation 1 style props for a derelict deep space station: crew bunks and lockers, cryo pods and a medbay, a reactor and
 fuse walls, airlock hatches and space suits, hydroponic racks, cargo crates and a loader, terminals and monitor banks. Every prop has
-one hand painted texture and a simple collider, and its doors, lids and levers are separate parts with their pivots on the hinge.
+one AI painted texture and a simple collider, and its doors, lids and levers are separate parts with their pivots on the hinge.
 
 ## What is inside
 
@@ -187,6 +188,8 @@ sit in one scene with them.
 17 props have 19 moving parts (canopy, door, hatch, lever, lid). Each one is a
 separate child of the prop named `<id>_<part>` whose ORIGIN is on its hinge, so rotating that child about one local axis opens it. The
 prop ships closed; the texture is the same one map for the body and its parts.
+The insides are not modelled. An opened locker, cabinet, bin or crate shows a solid face carrying part of the closed painting, so
+open them for a moment of motion, or cover that face with a dark panel of your own. The airlock hatch opens onto its frame.
 
 | prop | part (node) | hinge axis (Godot / glTF) | hinge axis (Blender) |
 | --- | --- | --- | --- |
@@ -214,6 +217,10 @@ In Godot, find the child (`$Locker/ds_locker_door` style paths, or `find_child`)
 110 degrees for a door and the other sign if it swings into the body. In Unity and Unreal the FBX keeps the same children and pivots.
 The glTF node extras carry `hinge` and `hingeAxis` for tools that read them.
 
+## Changes
+
+- 1.0.1 (2026-12-15): the Readme now says plainly that the textures are AI painted, which they always were; it says the insides of the opening props are not modelled. No model, texture or shader changed.
+
 ## Licence
 
 Use in any number of commercial and non-commercial games and projects, no attribution, no royalty. Do not resell or redistribute the
@@ -224,6 +231,9 @@ files themselves as assets. Full text: `LICENSE.txt`.
 Everything in this pack is AI-generated. The meshes were built by scripts an AI system wrote, in Blender; every texture is an AI painting
 (OpenAI image model) made over the prop's own grey three-quarter views and projected back onto the mesh. No third-party models or textures
 are included.
+
+More packs, guides and free tools: https://csassetfactory.com/
+Credit is appreciated, never required: "Assets: Core Systems Asset Factory, csassetfactory.com"
 
 
 ---
