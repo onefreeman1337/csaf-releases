@@ -1,20 +1,21 @@
-# Bladewright - PSX Medieval + Fantasy Weapons + FPS Hands — Documentation
+# Bladewright: 44 PSX Medieval Weapons + FPS Hands — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Bladewright - PSX Medieval + Fantasy Weapons + FPS Hands  
+**Product:** Bladewright: 44 PSX Medieval Weapons + FPS Hands  
 **Engine:** Low-poly PSX-era 3D model packs (Blender 5.2.3 headless under Tools/blender + MPFB/MakeHuman, CC0 output): rigged, animated character packs of 12-14 bodies x 3 palette skins (40+ entities), 300-1,575 tris each, ONE 256 px RGB555 texture per skin, the CC0 Quaternius humanoid skeleton with its 45 CC0 clips, GLB per skin + FBX + OBJ + .blend, the shipped PSX shader; bodies are built from code and PAINTED by OpenAI over their own orthographic renders (Kernel/capture/image_gen.js --ref, ~$0.16 per character), projected back and baked (Kernel/poly3d/build_pack.js). PROVEN by Kernel/poly3d/psx_gate.js (sha256, GLB containers, PNG sizes, tri budgets, distinct skins, look sheets, pack law, --break-test) + fresh_install.js (blank Godot 4 import); the agent then LOOKS at every sheet and a fresh subagent on Fable reviews (operator 2026-10-23). Themes: everything the itch top-sellers shelf shows transacting, never one genre. Creatures and props open at Roadmap M1. See Wings/Poly3D/CLAUDE.md.  
-**Docs published:** 2026-12-05
+**Store page:** https://csaf.itch.io/bladewright-psx-medieval-weapons-fps-hands  
+**Docs published:** 2026-12-15
 
 
 ---
 
 # Bladewright - PSX Medieval and Fantasy Weapons + FPS Hands
 
-Core Systems Asset Factory · version 1.0.0
+Core Systems Asset Factory · version 1.0.1
 
-Low poly PlayStation 1 style weapons with hand painted textures, every one ready to drop into a character's hand, plus a rigged pair of
+Low poly PlayStation 1 style weapons with AI painted textures, every one ready to drop into a character's hand, plus a rigged pair of
 first-person arms that hold them.
 
 ## What is inside
@@ -161,6 +162,10 @@ Apply `shaders/godot_psx.gdshader` as a `ShaderMaterial` (material override) and
 `fog_start`, `fog_end`, `brightness`. In Unity or Unreal, set the textures to Point / Nearest filtering with no mipmaps for the same
 crisp texels.
 
+## Changes
+
+- 1.0.1 (2026-12-15): the Readme now says plainly that the textures are AI painted, which they always were; `shaders/godot_psx.gdshader` is the current version: dark colours no longer drop to black under Forward+ and Mobile. No model or texture changed.
+
 ## Licence
 
 Use in any number of commercial and non-commercial games and projects, no attribution, no royalty. Do not resell or redistribute the
@@ -171,6 +176,9 @@ files themselves as assets. Full text: `LICENSE.txt`.
 Everything in this pack is AI-generated. The meshes, the arms, their rig and their clips were built by scripts an AI system wrote, in
 Blender; every texture is an AI painting (OpenAI image model) made over the weapon's own silhouette and projected back onto the mesh.
 No third-party models, textures or animations are included.
+
+More packs, guides and free tools: https://csassetfactory.com/
+Credit is appreciated, never required: "Assets: Core Systems Asset Factory, csassetfactory.com"
 
 
 ---
