@@ -5,6 +5,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Nightfold  
 **Engine:** RPG Maker MZ  
+**Store page:** https://csaf.itch.io/mz-nightfold  
 **Docs published:** 2026-12-15
 
 
