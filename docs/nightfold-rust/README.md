@@ -5,7 +5,8 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Rust: your town re-struck as its rust otherworld for RPG Maker MZ  
 **Engine:** RPG Maker MZ  
-**Docs published:** 2026-12-13
+**Store page:** https://csaf.itch.io/mz-plugin-library  
+**Docs published:** 2026-12-15
 
 
 ---
@@ -117,6 +118,8 @@ Rust.isBusy();              // true while deriving or while a change plays (its 
   give each map its states from one of them. On a map where Wrack or Drift has a state, Rust stands down and
   says so in the console.
 - Water keeps animating in both states.
+- On a looping map the stains, the pools, the holes in the roofs and the red light of windows and lamps are left
+  out (the tiles still change).
 - Rust reads tile art through the image the engine loaded; a tileset served from another origin without CORS
   cannot be read and stays intact (console).
 - Map scenes only; battles are not touched.
@@ -129,7 +132,8 @@ Rust.isBusy();              // true while deriving or while a change plays (its 
   `Tilemap.prototype._addSpot`, `Tilemap.CombinedLayer.prototype.addRect`, `Spriteset_Map.prototype.loadTileset`,
   `Spriteset_Map.prototype.update`, `Spriteset_Map.prototype.destroy`, `Scene_Map.prototype.isReady`,
   `Game_Switches.prototype.onChange`, `Game_Interpreter.prototype.updateWaitMode`.
-- Runs beside weather and lighting plugins. Map scenes only; battles are not touched.
+- MZ's own weather (Set Weather Effect) and screen tints (Tint Screen) draw over both states as usual, checked in the
+  real engine. Weather and lighting plugins by other authors have not been tested with Rust.
 - Saves: one small record per map you set a state on. Saves made before you installed the plugin load normally.
 
 ## Measured
