@@ -1,0 +1,84 @@
+{
+  "title": "Cul-de-sac: 168 Suburban Yard and Street Sound Effects",
+  "slug": "cul-de-sac-suburban-yard-and-street-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/cul-de-sac-suburban-yard-and-street-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "168 sounds: lawn mowers, yard tools, sprinklers, garage door, garbage truck and a grill.",
+  "tags": [
+    "sound-effects",
+    "game-audio",
+    "simulation",
+    "life-simulation",
+    "gardening",
+    "vehicles",
+    "ambience",
+    "wav",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 445,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "vehicle-industrial-machines",
+      "name": "Haulage",
+      "what": "vehicles and machines",
+      "key": "Haulage vehicles",
+      "url": "https://csaf.itch.io/haulage-vehicle-motor-machine-sfx"
+    },
+    {
+      "id": "sfx-garage-car-mechanic-workshop-sound-effects",
+      "name": "Garage",
+      "what": "a car workshop",
+      "key": "Garage car workshop",
+      "url": "https://csaf.itch.io/garage-car-mechanic-sound-effects"
+    },
+    {
+      "id": "cozy-casual-sfx",
+      "name": "Hearthlight",
+      "what": "cozy farming",
+      "key": "Hearthlight cozy farming",
+      "url": "https://csaf.itch.io/hearthlight-cozy-farming-sound-effects"
+    },
+    {
+      "id": "sfx-forecourt-gas-station-and-car-wash-sound-effects",
+      "name": "Forecourt",
+      "what": "a gas station",
+      "key": "Forecourt fuel station",
+      "url": "https://csaf.itch.io/forecourt-gas-station-and-car-wash-sound-effects"
+    },
+    {
+      "id": "sfx-makeover-home-renovation-sim-sound-effects",
+      "name": "Makeover",
+      "what": "home renovation",
+      "key": "Makeover room renovation",
+      "url": "https://csaf.itch.io/makeover-home-renovation-sound-effects"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Cul-de-sac is 168 royalty free suburban sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 41 seamless loops. Use them in commercial games, with no credit required.</p>\n<p><img src=\"{{IMG:shot_2_petrol_or_battery.png}}\" alt=\"A string trimmer, a hedge trimmer and a leaf blower, each petrol and battery, from start to stop, every sound drawn from its shipped file\"></p>\n<h3>Mowing and yard tools</h3>\n<p>A petrol (gas) lawn mower from the primer bulb and the failed pull to the cut, the thick grass, the stone and the cut out; a riding mower whose blades engage; and a push reel mower. A string trimmer, a hedge trimmer and a leaf blower, each petrol and battery, 27 files with a start, running loops and a stop. The petrol tools are three machines, not one engine at three pitches.</p>\n<h3>Water, hands and the grill</h3>\n<p>Oscillating, impact and pop up sprinklers that start, run and stop, a hose nozzle at three settings, a tap (spigot) and a watering can. Rakes, a spade, shears, a wheelbarrow, a leaf pile, a gate and a picket fence. A grill from the igniter to a sizzle at three heats.</p>\n<h3>The house and the curb</h3>\n<p>The garage door on its opener and by hand, a mailbox and its flag, a screen door that slaps at three strengths, porch boards, a porch swing, three doorbells and a knock. Bin day (trash day): the wheelie bin rolls out, the garbage truck pulls up, empties it and pulls away. Plus the newspaper, a bike and a car.</p>\n<p><img src=\"{{IMG:shot_5_bin_day_and_every_loop.png}}\" alt=\"Bin day, the front of the house and every seamless loop, drawn from the shipped files\"></p>\n<p>Four beds: a Saturday morning street, a backyard afternoon, a quiet evening and the garage.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both, per engine import notes. Every file plays at about the same volume: the middle 80 percent sit within 1.12 dB of each other. Never resell or give away the sounds themselves (LICENSE.txt). Synthesised in code: no samples, recordings or generative audio. AI tools wrote the code, including the code that draws the charts and the cover. No birds, no dogs, no voices, no music.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/cul-de-sac-suburban-yard-and-street-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 16 of the 168 sounds, unaltered: the petrol trimmer from start to stop and its battery twin running, the mower catching and cutting, both ends of the screen door run, the street bed and five more.</p>\n<h3>Already own one of our packs?</h3>\n<p>We compared 57 roles this pack shares with <a href=\"https://csaf.itch.io/haulage-vehicle-motor-machine-sfx\">Haulage</a> (vehicles and machines), <a href=\"https://csaf.itch.io/garage-car-mechanic-sound-effects\">Garage</a> (a car workshop), <a href=\"https://csaf.itch.io/hearthlight-cozy-farming-sound-effects\">Hearthlight</a> (cozy farming), <a href=\"https://csaf.itch.io/forecourt-gas-station-and-car-wash-sound-effects\">Forecourt</a> (a gas station) and <a href=\"https://csaf.itch.io/makeover-home-renovation-sound-effects\">Makeover</a> (home renovation), file against file: every one differs.</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_petrol_or_battery.png",
+    "shot_5_bin_day_and_every_loop.png"
+  ],
+  "builtFrom": {
+    "sounds": 168,
+    "loops": 41,
+    "demo": 16,
+    "checks": 1564,
+    "roles": 57,
+    "gridCells": 12
+  }
+}
