@@ -1,11 +1,12 @@
-# Flesh for RPG Maker MZ (in the MZ Plugin Library) — Documentation
+# Flesh: your town grown over with living flesh for RPG Maker MZ — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Flesh for RPG Maker MZ (in the MZ Plugin Library)  
+**Product:** Flesh: your town grown over with living flesh for RPG Maker MZ  
 **Engine:** RPG Maker MZ  
-**Docs published:** 2026-12-14
+**Store page:** https://csaf.itch.io/mz-plugin-library  
+**Docs published:** 2026-12-15
 
 
 ---
@@ -140,7 +141,8 @@ Flesh.isBusy();              // true while deriving or while a change plays (its
   `Tilemap.prototype._addSpot`, `Tilemap.CombinedLayer.prototype.addRect`, `Spriteset_Map.prototype.loadTileset`,
   `Spriteset_Map.prototype.update`, `Spriteset_Map.prototype.destroy`, `Scene_Map.prototype.isReady`,
   `Game_Switches.prototype.onChange`, `Game_Interpreter.prototype.updateWaitMode`.
-- Runs beside weather and lighting plugins. Map scenes only; battles are not touched.
+- MZ's own weather (Set Weather Effect) and screen tints (Tint Screen) draw over both states as usual, checked in the
+  real engine. Weather and lighting plugins by other authors have not been tested with Flesh.
 - Saves: one small record per map you set a state on. Saves made before you installed the plugin load normally.
 
 ## Measured
