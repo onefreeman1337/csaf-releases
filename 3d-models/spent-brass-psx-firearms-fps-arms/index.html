@@ -28,8 +28,8 @@
 <p class="ai"><strong>AI disclosure</strong>, as the store page states it: AI Assisted, Code, Graphics</p>
 <section id="documentation" class="doc"><h2>Documentation</h2>
 <p class="meta">From the Readme that ships in the download: Spent Brass - PSX Firearms + FPS Arms.</p>
-<p>Core Systems Asset Factory · version 1.0.0</p>
-<p>Low poly PlayStation 1 style firearms with hand painted textures, every one ready to drop into a character's hand, plus a rigged pair of first-person arms that hold them.</p>
+<p>Core Systems Asset Factory · version 1.0.1</p>
+<p>Low poly PlayStation 1 style firearms with AI painted textures, every one ready to drop into a character's hand, plus a rigged pair of first-person arms that hold them.</p>
 <h3>What is inside</h3>
 <ul><li><strong>43 guns</strong> in 8 classes: 8 pistols, 5 revolvers, 6 submachine guns, 7 rifles and carbines, 5 shotguns, 5 scoped, lever and bolt action rifles, 3 heavy weapons, 4 launchers.</li><li><strong>128 to 316 triangles</strong> per gun, one texture each at 128 px. Use nearest filtering (no smoothing): the square texels are the PS1 look.</li><li><strong>Attach points on every gun</strong>: <code>grip</code> at the origin, <code>muzzle</code> at the barrel's end (43 of 43), and <code>grip_off</code> where the second hand goes on the 29 two-handed guns.</li><li><strong>First-person arms</strong>: 324 triangles, 9 bones, 3 skins (soldier, police, survivor) at 256 px, and <strong>40 clips</strong> (8 weapon styles x draw, fire, idle, inspect, reload) at 30 frames per second.</li><li><strong>Formats</strong>: per gun <code>.glb</code>, <code>.fbx</code>, <code>.obj</code> + <code>.mtl</code> and the texture; the arms as one <code>.glb</code> per skin (<code>fps_arms_skin0.glb</code> carries all 40 clips, skins 1 and 2 carry the mesh and rig), <code>fps_arms.fbx</code> (with the clips) and <code>fps_arms.obj</code>. Blender sources for everything in <code>blender_source/</code>.</li><li><strong>Godot 4</strong>: <code>godot/spentbrass_attach.gd</code> (puts a gun in a hand in one call, finds its muzzle) and <code>shaders/godot_psx.gdshader</code> (vertex snap, affine texture warp, 15-bit colour, dither, fog).</li></ul>
 <h3>Folders</h3>
@@ -60,10 +60,13 @@ var muzzle: Node3D = Attach.muzzle(gun)</code></pre>
 <p><strong>What is not included:</strong> the guns are single meshes, so magazines, slides, bolts, pumps, hammers and cylinders do not move on their own and the reload does not swap a magazine. No muzzle flash, shell or sound ships; <code>muzzle</code> marks where yours should start.</p>
 <h3>The PS1 look in Godot</h3>
 <p>Apply <code>shaders/godot_psx.gdshader</code> as a <code>ShaderMaterial</code> (material override) and set <code>albedo</code> to the gun's texture. Parameters: <code>snap_resolution</code> (vertex snapping grid), <code>affine_strength</code> (texture warp), <code>colour_levels</code> (32 = 15-bit colour), <code>dither</code>, <code>fog_colour</code>, <code>fog_start</code>, <code>fog_end</code>, <code>brightness</code>. In Unity or Unreal, set the textures to Point / Nearest filtering with no mipmaps for the same crisp texels.</p>
+<h3>Changes</h3>
+<ul><li>1.0.1 (2026-12-15): the Readme now says plainly that the textures are AI painted, which they always were. No model, texture or shader changed.</li></ul>
 <h3>Licence</h3>
 <p>Use in any number of commercial and non-commercial games and projects, no attribution, no royalty. Do not resell or redistribute the files themselves as assets. Full text: <code>LICENSE.txt</code>.</p>
 <h3>How this was made (AI disclosure)</h3>
 <p>Everything in this pack is AI-generated. The meshes, the arms, their rig and their clips were built by scripts an AI system wrote, in Blender. Every texture is an AI painting made over the model's own silhouette and projected back onto the mesh: 17 by OpenAI's image model and 32 by FLUX.2 (Black Forest Labs, through Cloudflare Workers AI). The guns are generic designs with descriptive names; no real maker, model name or brand mark is used. No third-party models, textures or animations are included.</p>
+<p>More packs, guides and free tools: <a href="https://csassetfactory.com/" rel="noopener">https://csassetfactory.com/</a> Credit is appreciated, never required: &quot;Assets: Core Systems Asset Factory, csassetfactory.com&quot;</p>
 <p class="meta">The full Readme ships in the download.</p></section>
 <section><h2>Questions</h2><h3>Which engines is it for?</h3><p>Its itch.io store page lists Blender under Made with.</p><h3>Is there a free sample?</h3><p>Its description points to a free sampler on the store page.</p></section>
 <p class="meta">Need something we do not make yet? <a href="https://csaf.itch.io/request-desk" rel="noopener">Post it on the Request Desk</a>. A request is a lead, not a promise.</p>
