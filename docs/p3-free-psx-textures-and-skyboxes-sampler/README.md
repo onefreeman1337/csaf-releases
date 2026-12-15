@@ -5,7 +5,8 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Free PSX Textures: 13 PS1 Horror Textures and a Skybox  
 **Engine:** Low-poly PSX-era 3D model packs (Blender 5.2.3 headless under Tools/blender + MPFB/MakeHuman, CC0 output): rigged, animated character packs of 12-14 bodies x 3 palette skins (40+ entities), 300-1,575 tris each, ONE 256 px RGB555 texture per skin, the CC0 Quaternius humanoid skeleton with its 45 CC0 clips, GLB per skin + FBX + OBJ + .blend, the shipped PSX shader; bodies are built from code and PAINTED by OpenAI over their own orthographic renders (Kernel/capture/image_gen.js --ref, ~$0.16 per character), projected back and baked (Kernel/poly3d/build_pack.js). PROVEN by Kernel/poly3d/psx_gate.js (sha256, GLB containers, PNG sizes, tri budgets, distinct skins, look sheets, pack law, --break-test) + fresh_install.js (blank Godot 4 import); the agent then LOOKS at every sheet and a fresh subagent on Fable reviews (operator 2026-10-23). Themes: everything the itch top-sellers shelf shows transacting, never one genre. Creatures and props open at Roadmap M1. See Wings/Poly3D/CLAUDE.md.  
-**Docs published:** 2026-12-13
+**Store page:** https://csaf.itch.io/free-psx-textures  
+**Docs published:** 2026-12-15
 
 
 ---
@@ -14,7 +15,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 13 PS1-style horror textures (11 seamless tileable textures and 2 door and wall panels, each at 128 and 64 px),
 2 cut-out decals and 1 cube-map skybox, with 15 ready Godot 4 materials, a PSX surface shader, a PSX sky shader and a
-small demo scene. Free. Version 1.0.0. By Core Systems Asset Factory.
+small demo scene. Free. Version 1.0.1. By Core Systems Asset Factory.
 
 These files are a free cut of the paid pack **Grimewall: 132 PSX Horror Textures and 12 Skyboxes**
 (https://csaf.itch.io/grimewall-psx-horror-textures): one texture from each of its 13 sets, 2 of its 24 decals and 1 of
@@ -68,6 +69,9 @@ same name, so anything you build on these keeps working when you add the full pa
 2. Drag a material from `godot/materials/` onto a MeshInstance3D. Set `uv_scale` to repeat it (a 4 m wall with
    `uv_scale` (2, 1.5) shows the texture every 2 m). Decal materials have `alpha_cutout` on: put them on a quad a
    centimetre in front of a wall or floor.
+   Split each floor or wall quad into cells of about 1 metre: on a QuadMesh or PlaneMesh set Subdivide Width and
+   Subdivide Depth to the size in metres minus one (a 4 m x 3 m wall: 3 and 2). The PSX surface shader maps a texture
+   affinely across each triangle, so one big quad seen close up or at an angle smears it.
 3. Sky: add a WorldEnvironment, attach `godot/grimewall_sky_node.gd` and set `sky_id` to `gw_sky_01`.
    From code: `$WorldEnvironment.environment = GrimewallSky.make_environment("gw_sky_01")`.
 4. Import settings: `project.godot` here sets Lossless compression and no mipmaps for every texture. In your own
@@ -101,6 +105,11 @@ https://csaf.itch.io/grimewall-psx-horror-textures
 
 Our PSX character packs (rigged, animated, under the same PSX shader) are all in one place:
 https://csaf.itch.io/psx-character-library
+
+## Changes
+
+- 1.0.1: the Readme now says to subdivide large quads. `shaders/godot_psx.gdshader` is the current version our character
+  packs ship: dark colours no longer drop to black under Forward+ and Mobile. No texture, decal, sky or material changed.
 
 ## Licence
 
