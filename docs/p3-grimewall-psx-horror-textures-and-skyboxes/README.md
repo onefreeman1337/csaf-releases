@@ -1,11 +1,12 @@
-# Grimewall - PSX Horror Textures + Skyboxes — Documentation
+# Grimewall: 132 PSX Horror Textures and 12 Skyboxes — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Grimewall - PSX Horror Textures + Skyboxes  
+**Product:** Grimewall: 132 PSX Horror Textures and 12 Skyboxes  
 **Engine:** Low-poly PSX-era 3D model packs (Blender 5.2.3 headless under Tools/blender + MPFB/MakeHuman, CC0 output): rigged, animated character packs of 12-14 bodies x 3 palette skins (40+ entities), 300-1,575 tris each, ONE 256 px RGB555 texture per skin, the CC0 Quaternius humanoid skeleton with its 45 CC0 clips, GLB per skin + FBX + OBJ + .blend, the shipped PSX shader; bodies are built from code and PAINTED by OpenAI over their own orthographic renders (Kernel/capture/image_gen.js --ref, ~$0.16 per character), projected back and baked (Kernel/poly3d/build_pack.js). PROVEN by Kernel/poly3d/psx_gate.js (sha256, GLB containers, PNG sizes, tri budgets, distinct skins, look sheets, pack law, --break-test) + fresh_install.js (blank Godot 4 import); the agent then LOOKS at every sheet and a fresh subagent on Fable reviews (operator 2026-10-23). Themes: everything the itch top-sellers shelf shows transacting, never one genre. Creatures and props open at Roadmap M1. See Wings/Poly3D/CLAUDE.md.  
-**Docs published:** 2026-12-01
+**Store page:** https://csaf.itch.io/grimewall-psx-horror-textures  
+**Docs published:** 2026-12-15
 
 
 ---
@@ -14,7 +15,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 132 seamless tileable PS1-style horror textures, 24 door and wall panels, 24 cut-out decals and
 12 cube-map skyboxes, with Godot 4 materials, a PSX surface shader, a PSX sky shader and a demo scene.
-Version 1.0.0. By Core Systems Asset Factory.
+Version 1.0.1. By Core Systems Asset Factory.
 
 ## What is inside
 
@@ -42,7 +43,9 @@ Version 1.0.0. By Core Systems Asset Factory.
   1 m x 2 m, UV 0..1) and it stretches to door proportions, the way PS1 games used square texture pages.
 - `decals/128x128/<id>.png` and `decals/64x64/<id>.png` - RGBA with alpha that is fully on or fully off.
 - `skyboxes/<id>/px.png nx.png py.png ny.png pz.png nz.png` - six 256 x 256 faces per sky (+X, -X, +Y, -Y, +Z, -Z,
-  the OpenGL / Godot cube-map order). Nothing in the pack is larger than 256 px.
+  the OpenGL / Godot cube-map order). Nothing in the pack is larger than 256 px. Each sky's painting covers 180 degrees
+  and is shown twice around the horizon: the face ahead matches the face behind, and the left face matches the right, so
+  a landmark on the horizon appears in both directions.
 - `shaders/godot_psx_surface.gdshader` - vertex snapping, affine texture mapping, nearest filtering, 15-bit colour with
   ordered dither, distance fog, `uv_scale` (repeat a texture across a face) and `alpha_cutout` (decals).
 - `shaders/godot_psx_sky.gdshader` - the sky shader (nearest-filtered cube map, 15-bit colour).
@@ -59,6 +62,9 @@ Version 1.0.0. By Core Systems Asset Factory.
 2. Drag a material from `godot/materials/` onto a MeshInstance3D. Set `uv_scale` to repeat it (a 4 m wall with
    `uv_scale` (2, 1.5) shows the texture every 2 m). Decal materials have `alpha_cutout` on: put them on a quad a
    centimetre in front of a wall or floor.
+   Split each floor or wall quad into cells of about 1 metre: on a QuadMesh or PlaneMesh set Subdivide Width and
+   Subdivide Depth to the size in metres minus one (a 4 m x 3 m wall: 3 and 2). The PSX surface shader maps a texture
+   affinely across each triangle, so one big quad seen close up or at an angle smears it.
 3. Sky: add a WorldEnvironment, attach `godot/grimewall_sky_node.gd`, type a sky id (for example `gw_sky_01`).
    From code: `$WorldEnvironment.environment = GrimewallSky.make_environment("gw_sky_01")`.
 4. Import settings: `project.godot` here sets Lossless compression and no mipmaps for every texture. In your own
@@ -126,6 +132,10 @@ and on geometry in Godot before release.
 - `gw_decal_22` - tally marks
 - `gw_decal_23` - slime drip
 - `gw_decal_24` - spent bullet casings
+
+## Changes
+
+- 1.0.1: the Readme now says to subdivide large quads and that each sky repeats after half a turn. `shaders/godot_psx.gdshader` is the current version our character packs ship: dark colours no longer drop to black under Forward+ and Mobile. No texture, decal, sky or material changed.
 
 ## Licence
 
