@@ -5,6 +5,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Bone: your town turned to bone and ash for RPG Maker MZ  
 **Engine:** RPG Maker MZ  
+**Store page:** https://csaf.itch.io/mz-plugin-library  
 **Docs published:** 2026-12-15
 
 
