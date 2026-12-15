@@ -1,21 +1,22 @@
-# PSX Market Day — Documentation
+# Market Day: 70 PSX Medieval Village Props — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** PSX Market Day  
+**Product:** Market Day: 70 PSX Medieval Village Props  
 **Engine:** Low-poly PSX-era 3D model packs (Blender 5.2.3 headless under Tools/blender + MPFB/MakeHuman, CC0 output): rigged, animated character packs of 12-14 bodies x 3 palette skins (40+ entities), 300-1,575 tris each, ONE 256 px RGB555 texture per skin, the CC0 Quaternius humanoid skeleton with its 45 CC0 clips, GLB per skin + FBX + OBJ + .blend, the shipped PSX shader; bodies are built from code and PAINTED by OpenAI over their own orthographic renders (Kernel/capture/image_gen.js --ref, ~$0.16 per character), projected back and baked (Kernel/poly3d/build_pack.js). PROVEN by Kernel/poly3d/psx_gate.js (sha256, GLB containers, PNG sizes, tri budgets, distinct skins, look sheets, pack law, --break-test) + fresh_install.js (blank Godot 4 import); the agent then LOOKS at every sheet and a fresh subagent on Fable reviews (operator 2026-10-23). Themes: everything the itch top-sellers shelf shows transacting, never one genre. Creatures and props open at Roadmap M1. See Wings/Poly3D/CLAUDE.md.  
-**Docs published:** 2026-12-13
+**Store page:** https://csaf.itch.io/market-day-psx-medieval-village-props  
+**Docs published:** 2026-12-15
 
 
 ---
 
 # Market Day - PSX Medieval Village Props
 
-Core Systems Asset Factory · version 1.0.0
+Core Systems Asset Factory · version 1.0.1
 
 Low poly PlayStation 1 style props for a medieval market village: market stalls and their wares, carts, barrels and crates, the
-well and the yard, a smithy, the stocks and the square, and a tavern. Every prop has one hand painted texture and a simple collider,
+well and the yard, a smithy, the stocks and the square, and a tavern. Every prop has one AI painted texture and a simple collider,
 and its lids, doors, gate and stocks boards are separate parts with their pivots on the hinge.
 
 ## What is inside
@@ -187,6 +188,8 @@ adventurers and their kin), so they sit in one scene with them.
 5 props have 5 moving parts (door, gate, lid, top). Each one is a
 separate child of the prop named `<id>_<part>` whose ORIGIN is on its hinge, so rotating that child about one local axis opens it. The
 prop ships closed; the texture is the same one map for the body and its parts.
+The insides are not modelled. The opened hamper and chicken coop show a solid face carrying part of the closed painting, so open them
+for a moment of motion, or cover that face with a dark panel of your own.
 
 | prop | part (node) | hinge axis (Godot / glTF) | hinge axis (Blender) |
 | --- | --- | --- | --- |
@@ -199,6 +202,10 @@ prop ships closed; the texture is the same one map for the body and its parts.
 In Godot, find the child (`$Locker/ds_locker_door` style paths, or `find_child`) and tween its `rotation` about that axis; try 90 to
 110 degrees for a door and the other sign if it swings into the body. In Unity and Unreal the FBX keeps the same children and pivots.
 The glTF node extras carry `hinge` and `hingeAxis` for tools that read them.
+
+## Changes
+
+- 1.0.1 (2026-12-15): the Readme now says plainly that the textures are AI painted, which they always were; it says the insides of the opening props are not modelled. No model, texture or shader changed.
 
 ## Licence
 
