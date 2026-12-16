@@ -1,0 +1,91 @@
+{
+  "title": "Lights Out: 151 Summer Camp Sound Effects",
+  "slug": "lights-out-summer-camp-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/lights-out-summer-camp-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "151 sounds: cabins, mess hall, dock, canoes, archery, generator, PA and after dark.",
+  "tags": [
+    "sound-effects",
+    "game-audio",
+    "summer-camp",
+    "horror",
+    "camping",
+    "lake",
+    "ambience",
+    "foley",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 446,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "nautical-voyage-sfx",
+      "name": "Leeward",
+      "what": "ships and harbour",
+      "key": "Leeward",
+      "url": "https://csaf.itch.io/leeward-ships-sea-and-harbour"
+    },
+    {
+      "id": "liquid-and-wet-footsteps",
+      "name": "Wade",
+      "what": "water and wet movement",
+      "key": "Wade",
+      "url": "https://csaf.itch.io/wade-liquid-and-submerged-movement"
+    },
+    {
+      "id": "footsteps-surface-matrix",
+      "name": "Footfall",
+      "what": "footsteps",
+      "key": "Footfall",
+      "url": "https://csaf.itch.io/footfall-footstep-sfx"
+    },
+    {
+      "id": "survival-craft-and-camp",
+      "name": "Longhaul",
+      "what": "a survival camp",
+      "key": "Longhaul",
+      "url": "https://csaf.itch.io/longhaul-survival-crafting-sound-effects"
+    },
+    {
+      "id": "sfx-cellblock-prison-sound-effects",
+      "name": "Cellblock",
+      "what": "a prison",
+      "key": "Cellblock",
+      "url": "https://csaf.itch.io/cellblock-prison-sound-effects"
+    },
+    {
+      "id": "vehicle-industrial-machines",
+      "name": "Haulage",
+      "what": "vehicles and machines",
+      "key": "Haulage",
+      "url": "https://csaf.itch.io/haulage-vehicle-motor-machine-sfx"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Lights Out is 151 royalty free summer camp sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 21 seamless loops. Use them in commercial games, with no credit required.</p>\n<p><img src=\"{{IMG:shot_2_every_camp_sound_and_its_after_dark_twin.png}}\" alt=\"14 camp sounds beside their after dark twins, drawn from the shipped files on one time axis\"></p>\n<p>Fourteen ordinary camp sounds each ship with an after dark twin, every pair measured apart, and four doors and machines ship 17 states.</p>\n<h3>The cabins and the mess hall</h3>\n<p>The screen door opened, slapped shut, bouncing and eased shut, the cabin and office doors, shutters, porch steps, the bunk ladder and its creaks, footlockers and padlocks. The camp bell and the dinner triangle, trays on the rail, benches, the serving spoon on the pot, the drinks cooler, the coffee urn and tin cups.</p>\n<h3>The waterfront</h3>\n<p>Footsteps on the dock at a walk, a jog and a run, the floating dock and the raft, the diving board, three water entries, a canoe paddled at a drift, a cruise and a race, the hull on the dock, a canoe tipped over, rowboat oars, the life ring and the lifeguard's whistle.</p>\n<p><img src=\"{{IMG:shot_4_doors_and_machines_every_state.png}}\" alt=\"Four doors and machines, every state in order, drawn from the shipped files\"></p>\n<h3>Activities, grounds and machines</h3>\n<p>Archery at three target distances, tetherball, the flagpole, the outhouse, the office, the radio and the camp bus. The generator from a failed pull start to the switch off, the PA, the payphone, the floodlights and a flashlight. Six place beds.</p>\n<h3>After dark</h3>\n<p>The screen door slapping with no one there, the cabin door opening by itself, the dock creaking under no one, something entering the lake, the camp bell at midnight and the generator dying as the lights go out.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both, per engine import notes. The middle 80 percent of files sit within 1.61 dB of each other. Never resell the sounds themselves (LICENSE.txt). Synthesised in code: no samples, recordings or generative audio. AI tools wrote that code, which also draws the store charts, and made the cover. No voices, no screams, no stabs, no music.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/lights-out-summer-camp-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 14 of the 151 sounds, unaltered: two camp sounds with their twins, the canoe at all three rates, the generator from start to finish, and two more.</p>\n<h3>Already own one of our packs?</h3>\n<p>We compared 40 roles this pack shares with <a href=\"https://csaf.itch.io/leeward-ships-sea-and-harbour\">Leeward</a> (ships and harbour), <a href=\"https://csaf.itch.io/wade-liquid-and-submerged-movement\">Wade</a> (water and wet movement), <a href=\"https://csaf.itch.io/footfall-footstep-sfx\">Footfall</a> (footsteps), <a href=\"https://csaf.itch.io/longhaul-survival-crafting-sound-effects\">Longhaul</a> (a survival camp), <a href=\"https://csaf.itch.io/cellblock-prison-sound-effects\">Cellblock</a> (a prison) and <a href=\"https://csaf.itch.io/haulage-vehicle-motor-machine-sfx\">Haulage</a> (vehicles and machines), file against file: every one differs.</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_every_camp_sound_and_its_after_dark_twin.png",
+    "shot_4_doors_and_machines_every_state.png"
+  ],
+  "builtFrom": {
+    "sounds": 151,
+    "loops": 21,
+    "demo": 14,
+    "checks": 1391,
+    "roles": 40,
+    "gridCells": 28
+  }
+}
