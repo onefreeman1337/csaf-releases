@@ -1,18 +1,19 @@
-# Free Low Poly Weapons: 12 PSX Melee, Guns and Blasters — Documentation
+# Free Low Poly Weapons: 32 PSX Melee, Guns and Magic — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Free Low Poly Weapons: 12 PSX Melee, Guns and Blasters  
+**Product:** Free Low Poly Weapons: 32 PSX Melee, Guns and Magic  
 **Engine:** Low-poly PSX-era 3D model packs (Blender 5.2.3 headless under Tools/blender + MPFB/MakeHuman, CC0 output): rigged, animated character packs of 12-14 bodies x 3 palette skins (40+ entities), 300-1,575 tris each, ONE 256 px RGB555 texture per skin, the CC0 Quaternius humanoid skeleton with its 45 CC0 clips, GLB per skin + FBX + OBJ + .blend, the shipped PSX shader; bodies are built from code and PAINTED by OpenAI over their own orthographic renders (Kernel/capture/image_gen.js --ref, ~$0.16 per character), projected back and baked (Kernel/poly3d/build_pack.js). PROVEN by Kernel/poly3d/psx_gate.js (sha256, GLB containers, PNG sizes, tri budgets, distinct skins, look sheets, pack law, --break-test) + fresh_install.js (blank Godot 4 import); the agent then LOOKS at every sheet and a fresh subagent on Fable reviews (operator 2026-10-23). Themes: everything the itch top-sellers shelf shows transacting, never one genre. Creatures and props open at Roadmap M1. See Wings/Poly3D/CLAUDE.md.  
-**Docs published:** 2026-12-13
+**Store page:** https://csaf.itch.io/free-low-poly-weapons  
+**Docs published:** 2026-12-16
 
 
 ---
 
-# Free Low Poly Weapons - 12 PSX weapons, free
+# Free Low Poly Weapons - 32 PSX weapons, free
 
-Twelve painted low-poly weapons in the PlayStation 1 look, four from each of our three PSX weapon packs: medieval and fantasy (Bladewright), modern firearms (Spent Brass) and sci-fi (Coilfire). They are the same files the paid packs ship. Use them in commercial and non-commercial games, no attribution required.
+32 painted low-poly weapons in the PlayStation 1 look, four from each of our eight PSX weapon packs: medieval and fantasy (Bladewright), modern firearms (Spent Brass), sci-fi (Coilfire), western (Rimfire), WW2 (Hedgerow), post-apocalyptic scrap (Junkwright), spellcaster (Spellwright) and samurai and ninja (Tamahagane). They are the same files the paid packs ship. Use them in commercial and non-commercial games, no attribution required.
 
 | id | name | class | from | triangles | texture | nodes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -28,14 +29,34 @@ Twelve painted low-poly weapons in the PlayStation 1 look, four from each of our
 | `cf_pulse_smg` | Pulse SMG | smg | Coilfire | 268 | 128 px | grip, grip_off, muzzle |
 | `cf_plasma_rifle` | Plasma Rifle | rifle | Coilfire | 256 | 128 px | grip, grip_off, muzzle |
 | `cf_scatter_blaster` | Scatter Blaster | shotgun | Coilfire | 262 | 128 px | grip, grip_off, muzzle |
+| `rf_cattle_revolver` | Cattle Trail Revolver | sixgun | Rimfire | 224 | 128 px | grip, muzzle |
+| `rf_saddle_carbine` | Saddle Carbine | lever | Rimfire | 304 | 128 px | grip, grip_off, muzzle |
+| `rf_coach_gun` | Coach Gun | shotgun | Rimfire | 268 | 128 px | grip, grip_off, muzzle |
+| `rf_dynamite_stick` | Dynamite Stick | throw | Rimfire | 148 | 64 px | grip |
+| `hr_service_automatic` | Service Automatic | pistol | Hedgerow | 208 | 128 px | grip, muzzle |
+| `hr_paratrooper_smg` | Folding Stock Paratrooper SMG | smg | Hedgerow | 220 | 128 px | grip, grip_off, muzzle |
+| `hr_long_bolt_rifle` | Long Bolt Service Rifle | rifle | Hedgerow | 232 | 128 px | grip, grip_off, muzzle |
+| `hr_trench_shotgun` | Trench Pump Shotgun | shotgun | Hedgerow | 220 | 128 px | grip, grip_off, muzzle |
+| `jw_pipe_pistol` | Pipe Zip Pistol | pistol | Junkwright | 212 | 128 px | grip, muzzle |
+| `jw_sheet_smg` | Sheet Metal SMG | smg | Junkwright | 224 | 128 px | grip, grip_off, muzzle |
+| `jw_cut_down_double` | Cut Down Double Barrel | shotgun | Junkwright | 208 | 128 px | grip, grip_off, muzzle |
+| `jw_leaf_spring_crossbow` | Leaf Spring Crossbow | launcher | Junkwright | 200 | 128 px | grip, grip_off, muzzle |
+| `sw_star_wand` | Star Wand | wand | Spellwright | 346 | 64 px | grip, cast |
+| `sw_eye_staff` | Watcher Eye Staff | staff | Spellwright | 256 | 128 px | grip, grip_off, cast |
+| `sw_grimoire` | Black Grimoire | tome | Spellwright | 128 | 128 px | grip, cast |
+| `sw_scrying_orb` | Scrying Orb | orb | Spellwright | 210 | 128 px | grip, cast |
+| `tg_tachi` | Tachi | heavy2h | Tamahagane | 164 | 128 px | grip, grip_off |
+| `tg_yari` | Yari | polearm | Tamahagane | 118 | 128 px | grip, grip_off |
+| `tg_kanabo` | Kanabo | hafted2h | Tamahagane | 196 | 128 px | grip, grip_off |
+| `tg_juji_shuriken` | Four Point Shuriken | throw | Tamahagane | 64 | 64 px | grip |
 
-9 classes (sword, axe, mace, bow, pistol, smg, shotgun, sniper, rifle), 94 to 268 triangles each.
+20 classes (sword, axe, mace, bow, pistol, smg, shotgun, sniper, rifle, sixgun, lever, throw, launcher, wand, staff, tome, orb, heavy2h, polearm, hafted2h), 64 to 346 triangles each.
 
 ## What each weapon comes as
 
-- `models/<id>/<id>.glb` (glTF 2), `<id>.fbx`, `<id>.obj` + `<id>.mtl`, and `models/<id>/textures/<id>.png` (128 px, use nearest filtering)
+- `models/<id>/<id>.glb` (glTF 2), `<id>.fbx`, `<id>.obj` + `<id>.mtl`, and `models/<id>/textures/<id>.png` (64 or 128 px, use nearest filtering)
 - `blender_source/<id>.blend` (kept outside `models/` so Godot does not try to import it)
-- the origin at the centre of the main grip, with a `grip` node there; two-handed weapons add `grip_off` where the other hand goes; guns add `muzzle` where a flash, a beam or a projectile starts; the bow adds `nock` where the arrow sits
+- the origin at the centre of the main grip, with a `grip` node there; 18 two-handed weapons add `grip_off` where the other hand goes; 19 guns and launchers add `muzzle` where a flash, a beam, a bolt or a projectile starts; the 4 spellcaster pieces add `cast` where a spell leaves the wand, staff, book or orb; the bow adds `nock` where the arrow sits
 
 ## Godot 4
 
@@ -60,6 +81,11 @@ Import the `.fbx` (or the `.glb` with a glTF importer). Set each texture to Poin
 - **Bladewright** (medieval and fantasy, $7.99): all 44 weapons plus rigged first-person arms in 3 sleeve skins with 40 clips. https://csaf.itch.io/bladewright-psx-medieval-weapons-fps-hands
 - **Spent Brass** (modern firearms, $7.99): all 43 weapons plus rigged first-person arms in 3 sleeve skins with 40 clips. https://csaf.itch.io/spent-brass-psx-firearms-fps-arms
 - **Coilfire** (sci-fi, $7.99): all 42 weapons plus rigged first-person arms in 3 sleeve skins with 40 clips. https://csaf.itch.io/coilfire-psx-sci-fi-weapons-fps-arms
+- **Rimfire** (western, $7.99): all 45 weapons plus rigged first-person arms in 3 sleeve skins with 57 clips. https://csaf.itch.io/rimfire-psx-western-weapons-fps-arms
+- **Hedgerow** (WW2, $7.99): all 40 weapons plus rigged first-person arms in 4 sleeve skins with 40 clips. https://csaf.itch.io/hedgerow-psx-ww2-weapons-fps-arms
+- **Junkwright** (post-apocalyptic scrap, $7.99): all 40 weapons plus rigged first-person arms in 3 sleeve skins with 40 clips. https://csaf.itch.io/junkwright-psx-scrap-weapons-fps-arms
+- **Spellwright** (spellcaster, $7.99): all 44 weapons plus rigged first-person arms in 3 sleeve skins with 40 clips. https://csaf.itch.io/spellwright-psx-spellcaster-kit-fps-arms
+- **Tamahagane** (samurai and ninja, $7.99): all 41 weapons plus rigged first-person arms in 3 sleeve skins with 45 clips. https://csaf.itch.io/tamahagane-psx-samurai-ninja-weapons-fps-arms
 - **PSX Characters Sampler** (free): rigged, animated PSX characters these weapons mount on. https://csaf.itch.io/psx-characters-sampler
 - **PSX Character Library**: every PSX character pack on one page. https://csaf.itch.io/psx-character-library
 
