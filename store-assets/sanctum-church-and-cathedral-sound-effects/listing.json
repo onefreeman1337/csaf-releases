@@ -1,0 +1,70 @@
+{
+  "title": "Sanctum: 139 Church and Cathedral Sound Effects",
+  "slug": "sanctum-church-and-cathedral-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/sanctum-church-and-cathedral-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "139 sounds: the nave, candles, thurible, confessional, bell tower, organ and crypt.",
+  "tags": [
+    "sound-effects",
+    "game-audio",
+    "church",
+    "cathedral",
+    "gothic",
+    "horror",
+    "medieval",
+    "ambience",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 448,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "sfx-repose-morgue-funeral-home-and-crematorium-sound-effects",
+      "name": "Repose",
+      "what": "a funeral home",
+      "key": "Repose",
+      "url": "https://csaf.itch.io/repose-morgue-funeral-home-and-crematorium-sound-effects"
+    },
+    {
+      "id": "sfx-vol-nocturne-gothic-vampire-sound-effects-in-three-packs-the-castle-the-hunter-the-thirst",
+      "name": "Nocturne",
+      "what": "a gothic castle",
+      "key": "Nocturne",
+      "url": "https://csaf.itch.io/nocturne-gothic-vampire-sound-effects"
+    },
+    {
+      "id": "sfx-vol-mainspring-lighthouse-clock-tower-and-observatory",
+      "name": "Mainspring",
+      "what": "a clock tower",
+      "key": "Mainspring",
+      "url": "https://csaf.itch.io/mainspring-lighthouse-clock-tower-observatory-sound-effects"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Sanctum is 139 royalty free church and cathedral sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 21 seamless loops. Use them in commercial games, with no credit required.</p>\n<p><img src=\"{{IMG:shot_2_every_sound_and_its_horror_twin.png}}\" alt=\"14 church sounds beside their horror twins, drawn from the shipped files on one time axis\"></p>\n<p>For a cathedral level or a gothic horror vigil. Fourteen everyday sounds each ship with a horror twin, every pair measured apart, and four doors and machines ship 15 states.</p>\n<h3>The doors and the nave</h3>\n<p>The great west door from ring latch to boom, a side door and the vestry door from key to key. Footsteps on stone at three paces, coins and keys dropped, pews sat on and creaking, hymnals, kneelers and the hymn board.</p>\n<h3>Candles, font, thurible and altar</h3>\n<p>Matches, tapers and snuffed candles, the votive box, a guttering candle and the burning rack. The holy water font and a baptismal splash, the thurible swung at three heights, the collection plate, the communion bell and the lectern Bible with its pages and ribbon.</p>\n<p><img src=\"{{IMG:shot_4_doors_and_organ_every_state.png}}\" alt=\"Four doors and machines, every state in order, drawn from the shipped files\"></p>\n<h3>Confessional, tower, organ and crypt</h3>\n<p>The confessional door, screen, kneeler and curtain. The bell rope, the great bell and its hum, the tower ladder and trapdoor. The organ as machinery: stops, the blower, key and pedal action, and one stuck pipe holding a single tone, never a tune. The crypt stair and gate, a tomb lid and dripping water. Six place beds.</p>\n<h3>The vigil gone wrong</h3>\n<p>The great door opening by itself, candles guttering out one by one, the thurible swinging alone, the bell tolling by itself, footsteps in the empty nave and a tomb lid grinding open from inside.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both, per engine import notes. The middle 80 percent of files sit within 5.09 dB of each other. Never resell the sounds themselves (LICENSE.txt). Synthesised in code: no samples, recordings or generative audio. AI tools wrote that code, which also draws the store charts, and made the cover. No voices, no music.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/sanctum-church-and-cathedral-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 13 of the 139 sounds, unaltered: the great door and its twin, the thurible at all three swings, the organ blower from start to failure, footsteps in the empty nave and three more.</p>\n<h3>Already own one of our packs?</h3>\n<p>We compared 33 roles this pack shares with <a href=\"https://csaf.itch.io/repose-morgue-funeral-home-and-crematorium-sound-effects\">Repose</a> (a funeral home), <a href=\"https://csaf.itch.io/nocturne-gothic-vampire-sound-effects\">Nocturne</a> (a gothic castle), <a href=\"https://csaf.itch.io/mainspring-lighthouse-clock-tower-observatory-sound-effects\">Mainspring</a> (a clock tower) and <a href=\"https://csaf.itch.io/sound-library\">Portcullis</a> (dungeon doors, sold on our Library page), file against file: every one differs.</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_every_sound_and_its_horror_twin.png",
+    "shot_4_doors_and_organ_every_state.png"
+  ],
+  "builtFrom": {
+    "sounds": 139,
+    "loops": 21,
+    "demo": 13,
+    "checks": 1283,
+    "roles": 33,
+    "gridCells": 32
+  }
+}
