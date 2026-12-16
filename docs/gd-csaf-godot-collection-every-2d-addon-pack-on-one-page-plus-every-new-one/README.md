@@ -1,19 +1,19 @@
-# Godot Library: All 44 Godot 4 Shader, 2D VFX and Addon Packs + Every New One — Documentation
+# Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Godot Library: All 44 Godot 4 Shader, 2D VFX and Addon Packs + Every New One  
+**Product:** Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One  
 **Engine:** Godot 4.7.2 addon packs (Tools/godot, GDScript + .gdshader, 2D-first): Line A1 VFX and shader packs of 40+ runtime-computed presets with exported parameters, compiling under BOTH Forward+ and Compatibility; Line A2 ports of CSAF's SOLD RPG Maker winners (sigil-core, wrack, jigsaw); Line B Chronicle's systems re-shipped with their designed look after the JRPG has played them (M1). PROVEN by Kernel/godot/gd_gate.js (headless import + --check-only parse + demo run, then every preset photographed WINDOWED under forward_plus and gl_compatibility against an empty-stage control, two visibility instruments, dedupe.js + a pixel-level pair check, raw-source, docs, no .godot cache; the agent then LOOKS). See Wings/Godot/CLAUDE.md.  
 **Store page:** https://csaf.itch.io/godot-collection  
-**Docs published:** 2026-12-12
+**Docs published:** 2026-12-16
 
 
 ---
 
-# CSAF Godot Collection - 44 addon packs for Godot 4 in one project
+# CSAF Godot Collection - 45 addon packs for Godot 4 in one project
 
-Every paid Godot addon pack from Core Systems Asset Factory in one download: **44 addons, 2,279 presets**, all loading together in one
+Every paid Godot addon pack from Core Systems Asset Factory in one download: **45 addons, 2,327 presets**, all loading together in one
 Godot 4.7 project. Weather, water, fog of war, lighting, shadows, occlusion, movement dust, combat VFX, spell seals, breakables, doors, small life,
 sea life, journey maps, tapestries, tarot, notices, jigsaw puzzles, battle damage, material ageing, trees that fall and statues struck from your own sprites. 2D only. Every preset is computed at runtime by
 shaders, particles or `_draw()` code, with its parameters exposed.
@@ -36,7 +36,7 @@ The first time a scene opens, the screen says it is drawing while shaders compil
 ## Use one in your game
 
 Copy `godot/addons/<name>/` into your own project's `addons/` folder, as that pack's Readme says. There is no plugin to enable; the classes register themselves. Keep the folder name, because each addon's scenes reference
-`res://addons/<name>/` by path. Copy one, some or all of them: no addon depends on another, none uses `demos/` or `collection/`, and all 44 load together with no class name clash.
+`res://addons/<name>/` by path. Copy one, some or all of them: no addon depends on another, none uses `demos/` or `collection/`, and all 45 load together with no class name clash.
 
 ## Memory
 
@@ -45,6 +45,8 @@ Vivarium and Fathom paint each species into a texture once and keep it, shared b
 ## One measured limit under Compatibility
 
 Every addon loads and runs alone and together. One stress case is not safe under Compatibility: with Cartography and Fogbank scenes alive at the same time, half of each kind, 56 scenes ran clean three times out of three, and 64 crashed the engine three times out of three. Forward+ ran 96 with no crash. Raising `rendering/gl_compatibility/item_buffer_size` in Project Settings to 131072 moved the crash point up, to between 80 and 96 scenes. Each addon alone, and these two together at up to 56 scenes, ran clean under both renderers.
+
+**Runecast, Starchart and Planchette on Windows.** With finished drawings from all three on one screen under Compatibility, the native AMD OpenGL driver on our test machine's AMD Radeon timed out in 4 runs of 4. Each of the three ran clean on its own. Over ANGLE (Direct3D 11) the same screen ran clean on the same card. If your game puts two or more of these drawings on screen together under Compatibility on Windows, set `rendering/gl_compatibility/driver.windows` to `opengl3_angle` in Project Settings. Forward+ is not affected.
 
 ## What is inside
 
@@ -94,8 +96,9 @@ Every addon loads and runs alone and together. One stress case is not safe under
 | `addons/reef/` | Reefs grown on your own TileMapLayer: 12 families in 4 waters, 48 presets, swaying on one current, cut to the open water | 48 | [its page](https://csaf.itch.io/reef-godot) |
 | `addons/worlds/` | World maps generated from a seed: rivers, kingdoms, cities, roads and names, 48 styles | 48 | [its page](https://csaf.itch.io/worlds-godot) |
 | `addons/overworlds/` | Level select maps generated from a seed: trails, run charts, islands and hubs, paths that ink in, 48 styles | 48 | [its page](https://csaf.itch.io/overworlds-godot) |
+| `addons/clemency/` | Mercy battles: fight, talk or spare, your own enemies redrawn in one bit, 48 styles | 48 | only in this collection |
 
-That is **2,279 presets** in all. Each addon's full preset list and every parameter are in `docs/<name>/Readme_for_Users.md`.
+That is **2,327 presets** in all. Each addon's full preset list and every parameter are in `docs/<name>/Readme_for_Users.md`.
 
 ## New packs
 
