@@ -1,321 +1,168 @@
-# Vanguard: 44 Tactics RPG Music Tracks — Documentation
+# Vanguard for RPG Maker MZ
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+**Version 1.0.**
 
+**Real-time army command for your game.** Two armies of drawn regiments meet on a painted field and the player commands
+theirs while the battle runs. Select a regiment, give it an order, and its soldiers keep their places in rank as it
+marches and wheels; when it closes with the enemy the ranks break into a melee. A blow from the flank or the rear lands harder and shakes a regiment more; a regiment
+whose nerve breaks routs for its own edge of the field and shakes the regiments beside it. An enemy commander drives the
+other army. A war record closes the battle, and the survivors go back into your variables.
 
-**Product:** Vanguard: 44 Tactics RPG Music Tracks  
-**Engine:** MIDI composition from Node (deterministic, theory-checkable) + rendered OGG via a redistribution-cleared soundfont - engine-agnostic music packs. Renderer + soundfont licence gate is the wing's first architecture decision; see Wings/Music/CLAUDE.md 3.  
-**Docs published:** 2026-12-09
+Nothing is loaded: no image files, no battlebacks, no sprite sheets. Every soldier, banner, field, order mark and plate
+is drawn by the plugin's own code. It works in a new project the moment it is on.
 
+## Installing
 
----
+The four files are in the download's `js/plugins` folder. Copy them into your project's `js/plugins` and turn them on in
+the Plugin Manager. Put them in this order; `Vanguard.js` finds its siblings when a battle opens, so it also loads above
+them (tested), but the Plugin Manager shows a warning if `Vanguard.js` sits above `VanguardCore.js`:
 
-# VANGUARD — A TACTICS RPG SCORE
-### 44 tracks, 63:23
+1. `WarhostCore.js`: the soldiers' rules (the same file Warhost ships)
+2. `WarhostDraw.js`: the soldiers, banners, fields and plates (the same file Warhost ships)
+3. `VanguardCore.js`: regiments, orders, flanks, morale and rout
+4. `Vanguard.js`: the parameters, the plugin command and the battle scene
 
-Core Systems Asset Factory
+Then call the plugin command **Start Commanded Battle** from any event.
 
----
+**You do not need Warhost.** Warhost is a separate plugin of ours in which two drawn armies fight an auto battle with no
+orders given; Vanguard is the commanded battle on the same soldiers. **If you own Warhost 1.1:** `WarhostCore.js` and
+`WarhostDraw.js` are byte for byte the files it ships, so keep one copy of each; both plugins use them unchanged, and both
+battle commands work in the same project (tested).
 
-## What this is
+## The plugin command: Start Commanded Battle
 
-Most game-music packs are a **grab-bag**: tracks bought or bundled together that happen to share a
-genre. Drop three of them into one project and the player hears the seams — different rooms,
-different instruments, different composers.
+| Argument | Default | Meaning |
+| --- | --- | --- |
+| Title | blank | Shown on the call to arms and the war record. Blank = "The Battle of" and the map's display name. |
+| Field | (default) | meadow, steppe, snow, desert or moor. (default) uses the parameter. |
+| Your regiments | four regiments | The player's army, a list of regiments (below). |
+| Enemy army's name | The Enemy | Shown in the HUD and the war record. |
+| Enemy regiments | four regiments | The enemy's army. By default the same make-up as yours: 40 foot, 30 pikes, 30 bows, 16 horse. |
+| Who commands your army | player | "player": the player gives the orders. "watch": the enemy commander's rules drive both armies, for a battle the player watches as a cutscene. |
+| Victory -> switch | 0 | ON after a victory, OFF after a defeat or a draw. |
+| Outcome -> variable | 0 | 1 = victory, 2 = defeat, 3 = neither army held the field. |
+| Your fallen -> variable | 0 | How many of the player's soldiers fell. |
+| Orders given -> variable | 0 | How many orders the player gave in this battle (an order a regiment already has is not counted again; every regiment starts on Hold). |
+| Common event afterwards | 0 | Called when the war record closes (it runs once the event that started the battle has finished). |
+| Seed | blank | Blank = a different battle every time. A number replays the same battle exactly when the same orders are given at the same moments. |
 
-**This is an album, not a bag.** 44 tracks across 44 slots, written in
-one musical language from one family of 8 themes written in code. That is not a
-description, it is a measurement: the harness reads the finished MIDI back and counts every statement
-of every theme in every track — **3,354** of them here — and the
-report is in this download. Your game gets a **score**, not a playlist.
+The event waits while the battle is on screen. Everything is written before the event continues, so the next command
+can read the result.
 
-## What you get
+### A regiment
 
-- **44 × `.ogg`** — OGG Vorbis, 44.1 kHz stereo, ready to drop in
-- **44 × `.mid`** — the **editable MIDI sources**. Re-voice them, re-orchestrate
-  them, change the tempo, pull out a single line.
-- **Sample-accurate loop metadata** — `LOOPSTART` / `LOOPLENGTH` in the OGG Vorbis comments,
-  denominated in samples, which is exactly what **RPG Maker MV / MZ** reads
-- **Per-engine import notes** (below)
-- **A royalty-free licence** for commercial games (see `LICENSE.txt`)
-
-## Player phase and enemy phase: 11 battle maps
-
-11 battle maps on this record come in two versions (the 3 boss maps are one track each). The PLAYER PHASE version is for
-the player's turn, when units are moved and orders given. The ENEMY PHASE version is for the enemy's turn. There are 11 pairs (22 of the 36 full pieces):
-
-- The Vineyard Slopes: 06 (player phase) and 07 (enemy phase)
-- The Salt Flats: 08 (player phase) and 09 (enemy phase)
-- The Ruined Abbey: 10 (player phase) and 11 (enemy phase)
-- The Lighthouse Cliffs: 14 (player phase) and 15 (enemy phase)
-- The Old Aqueduct: 16 (player phase) and 17 (enemy phase)
-- The Quarry: 18 (player phase) and 19 (enemy phase)
-- The Market Square: 22 (player phase) and 23 (enemy phase)
-- The Palace Gardens: 24 (player phase) and 25 (enemy phase)
-- The Burning Docks: 26 (player phase) and 27 (enemy phase)
-- The Outer Keep: 29 (player phase) and 30 (enemy phase)
-- The Battlements: 31 (player phase) and 32 (enemy phase)
-
-The two versions of a pair share the tempo, the metre, the key, the number of bars, the chord of every bar and the loop points. The enemy phase
-holds every note of the player phase at the same time, pitch and length, part by part (lead, pad, bass and counter-line), and adds two things: a
-drum part (parts `drum` and `kit`, from the first loop section) and a low brass colour part (part `colour`, from the second). Nothing else changes:
-the shared notes carry the same velocities too, so both versions follow one dynamic shape (each loop starts quieter in its first section and rises).
-
-Counted from the .mid files: across the 11 pairs, 7,484 notes of the player phase versions are found note for note in the enemy phase versions,
-and the enemy phases add 5,064 notes of drums and colour. Each pair's two .ogg files carry the same LOOPSTART and LOOPLENGTH sample values.
-
-So a game can switch from one version to the other on the turn change at the same playback position, or play both at once and crossfade, and the
-melody and harmony carry straight on with no restart. Each version is also a complete piece on its own. Switching music on the phase change is an
-old tactics game habit and is not claimed as new here; what this record adds is that the shared notes are identical in the shipped files, and checked.
-
-## One seed
-
-Every track on the record, from the title to the last cue, states the `vanguard` theme in its own shape: a step back, a fourth flung forward, and
-two steps home. The lowland maps walk on `road`, the highland maps on `stone`, the capital and the outer keep on `crownfall`; the battlements and
-every boss map turn on `foe`, the enemy commanders' cell, and the four dialogue scenes on `scheme` (the scheme, the betrayal) and `oath` (grief, resolve).
-
-## The war
-
-### Act I: The Banner Raised
-
-- 01. Vanguard
-- 02. The War Map
-- 03. Preparations
-- 04. The Quartermaster
-- 05. Camp at Dusk
-
-### Act II: The Lowland Campaign
-
-- 06. The Vineyard Slopes (Player Phase)
-- 07. The Vineyard Slopes (Enemy Phase)
-- 08. The Salt Flats (Player Phase)
-- 09. The Salt Flats (Enemy Phase)
-- 10. The Ruined Abbey (Player Phase)
-- 11. The Ruined Abbey (Enemy Phase)
-- 12. The Turncoat Knight
-- 13. The Scheme
-
-### Act III: The Highlands
-
-- 14. The Lighthouse Cliffs (Player Phase)
-- 15. The Lighthouse Cliffs (Enemy Phase)
-- 16. The Old Aqueduct (Player Phase)
-- 17. The Old Aqueduct (Enemy Phase)
-- 18. The Quarry (Player Phase)
-- 19. The Quarry (Enemy Phase)
-- 20. Betrayal
-- 21. The Black Marshal
-
-### Act IV: The Burning Capital
-
-- 22. The Market Square (Player Phase)
-- 23. The Market Square (Enemy Phase)
-- 24. The Palace Gardens (Player Phase)
-- 25. The Palace Gardens (Enemy Phase)
-- 26. The Burning Docks (Player Phase)
-- 27. The Burning Docks (Enemy Phase)
-- 28. Grief
-
-### Act V: The Usurper's Keep
-
-- 29. The Outer Keep (Player Phase)
-- 30. The Outer Keep (Enemy Phase)
-- 31. The Battlements (Player Phase)
-- 32. The Battlements (Enemy Phase)
-- 33. Resolve
-- 34. The Usurper
-
-### Act VI: After the War
-
-- 35. A New Dawn
-- 36. Roll Call
-
-### The Cues
-
-- 37. Chapter Title
-- 38. Player Phase
-- 39. Enemy Phase
-- 40. Chapter Clear
-- 41. Defeat
-- 42. Level Up
-- 43. Class Change
-- 44. A Unit Falls
-
-## Loops
-
-All 36 full pieces loop, the shortest for 61.6 seconds (read the LOOPSTART and LOOPLENGTH tags in any .ogg). Each opens with the seed
-once, and the loop point sits after that opening, so in a game the opening plays once.
-The 8 cues (Chapter Title, Player Phase, Enemy Phase, Chapter Clear, Defeat, Level Up, Class Change and A Unit Falls) play once and do not loop. They have no percussion.
-
-### Percussion
-
-Only the enemy phase versions, the three boss maps and the title have percussion; every player phase version has none. The kit changes with the
-region (counted from the .mid files):
-
-- Act I, The Banner Raised: bass drum and snare.
-- Act II, The Lowland Campaign: bass drum, snare, low floor tom, closed hi-hat and ride cymbal.
-- Act III, The Highlands: bass drum, snare, low floor tom, closed hi-hat, low tom, open hi-hat, low-mid tom and ride cymbal.
-- Act IV, The Burning Capital: bass drum, snare, low floor tom, closed hi-hat, high floor tom, high tom, ride cymbal and tambourine.
-- Act V, The Usurper's Keep: bass drum, snare, low floor tom, closed hi-hat, low tom and open hi-hat.
-- Act VI, After the War: none.
-
-### Instruments
-
-Every pitched part is one of 25 General MIDI programs, named here by their General MIDI names, and the percussion is the General MIDI drum kit. All of it is rendered through the GeneralUser GS soundfont.
-
-trumpet, trombone, tuba, French horn, brass section, oboe, English horn, bassoon, clarinet, flute, recorder, violin, viola, cello, contrabass, pizzicato strings, orchestral harp, string ensemble, slow strings, choir aahs, voice oohs, tubular bells, marimba, acoustic bass and harpsichord.
-
-The `.mid` files are the real sources: load them into your own instruments to replace any part. No game or film cue is quoted anywhere on this record,
-and no traditional tune is used; every tune on it was composed for it.
-
-## Track list
-
-| # | Title | Slot | Key | BPM | Length | LOOPSTART / LOOPLENGTH |
-| --- | --- | --- | --- | --- | --- | --- |
-|  1 | Vanguard | Title / main theme | A# ionian | 94 | 1:55 | 337787 / 4729022 |
-|  2 | The War Map | World map | F mixolydian | 100 | 1:48 | 317520 / 4445280 |
-|  3 | Preparations | Unit select | C dorian | 96 | 1:53 | 330750 / 4630500 |
-|  4 | The Quartermaster | Shop | G ionian | 108 | 1:40 | 294000 / 4116000 |
-|  5 | Camp at Dusk | Base camp | E lydian | 84 | 2:06 | 378000 / 5197500 |
-|  6 | The Vineyard Slopes (Player Phase) | Player phase map | A ionian | 112 | 1:36 | 283500 / 3969000 |
-|  7 | The Vineyard Slopes (Enemy Phase) | Enemy phase map | A ionian | 112 | 1:36 | 283500 / 3969000 |
-|  8 | The Salt Flats (Player Phase) | Player phase map | D mixolydian | 120 | 1:30 | 264600 / 3704400 |
-|  9 | The Salt Flats (Enemy Phase) | Enemy phase map | D mixolydian | 120 | 1:30 | 264600 / 3704400 |
-| 10 | The Ruined Abbey (Player Phase) | Player phase map | G dorian | 104 | 1:44 | 305308 / 4274307 |
-| 11 | The Ruined Abbey (Enemy Phase) | Enemy phase map | G dorian | 104 | 1:44 | 305308 / 4274307 |
-| 12 | The Turncoat Knight | Boss map | E harmonic minor | 144 | 1:10 | 220500 / 2866500 |
-| 13 | The Scheme | Dialogue | B phrygian | 76 | 2:28 | 417789 / 6127579 |
-| 14 | The Lighthouse Cliffs (Player Phase) | Player phase map | C aeolian | 116 | 1:37 | 273724 / 4014621 |
-| 15 | The Lighthouse Cliffs (Enemy Phase) | Enemy phase map | C aeolian | 116 | 1:37 | 273724 / 4014621 |
-| 16 | The Old Aqueduct (Player Phase) | Player phase map | F dorian | 108 | 1:44 | 294000 / 4312000 |
-| 17 | The Old Aqueduct (Enemy Phase) | Enemy phase map | F dorian | 108 | 1:44 | 294000 / 4312000 |
-| 18 | The Quarry (Player Phase) | Player phase map | D aeolian | 124 | 1:27 | 256065 / 3584903 |
-| 19 | The Quarry (Enemy Phase) | Enemy phase map | D aeolian | 124 | 1:27 | 256065 / 3584903 |
-| 20 | Betrayal | Dialogue | F# aeolian | 72 | 2:37 | 441000 / 6468000 |
-| 21 | The Black Marshal | Boss map | A harmonic minor | 146 | 1:09 | 217479 / 2827233 |
-| 22 | The Market Square (Player Phase) | Player phase map | E mixolydian | 128 | 1:28 | 248063 / 3638250 |
-| 23 | The Market Square (Enemy Phase) | Enemy phase map | E mixolydian | 128 | 1:28 | 248063 / 3638250 |
-| 24 | The Palace Gardens (Player Phase) | Player phase map | B dorian | 100 | 1:53 | 317520 / 4656960 |
-| 25 | The Palace Gardens (Enemy Phase) | Enemy phase map | B dorian | 100 | 1:53 | 317520 / 4656960 |
-| 26 | The Burning Docks (Player Phase) | Player phase map | C# phrygian | 132 | 1:22 | 240545 / 3367637 |
-| 27 | The Burning Docks (Enemy Phase) | Enemy phase map | C# phrygian | 132 | 1:22 | 240545 / 3367637 |
-| 28 | Grief | Dialogue | D aeolian | 66 | 2:51 | 481091 / 7056000 |
-| 29 | The Outer Keep (Player Phase) | Player phase map | G harmonic minor | 120 | 1:34 | 264600 / 3880800 |
-| 30 | The Outer Keep (Enemy Phase) | Enemy phase map | G harmonic minor | 120 | 1:34 | 264600 / 3880800 |
-| 31 | The Battlements (Player Phase) | Player phase map | F aeolian | 136 | 1:16 | 233471 / 3112941 |
-| 32 | The Battlements (Enemy Phase) | Enemy phase map | F aeolian | 136 | 1:16 | 233471 / 3112941 |
-| 33 | Resolve | Dialogue | F ionian | 84 | 2:14 | 378000 / 5544000 |
-| 34 | The Usurper | Final boss map | D harmonic minor | 152 | 1:06 | 208895 / 2715631 |
-| 35 | A New Dawn | Ending | D ionian | 88 | 2:08 | 360818 / 5292000 |
-| 36 | Roll Call | Credits | G mixolydian | 100 | 1:41 | 317520 / 4127760 |
-| 37 | Chapter Title | Chapter title | C ionian | 100 | 0:16 | one-shot |
-| 38 | Player Phase | Player phase | A ionian | 120 | 0:14 | one-shot |
-| 39 | Enemy Phase | Enemy phase | E aeolian | 120 | 0:12 | one-shot |
-| 40 | Chapter Clear | Chapter clear | D ionian | 112 | 0:14 | one-shot |
-| 41 | Defeat | Defeat stinger | D aeolian | 66 | 0:21 | one-shot |
-| 42 | Level Up | Level up | F ionian | 120 | 0:15 | one-shot |
-| 43 | Class Change | Class change | G lydian | 108 | 0:18 | one-shot |
-| 44 | A Unit Falls | Unit lost | B aeolian | 60 | 0:23 | one-shot |
-
-## The theme family
-
-Everything here grows from **8 themes written in code**, one seed and seven cells beside it:
-`vanguard` takes a step back, flings a fourth forward and comes two steps home: the company that marches first, on every track.
-`command` climbs two thirds, each checked by a step: the title, preparations, the quartermaster, the credits and the chapter cues.
-`road` walks up and keeps going: the Lowland Campaign.
-`stone` drops a long note and climbs back: the Highlands.
-`crownfall` falls in four even notes: the Burning Capital and the Usurper's Keep.
-`foe` drops a fourth in quick notes: the enemy commanders, in every boss map and the enemy phase cue.
-`oath` lifts a held note and settles: camp, grief, resolve, the ending, the class change and a fallen unit.
-`scheme` takes a short step and a long fall, twice: the scheme and the betrayal.
-Every track states at least one of them — in its original form, inverted, backwards, widened or
-compressed.
-
-| id | Theme | Built from | Role |
-| --- | --- | --- | --- |
-| `vanguard` | The Vanguard | the vanguard: down a step, up a fourth, down a step, down a step; ends where it began | The company that marches first: a step back, a fourth flung forward, and two steps home. Stated in its own shape in every track, from the title to the last cue. |
-| `command` | The Command | the command: up a third, down a step, up a third, down a step; ends a third up | Orders given at the map table: two climbing thirds, each checked by a step. The title, preparations, the quartermaster, the credits and the chapter cues. |
-| `road` | The Road | the road: up a step, up a step, up a third, down a step; ends a fourth up | The Lowland Campaign: vineyards and salt flats, a line that walks up and keeps going. |
-| `stone` | The Stone | the stone: down a third, down a step, up a fourth, down a step; ends a step down | The Highlands: cliffs, an aqueduct and a quarry, a long note dropped and a climb back. |
-| `crownfall` | The Crownfall | the crownfall: down a step, down a third, down a step, up a third; ends a third down | The Burning Capital and the Usurper's Keep: an even fall of four equal notes, then a third back up. |
-| `foe` | The Foe | the foe: down a fourth, up a step, up a step, down a third; ends a fourth down | The enemy commanders: a fourth dropped in quick notes. Every boss map and the enemy phase cue. |
-| `oath` | The Oath | the oath: up a third, down a step, down a step, up a step; ends a step up | What the company swore: a held note lifted a third and settling. Camp, grief, resolve, the ending, the class change and a fallen unit. |
-| `scheme` | The Scheme | the scheme: up a step, down a third, up a step, down a third; ends a third down | The plot behind the war: a short step and a long fall, twice. The scheme and the betrayal. |
-
-## Why the loops actually loop
-
-A track that is **cut** at a bar line rather than **written** to repeat drops the decay of its last bar.
-Even with a sample-perfect loop point, if the music has any reverb or natural decay you hear the seam,
-because the tail is missing.
-
-Two things were done about that:
-
-1. **Composed to loop.** The final bar is written to sound *into* the loop point. On all 36 loops the last
-   chord is the chord the loop restarts on.
-2. **Rendered to loop.** Each track is rendered *past* its loop end, and that decay tail is summed
-   back over the head of the loop. The reverb carries across the join instead of being cut at it.
-
-## Engine notes
-
-**RPG Maker MV / MZ** — copy the `.ogg` files into `audio/bgm/`. The loop tags are read
-automatically; no plugin and no configuration. Stingers belong in `audio/me/` (victory, defeat)
-or `audio/se/`.
-
-**Godot 4** — select the `.ogg`, and in the Import dock tick **Loop** and set **Loop Offset** to the
-LOOPSTART figure above divided by 44100 (Godot counts in seconds), then press **Reimport**. Each file
-ends exactly at its loop end, so there is no loop-end field to fill.
-
-**Unity** — set the clip to *Streaming* for the long tracks and *Decompress On Load* for the
-stingers. Unity has no native loop-point field, so either trim to the loop region or use the
-sample values above with a scripted `AudioSource.timeSamples` jump.
-
-**GameMaker** — drop the `.ogg` in as an audio asset. Use the LOOPSTART value with
-`audio_sound_loop_start()` (GameMaker counts in seconds; divide by 44100).
-
-**Anything else** — the `.mid` files are plain Standard MIDI Format 1 and will open in any DAW
-or tracker.
-
-## How this was verified
-
-No claim here is decorative. The pack ships with the reports that produced these numbers.
-
-| | |
+| Field | Meaning |
 | --- | --- |
-| Theory checks | **784 passed, 0 failed** across 44 tracks |
-| Audio checks | **504 passed, 0 failed** |
-| Distinct keys | 28 |
-| Tempo range | 60–152 BPM |
-| Instrument palette | 26 instruments across the whole album |
-| Slots covered | 44 |
-| Theme statements | 3354 across the album |
-| Development forms | prime, inversion, contraction, head, retrogradeInversion, retrograde, expansion |
+| Name | Also decides the banner: the same name always flies the same arms. |
+| Role | foot, pike, archer, horse or mage. |
+| Soldiers | 1 to 99,999. |
+| Soldiers from/to variable | If set, the count is **read** from this variable when the battle starts and the **survivors are written back** when it ends (those who fled come home). |
+| Strength | 1 = ordinary troops. 1.5 = veterans. 0.5 = levies. (0.25 to 4) |
 
-Every track was checked for key discipline, resolving harmony, voice-leading (no parallel fifths or
-octaves between the outer voices), grid alignment, playable instrument ranges, melodic singability,
-a varying density curve, and loop-seam continuity. The audio was checked for silence, clipping,
-headroom, loudness, and that the loop tags in the **shipped bytes** match the composed loop.
+Up to 240 figures a side are drawn. A bigger army is carried at several soldiers per figure, and every number you read
+back is still in soldiers.
 
-⚠️ **What those numbers are not.** They establish that the music is *technically sound* — correctly
-written, correctly rendered, correctly tagged. They are not a claim about taste, and no amount of
-them can be. Judge that yourself from the **free four-track preview** — **The Outer Keep (Enemy Phase)**, **The Outer Keep (Player Phase)**, **The Usurper** and **The War Map**,
-complete tracks with their `.mid` sources, downloadable without paying
-from the same itch page you got this from: <https://csaf.itch.io/vanguard>
+## Plugin parameters (Vanguard.js)
 
-This record is sold on its pairs: 11 battle maps in a player phase and an enemy phase version that share every note of the player phase. The four
-free tracks are "The Outer Keep (Enemy Phase)" and "The Outer Keep (Player Phase)" (one whole pair: open both .mid files and compare the lead, pad,
-bass and counter parts), "The Usurper" (the final boss map) and "The War Map" (the world map).
+| Parameter | Default | Meaning |
+| --- | --- | --- |
+| Your army's name | Your Host | Shown in the HUD and the war record. |
+| Your army's colour | blank | A #hex colour for your soldiers' tunics. Blank = royal blue. |
+| Enemy colour | blank | A #hex colour for the enemy's tunics. Blank = crimson. |
+| Default field | meadow | Used when a battle's Field is (default). |
+| Time limit (seconds) | 150 | Battle time, not counting pauses. When it runs out the stronger army holds the field (15% ahead), or neither does. |
+| Open paused | ON | The battle opens paused so the player can give the first orders. |
+| Enemy commander: frames between decisions | 45 | How often the enemy commander re-reads the field and gives new orders (45 = three quarters of a second). |
+| Sounds | Horn, Decision2, Blow3, Bow1, Fire1, Horse | Horn at the start, an order given, clash of arms, volley, spell burst, cavalry charge (RTP sound effects). Blank = silent. Selecting, pausing, a refused order and the start of the fight play your project's own system sounds (Database, System 1: Cursor, Buzzer, Battle Start), never a fixed file. |
+| Music | Victory1, Defeat1, Battle2 | Victory and defeat music, and the battle music (the map's music comes back afterwards). Blank = none / keep the current music. |
 
-## Licence
+## The orders
 
-Royalty-free for commercial and non-commercial games. See `LICENSE.txt` for the exact terms.
+| Order | What the regiment does |
+| --- | --- |
+| Hold | Stands and fights. After half a second in place, a regiment that holds takes 15% less from the front; pikes that hold take far less from horse. |
+| Advance | Marches straight at the enemy's side of the field. |
+| March | Goes to a point (right-click the ground) and faces the enemy. Several regiments marching keep their places relative to one another. |
+| Charge | Closes with one enemy regiment. The first blow of a charge lands hard: horse x1.6, but x0.5 into the face of pikes; any other regiment x1.25. |
+| Volley | Bows and spells only: every shot on one regiment, tighter, x1.25 damage and more than twice the shock of shots at will. |
+| Wheel | Turns in place to face a regiment (pikes against horse). |
+| Fall back | An orderly withdrawal toward your own edge, facing the enemy. |
 
----
+## Flanks, morale and rout
 
-*Core Systems Asset Factory*
+- **Where a blow lands matters.** A blow into a regiment's flank does x1.5 damage and four times the shock of a blow to
+  its front; into its rear, x2 and more than six times the shock.
+- **Morale.** A regiment's nerve starts between 90 and 110. Losses, blows and shots wear it down. Below 40 it **wavers**
+  (the word appears over it) and strikes at 85%. Out of the fighting for a second and a half its nerve comes back, twice
+  as fast while it holds or falls back, and from 48 it **rallies**. At 15 or below it is **broken**: it routs for its own
+  edge of the field, and every regiment of its own side within 150 pixels (the field is 816 wide) is shaken by it.
+- **Who beats whom:** pikes stop horse; horse runs down archers and mages; foot cut down archers and mages who let them
+  close; archers and mages kill from range.
+- Words over the field say what is happening to a regiment (FLANKED, WAVERING, BROKEN, RALLIED, CHARGE), drawn in a light
+  shade of that regiment's own tunic colour, so a word over your regiments is in your colour and one over theirs in theirs.
+- Your regiments' orders are drawn on the field: a line from the regiment to where it is marching (pale), the regiment it
+  is charging (red), volleying (gold) or wheeling to face (blue). The selected regiment's line is the bright one, and the
+  order it is carrying out is lit on the bar at the bottom.
 
+## How much the orders matter
 
----
+Measured with the shipped rules (our build tests re-run these on every build): your default army against the default
+enemy of the same make-up, driven by the enemy commander, 100 seeded battles for each line, then again on a second 100.
 
-## Support
+| How your army is commanded | Result |
+| --- | --- |
+| No orders at all | won 0 of 100 (0 on a second 100) |
+| A plain plan: hold the line, volley the nearest enemy in range (one already in melee first), and send the horse at an enemy locked in melee once its ride is clear | won 30 of 100 (31 on a second 100) |
+| The enemy commander's own rules in your seat | won 52 of 100 (58 on a second 100) |
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Every regiment starts on Hold, so an army given no orders is a line that holds and waits, and it is beaten every time.
+The plain plan adds only volleys and one well timed horse charge, and wins about a third of the time; the enemy
+commander's own rules, which keep moving and answering, win about half, so the enemy commander is a fair match for
+itself. These are the rules playing each other, not people playing.
+
+## Controls
+
+- **Mouse / touch:** click a regiment (or its card along the top) to select it; drag a box to select several. With a
+  selection, right-click (or click) an enemy regiment to attack it, or the ground to march there. The bar at the bottom
+  gives the other orders.
+- **Keyboard / pad:** Left/Right choose a regiment, Up/Down choose an order on the bar, Q/W (LB/RB) choose the enemy to
+  attack, OK gives the order. The bar holds Hold, Advance, Charge, Volley, Wheel and Fall back; March to a point and
+  selecting several regiments at once need a mouse or touch.
+- **Pause and resume:** Esc or X on a keyboard, B on a pad. Orders can be given while paused.
+- **Speed up three times:** hold Shift on a keyboard, X on a pad.
+- OK or a click on the war record: back to the map.
+
+## Script calls
+
+- `Vanguard.battle({...})`: start a battle from a Script command, with any of the command's arguments. An army may be a
+  struct list, a plain array of `{name, role, count}`, or a compact line `role:count:Name`, regiments separated by
+  commas (underscores in a name are spaces), e.g.
+  `Vanguard.battle({ seed: 7, enemyName: 'The Red Host', enemyArmy: 'foot:50:Raiders,pike:30:Spears,horse:20:Riders' })`.
+- `Vanguard.lastResult()`: the last battle: `{winner, seconds, sides, regiments, orders, flankHits}` (winner 0 = the
+  player's army, 1 = the enemy, -1 = neither). Saved with the game.
+- `Vanguard.isOpen()`: true while a battle is on screen.
+
+## What it touches
+
+- Your project files: never. It adds one scene (`Scene_Vanguard`) and one plugin command, and patches no engine method.
+- Your save files: one small record (`$gameSystem._csafVanguard`, versioned), created the first time a battle is fought.
+  A save made before the plugin was installed loads as before.
+- Frame cost: with 480 soldiers on the field in watch mode (the enemy commander's rules giving both armies their orders,
+  so the cards and the command bar are hidden), the whole battle is drawn in about four draw calls a frame, and the
+  battle reads no pixels while it runs (both measured in MZ's own runtime).
+- Type: every word is set in Palatino Linotype or Book Antiqua, falling back to Georgia or the system serif where
+  neither is installed (most Android and Linux players), so text there looks a little different from the store images.
+
+## Compatibility
+
+Vanguard replaces nothing: it adds its own scene and draws everything in it itself, so plugins that restyle MZ's windows,
+battles or menus do not reach it and it does not reach them. It opens from any event and returns to the same map, like
+the shop or the menu. Tested in RPG Maker MZ's own runtime (the `rmmz_*.js` scripts), in a new project, from the
+shipped download. It has not been tested with every third-party plugin; if one clashes, tell us on the store page.
+RPG Maker MZ only.
+
+## Written with AI assistance
+
+The code, the store images and the cover were produced with AI assistance. So were the words the battle shows your
+players: the order names and control hints, FLANKED, WAVERING, BROKEN, RALLIED and CHARGE, the call to arms, and the
+war record's headings and its lines (for example "Black Pikes broke").
