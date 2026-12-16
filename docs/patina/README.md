@@ -1,12 +1,12 @@
-# Patina — Every Item Shows What It Has Been Through — Documentation
+# Patina — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Patina — Every Item Shows What It Has Been Through  
+**Product:** Patina  
 **Engine:** RPG Maker MZ  
-**Store page:** https://csaf.itch.io/patina  
-**Docs published:** 2026-11-05
+**Store page:** https://csaf.itch.io/mz-plugin-library  
+**Docs published:** 2026-12-16
 
 
 ---
@@ -31,7 +31,7 @@ into the **picture**.
 * **20 gear forms** — arming sword, falchion, dagger, war axe, warhammer,
   flanged mace, spear, hunting bow, crossbow, kite shield, buckler, great helm,
   mail coif, cuirass, gauntlet, greave, signet ring, amulet, brooch, war belt.
-* **11 materials, each with its OWN decay mode** — iron and steel rust from
+* **11 materials across 8 decay modes** — iron and steel rust from
   their rivets, bronze and copper grow verdigris out of seams, silver tarnishes
   across its flats, gold does not corrode at all and instead abrades on the high
   points, leather cracks, wood splits, linen frays, bone and horn chip.
@@ -71,8 +71,9 @@ produces when you drag the folder in.
 
 ## Compatibility
 
-Tested against a stock RPG Maker MZ project (`v1.8.0` runtime layout), with the
-plugins loaded in **alphabetical** order, which is the worst case.
+Tested against a stock RPG Maker MZ project (`v1.10.0` runtime), installed from
+this zip, with the plugins loaded in **alphabetical** order, which is the worst
+case, and in reverse order.
 
 * Patches nothing. Patina adds a scene and reads your database; it does not
   extend, wrap or replace any core engine method.
@@ -88,9 +89,21 @@ plugins loaded in **alphabetical** order, which is the worst case.
 Three sources, most specific first.
 
 **1. A variable block** — set `Condition variable base` in `PatinaBind` to a
-variable id `N`. Patina then reads variable `N + itemId` as a 0–100 value. This
+variable id `N`. Patina then reads variable `N + itemId` as a 1–100 value. This
 is how you drive Patina from a durability plugin you already own: point both at
 the same block. Neither plugin needs to know about the other.
+
+MZ starts every variable at 0, so Patina reads **0 as "not set"** and falls
+through to the notetag, then the default. To show an item as Ruined from a
+variable, write 1 (anything from 1 to 10 reads as Ruined).
+
+Two things to know about the block:
+
+* **Reserve it in the database.** MZ ignores a variable id beyond the count set
+  in the Variables tab, so with `N` = 20 and weapons up to id 50, the project
+  needs at least 70 variables.
+* **Weapons and armour share it.** Weapon 3 and armour 3 both read variable
+  `N + 3`. If both need their own value, use the notetag for one of them.
 
 **2. A notetag** on the weapon or armour:
 
@@ -100,7 +113,8 @@ the same block. Neither plugin needs to know about the other.
 ```
 
 The tag name is a plugin parameter, so set it to whatever your existing system
-already writes.
+already writes. The current value is clamped to the max (`<durability:150/100>`
+reads as pristine); a tag with a max of 0, or no digits, is ignored.
 
 **3. The `Default condition` parameter**, for everything else.
 
@@ -116,9 +130,11 @@ SceneManager.push(Scene_Patina);
 
 Up/Down move, Page Up/Page Down jump, Cancel closes.
 
-By default it lists what the party is actually carrying. Turn
-`Only show carried gear` OFF to list the whole database, which is useful while
-you are authoring.
+By default it lists what the party is actually carrying: everything the members
+have equipped, then the weapons and armour in the bag, each database row once.
+If the party carries no gear at all, it lists the whole database instead. Turn
+`Only show carried gear` OFF to always list the whole database, which is useful
+while you are authoring.
 
 ---
 
@@ -174,7 +190,21 @@ to that table. Everything is commented and nothing is minified.
 
 ---
 
+## Version history
+
+* **1.0.1** — the Armoury lists equipped gear as well as the bag (a new game used
+  to list the whole database, because stock actors start equipped with an empty
+  bag); a durability tag name containing a character such as `(` no longer
+  throws; this Readme now states the 0-means-not-set rule, that the variable
+  block must be reserved and is shared by weapons and armour, and the tested
+  runtime.
+* **1.0.0** — first release.
+
+---
+
 © Core Systems Asset Factory. See `LICENSE.txt`.
+
+More packs, guides and free tools: https://csassetfactory.com/
 
 
 ---
