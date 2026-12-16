@@ -1,0 +1,77 @@
+{
+  "title": "Nightrun: 123 Street Racing and Police Pursuit Sound Effects",
+  "slug": "nightrun-street-racing-and-police-pursuit-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/nightrun-street-racing-and-police-pursuit-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "123 sounds: nitro, drifts, traffic, pass bys, the drag strip, heat levels and the chase.",
+  "tags": [
+    "sound-effects",
+    "game-audio",
+    "racing",
+    "cars",
+    "police",
+    "street-racing",
+    "drift",
+    "arcade",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 449,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "sfx-pit-lane-racing",
+      "name": "Pit Lane",
+      "what": "circuit racing",
+      "key": "Pit Lane",
+      "url": "https://csaf.itch.io/pit-lane-racing-sound-effects"
+    },
+    {
+      "id": "sfx-precinct-police-patrol-arrest-and-station-sound-effects",
+      "name": "Precinct",
+      "what": "police patrol",
+      "key": "Precinct",
+      "url": "https://csaf.itch.io/precinct-police-patrol-arrest-and-station-sound-effects"
+    },
+    {
+      "id": "sfx-garage-car-mechanic-workshop-sound-effects",
+      "name": "Garage",
+      "what": "the car workshop",
+      "key": "Garage",
+      "url": "https://csaf.itch.io/garage-car-mechanic-sound-effects"
+    },
+    {
+      "id": "sfx-slipstream-arcade-racing-sound-effects-in-three-packs-kart-racer-items-and-drifts-anti-grav-racer-powerboat-and-jet-ski",
+      "name": "Slipstream",
+      "what": "arcade racing",
+      "key": "Slipstream",
+      "url": "https://csaf.itch.io/slipstream-arcade-racing-sound-effects"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Nightrun is 123 royalty free street racing and police pursuit sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 17 seamless loops. Use them in commercial games, with no credit required.</p>\n<p><img src=\"{{IMG:shot_3_every_ladder_climbs_in_order.png}}\" alt=\"Nine ladders, every rung drawn from the shipped files, each climbing in order\"></p>\n<p>Nine escalating systems each ship as a ladder that climbs in order. Nine more ship a start, a loop and a stop. A grid of six pass bys covers three cars at two distances.</p>\n<h3>Nitro and the street car</h3>\n<p>Nitro armed, purged, hit, burning, running out and dry, with a refill gauge climbing to full. Launch control on the two step limiter, a burnout, exhaust crackle at three intensities, backfires, compressor flutter, and shifts that land perfect, good, early or late.</p>\n<p>It has no idle to redline engine layers to drive from the throttle.</p>\n<h3>Drifts, traffic and the pass bys</h3>\n<p>The handbrake, a drift held at three angles, and a drift chain of six rungs that banks or breaks on a wall tap. Near misses at three distances, horns, a truck's air horn and swerves.</p>\n<p><img src=\"{{IMG:shot_4_every_system_every_state.png}}\" alt=\"Nine systems, every state in order, drawn from the shipped files\"></p>\n<h3>The drag strip and the chase</h3>\n<p>The staging beams, the tree's three ambers and the green, a red light foul, the trap and the win light. The pursuit through five heat levels, units joining, a roadblock, the spike strip and the flat, the evade meter and the search, to escaped, busted, a takedown or wrecked. The helicopter overhead.</p>\n<h3>The meet and the beds</h3>\n<p>The underglow, hydraulic hops at three heights, a vinyl wrap, the spray can and a dyno pull. Six night beds: the highway, downtown, a tunnel, the docks, a mountain pass and a rain slick street.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both, per engine import notes. The middle 80 percent of files sit within 0.7 dB of each other. Never resell, give away or upload the sounds as sounds (LICENSE.txt). Synthesised in code that AI tools wrote; the same code draws the store charts and the cover. No samples, recordings, generative audio, voices, radio chatter or music.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/nightrun-street-racing-and-police-pursuit-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 12 of the 123 sounds, unaltered: nitro, two pass bys, the heat ladder, escaped and busted.</p>\n<h3>Already own one of our packs?</h3>\n<p>We compared 53 roles this pack shares with <a href=\"https://csaf.itch.io/pit-lane-racing-sound-effects\">Pit Lane</a> (circuit racing), <a href=\"https://csaf.itch.io/precinct-police-patrol-arrest-and-station-sound-effects\">Precinct</a> (police patrol), <a href=\"https://csaf.itch.io/garage-car-mechanic-sound-effects\">Garage</a> (the car workshop) and <a href=\"https://csaf.itch.io/slipstream-arcade-racing-sound-effects\">Slipstream</a> (arcade racing), file against file: each pair measures apart in brightness or length (with a loop, brightness alone).</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_3_every_ladder_climbs_in_order.png",
+    "shot_4_every_system_every_state.png"
+  ],
+  "builtFrom": {
+    "sounds": 123,
+    "loops": 17,
+    "demo": 12,
+    "checks": 1135,
+    "roles": 53,
+    "gridCells": 6
+  }
+}
