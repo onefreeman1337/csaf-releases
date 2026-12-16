@@ -1,0 +1,64 @@
+{
+  "title": "Repose: 149 Morgue, Funeral and Crematorium Sound Effects",
+  "slug": "repose-morgue-funeral-home-and-crematorium-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/repose-morgue-funeral-home-and-crematorium-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "149 sounds: the cold room, the prep room, the retort, the hearse and the night shift.",
+  "tags": [
+    "sound-effects",
+    "game-audio",
+    "horror",
+    "survival-horror",
+    "creepy",
+    "dark",
+    "ambience",
+    "funeral",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 449,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "sfx-triage-hospital-and-medical-horror-sound-effects",
+      "name": "Triage",
+      "what": "hospital horror",
+      "key": "Triage",
+      "url": "https://csaf.itch.io/triage-hospital-and-medical-horror-sound-effects"
+    },
+    {
+      "id": "sfx-black-bell-plague-town-sound-effects",
+      "name": "Black Bell",
+      "what": "a plague town",
+      "key": "Black Bell",
+      "url": "https://csaf.itch.io/black-bell-plague-town-sound-effects"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Repose is 149 royalty free morgue, funeral home and crematorium sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 31 seamless loops. Use them in commercial games, with no credit required.</p>\n<p><img src=\"{{IMG:shot_2_every_sound_and_its_horror_twin.png}}\" alt=\"14 mortuary sounds beside their horror twins, drawn from the shipped files on one time axis\"></p>\n<p>For a morgue level, a funeral home map or a mortician sim. Fourteen everyday sounds each ship with a horror twin, every pair measured apart, and ten machines and fittings ship 34 states, eight with running loops.</p>\n<h3>The cold room and the body</h3>\n<p>The walk in cooler, the steel chamber doors and latches, body trays rolled out and in, empty and loaded, the tray lifter, the compressor and a temperature alarm. A body bag unzipped and zipped at three speeds, the toe tag, the sheet, the transfer board, the scale and the personal effects.</p>\n<h3>The prep room and the crematorium</h3>\n<p>The tilting table and its drain, the faucet and hose, instruments on steel, and an embalming pump at low, medium and high pressure. The retort door, the casket charged in, the burner from preheat to full fire and cooling, the hearth rake, the ash pan, the cremains processor and the urn.</p>\n<p><img src=\"{{IMG:shot_4_start_run_stop.png}}\" alt=\"Ten machines and fittings, every state in order, drawn from the shipped files\"></p>\n<h3>The funeral home, the graveside and the hearse</h3>\n<p>Casket lids in wood and metal, the church truck on carpet and tile at three speeds, the chapel doors, a pew and a candle. The lowering device, the vault lid and earth on the lid. The hearse deck rollers and the removal cot.</p>\n<h3>The night shift gone wrong</h3>\n<p>A chamber door opening by itself, knocking from inside, a body bag unzipping from inside, a church truck rolling alone, a power cut and something dragged. Six place beds.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both, per engine import notes. The middle 80 percent of files sit within 1.13 dB of each other. Never resell the sounds themselves (LICENSE.txt). Synthesised in code: no samples, recordings or generative audio. AI tools wrote that code, which also draws the store charts, and made the cover. No voices, no music.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/repose-morgue-funeral-home-and-crematorium-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 14 of the 149 sounds, unaltered: the chamber door and its twin, the retort at all three firings, the compressor from start to failure, the church truck rolling alone and four more.</p>\n<h3>Already own one of our packs?</h3>\n<p>We compared 35 roles this pack shares with <a href=\"https://csaf.itch.io/triage-hospital-and-medical-horror-sound-effects\">Triage</a> (hospital horror), <a href=\"https://csaf.itch.io/black-bell-plague-town-sound-effects\">Black Bell</a> (a plague town) and Dread, file against file: every one differs.</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_every_sound_and_its_horror_twin.png",
+    "shot_4_start_run_stop.png"
+  ],
+  "builtFrom": {
+    "sounds": 149,
+    "loops": 31,
+    "demo": 14,
+    "checks": 1383,
+    "roles": 35,
+    "linkedSiblingRoles": 32,
+    "gridCells": 29
+  }
+}
