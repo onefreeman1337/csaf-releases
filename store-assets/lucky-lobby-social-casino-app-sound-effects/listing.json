@@ -1,0 +1,97 @@
+{
+  "title": "Lucky Lobby: 196 Social Casino App Sound Effects",
+  "slug": "lucky-lobby-social-casino-app-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/lucky-lobby-social-casino-app-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "196 social casino app sounds: coins, count ups, big win tiers, rewards. No reel spins.",
+  "tags": [
+    "sound-effects",
+    "game-audio",
+    "casino",
+    "level-up",
+    "mobile",
+    "coins",
+    "ui",
+    "rewards",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 450,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "sfx-reelhouse-slot-machine",
+      "name": "Reelhouse",
+      "what": "the slot machine itself",
+      "keys": [
+        "Reelhouse"
+      ],
+      "url": "https://csaf.itch.io/reelhouse-slot-machine-sound-effects"
+    },
+    {
+      "id": "sfx-lucky-draw-scratch-cards-prize-wheels-lottery-and-bingo",
+      "name": "Lucky Draw",
+      "what": "prize wheels and scratch cards",
+      "keys": [
+        "Lucky Draw"
+      ],
+      "url": "https://csaf.itch.io/lucky-draw-scratch-card-and-lottery-sound-effects"
+    },
+    {
+      "id": "clicker-feedback-ladders",
+      "name": "Tally",
+      "what": "clicker feedback",
+      "keys": [
+        "Tally"
+      ],
+      "url": "https://csaf.itch.io/tally-clicker-feedback"
+    },
+    {
+      "id": "sfx-treasury-coin-hoard-and-market-sound-effects-in-three-packs",
+      "name": "Treasury",
+      "what": "coins and treasure",
+      "keys": [
+        "Treasury coin kit",
+        "Treasury hoard kit"
+      ],
+      "url": "https://csaf.itch.io/treasury-coin-money-and-treasure-sound-effects"
+    },
+    {
+      "id": "sfx-interface-kits-ui-sound-effects-matched-to-four-ui-looks-glass-paper-bubble-phone",
+      "name": "Interface Kits",
+      "what": "app interface sounds",
+      "keys": [
+        "Interface Kits, the phone kit",
+        "Interface Kits, the bubble kit"
+      ],
+      "url": "https://csaf.itch.io/interface-kits-ui-sound-effects"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Lucky Lobby is 196 royalty free sound effects for social casino apps, everything but the reels, for Godot, Unity, GameMaker, RPG Maker and any engine. No reel spins, reel stops or levers: Reelhouse, our slot machine pack, has those. Commercial use, no credit required.</p>\n<p><a href=\"{{IMG:shot_2_five_big_win_tiers.png}}\"><img src=\"{{IMG:shot_2_five_big_win_tiers.png}}\" alt=\"The five big win tiers, each an intro, a held coin shower loop and an end tag, drawn from the shipped files\"></a></p>\n<p>Five big win tiers, Big to Legendary, each ship an intro, a coin shower loop to hold while the balance counts up, and an end tag. Sixteen ladders climb in order, from win tiers to notification pings, and 18 files are seamless loops.</p>\n<h3>Coins and the big wins</h3>\n<p>Coins fly to the balance in three sizes, land and get collected; gems and a magnet pull. The count up runs at three speeds and lands three ways. Four jackpots, mini to grand.</p>\n<h3>Features and daily rewards</h3>\n<p>Free spins won, begun, retriggered and summed up, a bonus game, a near miss, a multiplier. Daily stamps, streaks, the daily wheel, an hourly bonus, a gift box.</p>\n<p><a href=\"{{IMG:shot_3_every_ladder_climbs_in_order.png}}\"><img src=\"{{IMG:shot_3_every_ladder_climbs_in_order.png}}\" alt=\"Sixteen ladders, every rung drawn from the shipped files, each climbing in order\"></a></p>\n<h3>Levels, VIP and the piggy bank</h3>\n<p>XP ticks and the filling bar, level ups in three sizes, a slot unlocked. Six VIP tier ups, bronze to black. The piggy bank fills, shakes and smashes.</p>\n<h3>The store, the album and the lobby</h3>\n<p>Purchases in three sizes, not enough coins, a limited offer and its timer. Card packs, reveals common to legendary, the album completed. Missions, tournament ranks and a podium. Taps, swipes, popups, three pings and three lobby ambience beds: room air, a low hum, distant coins.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both, per engine import notes. LICENSE.txt sets four limits: never sell or share the sounds as sounds, never post the files for download, no content ID, no NFTs. Synthesised in code that AI tools wrote; the same code draws the store charts and the cover. No samples, recordings, generative audio, voices or music, and nothing named after a real casino, app or game.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/lucky-lobby-social-casino-app-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 15 of the 196 sounds, unaltered: a Mega win start to finish, the count up, the card rarity ladder and a few lobby moments.</p>\n<h3>Already own one of our packs?</h3>\n<p>We compared 91 roles this pack shares with <a href=\"https://csaf.itch.io/reelhouse-slot-machine-sound-effects\">Reelhouse</a> (the slot machine itself), <a href=\"https://csaf.itch.io/lucky-draw-scratch-card-and-lottery-sound-effects\">Lucky Draw</a> (prize wheels and scratch cards), <a href=\"https://csaf.itch.io/tally-clicker-feedback\">Tally</a> (clicker feedback), <a href=\"https://csaf.itch.io/treasury-coin-money-and-treasure-sound-effects\">Treasury</a> (coins and treasure) and <a href=\"https://csaf.itch.io/interface-kits-ui-sound-effects\">Interface Kits</a> (app interface sounds), file against file: each pair measures apart in brightness or length (with a loop, brightness alone).</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_five_big_win_tiers.png",
+    "shot_3_every_ladder_climbs_in_order.png"
+  ],
+  "builtFrom": {
+    "sounds": 196,
+    "loops": 18,
+    "demo": 15,
+    "checks": 1792,
+    "roles": 91,
+    "ladders": 16,
+    "systems": 9
+  }
+}
