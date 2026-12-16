@@ -65,13 +65,13 @@ Copy `models/` (and `godot/`, `shaders/` for Godot) into your project.
 | `sw_serpent_staff` | Serpent Staff | staff | 2 | 316 | 128 px | grip, grip_off, cast |
 | `sw_brazier_staff` | Brazier Staff | staff | 2 | 122 | 128 px | grip, grip_off, cast |
 | `sw_eye_staff` | Watcher Eye Staff | staff | 2 | 256 | 128 px | grip, grip_off, cast |
-| `sw_star_staff` | Starcaller Staff | staff | 2 | 132 | 128 px | grip, grip_off, cast |
+| `sw_star_staff` | Starcaller Staff | staff | 2 | 152 | 128 px | grip, grip_off, cast |
 | `sw_feather_staff` | Feather Totem Staff | staff | 2 | 276 | 128 px | grip, grip_off, cast |
 | `sw_scrying_orb` | Scrying Orb | orb | 1 | 210 | 128 px | grip, cast |
 | `sw_focus_crystal` | Focus Crystal | orb | 1 | 114 | 128 px | grip, cast |
 | `sw_rune_stone` | Rune Stone | orb | 1 | 62 | 128 px | grip, cast |
 | `sw_star_shard` | Star Shard | orb | 1 | 78 | 128 px | grip, cast |
-| `sw_eye_orb` | Eye of the Deep | orb | 1 | 234 | 128 px | grip, cast |
+| `sw_eye_orb` | Eye of the Deep | orb | 1 | 186 | 128 px | grip, cast |
 | `sw_hourglass_focus` | Hourglass Focus | orb | 1 | 252 | 128 px | grip, cast |
 | `sw_grimoire` | Black Grimoire | tome | 1 | 128 | 128 px | grip, cast |
 | `sw_chained_tome` | Chained Tome | tome | 1 | 276 | 128 px | grip, cast |
