@@ -2,7 +2,7 @@
 
 > Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1122 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-18T05:49:46.936Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-18T06:48:12.070Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -1308,14 +1308,6 @@ Want the whole family? Hearthhands Portraits is 38 pixel art dialogue portraits 
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Hearthhands Side: Town, Keep and Road, Medieval Side Scroller Sprites
-
-Store: https://csaf.itch.io/hearthhands-side-town-keep-road · Our page: https://csassetfactory.com/sprite-packs/hearthhands-side-town-keep-road/ · Paid
-
-Want the whole family? 29 medieval townsfolk sprites for side-scrolling games.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Holdout 01: 10 Wasteland Settler NPC Sprites at Work
 
 Store: https://csaf.itch.io/holdout-01-settlers-at-work · Our page: https://csassetfactory.com/sprite-packs/holdout-01-settlers-at-work/ · Paid
@@ -1497,6 +1489,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/orbital-01-station-crew-at-work · Our page: https://csassetfactory.com/sprite-packs/orbital-01-station-crew-at-work/ · Paid · Engines: Godot
 
 Want the whole set? Orbital 01 is 10 sci-fi space station crew NPC sprites for RPG Maker MZ, Godot 4 or any engine, each with an idle, a walk and a job loop in four directions.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Paylines 01: 47 Pixel Slot Machine Symbols
+
+Store: https://csaf.itch.io/paylines-01-slot-machine-symbols · Our page: https://csassetfactory.com/sprite-packs/paylines-01-slot-machine-symbols/ · Paid
+
+Want the whole set? Paylines 01 is 47 pixel art slot machine symbols in three themes for Godot 4 or any engine, each with an idle, an 8 frame win and a reel blur.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1780,6 +1780,14 @@ The village on All Hallows' Eve, in homemade costume. Idle and walk in four dire
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
+### Hearthhands Side: Town, Keep and Road
+
+Part of the Library "Sprite Library: 84 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/hearthhands-side-town-keep-road/ · Paid (the Library's store page)
+
+Twenty-nine medieval townsfolk drawn for a side camera. Every one idles, walks and works; four fighters attack, flinch and fall.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
 ### Kithfell Companions: 16 Animal Battlers for RPG Maker MZ
 
 Part of the Library "Sprite Library: 84 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/kithfell-companions-mz-battlers/ · Paid (the Library's store page)
@@ -1815,14 +1823,6 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "Sprite Library: 84 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/sigilcast-01-ember-school/ · Paid (the Library's store page)
 
 47 fire ability and spell icons at 64 and 32 pixels, every pixel inside one 32-colour palette, with a named index.
-
-AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
-
-### Paylines 01: Pixel Slot Machine Symbols in Three Themes with Win Animations and Coin VFX
-
-Part of the Library "Sprite Library: 84 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/paylines-01/ · Paid (the Library's store page)
-
-47 pixel art slot machine symbols in three themes, each with an idle frame, an 8 frame win animation and a reel blur frame, plus 10 coin and win effects and 62 casino icons.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 

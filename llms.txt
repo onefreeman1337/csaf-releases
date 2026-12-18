@@ -89,8 +89,8 @@ Each product page gives the product title, its line, the engines it is made for,
 
 - [Game assets by theme](https://csassetfactory.com/themes/): every theme page below on one page.
 - [Horror game assets](https://csassetfactory.com/horror-game-assets/): 82 products in 10 kinds (30 3D models, 21 sound effects, 9 music, 5 RPG Maker plugins, 4 tilesets, 4 sprites, 3 browser games, 2 games, 2 voice packs, 2 UI kits).
-- [Fantasy game assets](https://csassetfactory.com/fantasy-game-assets/): 162 products in 13 kinds (28 music, 27 sprites, 21 sound effects, 18 tilesets, 15 RPG Maker plugins, 13 games, 13 3D models, 9 voice packs, 6 UI kits, 5 Godot addons, 4 Unity tools, 2 browser games, 1 GameMaker assets).
-- [Medieval game assets](https://csassetfactory.com/medieval-game-assets/): 77 products in 12 kinds (17 tilesets, 11 3D models, 10 RPG Maker plugins, 9 sprites, 7 music, 6 sound effects, 5 browser games, 4 games, 2 Unity tools, 2 voice packs, 2 UI kits, 2 Godot addons).
+- [Fantasy game assets](https://csassetfactory.com/fantasy-game-assets/): 161 products in 13 kinds (28 music, 26 sprites, 21 sound effects, 18 tilesets, 15 RPG Maker plugins, 13 games, 13 3D models, 9 voice packs, 6 UI kits, 5 Godot addons, 4 Unity tools, 2 browser games, 1 GameMaker assets).
+- [Medieval game assets](https://csassetfactory.com/medieval-game-assets/): 76 products in 12 kinds (17 tilesets, 11 3D models, 10 RPG Maker plugins, 8 sprites, 7 music, 6 sound effects, 5 browser games, 4 games, 2 Unity tools, 2 voice packs, 2 UI kits, 2 Godot addons).
 - [Sci fi game assets](https://csassetfactory.com/sci-fi-game-assets/): 34 products in 9 kinds (11 sound effects, 10 3D models, 4 sprites, 2 tilesets, 2 voice packs, 2 UI kits, 1 music, 1 games, 1 browser games).
 - [Space game assets](https://csassetfactory.com/space-game-assets/): 15 products in 7 kinds (5 sound effects, 4 3D models, 2 music, 1 sprites, 1 Unity tools, 1 browser games, 1 voice packs).
 - [Cyberpunk game assets](https://csassetfactory.com/cyberpunk-game-assets/): 10 products in 7 kinds (2 tilesets, 2 sprites, 2 music, 1 sound effects, 1 games, 1 browser games, 1 UI kits).
@@ -109,7 +109,7 @@ Each product page gives the product title, its line, the engines it is made for,
 - [Game Boy assets and games](https://csassetfactory.com/game-boy-assets/): 33 products in 4 kinds (18 games, 10 tilesets, 4 music, 1 UI kits).
 - [PS1 style game assets](https://csassetfactory.com/ps1-style-game-assets/): 72 products in 5 kinds (62 3D models, 6 music, 2 sound effects, 1 games, 1 UI kits).
 - [16x16 pixel art](https://csassetfactory.com/16x16-pixel-art/): 122 products in 2 kinds (121 tilesets, 1 UI kits).
-- [Platformer game assets](https://csassetfactory.com/platformer-game-assets/): 17 products in 6 kinds (6 tilesets, 3 sprites, 3 sound effects, 2 games, 2 browser games, 1 RPG Maker plugins).
+- [Platformer game assets](https://csassetfactory.com/platformer-game-assets/): 16 products in 6 kinds (6 tilesets, 3 sound effects, 2 sprites, 2 games, 2 browser games, 1 RPG Maker plugins).
 - [Top down game assets](https://csassetfactory.com/top-down-game-assets/): 176 products in 6 kinds (93 tilesets, 55 sprites, 15 games, 5 RPG Maker plugins, 5 browser games, 3 Godot addons).
 - [Visual novel assets](https://csassetfactory.com/visual-novel-assets/): 35 products in 5 kinds (24 UI kits, 6 sound effects, 3 music, 1 sprites, 1 voice packs).
 - [Cozy game assets](https://csassetfactory.com/cozy-game-assets/): 40 products in 8 kinds (13 browser games, 10 sound effects, 5 music, 4 games, 3 RPG Maker plugins, 2 sprites, 2 voice packs, 1 UI kits).
