@@ -2,7 +2,7 @@
 
 > Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1121 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-16T21:13:20.799Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-18T04:45:21.813Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -1906,7 +1906,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 144 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 145 products.
 
 ### Akatsuki — Anime / JRPG Sound Suite
 
@@ -2713,6 +2713,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/slackwater-fishing-sound-effects · Our page: https://csassetfactory.com/sound-effects/slackwater-fishing-sound-effects/ · Paid
 
 Want the whole set? Slackwater is a pack of 129 fishing sound effects for any game engine: the cast, the bite, the fight on the drag and the catch, on 5 different waters.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Slipline: 151 Sports Betting App Sound Effects
+
+Store: https://csaf.itch.io/slipline-sports-betting-app-sound-effects · Our page: https://csassetfactory.com/sound-effects/slipline-sports-betting-app-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole set? Slipline is 151 royalty free sound effects for sports betting and prediction apps, for Godot, Unity, GameMaker, RPG Maker and any engine.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -6378,7 +6386,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Games
 
-Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 65 products.
+Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 64 products.
 
 ### ANATOMIST II: GRAFT, a Game Boy roguelike, free demo in your browser
 
@@ -6697,14 +6705,6 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 Store: https://csaf.itch.io/rose-engine · Our page: https://csassetfactory.com/games/rose-engine/ · Paid · free browser demo on the page
 
 ROSE ENGINE is a Game Boy arcade survival game with endless play: you stay alive inside a rose curve while the lathe cuts it around you. Six dials are free in your browser.
-
-AI disclosure: AI Assisted, Code, Graphics, Text
-
-### SCRUPLE: a Game Boy deduction puzzle, free demo in your browser
-
-Store: https://csaf.itch.io/scruple · Our page: https://csassetfactory.com/games/scruple/ · Paid · free browser demo on the page
-
-A tray of sealed packets of metal. Each one is stamped with what it weighs. Exactly one of them is lying. SCRUPLE is a Game Boy ROM containing forty assay problems.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
