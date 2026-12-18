@@ -1,0 +1,99 @@
+{
+  "title": "Slipline: 151 Sports Betting App Sound Effects",
+  "slug": "slipline-sports-betting-app-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/slipline-sports-betting-app-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "151 sports betting app sounds: bet slip, odds, cash out, settled bets, 12 live alerts.",
+  "tags": [
+    "sound-effects",
+    "sportsbook",
+    "sports",
+    "betting",
+    "mobile",
+    "ui",
+    "soccer",
+    "notifications",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 450,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "sfx-vol-home-crowd-soccer-basketball-and-american-football-sound-effects",
+      "name": "Home Crowd",
+      "what": "the crowd and the field for soccer, basketball and American football",
+      "keys": [
+        "Home Crowd, soccer",
+        "Home Crowd, American football",
+        "Home Crowd, basketball"
+      ],
+      "url": "https://csaf.itch.io/home-crowd-soccer-basketball-football-sound-effects"
+    },
+    {
+      "id": "sfx-vol-matchday-volleyball-baseball-and-ice-hockey-sound-effects",
+      "name": "Matchday",
+      "what": "the crowd and the field for baseball, ice hockey and volleyball",
+      "keys": [
+        "Matchday, baseball",
+        "Matchday, ice hockey"
+      ],
+      "url": "https://csaf.itch.io/matchday-volleyball-baseball-ice-hockey-sound-effects"
+    },
+    {
+      "id": "ball-sports-kickoff",
+      "name": "Kickoff",
+      "what": "ball sports on the field",
+      "keys": [
+        "Kickoff"
+      ],
+      "url": "https://csaf.itch.io/kickoff-ball-sports-sound-effects"
+    },
+    {
+      "id": "sfx-interface-kits-ui-sound-effects-matched-to-four-ui-looks-glass-paper-bubble-phone",
+      "name": "Interface Kits",
+      "what": "app interface sounds",
+      "keys": [
+        "Interface Kits, the phone kit"
+      ],
+      "url": "https://csaf.itch.io/interface-kits-ui-sound-effects"
+    },
+    {
+      "id": "sfx-lucky-lobby-social-casino-and-mobile-slot-app-sound-effects-coin-showers-balance-count-ups-big-win-tiers-daily-bonus-wheel-level-up-vip-piggy-bank-card-album-and-store-180-sounds",
+      "name": "Lucky Lobby",
+      "what": "social casino apps",
+      "keys": [
+        "Lucky Lobby"
+      ],
+      "url": "https://csaf.itch.io/lucky-lobby-social-casino-app-sound-effects"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Slipline is 151 royalty free sound effects for sports betting and prediction apps, for Godot, Unity, GameMaker, RPG Maker and any engine. No crowd recordings, commentary or music; our stadium packs have the crowd. Commercial use, no credit required.</p>\n<p><a href=\"{{IMG:shot_2_twelve_live_score_alerts.png}}\"><img src=\"{{IMG:shot_2_twelve_live_score_alerts.png}}\" alt=\"The twelve live score alerts, two takes each, drawn from the shipped files\"></a></p>\n<p>Twelve live alerts for the moments of a match, a goal to the final whistle, each its own motif with two takes; the big ones carry a second of shaped noise, not a crowd. Eight ladders step in order, five app systems run start, loop and stop, and seven files are seamless loops.</p>\n<h3>The bet slip</h3>\n<p>Selections added and removed, parlay legs two to six, stake chips, a keypad, the max stake. A single or a multi placed, pending, accepted or rejected, new odds, a shared slip.</p>\n<h3>Odds and markets</h3>\n<p>Odds up and down in three sizes, a flash tick, boosts and their expiry. Markets suspended, reopened and closed, live odds drifting, an in play badge.</p>\n<p><a href=\"{{IMG:shot_3_every_ladder_in_order.png}}\"><img src=\"{{IMG:shot_3_every_ladder_in_order.png}}\" alt=\"Eight ladders, every rung drawn from the shipped files, each stepping in order\"></a></p>\n<h3>Cash out and settling</h3>\n<p>The cash out offered, its value moving, partial and full, suspended and automatic. Legs won, lost and void; bets won in three sizes, lost and pushed; the payout counting at three speeds and landing three ways.</p>\n<h3>The app around it</h3>\n<p>A kick off countdown, half time, a score under review. Deposits, withdrawals, free bets, streaks, a leaderboard, predictions right and wrong, taps and popups.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both, per engine import notes. An app that plays them, a sportsbook app included, is covered. LICENSE.txt sets four limits: never sell or share the sounds as sounds, never post the files for download, no content ID, no NFTs. Synthesised in code that AI tools wrote, which also draws the charts and cover. No samples, recordings, generative audio or voices.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/slipline-sports-betting-app-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 14 of the 151 sounds, unaltered: a cash out start to finish, a match kick off to final whistle, the odds up ladder, two more alerts and three app moments.</p>\n<h3>Already own one of our packs?</h3>\n<p>We compared 73 roles this pack shares with <a href=\"https://csaf.itch.io/home-crowd-soccer-basketball-football-sound-effects\">Home Crowd</a> (the crowd and the field for soccer, basketball and American football), <a href=\"https://csaf.itch.io/matchday-volleyball-baseball-ice-hockey-sound-effects\">Matchday</a> (the crowd and the field for baseball, ice hockey and volleyball), <a href=\"https://csaf.itch.io/kickoff-ball-sports-sound-effects\">Kickoff</a> (ball sports on the field), <a href=\"https://csaf.itch.io/interface-kits-ui-sound-effects\">Interface Kits</a> (app interface sounds) and <a href=\"https://csaf.itch.io/lucky-lobby-social-casino-app-sound-effects\">Lucky Lobby</a> (social casino apps), file against file: each pair measures apart in brightness or length (with a loop, brightness alone).</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_twelve_live_score_alerts.png",
+    "shot_3_every_ladder_in_order.png"
+  ],
+  "builtFrom": {
+    "sounds": 151,
+    "loops": 7,
+    "demo": 14,
+    "checks": 1377,
+    "roles": 73,
+    "ladders": 8,
+    "systems": 5,
+    "alerts": 12
+  }
+}
