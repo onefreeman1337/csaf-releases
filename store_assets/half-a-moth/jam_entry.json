@@ -1,0 +1,20 @@
+{
+  "jam": "https://itch.io/jam/xogot-jam-5",
+  "jamId": 421632,
+  "joinedAt": "2026-12-19T20:51Z",
+  "fields": {
+    "fields[49238]": {
+      "label": "Development Workflow Description",
+      "value": "HALF A MOTH is a plain Godot 4.7 project in GDScript: no plugins, no addons, no scenes but one. It was made with desktop Godot on a Windows PC, not in the Xogot app, because we have no iPad or Mac here. The project uses the Compatibility renderer and standard nodes only, so it should open in Xogot, but we have not been able to try that. One script holds the rules of the page (where the crease falls, what the wet ink prints, how it dries), one holds the ten pages, and one draws and listens. The fold is a real fold: the sheet is cut along the crease, the flap is mirrored with the patterned back showing, and the ink shows through. Bots with a beginner's, a casual and an expert hand played every page many times to set the difficulty. Then the exported web build was played by script from the title to the credits with a mouse, and with touch events in windows the size of an iPad and an iPhone, upright and on their side. It has not been tested on a real iPhone or iPad. The game was made with generative AI: the code, the design and the words were written by an AI model (Claude), and the pictures were painted by an AI image model (FLUX.1 schnell)."
+    },
+    "fields[49239]": {
+      "label": "Starter Project / Add-ons / Asset Packs Used",
+      "value": "No starter project, no add-ons, no asset packs. The 36 moths, 8 crawlers, papers and desk were painted for this game with an AI image model (FLUX.1 schnell) and then cut out and halved by our own scripts. Music and sounds are synthesised by our own code, with no AI audio and no samples. Typefaces by other people: IM Fell DW Pica (Igino Marini) and Libre Baskerville (Impallari Type), both SIL Open Font License."
+    },
+    "fields[49240]": { "label": "Team or Solo", "value": "Team" },
+    "fields[50741]": {
+      "label": "What did you create during this Xogot Jam?",
+      "value": "Everything, from scratch, on 19 December 2026, after the theme was announced: the idea, the code, the ten pages, the endless sheet, the field book, the pictures, the music and the sounds. Nothing existed before the jam. The itch page itself is older: it held another of our games before, so its published date is earlier than the jam."
+    }
+  }
+}
