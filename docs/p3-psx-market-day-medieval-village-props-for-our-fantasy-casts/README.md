@@ -6,14 +6,14 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 **Product:** Market Day: 70 PSX Medieval Village Props  
 **Engine:** Low-poly PSX-era 3D model packs (Blender 5.2.3 headless under Tools/blender + MPFB/MakeHuman, CC0 output): rigged, animated character packs of 12-14 bodies x 3 palette skins (40+ entities), 300-1,575 tris each, ONE 256 px RGB555 texture per skin, the CC0 Quaternius humanoid skeleton with its 45 CC0 clips, GLB per skin + FBX + OBJ + .blend, the shipped PSX shader; bodies are built from code and PAINTED by OpenAI over their own orthographic renders (Kernel/capture/image_gen.js --ref, ~$0.16 per character), projected back and baked (Kernel/poly3d/build_pack.js). PROVEN by Kernel/poly3d/psx_gate.js (sha256, GLB containers, PNG sizes, tri budgets, distinct skins, look sheets, pack law, --break-test) + fresh_install.js (blank Godot 4 import); the agent then LOOKS at every sheet and a fresh subagent on Fable reviews (operator 2026-10-23). Themes: everything the itch top-sellers shelf shows transacting, never one genre. Creatures and props open at Roadmap M1. See Wings/Poly3D/CLAUDE.md.  
 **Store page:** https://csaf.itch.io/market-day-psx-medieval-village-props  
-**Docs published:** 2026-12-15
+**Docs published:** 2026-12-19
 
 
 ---
 
 # Market Day - PSX Medieval Village Props
 
-Core Systems Asset Factory · version 1.0.1
+Core Systems Asset Factory · version 1.0.2
 
 Low poly PlayStation 1 style props for a medieval market village: market stalls and their wares, carts, barrels and crates, the
 well and the yard, a smithy, the stocks and the square, and a tavern. Every prop has one AI painted texture and a simple collider,
@@ -105,7 +105,7 @@ you want.
 | `md_water_trough` | Water trough | 96 | 256 px | 1.66 x 0.56 x 0.51 | 1 |
 | `md_fence` | Rail fence | 60 | 128 px | 1.90 x 0.10 x 1.10 | 1 |
 | `md_wattle_hurdle` | Wattle hurdle | 60 | 128 px | 1.60 x 0.07 x 1.10 | 1 |
-| `md_gate` | Field gate | 96 | 256 px | 1.94 x 0.14 x 1.30 | 1 |
+| `md_gate` | Field gate | 96 | 256 px | 1.94 x 0.14 x 1.30 | 3 |
 | `md_hay_bales` | Hay bales | 104 | 128 px | 1.00 x 1.04 x 1.02 | 1 |
 | `md_chicken_coop` | Chicken coop | 96 | 128 px | 1.00 x 1.11 x 1.01 | 1 |
 | `md_bee_skeps` | Beehive skeps | 196 | 128 px | 1.20 x 0.40 x 0.84 | 1 |
@@ -167,6 +167,9 @@ Each prop carries a collision mesh made of boxes (the counts are in the tables a
 - **Unity 6**: Unity has no collider naming convention. In the FBX, the child named `UCX_<id>` is the collision box: add a `MeshCollider` that
   uses it and turn its `MeshRenderer` off, or delete it and add a `BoxCollider` to the prop.
 - **OBJ** files carry only the visible prop.
+- **Field gate** (`md_gate`): one box on each post, and the moving part has its own box (`md_gate_gate-colonly` in the `.glb`,
+  `UCX_md_gate_gate` in the `.fbx`) that turns with it, so the way through is blocked when it is shut and clear when it is open. In
+  Unreal, import this prop with combine meshes off if it has to open.
 
 ## The PS1 look in Godot
 
@@ -205,6 +208,7 @@ The glTF node extras carry `hinge` and `hingeAxis` for tools that read them.
 
 ## Changes
 
+- 1.0.2 (2026-12-19): the field gate had one collider box across the whole gateway, so it still blocked the player when it was open. It now has a box on each post and one on the gate itself that turns with it. No other prop, and no texture, changed.
 - 1.0.1 (2026-12-15): the Readme now says plainly that the textures are AI painted, which they always were; it says the insides of the opening props are not modelled. No model, texture or shader changed.
 
 ## Licence
