@@ -1,0 +1,88 @@
+{
+  "title": "Joss: 233 Chinese Folk Horror Sound Effects",
+  "slug": "joss-chinese-folk-horror-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/joss-chinese-folk-horror-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "233 Chinese folk horror sounds: hopping corpse, paper talisman, joss paper, ghost wedding.",
+  "tags": [
+    "sound-effects",
+    "chinese",
+    "folk-horror",
+    "horror",
+    "jiangshi",
+    "ghost",
+    "asian",
+    "survival-horror",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 448,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "jianghu-wuxia-xianxia-sfx",
+      "name": "Jianghu",
+      "what": "wuxia",
+      "keys": [
+        "Jianghu ("
+      ],
+      "url": "https://csaf.itch.io/jianghu-wuxia-xianxia-sound-effects"
+    },
+    {
+      "id": "sfx-vol-leshy-slavic-folk-horror-sound-effects-in-three-packs-the-forest-spirits-the-village-rites-the-unclean-dead",
+      "name": "Leshy",
+      "what": "Slavic folk horror",
+      "keys": [
+        "Leshy, the unclean",
+        "Leshy, the rites",
+        "Leshy, the spirits"
+      ],
+      "url": "https://csaf.itch.io/leshy-slavic-folk-horror-sound-effects"
+    },
+    {
+      "id": "sfx-repose-morgue-funeral-home-and-crematorium-sound-effects",
+      "name": "Repose",
+      "what": "a morgue",
+      "keys": [
+        "Repose"
+      ],
+      "url": "https://csaf.itch.io/repose-morgue-funeral-home-and-crematorium-sound-effects"
+    },
+    {
+      "id": "sfx-sanctum-church-and-cathedral-sound-effects",
+      "name": "Sanctum",
+      "what": "a church",
+      "keys": [
+        "Sanctum"
+      ],
+      "url": "https://csaf.itch.io/sanctum-church-and-cathedral-sound-effects"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Joss is 233 royalty free sound effects for Chinese folk horror games, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required. This page sells Joss on its own.</p>\n<p><a href=\"{{IMG:shot_2_one_night_with_a_hopping_corpse.png}}\"><img src=\"{{IMG:shot_2_one_night_with_a_hopping_corpse.png}}\" alt=\"One encounter with a hopping corpse in five rows of four sounds, from the bell on the road to the bell at dawn, drawn from the shipped files\"></a></p>\n<h3>The hopping corpse</h3>\n<p>A jiangshi lands on both stiff feet. Its hop changes with the ground (stone, earth, boards) and its weight (light, medium, heavy), two takes each. The same hops come closer in four steps. Hold your breath, slap the yellow paper talisman on its forehead, loop the trembling, then play it falling off.</p>\n<p><a href=\"{{IMG:shot_3_the_hop_by_ground_and_weight.png}}\"><img src=\"{{IMG:shot_3_the_hop_by_ground_and_weight.png}}\" alt=\"The hop on stone, earth and boards at three weights, and nine sounds of the courtyard around it, every waveform drawn from the shipped files\"></a></p>\n<h3>The herder, the exorcist and the altar</h3>\n<p>The corpse herder's bell at three distances. A peachwood sword, a coin sword, an eight sided mirror, an ink line, sticky rice, and a ward that can break. Joss paper lit and burning at three sizes, divination blocks with three answers, fortune sticks, and wine poured for the dead.</p>\n<h3>The funeral, the ghost wedding, the courtyard</h3>\n<p>Gongs, cymbals, a bent reed, and a coffin nailed, knocked from inside and burst open. A red sedan chair, firecrackers, a bridal crown, a paper effigy that stands up and walks. A gate, a well, guttering lanterns, an abacus counting by itself, river lanterns and ghost fire.</p>\n<h3>Dread you can step through</h3>\n<p>Five dread steps, three dread beds, eight jump scares, sanity at three levels, a chase, and six place loops: courtyard, ancestral hall, grave hill, paper shop, lantern river and foggy road.</p>\n<p>Ten sets of sounds climb or fall in order. 31 files loop without a seam, two to eight seconds long.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. LICENSE.txt has four limits: do not sell or share the sounds as sounds, post the files for download (audio inside your exported game is fine), register them for content ID or mint them as NFTs. Synthesised in code that AI tools wrote, with no samples, recordings, generative audio, voices or melodies. This text and the cover illustration are AI generated.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/joss-chinese-folk-horror-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 22 of the 233 sounds, unaltered: the hops coming closer, the hop on three grounds, the paper, the held breath, a paper fire, three block answers, a bell, a coffin knock and a jump scare.</p>\n<h3>Already own one of our packs?</h3>\n<p>We made 44 comparisons with <a href=\"https://csaf.itch.io/jianghu-wuxia-xianxia-sound-effects\">Jianghu</a> (wuxia), <a href=\"https://csaf.itch.io/leshy-slavic-folk-horror-sound-effects\">Leshy</a> (Slavic folk horror), <a href=\"https://csaf.itch.io/repose-morgue-funeral-home-and-crematorium-sound-effects\">Repose</a> (a morgue) and <a href=\"https://csaf.itch.io/sanctum-church-and-cathedral-sound-effects\">Sanctum</a> (a church): in every one the two files measured clearly different.</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_one_night_with_a_hopping_corpse.png",
+    "shot_3_the_hop_by_ground_and_weight.png"
+  ],
+  "builtFrom": {
+    "sounds": 233,
+    "loops": 31,
+    "demo": 22,
+    "checks": 2139,
+    "roles": 44,
+    "ladders": 10,
+    "systems": 11
+  }
+}
