@@ -1,0 +1,81 @@
+{
+  "title": "Holeshot: 206 Motocross and Motorbike Racing Sound Effects",
+  "slug": "holeshot-motocross-and-motorbike-racing-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/holeshot-motocross-and-motorbike-racing-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "206 motorbike sounds: motocross, superbike and trials, jumps, dirt, wheelies and crashes.",
+  "tags": [
+    "sound-effects",
+    "motocross",
+    "motorcycle",
+    "racing",
+    "sports",
+    "bike",
+    "driving",
+    "vehicles",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 447,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "sfx-pit-lane-racing",
+      "name": "Pit Lane",
+      "what": "circuit cars",
+      "keys": [
+        "Pit Lane (",
+        "Pit Lane, the rally car"
+      ],
+      "url": "https://csaf.itch.io/pit-lane-racing-sound-effects"
+    },
+    {
+      "id": "sfx-nightrun-street-racing-and-police-pursuit-sound-effects",
+      "name": "Nightrun",
+      "what": "street racing",
+      "keys": [
+        "Nightrun"
+      ],
+      "url": "https://csaf.itch.io/nightrun-street-racing-and-police-pursuit-sound-effects"
+    },
+    {
+      "id": "sfx-slipstream-arcade-racing-sound-effects-in-three-packs-kart-racer-items-and-drifts-anti-grav-racer-powerboat-and-jet-ski",
+      "name": "Slipstream",
+      "what": "karts, anti gravity craft and boats",
+      "keys": [
+        "Slipstream, the kart kit",
+        "Slipstream, the anti gravity kit",
+        "Slipstream, the powerboat"
+      ],
+      "url": "https://csaf.itch.io/slipstream-arcade-racing-sound-effects"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Holeshot is 206 royalty free sound effects for motocross, superbike and trials games, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required. This page sells Holeshot on its own.</p>\n<p><a href=\"{{IMG:shot_2_three_bikes_side_by_side.png}}\"><img src=\"{{IMG:shot_2_three_bikes_side_by_side.png}}\" alt=\"Three bikes side by side: the raw firings of each engine at idle and thirteen moments on each, drawn from the shipped files\"></a></p>\n<h3>Three bikes that answer the throttle</h3>\n<p>A two stroke motocross bike, a four cylinder superbike and a single cylinder trials bike. Every one starts, loops at idle, low, mid and high, opens and shuts, shifts, blips, hits the limiter, passes slow and fast, and stops. Crossfade the four loops by revs. 36 of the other sounds, such as the wheelies and slides, already carry one of these engines; the Readme lists them.</p>\n<h3>Dirt, jumps and landings</h3>\n<p>Roost, brake slides and riding on loam, sand, mud and gravel. Whoops, berms, ruts and puddles. Jump faces at three speeds, whips, scrubs, air time, and landings from four heights, cased or perfect.</p>\n<p><a href=\"{{IMG:shot_3_four_kinds_of_dirt.png}}\"><img src=\"{{IMG:shot_3_four_kinds_of_dirt.png}}\" alt=\"Loam, sand, mud and gravel against roost, brake slide and riding, every waveform drawn from the shipped files\"></a></p>\n<h3>Tarmac and trials</h3>\n<p>A knee touching down and scraping at three lean angles, slipstreams, stoppies, wheelies held or gone over backwards, kerbs and the gravel trap. Trials hops, wheels set on rock, log and crate, balance found, held and lost.</p>\n<h3>The race around it</h3>\n<p>The start gate and lights, crashes and remounting, places gained and lost, a final lap bell, medals, combos and trials marks. Six place loops: stadium, forest, quarry, circuit, garage and rain.</p>\n<p>Twelve sets of sounds climb in order, such as small to huge landings. 35 files loop without a seam: engines two seconds, places eight.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. LICENSE.txt sets four limits: never sell or share the sounds as sounds, never post the files for download, no content ID, no NFTs. Synthesised in code that AI tools wrote, with no samples, recordings, generative audio, voices, crowd or music. This text and the cover illustration are AI generated. This is not an onboard engine library.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/holeshot-motocross-and-motorbike-racing-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 19 of the 206 sounds, unaltered: the motocross bike start to stop, the throttle opening on all three bikes, a whole wheelie, landings from small to huge, roost on loam and on gravel, and three race moments.</p>\n<h3>Already own one of our packs?</h3>\n<p>We made 109 comparisons with <a href=\"https://csaf.itch.io/pit-lane-racing-sound-effects\">Pit Lane</a> (circuit cars), <a href=\"https://csaf.itch.io/nightrun-street-racing-and-police-pursuit-sound-effects\">Nightrun</a> (street racing), <a href=\"https://csaf.itch.io/slipstream-arcade-racing-sound-effects\">Slipstream</a> (karts, anti gravity craft and boats) and <a href=\"https://csaf.itch.io/sound-library\">Grindline</a> (skateboarding, sold on our Library page): each pair measures apart in brightness or length (with a loop, brightness alone).</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_three_bikes_side_by_side.png",
+    "shot_3_four_kinds_of_dirt.png"
+  ],
+  "builtFrom": {
+    "sounds": 206,
+    "loops": 35,
+    "demo": 19,
+    "checks": 1901,
+    "roles": 109,
+    "ladders": 12,
+    "systems": 8,
+    "bikes": 3
+  }
+}
