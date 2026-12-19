@@ -1,0 +1,169 @@
+# Holeshot: Motocross, Superbike and Trials Motorbike Racing Sound Effects — Documentation
+
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+
+
+**Product:** Holeshot: Motocross, Superbike and Trials Motorbike Racing Sound Effects  
+**Engine:** Procedural audio synthesis from Node (ZzFX-class oscillators/noise + layered DSP, deterministic, licence-clean - NO third-party samples) rendered to WAV + OGG via ffmpeg - engine-agnostic sound-effect packs. Inherits the music wing’s cannot-hear discipline and signal gates; see Wings/SoundFX/CLAUDE.md.  
+**Store page:** https://csaf.itch.io/holeshot-motocross-and-motorbike-racing-sound-effects  
+**Docs published:** 2026-12-19
+
+
+---
+
+# Holeshot: Motocross and Motorbike Racing Sound Effects
+
+**206 sound effects for a motorbike racing game: the gate dropping, three bikes that answer the throttle, four kinds of dirt, jumps and landings, a knee on the tarmac, wheelies and stoppies, trials hops and balance, crashes, and the race around them.**
+
+- **The start:** the gate held on the throttle (looped), the start board turned to thirty seconds and to five, the gate dropping, a false start, the clutch dumped, the rear wheel spinning up, the whole pack through the first corner, five start lights and lights out.
+- **Three bikes:** a two stroke motocross bike, a four cylinder superbike and a single cylinder trials bike. Each one starts, runs at four throttle points from idle to high (looped), snaps open, shuts off, shifts up and down, blips, sits on the rev limiter (looped), passes slow and fast, and stops.
+- **Dirt:** whoops rolled slow, taken in rhythm and taken too fast, berms, ruts, puddles, and roost, brake slides and riding (looped) on loam, sand, mud and gravel.
+- **Air and landings:** jump faces at three speeds, air time (looped), a rear brake tap in the air, scrubs, whips, a seat grab, landings from four heights, cased (jumped short, onto the landing's edge), perfect on the downslope, front wheel first, and the suspension bottoming out.
+- **Tarmac:** leaning in and out, the knee touching, scraping at three lean angles (looped) and lifting off, footpegs, rear slides caught and not, late braking, a slipstream from tuck to pull out, stoppies, wheelies and going over backwards in one, the kerb and the gravel trap.
+- **Trials:** hops in three sizes, a double blip, a clutch pop, the front and rear wheels placed on rock, log and crate, balance found, held (looped) and wobbling, a foot down and the sump guard dragged over an edge.
+- **Contact and crashes:** bars and wheels touching, low sides, high sides, tumbles at three severities, a bike sliding away on dirt and on tarmac, hay bales, a tyre wall, a helmet knock, the bike on its side still running (looped), picked up, remounted and away.
+- **Race and score:** the holeshot, laps, a best lap, places gained and lost, the final lap bell, the flag, the win, bronze, silver and gold, tricks, combos from x2 to x5, banked and lost, a clean trials section, marks lost, a checkpoint, the wrong way and a respawn.
+- **Places:** a motocross stadium, a forest track, a quarry, a race circuit, a race garage and rain on the line, each an eight second loop. The stadium is bikes lapping, floodlight hum and flags snapping; there is no crowd in it.
+
+Royalty free. Commercial use. No credit required. The full terms are in `LICENSE.txt`.
+
+---
+
+## What is in it
+
+- **The start** (16)
+- **Motocross bike** (16)
+- **Superbike** (16)
+- **Trials bike** (16)
+- **Dirt** (25)
+- **Air and landings** (19)
+- **Tarmac** (28)
+- **Trials** (21)
+- **Contact and crashes** (17)
+- **Race and score** (26)
+- **Places** (6)
+
+35 of the files are seamless loops (`*_loop`): `engines_held_on_the_line_loop`, `motocross_bike_throttle_idle_loop`, `motocross_bike_throttle_low_loop`, `motocross_bike_throttle_mid_loop`, `motocross_bike_throttle_high_loop`, `motocross_bike_rev_limiter_loop`, `superbike_throttle_idle_loop`, `superbike_throttle_low_loop`, `superbike_throttle_mid_loop`, `superbike_throttle_high_loop`, `superbike_rev_limiter_loop`, `trials_bike_throttle_idle_loop`, `trials_bike_throttle_low_loop`, `trials_bike_throttle_mid_loop`, `trials_bike_throttle_high_loop`, `trials_bike_rev_limiter_loop`, `ride_loam_loop`, `ride_sand_loop`, `ride_mud_loop`, `ride_gravel_loop`, `air_time_wind_loop`, `knee_scrape_light_loop`, `knee_scrape_deep_loop`, `knee_scrape_full_loop`, `slipstream_held_loop`, `stoppie_held_loop`, `wheelie_held_loop`, `balance_held_loop`, `bike_on_its_side_loop`, `motocross_stadium_bed_loop`, `forest_track_bed_loop`, `quarry_bed_loop`, `race_circuit_bed_loop`, `race_garage_bed_loop`, `rain_on_the_line_bed_loop`.
+
+## Three bikes that read as three
+
+| bike | how it fires | throttle opening | brightness | length |
+| --- | --- | --- | --- | --- |
+| motocross bike, a two stroke single | one firing every turn of the crank | `motocross_bike_throttle_on_01` / `motocross_bike_throttle_on_02` | 5061 Hz | 1.24 s |
+| superbike, a four cylinder four stroke | two firings every turn | `superbike_throttle_on_01` / `superbike_throttle_on_02` | 2084 Hz | 1.37 s |
+| trials bike, a single cylinder four stroke | one firing every second turn | `trials_bike_throttle_on_01` / `trials_bike_throttle_on_02` | 987 Hz | 1.09 s |
+
+The three are built from how each engine fires, not from one engine at three pitches: the two stroke cracks through an expansion chamber every turn, the four fuses into a howl as the revs climb, and the trials single fires slowest of the three, one heavy thump every second turn. Measured from the shipped files: every one of the 3 pairs of bikes differs by at least 12% in brightness or 25% in length (3 of 3 pass), and the set spans 5.13x in brightness from the darkest to the brightest. The figures above are the mean of each bike's two throttle takes.
+
+**To drive a bike from your game's throttle,** play its four loops (`motocross_bike_throttle_idle_loop`, `_low_loop`, `_mid_loop`, `_high_loop`) together and crossfade to the one that matches the revs, with a small pitch shift between points. `_throttle_on`, `_throttle_off`, the blip and the shifts are complete engine sounds, not layers: fade the loops down or stop them while one plays, then bring back the loop that matches the new revs.
+
+## Files that already have an engine in them
+
+Outside the three bike folders of sounds, 36 of the other 158 files carry one of the three engines, because the moment is an engine moment: a wheelie on the throttle, a slide, a clutch dump. The place loops in this list have those bikes in the background. If your game already has an engine loop running for that bike, fade it under these, or use them for that bike only.
+
+- **The motocross bike** (18): `engines_held_on_the_line_loop`, `gate_jumped_false_start`, `clutch_dump_01`, `clutch_dump_02`, `start_rear_wheel_spins`, `first_corner_pack_goes_by`, `whoops_taken_slow`, `whoops_in_rhythm`, `whoops_too_fast`, `berm_railed_01`, `berm_railed_02`, `landing_cased_short`, `landing_perfect_on_the_downslope`, `bike_on_its_side_loop`, `remount_restart_and_go`, `motocross_stadium_bed_loop`, `forest_track_bed_loop`, `rain_on_the_line_bed_loop`.
+- **The superbike** (13): `rear_slide_01`, `rear_slide_02`, `rear_slide_saved`, `late_braking_01`, `late_braking_02`, `slipstream_held_loop`, `slipstream_pull_out`, `wheelie_up`, `wheelie_held_loop`, `wheelie_looped_out`, `gravel_trap_entered`, `crash_low_side`, `race_circuit_bed_loop`.
+- **The trials bike** (5): `double_blip`, `clutch_pop_01`, `clutch_pop_02`, `balance_held_loop`, `quarry_bed_loop`.
+
+Every other file has no engine in it, so it sits over any bike, yours or ours. `race_garage_bed_loop` is the one place loop with no bike in it. `MANIFEST.md` says the same for every file, and `pack.json` carries it as `engine`.
+
+## Four kinds of dirt, three things a rear wheel does to them
+
+| surface | roost off the rear wheel | the rear locked into a slide | riding across it |
+| --- | --- | --- | --- |
+| loam | `roost_loam_01` / `roost_loam_02` (1344 Hz, 0.84 s) | `brake_slide_loam` (625 Hz, 0.66 s) | `ride_loam_loop` (850 Hz, 3.00 s) |
+| sand | `roost_sand_01` / `roost_sand_02` (5827 Hz, 0.84 s) | `brake_slide_sand` (2867 Hz, 0.66 s) | `ride_sand_loop` (4430 Hz, 3.00 s) |
+| mud | `roost_mud_01` / `roost_mud_02` (576 Hz, 0.88 s) | `brake_slide_mud` (267 Hz, 0.65 s) | `ride_mud_loop` (406 Hz, 3.00 s) |
+| gravel | `roost_gravel_01` / `roost_gravel_02` (3832 Hz, 0.85 s) | `brake_slide_gravel` (1928 Hz, 0.66 s) | `ride_gravel_loop` (3060 Hz, 3.00 s) |
+
+The surface changes the sound and so does the action. Measured from the shipped files: of the 30 comparisons along the grid's rows and columns, none sits within 9% in brightness and 18% in length of its neighbour. Cells with two files give the mean of both.
+
+## 12 ladders: every scale moves in order
+
+- **The motocross bike, a two stroke single, idle, low, mid and high: more throttle, brighter.** `motocross_bike_throttle_idle_loop` (2563 Hz), `motocross_bike_throttle_low_loop` (4060 Hz), `motocross_bike_throttle_mid_loop` (5316 Hz), `motocross_bike_throttle_high_loop` (6536 Hz).
+- **The superbike, a four cylinder four stroke, idle, low, mid and high: more throttle, brighter.** `superbike_throttle_idle_loop` (1080 Hz), `superbike_throttle_low_loop` (1877 Hz), `superbike_throttle_mid_loop` (2747 Hz), `superbike_throttle_high_loop` (3628 Hz).
+- **The trials bike, a single cylinder four stroke, idle, low, mid and high: more throttle, brighter.** `trials_bike_throttle_idle_loop` (617 Hz), `trials_bike_throttle_low_loop` (810 Hz), `trials_bike_throttle_mid_loop` (1055 Hz), `trials_bike_throttle_high_loop` (1301 Hz).
+- **The bike loading up on a jump face, slow, medium and fast: a faster run, a brighter launch.** `jump_face_slow` (721 Hz), `jump_face_medium` (1367 Hz), `jump_face_fast` (2545 Hz).
+- **A landing, small, medium, big and huge: a bigger drop, a longer landing.** `landing_small` (0.17 s), `landing_medium` (0.36 s), `landing_big` (0.70 s), `landing_huge` (1.28 s).
+- **The knee slider on the tarmac, light, deep and full lean: more lean, a brighter scrape.** `knee_scrape_light_loop` (1874 Hz), `knee_scrape_deep_loop` (3073 Hz), `knee_scrape_full_loop` (4877 Hz).
+- **A trials hop, small, medium and big: a bigger hop, longer in the air.** `hop_small` (0.40 s), `hop_medium` (0.60 s), `hop_big` (0.88 s).
+- **Bike and rider tumbling, light, medium and heavy: a worse crash, a longer tumble.** `tumble_light` (0.47 s), `tumble_medium` (1.02 s), `tumble_heavy` (2.22 s).
+- **Five start lights coming on: each one higher than the last.** `start_light_one` (639 Hz), `start_light_two` (759 Hz), `start_light_three` (903 Hz), `start_light_four` (1052 Hz), `start_light_five` (1246 Hz).
+- **The trick combo, x2 to x5: each step higher than the last.** `combo_x2` (906 Hz), `combo_x3` (1136 Hz), `combo_x4` (1405 Hz), `combo_x5` (1741 Hz).
+- **Bronze, silver and gold: a better medal, a longer ring.** `medal_bronze` (0.38 s), `medal_silver` (0.82 s), `medal_gold` (1.85 s).
+- **Marks lost in a trials section, 1, 2, 3 and 5: each lower than the last.** `marks_lost_one` (1409 Hz), `marks_lost_two` (1064 Hz), `marks_lost_three` (799 Hz), `marks_lost_five` (600 Hz).
+
+Play the rung that matches your game's state: a big drop plays `landing_big`. Measured from the shipped files: 32 moves from one rung to the next, 8 ladders each at least 8% brighter per rung (a higher spectral centroid, the Hz figures above; darker per rung for marks lost) and 4 each at least 12% longer per rung (the seconds above); 0 failing. The marks lost ladder runs the other way on purpose: more marks lost sounds lower. Those Hz figures are brightness, not pitch. Two of the race cues are game signals rather than what you hear trackside: five lights coming on one by one is the circuit car sequence, so for a motorbike start that shows a single red light use `start_light_one` and then `start_lights_out`; and a real last lap is shown on a board or by a flag, where `final_lap_bell` tells the player instead. The pitches, for comparison: the start lights are tones at 440, 520, 615, 727, 860 Hz and lights out at 1290 Hz; a combo step is struck at 700 Hz on x2 and rises 1.24x a step; the medals are struck at 880, 1170, 1560 Hz; the marks lost sound at 920, 690, 515, 385 Hz; the final lap bell at 1040 Hz.
+
+The two start board files, `start_board_thirty_seconds` and `start_board_five_seconds`, are one turn of the board each, not countdowns.
+
+## 8 systems, every state
+
+- **The motocross bike, a two stroke single**: kicked into life `motocross_bike_start`, ticking over, looped `motocross_bike_throttle_idle_loop`, the kill button `motocross_bike_stop`
+- **The superbike, a four cylinder four stroke**: the starter motor and the engine catching `superbike_start`, ticking over, looped `superbike_throttle_idle_loop`, the kill button `superbike_stop`
+- **The trials bike, a single cylinder four stroke**: kicked into life `trials_bike_start`, ticking over, looped `trials_bike_throttle_idle_loop`, the kill button `trials_bike_stop`
+- **A wheelie**: the front coming up `wheelie_up`, held on the throttle, looped `wheelie_held_loop`, the front set down `wheelie_down`
+- **A stoppie**: the rear coming up `stoppie_up`, held on the front brake, looped `stoppie_held_loop`, the rear set down `stoppie_down`
+- **A knee on the tarmac**: the slider touching `knee_touches_down_01` / `knee_touches_down_02`, scraping at deep lean, looped `knee_scrape_deep_loop`, the slider lifting off `knee_lifts_off`
+- **A slipstream**: tucking in `slipstream_tuck_in`, held in the tow, looped `slipstream_held_loop`, pulling out to pass `slipstream_pull_out`
+- **A trials balance**: the balance found `balance_found`, held on the spot, looped `balance_held_loop`, a foot down `foot_down_dab_01` / `foot_down_dab_02`
+
+Play the start, hold the loop for as long as the state lasts, then play the stop. A wheelie is the clearest case: play `wheelie_up` as the front rises, hold `wheelie_held_loop` while the rider keeps it there, then play `wheelie_down`, or `wheelie_looped_out` if the bike goes over backwards. No two states of one system sit within 9% in brightness and 18% in length of each other, and every loop flag is read out of the rendered file. `trials_bike_stop` with `trials_bike_throttle_idle_loop`; `wheelie_up` with `wheelie_held_loop`; `stoppie_down` with `stoppie_held_loop`: these pairs sit close in brightness and are told apart by length, so crossfade from one to the other.
+
+## Nothing here is music, and nobody speaks
+
+The race cues are single tones, sweeps and struck metal, told apart by length and brightness. A ladder is a set of separate files, one pitch each, so a higher rung reads as more. There is no rider shouting, no crowd, no tune and no beat anywhere in the pack, so it sits under whatever music your game plays.
+
+## If you also own our other packs
+
+Where this pack fills a role one of our other packs already fills, the two files were measured against each other. Every comparison below differs by at least 9% in brightness or 18% in length, and where either file is a loop, by brightness alone, since a loop's length is set by your game.
+
+- **Pit Lane (circuit cars)**, 37 comparisons: the motocross bike against its two stroke kart and the superbike against its hatch, start lights, laps, the finish, a checkpoint, crashes, slides and the garage, forest, rain and venue beds.
+- **Pit Lane (its rally car)**, 11 comparisons: the superbike's revs, start, stop, shifts and passes against the second of its two four cylinder cars.
+- **Nightrun (street racing)**, 15 comparisons: a launch, a shift, the lights, the combo steps, slides, the finish, a wreck and the rain bed.
+- **Slipstream (its kart kit)**, 14 comparisons: a good start and one gone wrong, places gained and lost, the final lap, the win, a trick, a spin, a tumble, going back on track and the engine at idle and flat out.
+- **Slipstream (its anti gravity kit)**, 7 comparisons: a jump, a lap, the final lap, the win, a checkpoint, a record and a landing.
+- **Slipstream (its powerboat and jet ski kit)**, 12 comparisons: four landings by height, air time, a jump and the jet ski engine.
+- **Grindline (skateboarding)**, 13 comparisons: landings, a bail, the manual and the nose manual, a carve, a powerslide, a grab, a scrape and a drop in.
+
+That is 109 comparisons over 72 different sounds of this pack; every figure ships in `series_proof.json`. Separately, the build hashed the decoded samples of every file in Pit Lane, Nightrun, Slipstream, Grindline, Haulage (our trucks and heavy vehicles pack) and Garage (our workshop pack), and no file in this pack carries the samples of any of them. Those packs are cars, karts, boats, boards, trucks and a workshop; this one is motorbikes. Every one of them is on our itch page: https://csaf.itch.io/
+
+## Using it
+
+**Gain.** Every file is normalised toward the same loudness target, except where a sharp transient reaches the peak ceiling first and holds the file lower. No file sits 5 dB or more under the target; the quietest is `motocross_bike_throttle_off`, 3.6 dB under. The inner 80% of the pack sits inside **0.81 dB**.
+
+**Anti repetition.** 28 declared variation sets (files ending `_01`, `_02`): play a random take.
+
+**Rooms.** The bikes carry a little of where they ride: the motocross bike an open track, the superbike a circuit's walls, the trials bike the woods. The race cues and lights are dry.
+
+**Engines.** **Godot 4**: import the `wav` folder for the 35 loops; Godot reads their `smpl` loop points on import with default settings. The `.ogg` loops import with *Loop* off: select them, tick *Loop* in the Import dock (Loop Offset 0) and Reimport.
+
+**Unity**: import the `ogg` or `wav` files; tick Loop on the AudioSource for the `_loop` files. **GameMaker**: add the `.ogg` files as audio assets and play the loops with `loop = true`. **RPG Maker MV / MZ**: the `.ogg` loops carry `LOOPSTART` / `LOOPLENGTH` comments, which RPG Maker reads; put the 35 `_loop` files in `audio/bgs` and the rest in `audio/se`. Shipping them inside your game that way is allowed (`LICENSE.txt`, restriction 2); offering the files themselves for download is not. **Unreal**, **FMOD**, **Wwise**: use the `wav` files and set looping on the loops.
+
+## How it was made
+
+Everything is synthesised from code: no recordings, no third party samples and no library clips. Each engine is a train of separate firings spaced by the crank, every firing a burst of shaped noise, a low thump and, on the two stroke, the ring of its pipe; the four adds a howl that follows its firing rate. The dirt sounds are bands of noise with their own clods, slaps or stones landing in them. Metal, plastic and stone are struck bodies modelled from their modes. The loops are built as circles, so each wraps as its own steady state. The synthesis is deterministic, so the same code run twice produces identical audio. There is no upstream rights holder behind this pack.
+
+**AI disclosure, stated truthfully:** the code that generates these sounds was written by AI tools, and so were this document and the store page text. The sounds themselves are self contained procedural synthesis, and no generative audio model was used at any point. The cover illustration was made with an AI image model; the store charts are drawn by that same AI written code from the shipped files.
+
+## Honest limits
+
+- These are **synthesised** sounds, not recordings of real motorbikes, and no real maker, series, team, rider or circuit is imitated or named.
+- This is not an engine library. Each bike has four throttle loops and a limiter loop, enough to crossfade by revs; a simulation that wants a continuous onboard engine at every load should look at a dedicated engine pack. 36 of the event files carry one of our three engines (listed above), so beside another engine pack use the files that have none.
+- There are no rider voices, no crowd, no cars and no music here.
+- The measurements in `pack_proof.json` (1901 checks) are **signal** measurements: no clipping, no silence, edges trimmed, seams that close, one loudness band, and the bikes, dirt surfaces, ladders and systems above. They are not a judgement that the pack sounds good. Listen to the free demo before you buy.
+
+---
+
+*Holeshot: Motocross and Motorbike Racing Sound Effects* · Core Systems Asset Factory
+
+Credit is appreciated, never required: "SFX: Holeshot by Core Systems Asset Factory"
+
+More packs, guides and free tools: https://csassetfactory.com/
+
+
+---
+
+## Support
+
+Questions or a problem with this product? Open an issue on the release repository and we will answer.
