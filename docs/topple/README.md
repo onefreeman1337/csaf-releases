@@ -5,7 +5,8 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Topple  
 **Engine:** RPG Maker MZ  
-**Docs published:** 2026-12-18
+**Store page:** https://csaf.itch.io/mz-topple  
+**Docs published:** 2026-12-19
 
 
 ---
