@@ -1,0 +1,66 @@
+{
+  "title": "Keystone: 266 Golem and Living Statue Sound Effects",
+  "slug": "keystone-golem-and-living-statue-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/keystone-golem-and-living-statue-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "Golems of stone, clay, crystal and iron, a living statue and its arena: 266 sounds.",
+  "tags": [
+    "sound-effects",
+    "golem",
+    "boss",
+    "monsters",
+    "fantasy",
+    "dungeon",
+    "statue",
+    "rpg",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 450,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "creature-vocal-forge",
+      "name": "Creature Vocal Forge",
+      "what": "monster voices",
+      "url": "https://csaf.itch.io/creature-vocal-forge-monster-voice-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "robots-mechs-servo",
+      "name": "Servo",
+      "what": "robots and mechs",
+      "url": "https://csaf.itch.io/servo-robots-mechs-sound-effects",
+      "lib": null
+    }
+  ],
+  "siblingsCompared": 7,
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Keystone is 266 royalty free sound effects for golems and living statues, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required. This page sells Keystone on its own. New packs join the Library after release, this one too, so you only need one of the two.</p>\n<p><a href=\"{{IMG:shot_0_one_golem_one_fight.gif}}\"><img src=\"{{IMG:shot_0_one_golem_one_fight.gif}}\" alt=\"One stone golem drawn in code: its core lights, it stands up, slams the ground, loses a chunk, overloads, comes apart and builds itself again, each moment with the name and waveform of the file that plays it\"></a></p>\n<h3>Four golems, four bodies</h3>\n<p>Stone, clay, crystal and iron share the same 56 file names, so you write your code once and change the first word. Stone grinds, clay lands wet, crystal rings, iron clanks. We searched all 336 pairs of files for one that is another sped up or slowed down, and found none.</p>\n<p><a href=\"{{IMG:shot_3_four_golems_side_by_side.png}}\"><img src=\"{{IMG:shot_3_four_golems_side_by_side.png}}\" alt=\"A grid of eight moments across four golems, stone, clay, crystal and iron, every waveform drawn from the shipped files, with the brightness and length each one measures\"></a></p>\n<h3>A whole boss fight</h3>\n<p>The core lights, the golem stirs and stands. It walks at three weights, slams the ground, sweeps an arm, throws a boulder. Chip it, crack it, knock a chunk off, and its core climbs from idle to strained to critical. Overload it and it comes apart.</p>\n<p><a href=\"{{IMG:shot_5_start_hold_and_stop.png}}\"><img src=\"{{IMG:shot_5_start_hold_and_stop.png}}\" alt=\"Ten systems such as the cores, the rebuilds and the guardian door, each with its start, loop and stop, every waveform drawn from the shipped files\"></a></p>\n<h3>Then it builds itself again</h3>\n<p>The rebuild starts, loops as long as you need and finishes. It is not the collapse played backwards.</p>\n<p>Plus a marble statue that moves while nobody looks, a guardian door, a rune seal, falling pillars, boss cues, menus and three place loops. The golems have no voices.</p>\n<p>Sixteen sets climb or fall in order, and ten systems each start, hold and stop. 21 files loop without a seam.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. Use them in any game or video you sell. Four things you may not do:</p>\n<ul><li>resell the sounds as sounds</li><li>post the files for download (audio inside your exported game is fine)</li><li>claim you made them, or register them for content ID</li><li>mint them as NFTs</li></ul>\n<p>Synthesised in code that AI tools wrote, with no samples, recordings, generative audio, speech or melodies. This text and the golem on the cover are AI generated; AI written code drew the light in it and the charts.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/keystone-golem-and-living-statue-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 26 of the 266 sounds.</p>\n<h3>Already own one of our packs?</h3>\n<p>We compared 59 pairs with <a href=\"https://csaf.itch.io/sound-library\">Shatterworks</a> (breakable objects, in our Library), <a href=\"https://csaf.itch.io/creature-vocal-forge-monster-voice-sound-effects\">Creature Vocal Forge</a> (monster voices), <a href=\"https://csaf.itch.io/servo-robots-mechs-sound-effects\">Servo</a> (robots and mechs), <a href=\"https://csaf.itch.io/sound-library\">Steel and Bone</a> (medieval combat, in our Library), <a href=\"https://csaf.itch.io/sound-library\">Portcullis</a> (dungeon mechanisms, in our Library), <a href=\"https://csaf.itch.io/sound-library\">Lodestone</a> (a working mine, in our Library) and <a href=\"https://csaf.itch.io/sound-library\">Upheaval</a> (natural disasters, in our Library): each differs by at least 9% in brightness or 18% in length.</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_0_one_golem_one_fight.gif",
+    "shot_3_four_golems_side_by_side.png",
+    "shot_5_start_hold_and_stop.png"
+  ],
+  "builtFrom": {
+    "sounds": 266,
+    "loops": 21,
+    "demo": 26,
+    "checks": 2426,
+    "roles": 59,
+    "ladders": 16,
+    "systems": 10
+  }
+}
