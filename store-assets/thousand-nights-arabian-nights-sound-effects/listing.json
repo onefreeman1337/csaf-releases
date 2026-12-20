@@ -1,0 +1,114 @@
+{
+  "title": "Thousand Nights: 237 Arabian Nights Sound Effects",
+  "slug": "thousand-nights-arabian-nights-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/thousand-nights-arabian-nights-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "237 Arabian Nights sounds: lamp and djinn, flying carpet, bazaar, scimitars, caravan.",
+  "tags": [
+    "sound-effects",
+    "fantasy",
+    "arabian-nights",
+    "arabian",
+    "desert",
+    "magic",
+    "adventure",
+    "folklore",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 450,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "sfx-duat-ancient-egypt-suite",
+      "name": "Duat",
+      "what": "ancient Egypt",
+      "keys": [
+        "Duat ("
+      ],
+      "url": "https://csaf.itch.io/duat-ancient-egypt-sound-effects"
+    },
+    {
+      "id": "sfx-roma-ancient-rome-sound-effects",
+      "name": "Roma",
+      "what": "ancient Rome",
+      "keys": [
+        "Roma ("
+      ],
+      "url": "https://csaf.itch.io/roma-ancient-rome-sound-effects"
+    },
+    {
+      "id": "sfx-sengoku-shinobi-samurai",
+      "name": "Sengoku",
+      "what": "samurai",
+      "keys": [
+        "Sengoku ("
+      ],
+      "url": "https://csaf.itch.io/sengoku-shinobi-samurai-sound-effects"
+    },
+    {
+      "id": "jianghu-wuxia-xianxia-sfx",
+      "name": "Jianghu",
+      "what": "martial arts",
+      "keys": [
+        "Jianghu ("
+      ],
+      "url": "https://csaf.itch.io/jianghu-wuxia-xianxia-sound-effects"
+    },
+    {
+      "id": "sfx-vol-hellas-greek-myth-sound-effects-in-three-packs-the-gods-the-heroes-the-labyrinth-and-its-monsters",
+      "name": "Hellas",
+      "what": "Bronze Age Greece",
+      "keys": [
+        "Hellas Heroes"
+      ],
+      "url": "https://csaf.itch.io/hellas-greek-myth-sound-effects"
+    },
+    {
+      "id": "sfx-treasury-coin-hoard-and-market-sound-effects-in-three-packs",
+      "name": "Treasury",
+      "what": "shops and coins",
+      "keys": [
+        "Treasury Market ("
+      ],
+      "url": "https://csaf.itch.io/treasury-coin-money-and-treasure-sound-effects"
+    },
+    {
+      "id": "sfx-vol-clamber-traversal-grappling-hook-zipline-and-glider",
+      "name": "Clamber Traversal",
+      "what": "gliding",
+      "keys": [
+        "Clamber Glider"
+      ],
+      "url": "https://csaf.itch.io/clamber-traversal"
+    }
+  ],
+  "siblingsCompared": 9,
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Thousand Nights is 237 royalty free sound effects for Arabian Nights games, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required. This page sells Thousand Nights on its own.</p>\n<p><a href=\"{{IMG:shot_2_one_tale_in_order.png}}\"><img src=\"{{IMG:shot_2_one_tale_in_order.png}}\" alt=\"One tale in rows of sounds, from the bazaar at noon to the end of the tale at dawn, drawn from the shipped files\"></a></p>\n<h3>The lamp, the djinn and three wishes</h3>\n<p>Rub the lamp three times: each rub is brighter. The djinn rises, waits in a loop while the player chooses, and goes back in. Three wishes, each higher than the last, one refused and one that goes wrong. The lamp, djinn, wishes and most spells echo in a cave.</p>\n<p><a href=\"{{IMG:shot_5_start_hold_and_stop.png}}\"><img src=\"{{IMG:shot_5_start_hold_and_stop.png}}\" alt=\"Twelve systems such as the djinn, the flying carpet and the cave door, each with its start, loop and stop, every waveform drawn from the shipped files\"></a></p>\n<h3>Carpet, cave and roc</h3>\n<p>The carpet takes off, drifts, cruises, races, banks, dives and lands. A cave door grinds open and seals shut. The roc passes overhead. Spell circles, smokeless fire, a curse.</p>\n<h3>Bazaar, palace and raid</h3>\n<p>Struck brass, rugs, spice, silk, mint tea, a loom and a water pipe. The crowd at dawn, at noon and on a feast day. Scimitars cut at three strengths and meet steel, mail and brass. Plus a gate, gong, dungeon and fountain.</p>\n<h3>Caravan, riders and footsteps</h3>\n<p>Camel bells and riders at three distances, camels, horses, tents, a brass lantern. One file is one footfall, so you set the pace: camel, horse or slipper on sand, street or palace stone, two takes each. Plus menus and six place loops.</p>\n<p>Nine sets of sounds climb or fall in order, and twelve systems each start, hold and stop. 23 files loop without a seam.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. LICENSE.txt has four limits: do not sell or share the sounds as sounds, post the files for download (audio inside your exported game is fine), register them for content ID or mint them as NFTs. Synthesised in code that AI tools wrote, with no samples, recordings, generative audio, speech or melodies. This text and the night sky on the cover are AI generated; AI written code drew the rest.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/thousand-nights-arabian-nights-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 23 of the 237 sounds: the lamp, the djinn, three wishes, the carpet, riders and more.</p>\n<h3>Already own one of our packs?</h3>\n<p>We compared 98 pairs with <a href=\"https://csaf.itch.io/duat-ancient-egypt-sound-effects\">Duat</a> (ancient Egypt), <a href=\"https://csaf.itch.io/roma-ancient-rome-sound-effects\">Roma</a> (ancient Rome), <a href=\"https://csaf.itch.io/sengoku-shinobi-samurai-sound-effects\">Sengoku</a> (samurai), <a href=\"https://csaf.itch.io/jianghu-wuxia-xianxia-sound-effects\">Jianghu</a> (martial arts), <a href=\"https://csaf.itch.io/hellas-greek-myth-sound-effects\">Hellas</a> (Bronze Age Greece), <a href=\"https://csaf.itch.io/sound-library\">Trail, Ranch and Fort</a> (the Western, in our Library), <a href=\"https://csaf.itch.io/treasury-coin-money-and-treasure-sound-effects\">Treasury</a> (shops and coins), <a href=\"https://csaf.itch.io/clamber-traversal\">Clamber Traversal</a> (gliding) and <a href=\"https://csaf.itch.io/sound-library\">Portcullis</a> (dungeon machines, in our Library): each differs by at least 9% in brightness or 18% in length.</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_one_tale_in_order.png",
+    "shot_5_start_hold_and_stop.png"
+  ],
+  "builtFrom": {
+    "sounds": 237,
+    "loops": 23,
+    "demo": 23,
+    "checks": 2167,
+    "roles": 98,
+    "ladders": 9,
+    "systems": 12
+  }
+}
