@@ -2,7 +2,7 @@
 
 > Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1138 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-20T16:17:32.369Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-20T17:04:02.340Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -1930,7 +1930,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 152 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 153 products.
 
 ### Aerostat: 244 Airship and Zeppelin Sound Effects
 
@@ -2417,6 +2417,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/joss-chinese-folk-horror-sound-effects · Our page: https://csassetfactory.com/sound-effects/joss-chinese-folk-horror-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
 Want the whole set? Joss is 233 royalty free sound effects for Chinese folk horror games, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Keystone: 266 Golem and Living Statue Sound Effects
+
+Store: https://csaf.itch.io/keystone-golem-and-living-statue-sound-effects · Our page: https://csassetfactory.com/sound-effects/keystone-golem-and-living-statue-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Want the whole set? Keystone is 266 royalty free sound effects for golems and living statues, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -6530,7 +6538,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Games
 
-Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 60 products.
+Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 59 products.
 
 ### ANATOMIST II: GRAFT, a Game Boy roguelike, free demo in your browser
 
@@ -6777,14 +6785,6 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 Store: https://csaf.itch.io/pilotage · Our page: https://csassetfactory.com/games/pilotage/ · Paid · free browser demo on the page
 
 PILOTAGE is a puzzle game with 40 anchorages: bring a fishing fleet home at dusk, every boat on a mooring of her own. Free in the browser for the first 10.
-
-AI disclosure: AI Assisted, Code, Graphics, Text
-
-### PLUMBLINE: a short metroidvania for Windows with a free browser demo
-
-Store: https://csaf.itch.io/plumbline · Our page: https://csassetfactory.com/games/plumbline/ · Paid · free browser demo on the page
-
-PLUMBLINE is a short metroidvania for Windows in 4 regions, with no keys, no upgrades and no items. The only thing that opens the way forward is what you learn.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
