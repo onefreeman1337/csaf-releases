@@ -1,0 +1,87 @@
+{
+  "title": "Footlights: 312 Stage Theatre and Opera House Sound Effects",
+  "slug": "footlights-stage-theatre-and-opera-house-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/footlights-stage-theatre-and-opera-house-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "312 theatre sounds: thunder sheet, fly ropes, curtains, a trapdoor, lights, a chandelier.",
+  "tags": [
+    "sound-effects",
+    "theatre",
+    "theater",
+    "opera",
+    "horror",
+    "victorian",
+    "mystery",
+    "haunted",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 449,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "sfx-matinee-movie-theater-and-projection-booth-sound-effects",
+      "name": "Matinee",
+      "what": "a movie theater",
+      "url": "https://csaf.itch.io/matinee-movie-theater-and-projection-booth-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "weather-and-elements-beds",
+      "name": "Squall",
+      "what": "weather",
+      "url": "https://csaf.itch.io/squall-weather-systems",
+      "lib": null
+    },
+    {
+      "id": "nautical-voyage-sfx",
+      "name": "Leeward",
+      "what": "sailing ships",
+      "url": "https://csaf.itch.io/leeward-ships-sea-and-harbour",
+      "lib": null
+    },
+    {
+      "id": "sfx-sanctum-church-and-cathedral-sound-effects",
+      "name": "Sanctum",
+      "what": "a church",
+      "url": "https://csaf.itch.io/sanctum-church-and-cathedral-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "escapement-clockwork",
+      "name": "Escapement",
+      "what": "clockwork",
+      "url": "https://csaf.itch.io/escapement-clockwork-sfx",
+      "lib": null
+    }
+  ],
+  "siblingsCompared": 8,
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Footlights is 312 royalty free sound effects for games set in a theatre, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required. This page sells Footlights on its own. New packs join the Library after release, this one too, so you only need one of the two.</p>\n<p><a href=\"{{IMG:shot_0_one_evening.gif}}\"><img src=\"{{IMG:shot_0_one_evening.gif}}\" alt=\"One evening on a drawn stage: the curtain parts, the lamps come up, the thunder sheet shakes, a sandbag falls and the ghost light is left on, each with the name and waveform of the file that plays it\"></a></p>\n<h3>The machines that made the storm</h3>\n<p>The thunder sheet, the thunder run, the wind machine, the rain drum, the coconut shells, the crash box and the slamming door, each worked gently, firmly and as hard as it goes, two takes of each. They are made to sound like the machines, not like a sky.</p>\n<p><a href=\"{{IMG:shot_3_the_effects_bench.png}}\"><img src=\"{{IMG:shot_3_the_effects_bench.png}}\" alt=\"A grid of seven stage effects machines at three strengths, every waveform drawn from the shipped files, with the brightness and length each one measures\"></a></p>\n<h3>The working stage</h3>\n<p>Haul the fly line at three speeds, run the counterweights, fly scenery in. Drop the trapdoor, raise the stage lift, turn the revolve. Draw the house curtain, bring down the iron one. Strike a carbon follow spot, light the gas footlights, then throw the blackout.</p>\n<p><a href=\"{{IMG:shot_5_start_hold_and_stop.png}}\"><img src=\"{{IMG:shot_5_start_hold_and_stop.png}}\" alt=\"Twenty systems such as the curtain, the revolve and the follow spots, each with its start, loop and stop, every waveform drawn from the shipped files\"></a></p>\n<h3>The opera house after dark</h3>\n<p>A ghost light that dies, a rope that runs by itself, a trapdoor that will not stay shut, steps overhead, boards that creak under nobody. The chandelier stirs, sways, shakes, and falls.</p>\n<p>Plus boots, heels and dance shoes, stage swords, the prompt desk, dressing rooms, menus and six place loops. There is no audience, applause, orchestra, singing or speech in it.</p>\n<p>Eight sets climb or fall in order, and twenty systems each start, hold and stop. 36 files loop without a seam.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. Use them in any game or video you sell. Four things you may not do:</p>\n<ul><li>resell the sounds as sounds</li><li>post the files for download (audio inside your exported game is fine)</li><li>claim you made them, or register them for content ID</li><li>mint them as NFTs</li></ul>\n<p>Synthesised in code that AI tools wrote, with no samples, recordings, generative audio, speech or melodies. This text and the curtain on the cover are AI generated; AI written code drew the lights and the charts.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/footlights-stage-theatre-and-opera-house-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 31 of the 312 sounds.</p>\n<h3>Already own one of our packs?</h3>\n<p>We compared 144 pairs with <a href=\"https://csaf.itch.io/matinee-movie-theater-and-projection-booth-sound-effects\">Matinee</a> (a movie theater), <a href=\"https://csaf.itch.io/squall-weather-systems\">Squall</a> (weather), <a href=\"https://csaf.itch.io/sound-library\">Upheaval</a> (natural disasters, in our Library), <a href=\"https://csaf.itch.io/leeward-ships-sea-and-harbour\">Leeward</a> (sailing ships), <a href=\"https://csaf.itch.io/sound-library\">Portcullis</a> (dungeon mechanisms, in our Library), <a href=\"https://csaf.itch.io/sanctum-church-and-cathedral-sound-effects\">Sanctum</a> (a church), <a href=\"https://csaf.itch.io/escapement-clockwork-sfx\">Escapement</a> (clockwork) and <a href=\"https://csaf.itch.io/sound-library\">Dread</a> (horror, in our Library): each differs by at least 9% in brightness or 18% in length.</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_0_one_evening.gif",
+    "shot_3_the_effects_bench.png",
+    "shot_5_start_hold_and_stop.png"
+  ],
+  "builtFrom": {
+    "sounds": 312,
+    "loops": 36,
+    "demo": 31,
+    "checks": 2855,
+    "roles": 144,
+    "ladders": 8,
+    "systems": 20
+  }
+}
