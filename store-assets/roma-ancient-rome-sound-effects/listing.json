@@ -1,0 +1,96 @@
+{
+  "title": "Roma: 281 Ancient Rome Sound Effects",
+  "slug": "roma-ancient-rome-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/roma-ancient-rome-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "281 ancient Rome sounds: marching legion, testudo, gladiators, lions, arena crowd, baths.",
+  "tags": [
+    "sound-effects",
+    "ancient-rome",
+    "roman",
+    "gladiator",
+    "historical",
+    "ancient",
+    "military",
+    "arena",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 450,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "sfx-vol-hellas-greek-myth-sound-effects-in-three-packs-the-gods-the-heroes-the-labyrinth-and-its-monsters",
+      "name": "Hellas",
+      "what": "Bronze Age Greece",
+      "keys": [
+        "Hellas Heroes"
+      ],
+      "url": "https://csaf.itch.io/hellas-greek-myth-sound-effects"
+    },
+    {
+      "id": "sfx-vol-home-crowd-soccer-basketball-and-american-football-sound-effects",
+      "name": "Home Crowd",
+      "what": "stadiums",
+      "keys": [
+        "Home Crowd Soccer"
+      ],
+      "url": "https://csaf.itch.io/home-crowd-soccer-basketball-football-sound-effects"
+    },
+    {
+      "id": "sfx-sengoku-shinobi-samurai",
+      "name": "Sengoku",
+      "what": "samurai",
+      "keys": [
+        "Sengoku ("
+      ],
+      "url": "https://csaf.itch.io/sengoku-shinobi-samurai-sound-effects"
+    },
+    {
+      "id": "sfx-duat-ancient-egypt-suite",
+      "name": "Duat",
+      "what": "ancient Egypt",
+      "keys": [
+        "Duat ("
+      ],
+      "url": "https://csaf.itch.io/duat-ancient-egypt-sound-effects"
+    },
+    {
+      "id": "sfx-vol-leshy-slavic-folk-horror-sound-effects-in-three-packs-the-forest-spirits-the-village-rites-the-unclean-dead",
+      "name": "Leshy",
+      "what": "Slavic folk horror",
+      "keys": [
+        "Leshy Village Rites"
+      ],
+      "url": "https://csaf.itch.io/leshy-slavic-folk-horror-sound-effects"
+    }
+  ],
+  "siblingsCompared": 8,
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Roma is 281 royalty free sound effects for games set in ancient Rome, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required. This page sells Roma on its own.</p>\n<p><a href=\"{{IMG:shot_2_a_day_at_the_games.png}}\"><img src=\"{{IMG:shot_2_a_day_at_the_games.png}}\" alt=\"One day at the games in rows of sounds, from the waiting crowd to the triumph, drawn from the shipped files\"></a></p>\n<h3>The legion</h3>\n<p>One file is one footfall of a whole unit in step, so you set the pace: road, earth or sand; squad, century or cohort; two takes each. Add three marching loops, a shield bash at three strengths, a shield wall, and a testudo that forms, shuffles under a storm of stones and breaks apart.</p>\n<p><a href=\"{{IMG:shot_3_the_march_by_ground_and_size.png}}\"><img src=\"{{IMG:shot_3_the_march_by_ground_and_size.png}}\" alt=\"One footfall of a squad, a century and a cohort on road, earth and sand, and more of the legion around it, every waveform drawn from the shipped files\"></a></p>\n<h3>Javelins, horns and siege engines</h3>\n<p>Volleys from one rank, a century or a cohort. The curved horn blown once, twice or three times, the trumpet's attack and recall, the eagle standard, and a ballista wound in four clicks and released.</p>\n<h3>Gladiators, beasts and the verdict</h3>\n<p>Net, trident, curved sword and visor. One lion's roar at three distances, bears, leopards, a lift rising under the arena. The crowd waits, grows restless, gets to its feet or turns on you. Then the silence, the wait, spared or condemned.</p>\n<h3>Baths, tavern and wax tablets</h3>\n<p>Cold pool, wading at three depths, steam, a furnace, amphorae, dice, mosaic, marble. An interface of wax, scroll and seal. Six place loops.</p>\n<p>Ten sets of sounds climb or fall in order, and eleven systems each start, hold and stop. 30 files loop without a seam, two to eight seconds long.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. LICENSE.txt has four limits: do not sell or share the sounds as sounds, post the files for download (audio inside your exported game is fine), register them for content ID or mint them as NFTs. Synthesised in code that AI tools wrote, with no samples, recordings, generative audio, speech or melodies. This text and the cover painting are AI generated.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/roma-ancient-rome-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 26 of the 281 sounds: a century marching on three grounds, the testudo, the net, the lion at three distances, the crowd in three moods, the whole verdict, a horn and more.</p>\n<h3>Already own one of our packs?</h3>\n<p>We compared 63 pairs with <a href=\"https://csaf.itch.io/hellas-greek-myth-sound-effects\">Hellas</a> (Bronze Age Greece), <a href=\"https://csaf.itch.io/home-crowd-soccer-basketball-football-sound-effects\">Home Crowd</a> (stadiums), <a href=\"https://csaf.itch.io/sound-library\">Skald</a> (Vikings, in our Library), <a href=\"https://csaf.itch.io/sengoku-shinobi-samurai-sound-effects\">Sengoku</a> (samurai), <a href=\"https://csaf.itch.io/sound-library\">Trail, Ranch and Fort</a> (the Western, in our Library), <a href=\"https://csaf.itch.io/duat-ancient-egypt-sound-effects\">Duat</a> (ancient Egypt), <a href=\"https://csaf.itch.io/sound-library\">Portcullis</a> (dungeon machines, in our Library) and <a href=\"https://csaf.itch.io/leshy-slavic-folk-horror-sound-effects\">Leshy</a> (Slavic folk horror): each differs by at least 9% in brightness or 18% in length.</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_a_day_at_the_games.png",
+    "shot_3_the_march_by_ground_and_size.png"
+  ],
+  "builtFrom": {
+    "sounds": 281,
+    "loops": 30,
+    "demo": 26,
+    "checks": 2570,
+    "roles": 63,
+    "ladders": 10,
+    "systems": 11
+  }
+}
