@@ -1,0 +1,101 @@
+{
+  "title": "Aerostat: 244 Airship and Zeppelin Sound Effects",
+  "slug": "aerostat-airship-and-zeppelin-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/aerostat-airship-and-zeppelin-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "244 airship sounds: engines, propellers, gas valves, gusts, mooring lines and other craft.",
+  "tags": [
+    "sound-effects",
+    "airship",
+    "zeppelin",
+    "steampunk",
+    "flying",
+    "sky",
+    "vehicles",
+    "victorian",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 448,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "sfx-dogfight-propeller-plane-air-combat-sound-effects",
+      "name": "Dogfight",
+      "what": "propeller planes",
+      "url": "https://csaf.itch.io/dogfight-propeller-plane-air-combat-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "vehicle-industrial-machines",
+      "name": "Haulage",
+      "what": "trucks and machines",
+      "url": "https://csaf.itch.io/haulage-vehicle-motor-machine-sfx",
+      "lib": null
+    },
+    {
+      "id": "sfx-leeward-03-steam-and-iron-steamship-sound-effects",
+      "name": "Leeward 03",
+      "what": "steamships",
+      "url": "https://csaf.itch.io/leeward-03-steamship-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "nautical-voyage-sfx",
+      "name": "Leeward",
+      "what": "sailing ships",
+      "url": "https://csaf.itch.io/leeward-ships-sea-and-harbour",
+      "lib": null
+    },
+    {
+      "id": "iron-road-steam-railway",
+      "name": "Iron Road",
+      "what": "a steam railway",
+      "url": "https://csaf.itch.io/iron-road-steam-railway-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "weather-and-elements-beds",
+      "name": "Squall",
+      "what": "weather",
+      "url": "https://csaf.itch.io/squall-weather-systems",
+      "lib": null
+    },
+    {
+      "id": "sfx-turnout-firefighting-sound-effects",
+      "name": "Turnout",
+      "what": "firefighting",
+      "url": "https://csaf.itch.io/turnout-firefighting-sound-effects",
+      "lib": null
+    }
+  ],
+  "siblingsCompared": 8,
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Aerostat is 244 royalty free sound effects for airship and steampunk games, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required. This page sells Aerostat on its own. New packs join the Library after release, this one too, so you only need one of the two.</p>\n<p><a href=\"{{IMG:shot_2_one_flight_in_order.png}}\"><img src=\"{{IMG:shot_2_one_flight_in_order.png}}\" alt=\"One flight in rows of sounds, from casting off to the next port, drawn from the shipped files\"></a></p>\n<h3>The wind goes through the ship</h3>\n<p>The envelope, the metal frame, the rigging and a loose flap of canvas, each in a light, a steady and a hard gust, two takes of each. Then the frame groans under load, a rivet pops, a pinhole leaks, a seam rips, and you press on a patch and stitch it.</p>\n<p><a href=\"{{IMG:shot_3_the_whole_ship_in_every_gust.png}}\"><img src=\"{{IMG:shot_3_the_whole_ship_in_every_gust.png}}\" alt=\"A grid of four parts of the ship in three strengths of gust, every waveform drawn from the shipped files, with the brightness and length each one measures\"></a></p>\n<h3>Engines, gas and ballast</h3>\n<p>Start the engines and take them from idling to emergency power. Let them misfire, overheat and fail. Three propeller speeds, a burner, a gas valve you hold open, water and sand ballast let go. The engines burn fuel, not steam.</p>\n<p><a href=\"{{IMG:shot_5_start_hold_and_stop.png}}\"><img src=\"{{IMG:shot_5_start_hold_and_stop.png}}\" alt=\"Eighteen systems such as the engine, the burner and the mooring winch, each with its start, loop and stop, every waveform drawn from the shipped files\"></a></p>\n<h3>The voyage</h3>\n<p>The helm, the gauges, a speaking tube, a searchlight. Mooring lines that creak and part, two winches, a cargo hatch, crates. Wind, cloud, rain, ice and storm. A zeppelin passes at three distances and small skiffs dart by. Crossbow bolts, boarding hooks, harpoons, a gas fire and the long descent. Plus menus and six place loops. There is no thunder, cannon, bell or horn in it.</p>\n<p>Nine sets climb or fall in order, and eighteen systems each start, hold and stop. 36 files loop without a seam.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. Use them in any game or video you sell. Four things you may not do:</p>\n<ul><li>resell the sounds as sounds</li><li>post the files for download (audio inside your exported game is fine)</li><li>claim you made them, or register them for content ID</li><li>mint them as NFTs</li></ul>\n<p>Synthesised in code that AI tools wrote, with no samples, recordings, generative audio, speech or melodies. This text and the sky on the cover are AI generated; AI written code drew the airship and the charts.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/aerostat-airship-and-zeppelin-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 24 of the 244 sounds.</p>\n<h3>Already own one of our packs?</h3>\n<p>We compared 111 pairs with <a href=\"https://csaf.itch.io/dogfight-propeller-plane-air-combat-sound-effects\">Dogfight</a> (propeller planes), <a href=\"https://csaf.itch.io/haulage-vehicle-motor-machine-sfx\">Haulage</a> (trucks and machines), <a href=\"https://csaf.itch.io/leeward-03-steamship-sound-effects\">Leeward 03</a> (steamships), <a href=\"https://csaf.itch.io/leeward-ships-sea-and-harbour\">Leeward</a> (sailing ships), <a href=\"https://csaf.itch.io/iron-road-steam-railway-sound-effects\">Iron Road</a> (a steam railway), <a href=\"https://csaf.itch.io/squall-weather-systems\">Squall</a> (weather), <a href=\"https://csaf.itch.io/sound-library\">Brass and Pressure</a> (steampunk combat, in our Library) and <a href=\"https://csaf.itch.io/turnout-firefighting-sound-effects\">Turnout</a> (firefighting): each differs by at least 9% in brightness or 18% in length.</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_one_flight_in_order.png",
+    "shot_3_the_whole_ship_in_every_gust.png",
+    "shot_5_start_hold_and_stop.png"
+  ],
+  "builtFrom": {
+    "sounds": 244,
+    "loops": 36,
+    "demo": 24,
+    "checks": 2243,
+    "roles": 111,
+    "ladders": 9,
+    "systems": 18
+  }
+}
