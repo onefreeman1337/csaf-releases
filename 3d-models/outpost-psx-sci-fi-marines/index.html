@@ -42,6 +42,8 @@
 <p>Characters stand about 1.8 m tall, Z-up in Blender / Y-up in glTF. The look is the mid-1990s console era: low triangle counts, hand-painted 256 px textures, no normal maps. Use nearest filtering and the PSX shader for the full effect (vertex snapping, affine texture warp, dithering, fog - every parameter is a slider).</p>
 <h3>Licence</h3>
 <p>See LICENSE.txt: use in any number of commercial and non-commercial projects, no attribution required; no resale or redistribution of the files as assets. Every character here is AI-generated (see HOW THIS WAS MADE in LICENSE.txt).</p>
+<h3>Changes</h3>
+<ul><li>v1.1.1 (2026-12-20): a dark wedge that had been painted under the ears, along the jaw, is gone on the engineer and the commander (his left side only), on every skin. Textures only: the meshes, rigs and clips are unchanged.</li><li>v1.1.1 (2026-12-20): the PSX shader (<code>shaders/godot_psx.gdshader</code>) now reduces colour in display space in every Godot renderer. The earlier version did it in linear light under Forward+ and Mobile, which turned every texel darker than about 19 % grey black and pushed orange towards red; Compatibility looked right before and looks the same now.</li></ul>
 <p class="meta">The full Readme ships in the download.</p></section>
 </article>
 <nav class="themes" aria-label="Themes"><strong>Browse by theme:</strong> <a href="../../sci-fi-game-assets/">More sci fi game assets</a> <a href="../../military-game-assets/">More military game assets</a> <a href="../../ps1-style-game-assets/">More PS1 style game assets</a></nav>
