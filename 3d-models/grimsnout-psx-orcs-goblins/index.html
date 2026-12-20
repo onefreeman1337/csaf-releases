@@ -42,6 +42,8 @@
 <p>Characters stand 1.28-2.10 m tall (Orc warrior 1.90 m, Goblin scout 1.35 m, Orc shieldmaiden 1.83 m, Goblin tinker 1.39 m, Ogre brute 2.10 m, Goblin cutpurse 1.32 m, Orc shaman 1.79 m, Orc warchief 1.98 m, Goblin hexer 1.28 m, Orc huntress 1.83 m, Goblin warboss 1.50 m, Orc berserker 1.90 m, Orc camp cook 1.83 m, Orc jailer 1.87 m); the scale sits on the armature object, so the clips scale with it, Z-up in Blender / Y-up in glTF. The look is the mid-1990s console era: low triangle counts, hand-painted 256 px textures, no normal maps. Use nearest filtering and the PSX shader for the full effect (vertex snapping, affine texture warp, dithering, fog - every parameter is a slider).</p>
 <h3>Licence</h3>
 <p>See LICENSE.txt: use in any number of commercial and non-commercial projects, no attribution required; no resale or redistribution of the files as assets. Every character here is AI-generated (see HOW THIS WAS MADE in LICENSE.txt).</p>
+<h3>Changes</h3>
+<ul><li>v1.1.1 (2026-12-20): the PSX shader (<code>shaders/godot_psx.gdshader</code>) now reduces colour in display space in every Godot renderer. The earlier version did it in linear light under Forward+ and Mobile, which turned every texel darker than about 19 % grey black and pushed orange towards red; Compatibility looked right before and looks the same now. The models, textures and clips are unchanged.</li></ul>
 <p class="meta">The full Readme ships in the download.</p></section>
 </article>
 <nav class="themes" aria-label="Themes"><strong>Browse by theme:</strong> <a href="../../ps1-style-game-assets/">More PS1 style game assets</a></nav>
