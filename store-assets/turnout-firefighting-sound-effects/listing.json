@@ -1,0 +1,87 @@
+{
+  "title": "Turnout: 289 Firefighting Sound Effects",
+  "slug": "turnout-firefighting-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/turnout-firefighting-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "289 firefighting sounds: siren, fire engine, hose, axe, breathing mask, fire and collapse.",
+  "tags": [
+    "sound-effects",
+    "firefighter",
+    "firefighting",
+    "fire",
+    "rescue",
+    "simulation",
+    "siren",
+    "vehicles",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 449,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "vehicle-industrial-machines",
+      "name": "Haulage",
+      "what": "trucks and machines",
+      "url": "https://csaf.itch.io/haulage-vehicle-motor-machine-sfx",
+      "lib": null
+    },
+    {
+      "id": "survival-craft-and-camp",
+      "name": "Longhaul",
+      "what": "survival and camp",
+      "url": "https://csaf.itch.io/longhaul-survival-crafting-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-precinct-police-patrol-arrest-and-station-sound-effects",
+      "name": "Precinct",
+      "what": "police",
+      "url": "https://csaf.itch.io/precinct-police-patrol-arrest-and-station-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-vol-hullward-psx-sci-fi-station-hardsuit-and-terminals",
+      "name": "Hullward",
+      "what": "a space suit",
+      "url": "https://csaf.itch.io/hullward",
+      "lib": null
+    },
+    {
+      "id": "footsteps-surface-matrix",
+      "name": "Footfall",
+      "what": "footsteps",
+      "url": "https://csaf.itch.io/footfall-footstep-sfx",
+      "lib": null
+    }
+  ],
+  "siblingsCompared": 8,
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Turnout is 289 royalty free sound effects for firefighting games, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required. This page sells Turnout on its own.</p>\n<p><a href=\"{{IMG:shot_2_one_call_in_order.png}}\"><img src=\"{{IMG:shot_2_one_call_in_order.png}}\" alt=\"One fire call in rows of sounds, from the station tones to the all clear, drawn from the shipped files\"></a></p>\n<h3>Forcing the way in</h3>\n<p>An axe, a halligan bar and a pike pole, each on a timber door, a steel door, brick and plaster, two takes of every blow. Drive the bar into the gap in three blows, each ringing higher, and the door gives. Windows, a padlock, a sledge and a rescue saw too.</p>\n<p><a href=\"{{IMG:shot_3_every_tool_on_every_surface.png}}\"><img src=\"{{IMG:shot_3_every_tool_on_every_surface.png}}\" alt=\"A grid of three tools on four surfaces, every waveform drawn from the shipped files, with the brightness and length each one measures\"></a></p>\n<h3>Water and fire</h3>\n<p>Open the nozzle, turn it from a straight stream to a wide fog, shut it. Water lands on brick, on steel and on the fire. The fire catches, spreads, flashes over and holds the room until it is knocked down. A smoke alarm sounds; ceilings, a floor and the roof come down.</p>\n<h3>On air</h3>\n<p>Breathing inside the mask, from at rest to nearly exhausted. The low air bell, a motion alarm with three warnings, and a radio without voices.</p>\n<p><a href=\"{{IMG:shot_5_start_hold_and_stop.png}}\"><img src=\"{{IMG:shot_5_start_hold_and_stop.png}}\" alt=\"Sixteen systems such as the siren, the pump and the nozzle, each with its start, loop and stop, every waveform drawn from the shipped files\"></a></p>\n<h3>Station, engine and ladders</h3>\n<p>Station tones, the bell, the pole, coats and the bay door. A diesel engine, a siren, an air horn, the pump, a hydrant and an aerial ladder. Plus boots on five floors, menus and six place loops.</p>\n<p>Ten sets climb or fall in order, and sixteen systems each start, hold and stop. 37 files loop without a seam.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. Use them in any game or video you sell. Four things you may not do:</p>\n<ul><li>resell the sounds as sounds</li><li>post the files for download (audio inside your exported game is fine)</li><li>claim you made them, or register them for content ID</li><li>mint them as NFTs</li></ul>\n<p>They are not tested or approved as a real alarm or training signal.</p>\n<p>Synthesised in code that AI tools wrote, with no samples, recordings, generative audio, speech or melodies. This text and the cover painting are AI generated; AI written code drew the rest.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/turnout-firefighting-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 27 of the 289 sounds.</p>\n<h3>Already own one of our packs?</h3>\n<p>We compared 57 pairs with <a href=\"https://csaf.itch.io/haulage-vehicle-motor-machine-sfx\">Haulage</a> (trucks and machines), <a href=\"https://csaf.itch.io/longhaul-survival-crafting-sound-effects\">Longhaul</a> (survival and camp), <a href=\"https://csaf.itch.io/sound-library\">Upheaval</a> (natural disasters, in our Library), <a href=\"https://csaf.itch.io/sound-library\">Sixfold</a> (elemental magic, in our Library), <a href=\"https://csaf.itch.io/precinct-police-patrol-arrest-and-station-sound-effects\">Precinct</a> (police), <a href=\"https://csaf.itch.io/hullward\">Hullward</a> (a space suit), <a href=\"https://csaf.itch.io/sound-library\">Portcullis</a> (dungeon mechanisms, in our Library) and <a href=\"https://csaf.itch.io/footfall-footstep-sfx\">Footfall</a> (footsteps): each differs by at least 9% in brightness or 18% in length.</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_one_call_in_order.png",
+    "shot_3_every_tool_on_every_surface.png",
+    "shot_5_start_hold_and_stop.png"
+  ],
+  "builtFrom": {
+    "sounds": 289,
+    "loops": 37,
+    "demo": 27,
+    "checks": 2649,
+    "roles": 57,
+    "ladders": 10,
+    "systems": 16
+  }
+}
