@@ -1,19 +1,19 @@
-# Sublevel: 73 PSX Horror Facility Props — Documentation
+# Sublevel - PSX Horror Facility Props — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Sublevel: 73 PSX Horror Facility Props  
+**Product:** Sublevel - PSX Horror Facility Props  
 **Engine:** Low-poly PSX-era 3D model packs (Blender 5.2.3 headless under Tools/blender + MPFB/MakeHuman, CC0 output): rigged, animated character packs of 12-14 bodies x 3 palette skins (40+ entities), 300-1,575 tris each, ONE 256 px RGB555 texture per skin, the CC0 Quaternius humanoid skeleton with its 45 CC0 clips, GLB per skin + FBX + OBJ + .blend, the shipped PSX shader; bodies are built from code and PAINTED by OpenAI over their own orthographic renders (Kernel/capture/image_gen.js --ref, ~$0.16 per character), projected back and baked (Kernel/poly3d/build_pack.js). PROVEN by Kernel/poly3d/psx_gate.js (sha256, GLB containers, PNG sizes, tri budgets, distinct skins, look sheets, pack law, --break-test) + fresh_install.js (blank Godot 4 import); the agent then LOOKS at every sheet and a fresh subagent on Fable reviews (operator 2026-10-23). Themes: everything the itch top-sellers shelf shows transacting, never one genre. Creatures and props open at Roadmap M1. See Wings/Poly3D/CLAUDE.md.  
 **Store page:** https://csaf.itch.io/sublevel-psx-horror-facility-props  
-**Docs published:** 2026-12-15
+**Docs published:** 2026-12-20
 
 
 ---
 
 # Sublevel - PSX Horror Facility Props
 
-Core Systems Asset Factory · version 1.0.1
+Core Systems Asset Factory · version 1.0.2
 
 Low poly PlayStation 1 style props for an abandoned underground research hospital: ward beds and gurneys, lab benches and containment
 tanks, terminals, lockers and filing cabinets, pipes, valves and boilers, a washroom and the doors between them. Every prop has one AI
@@ -75,7 +75,7 @@ you want.
 | `sl_hospital_bed` | Hospital bed | 156 | 256 px | 1.98 x 0.94 x 0.96 | 1 |
 | `sl_gurney` | Hospital gurney | 268 | 256 px | 1.97 x 0.62 x 0.96 | 1 |
 | `sl_iv_stand` | IV drip stand | 192 | 128 px | 0.51 x 0.51 x 1.93 | 1 |
-| `sl_wheelchair` | Old wheelchair | 268 | 256 px | 0.63 x 0.73 x 0.99 | 1 |
+| `sl_wheelchair` | Old wheelchair | 268 | 256 px | 0.54 x 0.73 x 0.99 | 1 |
 | `sl_med_cabinet` | Glass medicine cabinet | 132 | 256 px | 0.84 x 0.45 x 1.84 | 1 |
 | `sl_bedside_table` | Bedside cabinet | 120 | 128 px | 0.48 x 0.43 x 0.69 | 1 |
 | `sl_privacy_screen` | Folding ward screen | 156 | 256 px | 1.66 x 0.28 x 1.68 | 1 |
@@ -98,7 +98,7 @@ you want.
 | `sl_server_rack` | Server rack | 96 | 256 px | 0.60 x 0.92 x 2.00 | 1 |
 | `sl_control_console` | Control console | 96 | 256 px | 1.60 x 0.70 x 1.50 | 1 |
 | `sl_lab_fridge` | Laboratory refrigerator | 72 | 256 px | 0.72 x 0.74 x 1.87 | 1 |
-| `sl_cryo_pod` | Cryo stasis pod | 124 | 256 px | 1.06 x 0.88 x 2.12 | 1 |
+| `sl_cryo_pod` | Cryo stasis pod | 124 | 256 px | 1.04 x 0.88 x 2.12 | 1 |
 | `sl_generator` | Portable generator | 180 | 128 px | 0.88 x 0.57 x 0.68 | 1 |
 | `sl_fuse_box` | Electrical panel | 88 | 128 px | 0.50 x 0.20 x 1.20 | 1 |
 | `sl_centrifuge` | Lab centrifuge | 104 | 128 px | 0.55 x 0.56 x 0.46 | 1 |
@@ -188,6 +188,7 @@ the three sit in one scene.
 
 ## Changes
 
+- 1.0.2 (2026-12-20): 23 props had a part that did not touch the rest of the prop, for example the wheels of the wheelchair, the tap of the bathtub and the card reader of the security door. Those parts now sit on the prop. The wheelchair is 9 cm narrower and the cryo stasis pod 2 cm narrower, and their colliders follow. No texture, triangle count or file name changed, and the other 50 props are the same files.
 - 1.0.1 (2026-12-15): the Readme now says plainly that the textures are AI painted, which they always were; `shaders/godot_psx.gdshader` is the current version: dark colours no longer drop to black under Forward+ and Mobile. No model or texture changed.
 
 ## Licence
