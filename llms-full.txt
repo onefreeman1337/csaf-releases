@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1139 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1140 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-21T18:05:38.667Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-21T19:39:47.965Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -1090,7 +1090,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## Sprite packs
 
-Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 105 products.
+Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 106 products.
 
 ### 6 Free RPG Maker Character Sprites: Hearthhands Sampler
 
@@ -1412,6 +1412,14 @@ Want every pair? Lantern and Tallow is 2 original pixel fonts for JRPG screens, 
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Lay Figure: 4 Base Body Sprites, 40 Animations, 8 Directions
+
+Store: https://csaf.itch.io/lay-figure-8-direction-character-bases · Our page: https://csassetfactory.com/sprite-packs/lay-figure-8-direction-character-bases/ · Paid
+
+Want the whole set? Lay Figure is 4 adult base bodies as pixel sprite sheets for Godot 4 or any engine: 40 animations in 8 facings, top down and isometric, 128 and 64 px.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Mourncrest 00: 3 Free Undead Sprites [64x64]
 
 Store: https://csaf.itch.io/mourncrest-00-the-first-rung · Our page: https://csassetfactory.com/sprite-packs/mourncrest-00-the-first-rung/ · Free · pay what you want
@@ -1545,14 +1553,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/skyfoundling-01-flying-fauna · Our page: https://csassetfactory.com/sprite-packs/skyfoundling-01-flying-fauna/ · Paid
 
 Want the whole set? Skyfoundling 01 is 10 flying bird and insect sprites with ground shadows for Godot 4 or any engine, at 128 and 64 px. Use them in commercial and non commercial games, unlimited projects and units, no credit required.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Sparkfall 01: 48 Status Effect Sprites for RPG Maker MZ
-
-Store: https://csaf.itch.io/sparkfall-01-status-auras · Our page: https://csassetfactory.com/sprite-packs/sparkfall-01-status-auras/ · Paid
-
-Sparkfall 01 is 48 looping pixel art status effects for RPG Maker MZ, Godot 4 and GameMaker: 25 ailments and 23 buffs, each an 8 frame loop at 96x96 and 48x48.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1871,6 +1871,14 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "Sprite Library: 84 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/tamewild/ · Paid (the Library's store page)
 
 Fifteen original monster-taming creatures in five three-stage evolution lines from the meadow and the wood: a four-direction overworld walk for followers and wild encounters, a matched battle FRONT and BACK, and a party icon.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
+### Sparkfall 01 - Status Auras: 48 looping pixel buff, debuff and status effects, drop-in for RPG Maker MZ state overlays, Godot 4 and GameMaker
+
+Part of the Library "Sprite Library: 84 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/sparkfall-01-status-auras/ · Paid (the Library's store page)
+
+48 looping pixel-art status effects (25 ailments and 23 buffs) for 2D games, at 96x96 and 48x48, on transparent ground. Each is an 8-frame loop at 7.5 frames per second.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
