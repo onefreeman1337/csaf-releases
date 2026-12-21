@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1138 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1139 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-20T17:04:02.340Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-21T15:59:17.298Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -4100,6 +4100,14 @@ Want the whole set? Ship-to-ship battles for RPG Maker MZ, drawn broadside-on li
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Bulwark: Barriers That Crack And Shatter for RPG Maker MZ
+
+Store: https://csaf.itch.io/mz-bulwark · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-bulwark/ · Paid · Engines: RPG Maker
+
+Want the whole set? Bulwark gives your RPG Maker MZ battles barriers that players can see.
+
+AI disclosure: AI Assisted, Code, Graphics, Text
+
 ### Byplay: 3 Character Pose Plugins for RPG Maker MZ
 
 Store: https://csaf.itch.io/mz-byplay · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-byplay/ · Paid · Engines: RPG Maker
@@ -4409,14 +4417,6 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 Store: https://csaf.itch.io/jigsaw · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/jigsaw/ · Paid · Engines: RPG Maker
 
 Want the whole set? Jigsaw is an RPG Maker MZ and MV plugin that turns any picture in your game into a jigsaw of 4 to 256 pieces on a drawn table. Royalty free, with a free lite cut.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Journeywork: NPC Workplaces, 24 Trades for RPG Maker MZ
-
-Store: https://csaf.itch.io/journeywork · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/journeywork/ · Paid · Engines: RPG Maker
-
-Journeywork is an RPG Maker MZ plugin that draws a workplace around every working NPC: 24 trades and 8 worked grounds, from one note tag and no image files.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -5108,6 +5108,14 @@ Typing battles for RPG Maker MZ, the words written from your own database. v1.0.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
 
+### Journeywork
+
+Part of the Library "MZ Plugin Library: 188 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/journeywork/ · Paid (the Library's store page)
+
+RPG Maker MZ. Put <journeywork: smith> in an event's note.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
+
 ### Living Icons
 
 Part of the Library "MZ Plugin Library: 188 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/living-icons/ · Paid (the Library's store page)
@@ -5169,14 +5177,6 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "MZ Plugin Library: 188 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-brawl-street/ · Paid (the Library's store page)
 
 A side-scrolling beat 'em up scene inside your game. Your party walks right along a street drawn from your own battlebacks, screen by screen, and each screen holds a wave from one of your troops.
-
-AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
-
-### Bulwark - Battle Barriers That Crack and Shatter for RPG Maker MZ
-
-Part of the Library "MZ Plugin Library: 188 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-bulwark/ · Paid (the Library's store page)
-
-Barriers you can see. A shell of fire, ice, lightning, water, stone, wind, light, shadow or steel stands round the battler, takes the damage, cracks as its pool runs down, and shatters when it breaks. v1.0.0.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
 
@@ -8242,7 +8242,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## Godot 4 addons
 
-Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page. 52 products.
+Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page. 53 products.
 
 ### Augury for Godot 4: 78 Tarot Cards Drawn in Code
 
@@ -8356,11 +8356,11 @@ Godot 4 Shader and VFX Sampler: 132 free presets from 11 addons A free download 
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One
+### Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One
 
 Store: https://csaf.itch.io/godot-collection · Our page: https://csassetfactory.com/godot-addons/godot-collection/ · Paid · Engines: Godot
 
-The Godot Library: every CSAF addon pack for Godot 4 in one project, 45 packs, 2,327 presets for 2D games, royalty free, and every new pack joins on launch day.
+The Godot Library: every CSAF addon pack for Godot 4 in one project, 46 packs, 2,375 presets for 2D games, royalty free, and every new pack joins on launch day.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -8486,7 +8486,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ### Arras for Godot 4 - Your Playthrough Woven Into a Tapestry, 48 Scenes
 
-Part of the Library "Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/arras-godot/ · Paid (the Library's store page)
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/arras-godot/ · Paid (the Library's store page)
 
 For Godot 4.7 (made and tested on 4.7.2; older 4.x versions were not run). GDScript and one canvas shader, plain readable text, no plugins to enable, no GDExtension, no image files.
 
@@ -8494,7 +8494,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Broadsheet for Godot 4 - Letters, Notices and Coins Drawn From Your Game Data
 
-Part of the Library "Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/broadsheet-godot/ · Paid (the Library's store page)
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/broadsheet-godot/ · Paid (the Library's store page)
 
 Letters, notices and coins drawn from your game's data. Version 1.0.1, for Godot 4.7. 48 presets: 16 letters, 16 notices, 16 coins.
 
@@ -8502,7 +8502,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Clemency for Godot 4: A Mercy Battle Frame With Fight, Talk, Item and Spare Plates, Enemies You Talk Down and Spare, a Sliding Strike Meter, and Your Own Enemies Re-struck in One Bit
 
-Part of the Library "Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/clemency-for-godot-4/ · Paid (the Library's store page)
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/clemency-for-godot-4/ · Paid (the Library's store page)
 
 A whole turn-based fight in one node, with mercy in it. FIGHT, TALK, ITEM and SPARE, a strike meter you stop by hand, moods that rise as you talk, and foes you can let go.
 
@@ -8510,7 +8510,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Creel for Godot 4: Fishing on Your Own Water Tiles, 48 Catches
 
-Part of the Library "Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/gd-creel-for-godot-4-fishing-on-your-own-water-tiles-48-catches-drawn-in-code/ · Paid (the Library's store page)
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/gd-creel-for-godot-4-fishing-on-your-own-water-tiles-48-catches-drawn-in-code/ · Paid (the Library's store page)
 
 Creel is a fishing system for 2D Godot 4.7 games.
 
@@ -8518,7 +8518,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Fogbank - 2D Fog of War in 40+ Generated Looks, Vision Cones and Explored Memory for Godot 4
 
-Part of the Library "Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/fogbank-godot/ · Paid (the Library's store page)
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/fogbank-godot/ · Paid (the Library's store page)
 
 Fog of war for 2D Godot games: what the player has not seen is hidden, what they have seen is remembered, and what they can see right now is clear. Walls block sight.
 
@@ -8526,7 +8526,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Foreshore for Godot 4: Shoreline Foam, Surf and Tide Drawn Along Your Own TileMapLayer, 48 Coasts
 
-Part of the Library "Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/gd-foreshore-for-godot-4-shoreline-foam-surf-and-tide-drawn-along-your-own-tilemaplayer-48-coasts/ · Paid (the Library's store page)
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/gd-foreshore-for-godot-4-shoreline-foam-surf-and-tide-drawn-along-your-own-tilemaplayer-48-coasts/ · Paid (the Library's store page)
 
 48 coasts drawn along your own TileMapLayers, for Godot 4.7. Version 1.0.0 · Core Systems Asset Factory
 
@@ -8534,7 +8534,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Glimpse - See Your Characters Behind Trees, Walls and Roofs: 40 Occlusion Styles for Godot 4
 
-Part of the Library "Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/glimpse-godot/ · Paid (the Library's store page)
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/glimpse-godot/ · Paid (the Library's store page)
 
 Glimpse is a Godot 4.7 addon for top-down and 3/4-view 2D games.
 
@@ -8542,7 +8542,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Gnomon - Y-Sorted 2D Sprite Shadows Cast From Your Own Sprites, 40 Styles, for Godot 4
 
-Part of the Library "Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/gnomon-godot/ · Paid (the Library's store page)
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/gnomon-godot/ · Paid (the Library's store page)
 
 Gnomon is a Godot 4.7 addon that gives every 2D sprite a shadow cast from its own pixels.
 
@@ -8550,7 +8550,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Jigsaw for Godot 4: 48 Puzzle Styles From Any Picture
 
-Part of the Library "Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/jigsaw-godot/ · Paid (the Library's store page)
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/jigsaw-godot/ · Paid (the Library's store page)
 
 Version 1.0.1, for Godot 4.7 (tested on Godot 4.7.2; older versions were not run).
 
@@ -8558,7 +8558,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Kickup - Surface-Aware 2D Footstep, Landing, Skid and Dash Dust for Godot 4, 48 Presets
 
-Part of the Library "Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/kickup-godot/ · Paid (the Library's store page)
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/kickup-godot/ · Paid (the Library's store page)
 
 Movement dust that reads the ground under the feet. Footstep puffs, run trails, landing throws, skid sprays, dash bursts and wall-slide streams on eight surfaces: dirt, grass, sand, snow, mud, shallow water, stone and wood.
 
@@ -8566,7 +8566,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Lantern: 48 2D Lighting and Day-Night Presets for Godot 4
 
-Part of the Library "Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/lantern-godot/ · Paid (the Library's store page)
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/lantern-godot/ · Paid (the Library's store page)
 
 48 lighting presets for 2D games, every one computed while the game runs.
 
@@ -8574,15 +8574,23 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Planchette for Godot 4: 48 Spirit Boards Drawn in Code
 
-Part of the Library "Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/gd-planchette-for-godot-4-48-spirit-boards-drawn-in-code/ · Paid (the Library's store page)
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/gd-planchette-for-godot-4-48-spirit-boards-drawn-in-code/ · Paid (the Library's store page)
 
 Spirit boards for a Godot 4 game that spell any word in front of the player.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
 
+### Reels for Godot 4: 48 Slot Machines Drawn in Code, With Checked Pay Tables and a Result for Every Spin
+
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/gd-reels-for-godot-4-48-slot-machines-drawn-in-code-with-checked-pay-tables-and-a-result-for-every-spin/ · Paid (the Library's store page)
+
+Reels is a Godot 4.7 addon with 48 playable slot machines drawn entirely by GDScript _draw() code: 8 symbol themes (Fruit, Gems, Royals, Runes, Sea, Desert Relics, Candy, Space) on 6 cabinets (Upright, Slant Top, Bar Top, Tall Video, Bell, Deluxe).
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
+
 ### Runecast for Godot 4: 48 Rune Casts Drawn in Code
 
-Part of the Library "Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/gd-runecast-for-godot-4-48-rune-casts-drawn-in-code/ · Paid (the Library's store page)
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/gd-runecast-for-godot-4-48-rune-casts-drawn-in-code/ · Paid (the Library's store page)
 
 48 rune casts for Godot 4.7, every stone, carving and cloth drawn in code: 12 stone sets, each with its own generated alphabet of 24 runes, cast in 4 spreads (Three Norns, Five-Stone Cross, Wheel of Eight, Full Scatter).
 
@@ -8590,7 +8598,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Scathe for Godot 4 - Battle Damage Drawn Into Your Own Sprites as HP Falls
 
-Part of the Library "Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/scathe-godot/ · Paid (the Library's store page)
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/scathe-godot/ · Paid (the Library's store page)
 
 Battle damage you can see, drawn into your own sprites as their health falls. Version 1.0.1, for Godot 4.7.
 
@@ -8598,7 +8606,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Seam for Godot 4: Mining and Destructible Ground Cut From Your Own TileMapLayer, 48 Strata
 
-Part of the Library "Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/seam-for-godot-4/ · Paid (the Library's store page)
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/seam-for-godot-4/ · Paid (the Library's store page)
 
 Seam makes the ground you already painted on a TileMapLayer diggable in Godot 4.7. Each cell gets a stratum from its tile.
 
@@ -8606,7 +8614,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Starchart for Godot 4: 48 Star Charts Drawn in Code
 
-Part of the Library "Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/gd-starchart-for-godot-4-48-star-charts-drawn-in-code/ · Paid (the Library's store page)
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/gd-starchart-for-godot-4-48-star-charts-drawn-in-code/ · Paid (the Library's store page)
 
 48 star charts for Godot 4.7, every ring, sign, body and aspect drawn in code: 12 chart styles in 4 chart kinds (natal, dome, dial, astrolabe).
 
@@ -8614,7 +8622,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Threshold for Godot 4 - 48 Door, Gate and Chest Openings From Your Own Tiles
 
-Part of the Library "Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/threshold-godot/ · Paid (the Library's store page)
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/threshold-godot/ · Paid (the Library's store page)
 
 Your door tile swings, your chest lid tips, your gate rises. Threshold reads a tile once and rebuilds every frame of its opening from those pixels at runtime: there are no door sprite sheets, and it works on the art you already have.
 
@@ -8622,7 +8630,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Township for Godot 4: NPC Daily Routines, Homes and Jobs, and a Town That Keeps Living Off-Screen
 
-Part of the Library "Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/township-godot/ · Paid (the Library's store page)
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/township-godot/ · Paid (the Library's store page)
 
 Give every NPC in your 2D town a day, and let the player see it happen. Homes, jobs, shops that open and shut, night shifts, market days and festivals, walked on your own TileMapLayer with doors that open.
 
@@ -8630,7 +8638,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Vivarium for Godot 4 - 48 Species of Small Life Drawn in Code
 
-Part of the Library "Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/vivarium-godot/ · Paid (the Library's store page)
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/vivarium-godot/ · Paid (the Library's store page)
 
 Vivarium fills your 2D maps with the small life a real place has.
 
@@ -8638,7 +8646,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Wake for Godot 4: 48 Wakes, Splashes and Rain Rings on Your Own Water Tiles
 
-Part of the Library "Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/gd-wake-for-godot-4-48-wakes-splashes-and-rain-rings-on-your-own-water-tiles/ · Paid (the Library's store page)
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/gd-wake-for-godot-4-48-wakes-splashes-and-rain-rings-on-your-own-water-tiles/ · Paid (the Library's store page)
 
 48 water wake styles that answer bodies, boats, splashes and rain on your own TileMapLayers, for Godot 4.7. Version 1.0.0 · Core Systems Asset Factory
 
@@ -8646,7 +8654,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Warhost for Godot 4: Regiment Battles, Every Soldier, Banner and Field Drawn in Code
 
-Part of the Library "Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/warhost-godot/ · Paid (the Library's store page)
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/warhost-godot/ · Paid (the Library's store page)
 
 Army battles for your 2D Godot game. Two hosts of regiments meet on a battlefield: foot, pikes, archers, horse and mages, every soldier drawn in its army's colours, every regiment under a banner whose arms are generated from its name.
 
@@ -8654,7 +8662,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Weatherglass - 48 2D Weather and Atmosphere Shaders for Godot 4
 
-Part of the Library "Godot Library: All 45 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/weatherglass-godot/ · Paid (the Library's store page)
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/weatherglass-godot/ · Paid (the Library's store page)
 
 48 full-screen weather and atmosphere layers for Godot 4 games, each drawn live by a shader: rain, snow, hail, fog, mist, sandstorms, embers, aurora, lightning, sunsets, rainbows, caustics, falling leaves, fireflies, lanterns and more.
 
