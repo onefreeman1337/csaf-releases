@@ -1,19 +1,19 @@
-# Free Low Poly Weapons: 32 PSX Melee, Guns and Magic — Documentation
+# Free Low Poly Weapons: 40 PSX Melee, Guns and Magic — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Free Low Poly Weapons: 32 PSX Melee, Guns and Magic  
+**Product:** Free Low Poly Weapons: 40 PSX Melee, Guns and Magic  
 **Engine:** Low-poly PSX-era 3D model packs (Blender 5.2.3 headless under Tools/blender + MPFB/MakeHuman, CC0 output): rigged, animated character packs of 12-14 bodies x 3 palette skins (40+ entities), 300-1,575 tris each, ONE 256 px RGB555 texture per skin, the CC0 Quaternius humanoid skeleton with its 45 CC0 clips, GLB per skin + FBX + OBJ + .blend, the shipped PSX shader; bodies are built from code and PAINTED by OpenAI over their own orthographic renders (Kernel/capture/image_gen.js --ref, ~$0.16 per character), projected back and baked (Kernel/poly3d/build_pack.js). PROVEN by Kernel/poly3d/psx_gate.js (sha256, GLB containers, PNG sizes, tri budgets, distinct skins, look sheets, pack law, --break-test) + fresh_install.js (blank Godot 4 import); the agent then LOOKS at every sheet and a fresh subagent on Fable reviews (operator 2026-10-23). Themes: everything the itch top-sellers shelf shows transacting, never one genre. Creatures and props open at Roadmap M1. See Wings/Poly3D/CLAUDE.md.  
 **Store page:** https://csaf.itch.io/free-low-poly-weapons  
-**Docs published:** 2026-12-16
+**Docs published:** 2026-12-21
 
 
 ---
 
-# Free Low Poly Weapons - 32 PSX weapons, free
+# Free Low Poly Weapons - 40 PSX weapons, free
 
-32 painted low-poly weapons in the PlayStation 1 look, four from each of our eight PSX weapon packs: medieval and fantasy (Bladewright), modern firearms (Spent Brass), sci-fi (Coilfire), western (Rimfire), WW2 (Hedgerow), post-apocalyptic scrap (Junkwright), spellcaster (Spellwright) and samurai and ninja (Tamahagane). They are the same files the paid packs ship. Use them in commercial and non-commercial games, no attribution required.
+40 painted low-poly weapons in the PlayStation 1 look, four from each of our ten PSX weapon packs: medieval and fantasy (Bladewright), modern firearms (Spent Brass), sci-fi (Coilfire), western (Rimfire), WW2 (Hedgerow), post-apocalyptic scrap (Junkwright), spellcaster (Spellwright), samurai and ninja (Tamahagane), age of sail pirate (Grapeshot) and gothic monster hunter (Nightwarden). They are the same files the paid packs ship. Use them in commercial and non-commercial games, no attribution required.
 
 | id | name | class | from | triangles | texture | nodes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -49,14 +49,22 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 | `tg_yari` | Yari | polearm | Tamahagane | 118 | 128 px | grip, grip_off |
 | `tg_kanabo` | Kanabo | hafted2h | Tamahagane | 196 | 128 px | grip, grip_off |
 | `tg_juji_shuriken` | Four Point Shuriken | throw | Tamahagane | 64 | 64 px | grip |
+| `gs_naval_cutlass` | Naval Cutlass | blade1h | Grapeshot | 176 | 128 px | grip |
+| `gs_sea_service_pistol` | Sea Service Pistol | flintlock | Grapeshot | 362 | 128 px | grip, muzzle |
+| `gs_blunderbuss` | Blunderbuss | musketoon | Grapeshot | 304 | 128 px | grip, grip_off, muzzle |
+| `gs_iron_grenado` | Iron Grenado | throw | Grapeshot | 176 | 64 px | grip |
+| `nw_stake_crossbow` | Stake Crossbow | crossbow | Nightwarden | 354 | 128 px | grip, grip_off |
+| `nw_war_scythe` | War Scythe | polearm | Nightwarden | 128 | 128 px | grip, grip_off |
+| `nw_coat_pistol` | Coat Pistol | flintlock | Nightwarden | 286 | 128 px | grip, muzzle |
+| `nw_ash_stake` | Ash Stake | blade1h | Nightwarden | 112 | 64 px | grip |
 
-20 classes (sword, axe, mace, bow, pistol, smg, shotgun, sniper, rifle, sixgun, lever, throw, launcher, wand, staff, tome, orb, heavy2h, polearm, hafted2h), 64 to 346 triangles each.
+24 classes (sword, axe, mace, bow, pistol, smg, shotgun, sniper, rifle, sixgun, lever, throw, launcher, wand, staff, tome, orb, heavy2h, polearm, hafted2h, blade1h, flintlock, musketoon, crossbow), 64 to 362 triangles each.
 
 ## What each weapon comes as
 
 - `models/<id>/<id>.glb` (glTF 2), `<id>.fbx`, `<id>.obj` + `<id>.mtl`, and `models/<id>/textures/<id>.png` (64 or 128 px, use nearest filtering)
 - `blender_source/<id>.blend` (kept outside `models/` so Godot does not try to import it)
-- the origin at the centre of the main grip, with a `grip` node there; 18 two-handed weapons add `grip_off` where the other hand goes; 19 guns and launchers add `muzzle` where a flash, a beam, a bolt or a projectile starts; the 4 spellcaster pieces add `cast` where a spell leaves the wand, staff, book or orb; the bow adds `nock` where the arrow sits
+- the origin at the centre of the main grip, with a `grip` node there; 21 two-handed weapons add `grip_off` where the other hand goes; 22 guns and launchers add `muzzle` where a flash, a beam, a bolt or a projectile starts; the 4 spellcaster pieces add `cast` where a spell leaves the wand, staff, book or orb; the bow adds `nock` where the arrow sits
 
 ## Godot 4
 
@@ -86,6 +94,8 @@ Import the `.fbx` (or the `.glb` with a glTF importer). Set each texture to Poin
 - **Junkwright** (post-apocalyptic scrap, $7.99): all 40 weapons plus rigged first-person arms in 3 sleeve skins with 40 clips. https://csaf.itch.io/junkwright-psx-scrap-weapons-fps-arms
 - **Spellwright** (spellcaster, $7.99): all 44 weapons plus rigged first-person arms in 3 sleeve skins with 40 clips. https://csaf.itch.io/spellwright-psx-spellcaster-kit-fps-arms
 - **Tamahagane** (samurai and ninja, $7.99): all 41 weapons plus rigged first-person arms in 3 sleeve skins with 45 clips. https://csaf.itch.io/tamahagane-psx-samurai-ninja-weapons-fps-arms
+- **Grapeshot** (age of sail pirate, $7.99): all 46 weapons plus rigged first-person arms in 3 sleeve skins with 53 clips. https://csaf.itch.io/grapeshot-psx-pirate-weapons-fps-arms
+- **Nightwarden** (gothic monster hunter, $7.99): all 40 weapons plus rigged first-person arms in 3 sleeve skins with 79 clips. https://csaf.itch.io/nightwarden-psx-gothic-hunter-weapons-fps-arms
 - **PSX Characters Sampler** (free): rigged, animated PSX characters these weapons mount on. https://csaf.itch.io/psx-characters-sampler
 - **PSX Character Library**: every PSX character pack on one page. https://csaf.itch.io/psx-character-library
 
@@ -93,6 +103,13 @@ Import the `.fbx` (or the `.glb` with a glTF importer). Set each texture to Poin
 
 Free to use in any number of commercial and non-commercial projects; not to be resold or redistributed as assets. Full text: `LICENSE.txt`.
 Everything here is AI-generated: the meshes were built in Blender by scripts an AI system wrote, and every texture is an AI painting made over the weapon's own silhouette and projected back onto the mesh.
+
+## Changes
+
+- 1.3.0 (2026-12-21): four weapons from Nightwarden joined: stake crossbow, war scythe, coat pistol and ash stake. The other 36 weapons, every texture and every attach node are unchanged.
+- 1.2.0 (2026-12-21): four weapons from Grapeshot joined: naval cutlass, sea service pistol, blunderbuss and iron grenado. The other 32 weapons, every texture and every attach node are unchanged.
+- 1.1.2 (2026-12-20): the front sight of the long bolt rifle, the bayonet lug of the trench shotgun and two studs of the kanabo did not touch the weapon; they are seated now. The other 29 weapons, every texture and every attach node are unchanged.
+- 1.1.1 (2026-12-20): the cut down double barrel's front sight floated above its barrels; it is now a low block seated in both of them. The other 31 weapons, every texture and every attach node are unchanged.
 
 More packs, guides and free tools: https://csassetfactory.com/
 
