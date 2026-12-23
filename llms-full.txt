@@ -2,7 +2,7 @@
 
 > Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1132 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-23T04:12:42.719Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-23T06:07:29.432Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -1938,7 +1938,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 151 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 152 products.
 
 ### Aerostat: 244 Airship and Zeppelin Sound Effects
 
@@ -2737,6 +2737,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/ship-systems-sci-fi-sfx · Our page: https://csassetfactory.com/sound-effects/ship-systems-sci-fi-sfx/ · Paid
 
 Want the whole set? Ship Systems is a pack of 139 sci-fi sound effects for any game engine: one spaceship's console, airlock, doors, reactor, drive, shields and alerts.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Silverbough: 138 Elven City and Wood Elf Sound Effects
+
+Store: https://csaf.itch.io/silverbough-elven-city-and-wood-elf-sound-effects · Our page: https://csassetfactory.com/sound-effects/silverbough-elven-city-and-wood-elf-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Silverbough is 138 royalty free sound effects for an elven city and its wood elves, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3544,6 +3552,14 @@ Want the whole set? Vanguard is 44 royalty free music tracks for tactics RPG and
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Versus: 51 Fighting Game Music Tracks
+
+Store: https://csaf.itch.io/versus · Our page: https://csassetfactory.com/game-music/versus/ · Paid
+
+Want the whole set? Versus is 51 royalty free music tracks for fighting games in Godot, Unity, GameMaker or RPG Maker. It holds 32 looping pieces and 19 short cues, each as OGG and editable MIDI.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Village Folk: 130 Town and Village Game Music Tracks
 
 Store: https://csaf.itch.io/village-folk · Our page: https://csassetfactory.com/game-music/village-folk/ · Paid
@@ -3717,14 +3733,6 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/fieldfare-gb-farm-town-score/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
-
-AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
-
-### Versus: A Fighting Game Score
-
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/fighting-game-world-stages-score/ · Paid · free browser demo on the page (the Library's store page)
-
-Music for a fighting game: 12 fighters, each with a home stage in two versions (one for the rounds, one for the deciding round), a victory theme in every fighter's own key, and the arcade, the last fight and the round cues around them.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
@@ -4576,7 +4584,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/your-own-art-sampler · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/your-own-art-sampler/ · Free · pay what you want · Engines: RPG Maker
 
-Six free RPG Maker MZ plugins in two downloads: three that work from your own art, three minigames from any picture. This RPG Maker MZ Plugin Sampler is six free plugins for RPG Maker MZ (1.x core scripts) in two downloads.
+Six free RPG Maker MZ plugins in one download: three that work from your own art, three minigames from any picture. This RPG Maker MZ Plugin Sampler is six free plugins for RPG Maker MZ (1.x core scripts) in one zip.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -5606,7 +5614,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## GameMaker assets
 
-GML systems and assets for GameMaker. 29 products.
+GML systems and assets for GameMaker. 28 products.
 
 ### Anvil - A Forging Minigame Drawn in Code, for GameMaker
 
@@ -5679,14 +5687,6 @@ Store: https://csaf.itch.io/haversack-gamemaker · Our page: https://csassetfact
 Haversack is a grid inventory for GameMaker 2024.14 in pure GML: 55 drawn items with real footprints, 48 drawn containers, and a free Windows demo. Items have shapes, not boxes.
 
 AI disclosure: AI Assisted, Code, Graphics
-
-### Horologe: Clockwork Mechanisms Drawn in GML for GameMaker
-
-Store: https://csaf.itch.io/horologe-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/horologe-gamemaker/ · Paid · Engines: GameMaker
-
-Horologe is a GameMaker clockwork system that computes 12 machines from their tooth counts and draws them in pure GML, with no sprites.
-
-AI disclosure: AI Assisted, Code, Graphics, Text
 
 ### Jackpot: Generated Slot Machines for GameMaker
 
