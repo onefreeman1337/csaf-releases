@@ -1,12 +1,12 @@
-# Worlds: 48 World Map Styles for Godot 4 — Documentation
+# Worlds for Godot 4: World Maps Generated from a Seed - Rivers, Kingdoms, Cities and Roads (48 Styles) — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Worlds: 48 World Map Styles for Godot 4  
+**Product:** Worlds for Godot 4: World Maps Generated from a Seed - Rivers, Kingdoms, Cities and Roads (48 Styles)  
 **Engine:** Godot 4.7.2 addon packs (Tools/godot, GDScript + .gdshader, 2D-first): Line A1 VFX and shader packs of 40+ runtime-computed presets with exported parameters, compiling under BOTH Forward+ and Compatibility; Line A2 ports of CSAF's SOLD RPG Maker winners (sigil-core, wrack, jigsaw); Line B Chronicle's systems re-shipped with their designed look after the JRPG has played them (M1). PROVEN by Kernel/godot/gd_gate.js (headless import + --check-only parse + demo run, then every preset photographed WINDOWED under forward_plus and gl_compatibility against an empty-stage control, two visibility instruments, dedupe.js + a pixel-level pair check, raw-source, docs, no .godot cache; the agent then LOOKS). See Wings/Godot/CLAUDE.md.  
 **Store page:** https://csaf.itch.io/worlds-godot  
-**Docs published:** 2026-12-11
+**Docs published:** 2026-12-23
 
 
 ---
@@ -239,6 +239,14 @@ whole map follows. A style is not tied to its preview world: any style draws any
 - `finish_amount` (0.0 to 1.0)
 - `wobble` (0.0 to 1.0): Hand-drawn wobble on lettering.
 - `seed`
+
+## Changes in 1.1.1
+
+- The demo answers a click: click two cities and it plans the route between them along the roads, as its hint says.
+  In 1.1.0 the demo and its map were Controls that stopped the mouse, so the demo never saw a click. Only `demo/demo.gd`
+  changed; the addon is the same as 1.1.0. A `WorldsMap` in your own scene stops clicks too, as any Control does: set its
+  `mouse_filter` to `MOUSE_FILTER_IGNORE` to read clicks in a parent's `_unhandled_input`, or read them from the map's
+  `gui_input` signal.
 
 ## Changes in 1.1.0
 
