@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1136 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1137 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-23T11:23:05.165Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-23T12:38:08.682Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -8432,7 +8432,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/broadsheet-godot/ · Paid (the Library's store page)
 
-Letters, notices and coins drawn from your game's data. Version 1.0.1, for Godot 4.7. 48 presets: 16 letters, 16 notices, 16 coins.
+Letters, notices and coins drawn from your game's data. Version 1.0.3, for Godot 4.7. 48 presets: 16 letters, 16 notices, 16 coins.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
 
@@ -8622,7 +8622,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## 3D model packs
 
-Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 66 products.
+Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 67 products.
 
 ### After Dark: 14 Animated PSX College Campus Horror Characters
 
@@ -9021,6 +9021,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/psx-dark-americana-characters · Our page: https://csassetfactory.com/3d-models/psx-dark-americana-characters/ · Paid · Engines: Blender
 
 Want the whole set? PSX Dark Americana bundles our three PS1-style horror packs, Roadside, Backwoods and Midway, in one purchase: 42 low poly characters for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### PSX Weapons and Worlds Library: 15 Packs + Every New One
+
+Store: https://csaf.itch.io/psx-weapons-and-worlds-library · Our page: https://csassetfactory.com/3d-models/psx-weapons-and-worlds-library/ · Paid · Engines: Blender
+
+Every CSAF PSX weapon, prop, creature and texture pack in one download: 15 packs of low poly models for Godot, Unity and Unreal.
 
 AI disclosure: AI Assisted, Code, Graphics
 
