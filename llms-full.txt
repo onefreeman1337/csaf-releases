@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1193 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1194 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-23T18:47:48.146Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-23T19:06:12.831Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -1938,7 +1938,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 153 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 154 products.
 
 ### Aerostat: 244 Airship and Zeppelin Sound Effects
 
@@ -2860,6 +2860,14 @@ Teebox is 330 royalty free golf sound effects in 3 packs for Godot, Unity, GameM
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Thistledown: 650 Cozy Animal Villager Dialogue Voices
+
+Store: https://csaf.itch.io/thistledown-cozy-animal-village-dialogue-voices · Our page: https://csassetfactory.com/sound-effects/thistledown-cozy-animal-village-dialogue-voices/ · Paid · Engines: Godot
+
+Thistledown is 650 dialogue voice sounds for a cozy animal village: 10 villagers who talk in made up syllables as your text types, for Godot or any engine.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Thousand Nights: 237 Arabian Nights Sound Effects
 
 Store: https://csaf.itch.io/thousand-nights-arabian-nights-sound-effects · Our page: https://csassetfactory.com/sound-effects/thousand-nights-arabian-nights-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
@@ -3400,11 +3408,11 @@ Want the whole set? Lost Cities is 132 royalty free adventure game music tracks:
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One
+### Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One
 
 Store: https://csaf.itch.io/music-library · Our page: https://csassetfactory.com/game-music/music-library/ · Paid · free browser demo on the page
 
-CSAF Music Library is 87 royalty free game music albums, 3,965 tracks as OGG and MIDI, for Godot, Unity, GameMaker, RPG Maker and any engine. Already own it?
+CSAF Music Library is 88 royalty free game music albums, 4,012 tracks as OGG and MIDI, for Godot, Unity, GameMaker, RPG Maker and any engine. Get it here.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3602,7 +3610,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ### Aero Days: Aquatic, A Frutiger Aero Ocean and Sky Score
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/aero-days-aquatic/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/aero-days-aquatic/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3610,7 +3618,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Aero Days: Desktop, A Frutiger Aero Menu and Desktop Score
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/aero-days-desktop/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/aero-days-desktop/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3618,7 +3626,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Aero Days: Plaza, A Frutiger Aero Bossa and Lounge Score
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/aero-days-plaza/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/aero-days-plaza/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3626,7 +3634,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Aetherbound Vol. II - The Dark Half - JRPG Music Pack
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/aetherbound-vol-2/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/aetherbound-vol-2/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3634,7 +3642,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### After Class: A Lofi Visual Novel Score, Every Scene With a Talk Take
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/after-class-lofi-story-talk-takes/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/after-class-lofi-story-talk-takes/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3642,7 +3650,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Airship — Steam, Sky & the Clockwork Kingdom
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/airship/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/airship/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3650,7 +3658,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### All Hours: A Cozy Life-Sim Jazz Score
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/all-hours-cozy-lifesim-jazz/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/all-hours-cozy-lifesim-jazz/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3658,7 +3666,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Almanac: A Cozy Farm Score for Every Season and Hour
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/almanac-cozy-farm-seasons/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/almanac-cozy-farm-seasons/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3666,7 +3674,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Bright & Cute — A Casual Game Score
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/bright-and-cute/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/bright-and-cute/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3674,7 +3682,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Wildwood — A Wilderness Exploration Score
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/wildwood/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/wildwood/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3682,7 +3690,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Dramatis Personae — Twelve Character Themes, Built to Be Quoted
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/dramatis-personae/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/dramatis-personae/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3690,7 +3698,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Unfathomed — A Score of Cosmic Horror
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/unfathomed/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/unfathomed/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3698,7 +3706,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Counter: A Lofi Shop Sim Score, Every Phase in Sun, Rain and Snow
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/counter-lofi-shop-day-weather-takes/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/counter-lofi-shop-day-weather-takes/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3706,7 +3714,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Compliance — A Megacorp Dystopia Score
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/compliance/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/compliance/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3714,7 +3722,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Elven Realms — Deepwood & the High Court
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/elven-realms/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/elven-realms/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3722,7 +3730,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Errands: A Cozy Life Sim Score for Every Place, by Day and by Night
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/errands-cozy-lifesim-places/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/errands-cozy-lifesim-places/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3730,7 +3738,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Storybook: A Fairy Tale Score
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/storybook/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/storybook/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3738,7 +3746,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Fieldfare: A Game Boy Farm and Town Score, 42 Tracks as Native.uge for GB Studio
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/fieldfare-gb-farm-town-score/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/fieldfare-gb-farm-town-score/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3746,7 +3754,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Frostfall — The White North
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/frostfall/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/frostfall/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3754,7 +3762,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### FM Drive — A 16-Bit Action Score
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/fm-drive/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/fm-drive/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3762,7 +3770,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Spooky Season — A Halloween Score
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/spooky-season/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/spooky-season/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3770,7 +3778,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Horror Manor — PSX
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/horror-manor/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/horror-manor/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3778,7 +3786,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### The Lantern Road - Eastern Fantasy Score - 42 Tracks On One Theme
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-lantern-road/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-lantern-road/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3786,7 +3794,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Sortie — A Mecha War Score
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/sortie/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/sortie/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3794,7 +3802,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Nightward: A Game Boy Gothic Score, 42 Tracks as Native.uge for GB Studio
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/nightward-gb-gothic-score/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/nightward-gb-gothic-score/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3802,7 +3810,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Longships — A Norse Saga Score
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/longships/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/longships/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3810,7 +3818,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### The Turning Sky — An Open World Score (Day, Night and Weather)
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-turning-sky/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-turning-sky/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3818,7 +3826,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Outbreak: A PlayStation-Era Survival Action Score, Every Area in an Explore and a Danger Take
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/outbreak-ps1-survival-action/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/outbreak-ps1-survival-action/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3826,7 +3834,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Astral Grimoire: A PC-98 Fantasy RPG Score
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/astral-grimoire/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/astral-grimoire/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3834,7 +3842,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### The Blight — A Folk Horror Score
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-blight/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-blight/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3842,7 +3850,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Quarantine Zone: A PlayStation-Era Survival Action Score for a Sealed Military Zone, Every Area in an Explore and a Danger Take
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/quarantine-ps1-survival-action/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/quarantine-ps1-survival-action/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3850,7 +3858,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Apex: A Racing Game Score
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/racing-apex-score/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/racing-apex-score/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3858,7 +3866,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Gunmetal MIDI: A 90s Metal Score for Retro Shooters
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/retro-fps-midi-metal-score/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/retro-fps-midi-metal-score/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3866,7 +3874,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Click Track: A Rhythm Game Score With Note Charts
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/rhythm-click-track-charted-score/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/rhythm-click-track-charted-score/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3874,7 +3882,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### The Run — Escalating Roguelike Layers
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-run/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-run/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3882,7 +3890,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Throne and Shadow — A Score of Court Intrigue
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/throne-and-shadow/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/throne-and-shadow/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3890,7 +3898,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Overdub Score — RPG Maker MZ Default Music Replacement
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/overdub-score/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/overdub-score/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3898,7 +3906,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Sengoku — A Samurai Score
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/sengoku/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/sengoku/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3906,7 +3914,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Deep Space — Bridge, Drift & the Derelict
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/deep-space/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/deep-space/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3914,7 +3922,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Station: A PlayStation-Era Survival Action Score for a Space Station, Every Area in an Explore and a Danger Take
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/station-ps1-survival-action/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/station-ps1-survival-action/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3922,7 +3930,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Ticking Over: A Lofi Idle Game Score, Every Loop at Three Levels
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/ticking-over-lofi-idle-levels/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/ticking-over-lofi-idle-levels/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3930,7 +3938,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### The Common Route — A Visual Novel Score
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-common-route/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-common-route/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3938,7 +3946,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Four Riders — A Western Score
 
-Part of the Library "Music Library: 87 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/four-riders/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/four-riders/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
