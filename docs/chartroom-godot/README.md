@@ -5,14 +5,15 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Chartroom: 144 Map Styles for Godot 4  
 **Engine:** Godot 4.7.2 addon packs (Tools/godot, GDScript + .gdshader, 2D-first): Line A1 VFX and shader packs of 40+ runtime-computed presets with exported parameters, compiling under BOTH Forward+ and Compatibility; Line A2 ports of CSAF's SOLD RPG Maker winners (sigil-core, wrack, jigsaw); Line B Chronicle's systems re-shipped with their designed look after the JRPG has played them (M1). PROVEN by Kernel/godot/gd_gate.js (headless import + --check-only parse + demo run, then every preset photographed WINDOWED under forward_plus and gl_compatibility against an empty-stage control, two visibility instruments, dedupe.js + a pixel-level pair check, raw-source, docs, no .godot cache; the agent then LOOKS). See Wings/Godot/CLAUDE.md.  
-**Docs published:** 2026-12-16
+**Store page:** https://csaf.itch.io/chartroom-godot  
+**Docs published:** 2026-12-23
 
 
 ---
 
 # Chartroom for Godot 4
 
-**The map volume: three addons, 144 map styles, one Godot 4.7 project.** Version 1.0.0 · Core Systems Asset Factory
+**The map volume: three addons, 144 map styles, one Godot 4.7 project.** Version 1.0.1 · Core Systems Asset Factory
 
 Chartroom puts three kinds of map into a 2D Godot game. Each is generated or recorded at runtime and drawn by code (no
 image files in any addon):
@@ -107,6 +108,14 @@ On Windows this project runs Compatibility through ANGLE (`rendering/gl_compatib
 projects, whose menu opens three addons in one frame, and over ANGLE the same scene ran clean. Forward+, other platforms and
 the addons themselves are untouched. Each of these three addons was gated alone on the native driver, so your own project
 needs no setting.
+
+## Changes
+
+- **1.0.1:** the Overworlds and Worlds demos answer a click. A click on an open stage walks the token there, and two clicks
+  on two cities plan the route between them, as each demo's hint says. In 1.0.0 each demo and its map were Controls that
+  stopped the mouse, so the demo never saw the click. Only those two demos changed (Overworlds 1.1.1 and Worlds 1.1.1); the
+  three addons, the menu and the Chart Table are the same as 1.0.0. A map in your own scene stops clicks too, as any Control
+  does: the two parts' Readmes in `docs/` say what to set.
 
 ## Licence
 
