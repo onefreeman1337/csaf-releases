@@ -62,16 +62,20 @@
 <h4><code>tiles.json</code> is the part that makes it usable</h4>
 <p>A sheet of pretty tiles that you have to identify by eye is a picture, not a tileset. Every tile in <code>tiles.json</code> carries its role:</p>
 <pre><code>{
-  &quot;index&quot;: 27,
+  &quot;index&quot;: 34,
   &quot;id&quot;: &quot;dirt_on_grass_nes_se&quot;,
   &quot;role&quot;: &quot;autotile&quot;,
+  &quot;scene&quot;: &quot;outdoor&quot;,
   &quot;material&quot;: &quot;dirt&quot;,
   &quot;over&quot;: &quot;grass&quot;,
+  &quot;variant&quot;: null,
   &quot;mask&quot;: 29,
   &quot;maskName&quot;: &quot;nes_se&quot;,
   &quot;selfTiling&quot;: false,
-  &quot;col&quot;: 11, &quot;row&quot;: 1,
-  &quot;x&quot;: 176, &quot;y&quot;: 16
+  &quot;sizeCells&quot;: [1, 1],
+  &quot;transparent&quot;: false,
+  &quot;col&quot;: 2, &quot;row&quot;: 2,
+  &quot;x&quot;: 32, &quot;y&quot;: 32
 }</code></pre>
 <p>So you can write <code>tileFor(&quot;dirt&quot;, neighbourhoodMask)</code> and be done.</p>
 <h3>Autotiling — how to use the 47-tile sets</h3>
@@ -97,7 +101,7 @@
 <p>✅ <strong>Loaded and verified in Godot 4.7.2.</strong> We opened this exact file and had Godot report back what it built: the atlas source over <code>tileset.png</code>, all 428 tiles present, and all 17 multi-cell tiles — the 2×2 trees, the 1×2 beds and bookshelves — at their true footprint rather than clipped to a single cell.</p>
 <p>We did <strong>not</strong> test the editor GUI, painting on a <code>TileMapLayer</code>, or a running game, so we say &quot;loaded and verified in Godot 4.7.2&quot; rather than a bare &quot;Godot-verified&quot;. If it still needs a tweak on your version, <code>tiles.json</code> has everything required to build the tileset by hand in under a minute, and we would genuinely like to hear about it.</p>
 <h4>RPG Maker MZ</h4>
-<p>MZ's native tile is 48px. Set <strong>Cell size</strong> to <strong>48px</strong> before exporting and the art is upscaled from the 16px lattice by exactly 3× — pure pixel replication, no resampling, no soft edges. Drop <code>tileset.png</code> into <code>img/tilesets/</code> and use it as a B/C/D/E page.</p>
+<p>MZ's native tile is 48px. Set <strong>Cell size</strong> to <strong>48px</strong> before exporting and the art is upscaled from the 16px lattice by exactly 3× — pure pixel replication, no resampling, no soft edges. Drop <code>tileset.png</code> into <code>img/tilesets/</code> and use it as a B/C/D/E page. An MZ page is 768×768. At 48px the <code>Outdoor</code> scene exports a 768×720 sheet and <code>Interior</code> a 768×720 sheet, so each fits one page. <code>Both</code> exports 768×1440, which is two pages tall, so for MZ export <code>Outdoor</code> and <code>Interior</code> separately and give each its own page. This is the sheet for a B to E page; the Forge does not write MZ autotile (A2) pages.</p>
 <h4>Unity / GameMaker / anything else</h4>
 <p><code>tileset.png</code> plus <code>tiles.json</code> is all you need. The sheet's dimensions are always an exact multiple of the cell, so slicing never drifts.</p>
 <h3>The controls, and what they actually do</h3>
@@ -119,8 +123,6 @@
 <h3>Licence, briefly</h3>
 <p><strong>You own what you generate.</strong> Unlimited commercial use, unlimited projects, no attribution, forever. You may not resell the raw output <em>as an asset pack</em>, and you may not redistribute the generator itself. Full terms in <code>LICENSE.txt</code>.</p>
 <h3>Generative-AI disclosure</h3>
-<ul><li><strong>Code</strong> — AI-assisted. Yes.</li><li><strong>Graphics</strong> — generated programmatically by the procedural engine described above. There is no model, no training data and no external dataset inside this product; every pixel is computed from a hand-authored palette and hand-authored rules. Disclosed as generated.</li><li><strong>Sounds</strong> — none.</li><li><strong>Text &amp; dialog</strong> — none.</li></ul>
-<p><em>Verdant Forge 1.0.0 · Core Systems Asset Factory · the tiles it makes are yours.</em></p>
 <p class="meta">The full Readme ships in the download.</p></section>
 <p class="meta">Need something we do not make yet? <a href="https://csaf.itch.io/request-desk" rel="noopener">Post it on the Request Desk</a>. A request is a lead, not a promise.</p>
 </article>
