@@ -11,9 +11,9 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 ---
 
-# Free Sound Effects Pack: 470 Game SFX in WAV and OGG for Godot, Unity and RPG Maker
+# Free Sound Effects Pack: 472 Game SFX in WAV and OGG for Godot, Unity and RPG Maker
 
-**470 free game sound effects from the 220 packs in the CSAF Sound Library: 30 everyday sounds in
+**472 free game sound effects from the 221 packs in the CSAF Sound Library: 30 everyday sounds in
 `00_start_here/`, named for what they are for, and two more from every pack. Every file is the same file as one in the paid pack
 it comes from, byte for byte.**
 
@@ -24,16 +24,16 @@ in the time it takes to copy one folder.
 **Licence, in one line:** free to use in commercial games and any other finished production, no credit required, as many
 projects as you like; the one thing you may not do is redistribute the sounds as sounds. Full terms: `LICENSE.txt`.
 
-**Credit line, if you want one (optional):** Sound effects: "Free Sound Effects Pack: 470 Game SFX in WAV and OGG for Godot, Unity and RPG Maker" by Core Systems Asset Factory.
+**Credit line, if you want one (optional):** Sound effects: "Free Sound Effects Pack: 472 Game SFX in WAV and OGG for Godot, Unity and RPG Maker" by Core Systems Asset Factory.
 Short form: SFX: CSAF Sound Sampler by Core Systems Asset Factory
 
 ---
 
 ## What this is
 
-A free sampler of the **CSAF Sound Library** (https://csaf.itch.io/sound-library): one page holding every CSAF sound effects pack, 220
-packs and 30,135 sounds in one download, and every new pack joins it on launch day. This download gives you
-470 of those sounds (0.3% to 5.9% of each pack) so you can drop them into your game and hear what each pack
+A free sampler of the **CSAF Sound Library** (https://csaf.itch.io/sound-library): one page holding every CSAF sound effects pack, 221
+packs and 30,294 sounds in one download, and every new pack joins it on launch day. This download gives you
+472 of those sounds (0.3% to 5.9% of each pack) so you can drop them into your game and hear what each pack
 sounds like before you buy anything. When a new pack joins the Library, its two sounds join this sampler too.
 
 Nothing is watermarked, shortened or lowered in quality. `sampler_proof.json` lists every file with its sha256, the pack
@@ -109,7 +109,7 @@ By a rule, not by taste, so nobody picked the most impressive file:
 2. **The second** comes from that pack's own demo cut, the small free subset made for its page: the one-shot of 0.25 to 4 seconds whose brightness is furthest from
    the first one. So the two show the pack's range rather than two of the same thing. One pack (Blip — Dialogue Voices for Text-Advance) has no one-shot of 0.25 to 4 seconds in its own demo cut, so its second sound is the most contrasting one-shot of up to 4 seconds there. One pack (Sanctum: Church and Cathedral Sound Effects) has no one-shot of 4 seconds or less in its own demo cut, so its second sound is the most contrasting one-shot there, whatever its length.
 
-Every sound in this download is a one-shot (the start here folder too), so nothing loops. The Library holds 2,891 seamless loops (ambience
+Every sound in this download is a one-shot (the start here folder too), so nothing loops. The Library holds 2,900 seamless loops (ambience
 beds, machines, weather) with sample-accurate loop points; none of them are in this sampler.
 
 ## Folders and formats
@@ -137,8 +137,8 @@ PCM and every `.ogg` is standard Ogg Vorbis, the two formats Unity, GameMaker, R
 ## Measured, not judged
 
 Nobody at CSAF can tell you these sound good; what we can tell you is what was measured. The signal gate re-measured every
-.wav in this folder: 4238 checks passed, 0 failed (no clipping, no silence, no abrupt starts or ends,
-lengths in range). The middle 80% of the 470 files sit inside **1.15 dB** of each other in loudness, so
+.wav in this folder: 4256 checks passed, 0 failed (no clipping, no silence, no abrupt starts or ends,
+lengths in range). The middle 80% of the 472 files sit inside **1.16 dB** of each other in loudness, so
 sounds from different packs sit at about the same level in your mix.
 
 ## Every pack, by folder
@@ -309,7 +309,7 @@ Folder `movement-and-foley/`: 13 packs, 26 sounds here, 2,499 in the Library.
 
 ### Game genre kits
 
-Folder `game-genre-kits/`: 85 packs, 170 sounds here, 10,908 in the Library.
+Folder `game-genre-kits/`: 86 packs, 172 sounds here, 11,067 in the Library.
 
 - **Barrage: Shmup and Bullet Hell Sound Effects**: `enemy_missile_02` (0.56 s), `powerup_level_1` (0.29 s). 138 sounds in the full pack.
 - **Big Top Circus: Circus Act and Big Top Sound Effects**: `slide_whistle_up_01` (1.01 s), `drumroll_short` (0.85 s). 121 sounds in the full pack.
@@ -322,6 +322,7 @@ Folder `game-genre-kits/`: 85 packs, 170 sounds here, 10,908 in the Library.
 - **Concourse — Airport Terminal Sound Effects**: `bag_pulled_off_the_belt_01` (1.23 s), `case_rolled_on_carpet_hurry` (1.42 s). 132 sounds in the full pack.
 - **Descent: The Roguelike Run and Meta Loop**: `rarity_t2_02` (1.04 s), `threat_t5_01` (2.30 s). 119 sounds in the full pack.
 - **Dogfight — Propeller Plane Air Combat Sound Effects**: `rotary_blip_switch` (3.56 s), `bomb_impact_close` (3.26 s). 138 sounds in the full pack.
+- **Dojo: Martial Arts Training and Tournament Sound Effects**: `dojo_door_slides_open` (1.45 s), `makiwara_fist_full` (0.67 s). 159 sounds in the full pack.
 - **Footlights: Stage Theatre and Opera House Sound Effects**: `heels_on_the_boards_04` (0.60 s), `thunder_sheet_gentle_01` (1.50 s). 312 sounds in the full pack.
 - **Forecourt — Gas Station and Car Wash Sound Effects**: `selector_dial_click_02` (0.26 s), `pump_motor_start` (1.30 s). 138 sounds in the full pack.
 - **Payroll: Staff and Contracts Sound Effects for Management Sims**: `reassign` (0.46 s), `clock_in_01` (0.50 s). 119 sounds in the full pack.
