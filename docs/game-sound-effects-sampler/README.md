@@ -1,9 +1,9 @@
-# Free Sound Effects Pack: 468 Game SFX in WAV and OGG for Godot, Unity and RPG Maker — Documentation
+# Free Sound Effects Pack: 470 Game SFX in WAV and OGG for Godot, Unity and RPG Maker — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Free Sound Effects Pack: 468 Game SFX in WAV and OGG for Godot, Unity and RPG Maker  
+**Product:** Free Sound Effects Pack: 470 Game SFX in WAV and OGG for Godot, Unity and RPG Maker  
 **Engine:** Procedural audio synthesis from Node (ZzFX-class oscillators/noise + layered DSP, deterministic, licence-clean - NO third-party samples) rendered to WAV + OGG via ffmpeg - engine-agnostic sound-effect packs. Inherits the music wing’s cannot-hear discipline and signal gates; see Wings/SoundFX/CLAUDE.md.  
 **Store page:** https://csaf.itch.io/game-sound-effects-sampler  
 **Docs published:** 2026-12-23
@@ -11,9 +11,9 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 ---
 
-# Free Sound Effects Pack: 468 Game SFX in WAV and OGG for Godot, Unity and RPG Maker
+# Free Sound Effects Pack: 470 Game SFX in WAV and OGG for Godot, Unity and RPG Maker
 
-**468 free game sound effects from the 219 packs in the CSAF Sound Library: 30 everyday sounds in
+**470 free game sound effects from the 220 packs in the CSAF Sound Library: 30 everyday sounds in
 `00_start_here/`, named for what they are for, and two more from every pack. Every file is the same file as one in the paid pack
 it comes from, byte for byte.**
 
@@ -24,16 +24,16 @@ in the time it takes to copy one folder.
 **Licence, in one line:** free to use in commercial games and any other finished production, no credit required, as many
 projects as you like; the one thing you may not do is redistribute the sounds as sounds. Full terms: `LICENSE.txt`.
 
-**Credit line, if you want one (optional):** Sound effects: "Free Sound Effects Pack: 468 Game SFX in WAV and OGG for Godot, Unity and RPG Maker" by Core Systems Asset Factory.
+**Credit line, if you want one (optional):** Sound effects: "Free Sound Effects Pack: 470 Game SFX in WAV and OGG for Godot, Unity and RPG Maker" by Core Systems Asset Factory.
 Short form: SFX: CSAF Sound Sampler by Core Systems Asset Factory
 
 ---
 
 ## What this is
 
-A free sampler of the **CSAF Sound Library** (https://csaf.itch.io/sound-library): one page holding every CSAF sound effects pack, 219
-packs and 29,997 sounds in one download, and every new pack joins it on launch day. This download gives you
-468 of those sounds (0.3% to 5.9% of each pack) so you can drop them into your game and hear what each pack
+A free sampler of the **CSAF Sound Library** (https://csaf.itch.io/sound-library): one page holding every CSAF sound effects pack, 220
+packs and 30,135 sounds in one download, and every new pack joins it on launch day. This download gives you
+470 of those sounds (0.3% to 5.9% of each pack) so you can drop them into your game and hear what each pack
 sounds like before you buy anything. When a new pack joins the Library, its two sounds join this sampler too.
 
 Nothing is watermarked, shortened or lowered in quality. `sampler_proof.json` lists every file with its sha256, the pack
@@ -109,7 +109,7 @@ By a rule, not by taste, so nobody picked the most impressive file:
 2. **The second** comes from that pack's own demo cut, the small free subset made for its page: the one-shot of 0.25 to 4 seconds whose brightness is furthest from
    the first one. So the two show the pack's range rather than two of the same thing. One pack (Blip — Dialogue Voices for Text-Advance) has no one-shot of 0.25 to 4 seconds in its own demo cut, so its second sound is the most contrasting one-shot of up to 4 seconds there. One pack (Sanctum: Church and Cathedral Sound Effects) has no one-shot of 4 seconds or less in its own demo cut, so its second sound is the most contrasting one-shot there, whatever its length.
 
-Every sound in this download is a one-shot (the start here folder too), so nothing loops. The Library holds 2,882 seamless loops (ambience
+Every sound in this download is a one-shot (the start here folder too), so nothing loops. The Library holds 2,891 seamless loops (ambience
 beds, machines, weather) with sample-accurate loop points; none of them are in this sampler.
 
 ## Folders and formats
@@ -137,8 +137,8 @@ PCM and every `.ogg` is standard Ogg Vorbis, the two formats Unity, GameMaker, R
 ## Measured, not judged
 
 Nobody at CSAF can tell you these sound good; what we can tell you is what was measured. The signal gate re-measured every
-.wav in this folder: 4220 checks passed, 0 failed (no clipping, no silence, no abrupt starts or ends,
-lengths in range). The middle 80% of the 468 files sit inside **1.15 dB** of each other in loudness, so
+.wav in this folder: 4238 checks passed, 0 failed (no clipping, no silence, no abrupt starts or ends,
+lengths in range). The middle 80% of the 470 files sit inside **1.15 dB** of each other in loudness, so
 sounds from different packs sit at about the same level in your mix.
 
 ## Every pack, by folder
@@ -173,7 +173,7 @@ Folder `rpg-maker-mz-drop-ins/`: 5 packs, 10 sounds here, 791 in the Library.
 
 ### Fantasy, magic, combat and creatures
 
-Folder `fantasy-and-combat/`: 22 packs, 44 sounds here, 3,068 in the Library.
+Folder `fantasy-and-combat/`: 23 packs, 46 sounds here, 3,206 in the Library.
 
 - **Akatsuki — Anime / JRPG Sound Suite**: `summon_glyph` (1.79 s), `shishi_odoshi` (1.32 s). 112 sounds in the full pack.
 - **Alembic — The Alchemist's Workbench**: `stopper_in_01` (1.16 s), `reaction_success_01` (1.24 s). 114 sounds in the full pack.
@@ -194,6 +194,7 @@ Folder `fantasy-and-combat/`: 22 packs, 44 sounds here, 3,068 in the Library.
 - **Giants: Dinosaur Voices and Sound Effects**: `ankylosaur_attack_02` (0.76 s), `sauropod_hurt_01` (0.47 s). 106 sounds in the full pack.
 - **Hunters and Herds: Dinosaur Voices and Sound Effects**: `twincrest_attack_01` (0.50 s), `crestedduck_crest_horn` (3.50 s). 103 sounds in the full pack.
 - **Sky and Sea: Prehistoric Reptile Voices and Sound Effects**: `fishlizard_attack_01` (0.49 s), `sealizard_alert_01` (1.07 s). 105 sounds in the full pack.
+- **Silverbough: Elven City and Wood Elf Sound Effects**: `seed_planted_01` (1.37 s), `leafsteel_on_leather_01` (0.58 s). 138 sounds in the full pack.
 - **Sixfold — Elemental Casting Chains**: `aether_impact_heavy` (1.70 s), `terra_impact_01` (0.74 s). 108 sounds in the full pack.
 - **Steel and Bone — Medieval Combat Impacts**: `sword_on_leather_01` (0.53 s), `fist_on_plate_01` (0.50 s). 144 sounds in the full pack.
 - **Whelp to Elder: Monster Voices at Three Sizes**: `treant_whelp_attack_01` (0.48 s), `serpent_elder_alert_01` (1.31 s). 360 sounds in the full pack.
