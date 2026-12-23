@@ -1,9 +1,9 @@
-# Free Sound Effects Pack: 470 Game SFX in WAV and OGG for Godot, Unity and RPG Maker — Documentation
+# Free Sound Effects Pack: 472 Game SFX in WAV and OGG for Godot, Unity and RPG Maker — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Free Sound Effects Pack: 470 Game SFX in WAV and OGG for Godot, Unity and RPG Maker  
+**Product:** Free Sound Effects Pack: 472 Game SFX in WAV and OGG for Godot, Unity and RPG Maker  
 **Engine:** Procedural audio synthesis from Node (ZzFX-class oscillators/noise + layered DSP, deterministic, licence-clean - NO third-party samples) rendered to WAV + OGG via ffmpeg - engine-agnostic sound-effect packs. Inherits the music wing’s cannot-hear discipline and signal gates; see Wings/SoundFX/CLAUDE.md.  
 **Store page:** https://csaf.itch.io/game-sound-effects-sampler  
 **Docs published:** 2026-12-23
@@ -11,9 +11,9 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 ---
 
-# Free Sound Effects Pack: 472 Game SFX in WAV and OGG for Godot, Unity and RPG Maker
+# Free Sound Effects Pack: 474 Game SFX in WAV and OGG for Godot, Unity and RPG Maker
 
-**472 free game sound effects from the 221 packs in the CSAF Sound Library: 30 everyday sounds in
+**474 free game sound effects from the 222 packs in the CSAF Sound Library: 30 everyday sounds in
 `00_start_here/`, named for what they are for, and two more from every pack. Every file is the same file as one in the paid pack
 it comes from, byte for byte.**
 
@@ -24,16 +24,16 @@ in the time it takes to copy one folder.
 **Licence, in one line:** free to use in commercial games and any other finished production, no credit required, as many
 projects as you like; the one thing you may not do is redistribute the sounds as sounds. Full terms: `LICENSE.txt`.
 
-**Credit line, if you want one (optional):** Sound effects: "Free Sound Effects Pack: 472 Game SFX in WAV and OGG for Godot, Unity and RPG Maker" by Core Systems Asset Factory.
+**Credit line, if you want one (optional):** Sound effects: "Free Sound Effects Pack: 474 Game SFX in WAV and OGG for Godot, Unity and RPG Maker" by Core Systems Asset Factory.
 Short form: SFX: CSAF Sound Sampler by Core Systems Asset Factory
 
 ---
 
 ## What this is
 
-A free sampler of the **CSAF Sound Library** (https://csaf.itch.io/sound-library): one page holding every CSAF sound effects pack, 221
-packs and 30,294 sounds in one download, and every new pack joins it on launch day. This download gives you
-472 of those sounds (0.3% to 5.9% of each pack) so you can drop them into your game and hear what each pack
+A free sampler of the **CSAF Sound Library** (https://csaf.itch.io/sound-library): one page holding every CSAF sound effects pack, 222
+packs and 31,023 sounds in one download, and every new pack joins it on launch day. This download gives you
+474 of those sounds (0.3% to 5.9% of each pack) so you can drop them into your game and hear what each pack
 sounds like before you buy anything. When a new pack joins the Library, its two sounds join this sampler too.
 
 Nothing is watermarked, shortened or lowered in quality. `sampler_proof.json` lists every file with its sha256, the pack
@@ -109,7 +109,7 @@ By a rule, not by taste, so nobody picked the most impressive file:
 2. **The second** comes from that pack's own demo cut, the small free subset made for its page: the one-shot of 0.25 to 4 seconds whose brightness is furthest from
    the first one. So the two show the pack's range rather than two of the same thing. One pack (Blip — Dialogue Voices for Text-Advance) has no one-shot of 0.25 to 4 seconds in its own demo cut, so its second sound is the most contrasting one-shot of up to 4 seconds there. One pack (Sanctum: Church and Cathedral Sound Effects) has no one-shot of 4 seconds or less in its own demo cut, so its second sound is the most contrasting one-shot there, whatever its length.
 
-Every sound in this download is a one-shot (the start here folder too), so nothing loops. The Library holds 2,900 seamless loops (ambience
+Every sound in this download is a one-shot (the start here folder too), so nothing loops. The Library holds 2,906 seamless loops (ambience
 beds, machines, weather) with sample-accurate loop points; none of them are in this sampler.
 
 ## Folders and formats
@@ -137,15 +137,15 @@ PCM and every `.ogg` is standard Ogg Vorbis, the two formats Unity, GameMaker, R
 ## Measured, not judged
 
 Nobody at CSAF can tell you these sound good; what we can tell you is what was measured. The signal gate re-measured every
-.wav in this folder: 4256 checks passed, 0 failed (no clipping, no silence, no abrupt starts or ends,
-lengths in range). The middle 80% of the 472 files sit inside **1.16 dB** of each other in loudness, so
+.wav in this folder: 4274 checks passed, 0 failed (no clipping, no silence, no abrupt starts or ends,
+lengths in range). The middle 80% of the 474 files sit inside **1.16 dB** of each other in loudness, so
 sounds from different packs sit at about the same level in your mix.
 
 ## Every pack, by folder
 
 ### Dialogue, character voices and text sounds
 
-Folder `dialogue-and-text/`: 13 packs, 26 sounds here, 2,061 in the Library.
+Folder `dialogue-and-text/`: 14 packs, 28 sounds here, 2,711 in the Library.
 
 - **Babble 01 — Syllabic Dialogue Voices**: `bram_cue_close` (0.60 s), `bram_cue_hmm` (0.66 s). 650 sounds in the full pack.
 - **Balloon: 120 Emote Sound Effects**: `balloon_02_question_anime_01` (0.47 s), `balloon_04_heart_cozy_01` (0.37 s). 120 sounds in the full pack.
@@ -159,6 +159,7 @@ Folder `dialogue-and-text/`: 13 packs, 26 sounds here, 2,061 in the Library.
 - **Fight: Combat Effort Voices for Ten Characters**: `pip_death_02` (1.46 s), `snik_attack_heavy_01` (0.44 s). 120 sounds in the full pack.
 - **Move: Movement Effort Voices for Ten Characters**: `seraphine_land_02` (0.52 s), `snik_lift_01` (0.31 s). 140 sounds in the full pack.
 - **React: Reaction Voices for Ten Characters**: `unit_yawn_02` (1.16 s), `wren_shiver_01` (0.51 s). 160 sounds in the full pack.
+- **Thistledown: Dialogue Voices for a Cozy Animal Village**: `heron_sad_kae` (0.49 s), `badger_cue_hmm` (0.53 s). 650 sounds in the full pack.
 - **Typeset — Typewriter and Handwriting Text Sounds**: `pencil_error` (0.48 s), `terminal_page` (0.38 s). 143 sounds in the full pack.
 
 ### RPG Maker MZ drop-in replacements
@@ -309,7 +310,7 @@ Folder `movement-and-foley/`: 13 packs, 26 sounds here, 2,499 in the Library.
 
 ### Game genre kits
 
-Folder `game-genre-kits/`: 86 packs, 172 sounds here, 11,067 in the Library.
+Folder `game-genre-kits/`: 86 packs, 172 sounds here, 11,146 in the Library.
 
 - **Barrage: Shmup and Bullet Hell Sound Effects**: `enemy_missile_02` (0.56 s), `powerup_level_1` (0.29 s). 138 sounds in the full pack.
 - **Big Top Circus: Circus Act and Big Top Sound Effects**: `slide_whistle_up_01` (1.01 s), `drumroll_short` (0.85 s). 121 sounds in the full pack.
@@ -372,7 +373,7 @@ Folder `game-genre-kits/`: 86 packs, 172 sounds here, 11,067 in the Library.
 - **Shelf Life Stockroom: Delivery, Boxes and Restock Sound Effects**: `product_jar_drop_01` (1.02 s), `baler_start` (1.63 s). 108 sounds in the full pack.
 - **Shuffle and Tell — the Deckbuilder Card Table**: `curse_t2_01` (0.33 s), `reveal_t1_01` (0.38 s). 198 sounds in the full pack.
 - **Slipline: Sports Betting App Sound Effects**: `notification_ping_high` (0.36 s), `touchdown_alert_01` (2.09 s). 151 sounds in the full pack.
-- **Item Box: Kart Racer Sound Effects**: `coin_streak_one` (0.53 s), `oil_spill_01` (0.41 s). 126 sounds in the full pack.
+- **Item Box: Kart Racer Sound Effects**: `balloon_left_two` (0.47 s), `drift_hop_01` (0.37 s). 205 sounds in the full pack.
 - **Maglev: Anti Gravity Racer Sound Effects**: `missile_hit` (1.38 s), `countdown_beep` (0.25 s). 124 sounds in the full pack.
 - **Wake: Powerboat and Jet Ski Racing Sound Effects**: `dunk_02` (1.28 s), `offshore_start` (1.99 s). 106 sounds in the full pack.
 - **Stratagem Command Deck: Modern and Sci Fi Tactics Battle Sound Effects**: `dodge_01` (0.28 s), `critical_hit_01` (0.46 s). 184 sounds in the full pack.
