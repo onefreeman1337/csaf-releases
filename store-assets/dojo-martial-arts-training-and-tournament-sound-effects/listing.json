@@ -1,0 +1,87 @@
+{
+  "title": "Dojo: Martial Arts Training and Tournament Sound Effects",
+  "slug": "dojo-martial-arts-training-and-tournament-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/dojo-martial-arts-training-and-tournament-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "A dojo in one palette: makiwara, boards, breakfalls, kata weapons, belts. 159 sounds.",
+  "tags": [
+    "sound-effects",
+    "martial-arts",
+    "karate",
+    "judo",
+    "fighting",
+    "combat",
+    "sports",
+    "japan",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 450,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "sfx-ringside-boxing-and-cage-fighting-sound-effects",
+      "name": "Ringside",
+      "what": "the boxing ring and the cage",
+      "url": "https://csaf.itch.io/ringside-boxing-and-cage-fighting-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-haymaker-fighting-game",
+      "name": "Haymaker",
+      "what": "a fighting game",
+      "url": "https://csaf.itch.io/haymaker-fighting-game-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-sengoku-shinobi-samurai",
+      "name": "Sengoku",
+      "what": "shinobi and samurai",
+      "url": "https://csaf.itch.io/sengoku-shinobi-samurai-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "jianghu-wuxia-xianxia-sfx",
+      "name": "Jianghu",
+      "what": "wuxia and xianxia",
+      "url": "https://csaf.itch.io/jianghu-wuxia-xianxia-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-brawl-street-beat-em-up-sound-effects",
+      "name": "Brawl Street",
+      "what": "a street beat 'em up",
+      "url": "https://csaf.itch.io/brawl-street-beat-em-up-sound-effects",
+      "lib": null
+    }
+  ],
+  "siblingsCompared": 5,
+  "html": "<p>Dojo is 159 royalty free sound effects for a martial arts school and its tournament, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required. This page sells Dojo on its own. New packs join the Library after release, this one too, so buy either this page or the Library.</p>\n<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one.</p>\n<p><a href=\"{{IMG:shot_2_the_dojo_in_order.png}}\"><img src=\"{{IMG:shot_2_the_dojo_in_order.png}}\" alt=\"Five moments of a dojo in order: the door slides open and the drum calls the class, the training gear takes the strikes, three boards broken, a throw and a breakfall on the mat, and a tournament point and medal, every waveform drawn from the shipped files\"></a></p>\n<h3>One palette for a whole dojo</h3>\n<p>Bare feet on tatami and wood. A fist, a palm and a knife hand strike the makiwara at three strengths. The kick shield and arm pads take three strengths too, and one to five pine boards or roof tiles break, each break longer than the last.</p>\n<p><a href=\"{{IMG:shot_3_makiwara_by_strike_and_strength.png}}\"><img src=\"{{IMG:shot_3_makiwara_by_strike_and_strength.png}}\" alt=\"A grid of the makiwara struck by a fist, an open palm and a knife hand at light, medium and full power, every waveform drawn from the shipped files, with the brightness and length each one measures\"></a></p>\n<h3>On the mat and with the weapons</h3>\n<p>Breakfalls four ways, hip throws by the weight of the partner, a shoulder throw, a sweep, a pin and a tap out. A bo staff spins up, spins on a loop and is caught; the nunchaku whirl the same way. Plus a bokken, tonfa, rattan sticks, sai and four drill loops.</p>\n<p><a href=\"{{IMG:shot_5_start_hold_and_stop.png}}\"><img src=\"{{IMG:shot_5_start_hold_and_stop.png}}\" alt=\"Three systems, the bo staff, the nunchaku and the sliding door of the dojo, each with its states, every waveform drawn from the shipped files\"></a></p>\n<p>The gi snaps at three weights of cotton, and eight belt promotions ring on a bronze bowl from white at 1980 Hz down to black at 490 Hz. The tournament: the referee's flag, points, a penalty, match signals, the scoreboard and the medal. Three places to stand in: the dojo at dawn and at practice, and the tournament hall.</p>\n<p>Nine sets climb or fall in order, three systems have a file per state, and 9 files loop without a seam. No voices, no crowd, no music.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. Use them in any game or video you sell. Four things you may not do:</p>\n<ul><li>resell the sounds as sounds</li><li>post the files for download (audio inside your exported game is fine)</li><li>claim you made them, or register them for content ID</li><li>mint them as NFTs</li></ul>\n<p>Synthesised in code that AI tools wrote, with no samples, recordings, generative audio or speech. This text and the picture on the cover are AI generated; AI written code drew the lettering and the charts.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/dojo-martial-arts-training-and-tournament-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 13 of the 159 sounds.</p>\n<h3>Already own one of our packs?</h3>\n<p>We compared 49 pairs with <a href=\"https://csaf.itch.io/ringside-boxing-and-cage-fighting-sound-effects\">Ringside</a> (the boxing ring and the cage), <a href=\"https://csaf.itch.io/haymaker-fighting-game-sound-effects\">Haymaker</a> (a fighting game), <a href=\"https://csaf.itch.io/sengoku-shinobi-samurai-sound-effects\">Sengoku</a> (shinobi and samurai), <a href=\"https://csaf.itch.io/jianghu-wuxia-xianxia-sound-effects\">Jianghu</a> (wuxia and xianxia) and <a href=\"https://csaf.itch.io/brawl-street-beat-em-up-sound-effects\">Brawl Street</a> (a street beat 'em up): each differs by at least 9% in brightness or 18% in length.</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_the_dojo_in_order.png",
+    "shot_3_makiwara_by_strike_and_strength.png",
+    "shot_5_start_hold_and_stop.png"
+  ],
+  "builtFrom": {
+    "sounds": 159,
+    "loops": 9,
+    "demo": 13,
+    "checks": 1451,
+    "roles": 49,
+    "ladders": 9,
+    "systems": 3
+  }
+}
