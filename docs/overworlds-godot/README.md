@@ -1,12 +1,12 @@
-# Overworlds: 48 Level Select Map Styles for Godot 4 — Documentation
+# Overworlds for Godot 4: Level Select Maps Generated from a Seed - Trails, Runs, Isles and Hubs (48 Styles) — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Overworlds: 48 Level Select Map Styles for Godot 4  
+**Product:** Overworlds for Godot 4: Level Select Maps Generated from a Seed - Trails, Runs, Isles and Hubs (48 Styles)  
 **Engine:** Godot 4.7.2 addon packs (Tools/godot, GDScript + .gdshader, 2D-first): Line A1 VFX and shader packs of 40+ runtime-computed presets with exported parameters, compiling under BOTH Forward+ and Compatibility; Line A2 ports of CSAF's SOLD RPG Maker winners (sigil-core, wrack, jigsaw); Line B Chronicle's systems re-shipped with their designed look after the JRPG has played them (M1). PROVEN by Kernel/godot/gd_gate.js (headless import + --check-only parse + demo run, then every preset photographed WINDOWED under forward_plus and gl_compatibility against an empty-stage control, two visibility instruments, dedupe.js + a pixel-level pair check, raw-source, docs, no .godot cache; the agent then LOOKS). See Wings/Godot/CLAUDE.md.  
 **Store page:** https://csaf.itch.io/overworlds-godot  
-**Docs published:** 2026-12-12
+**Docs published:** 2026-12-23
 
 
 ---
@@ -217,6 +217,13 @@ recolour: change them and the whole map follows. A style is not tied to its prev
 - `finish_amount` (0.0 to 1.0)
 - `wobble` (0.0 to 1.0): Hand-drawn wobble on lettering and shores.
 - `style_seed`
+
+## Changes in 1.1.1
+
+- The demo answers a click: clicking an open stage walks the token there, as its CLICK hint says. In 1.1.0 the demo
+  and its map were Controls that stopped the mouse, so the demo never saw a click. Only `demo/demo.gd` changed; the addon is
+  the same as 1.1.0. An `OverworldsMap` in your own scene stops clicks too, as any Control does: set its `mouse_filter` to
+  `MOUSE_FILTER_IGNORE` to read clicks in a parent's `_unhandled_input`, or read them from the map's `gui_input` signal.
 
 ## Changes in 1.1.0
 
