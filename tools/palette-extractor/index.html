@@ -17,7 +17,8 @@
 <meta property="og:url" content="https://csassetfactory.com/tools/palette-extractor/">
 <meta property="og:image" content="https://csassetfactory.com/brand/csaf_link_card_2026-12-12.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Palette Extractor","url":"https://csassetfactory.com/tools/palette-extractor/","applicationCategory":"DesignApplication","operatingSystem":"Any (runs in the browser)","description":"Pull the colour palette out of an image in your browser: exact colours or 2 to 64 by median cut, with counts. Copy hex, download GIMP .gpl, .hex or JASC .pal.","isAccessibleForFree":true,"publisher":{"@type":"Organization","name":"Core Systems Asset Factory","url":"https://csassetfactory.com/"}}</script>
+<meta name="twitter:image" content="https://csassetfactory.com/brand/csaf_link_card_2026-12-12.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Palette Extractor","url":"https://csassetfactory.com/tools/palette-extractor/","applicationCategory":"DesignApplication","operatingSystem":"Any (runs in the browser)","description":"Pull the colour palette out of an image in your browser: exact colours or 2 to 64 by median cut, with counts. Copy hex, download GIMP .gpl, .hex or JASC .pal.","isAccessibleForFree":true,"publisher":{"@type":"Organization","@id":"https://csassetfactory.com/#org","name":"Core Systems Asset Factory","alternateName":"CSAF","url":"https://csassetfactory.com/","logo":"https://csassetfactory.com/brand/csaf_mark.png","sameAs":["https://csaf.itch.io/","https://discord.gg/9Q83CBFUd7","https://x.com/CSAFactory","https://www.youtube.com/@csassetfactory","https://www.tiktok.com/@csassetfactory"]}}</script>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -26,15 +27,15 @@
   <aside class="door" id="door-top" aria-label="Sprite packs from the same studio">
     <p class="door-line">Need sprites for your game? The <b>CSAF Sprite Library</b> holds every sprite pack we make, and every new pack joins it.</p>
     <div class="door-btns">
-      <a class="btn btn-door" href="https://csaf.itch.io/sprite-library" target="_blank" rel="noopener">Sprite Library</a>
-      <a class="btn btn-ghost" href="https://csaf.itch.io/wildmark-sampler" target="_blank" rel="noopener">Free sampler</a>
+      <a class="btn btn-door" href="https://csaf.itch.io/sprite-library?utm_source=csassetfactory&amp;utm_medium=tool&amp;utm_campaign=palette-extractor" target="_blank" rel="noopener">Sprite Library</a>
+      <a class="btn btn-ghost" href="https://csaf.itch.io/wildmark-sampler?utm_source=csassetfactory&amp;utm_medium=tool&amp;utm_campaign=palette-extractor" target="_blank" rel="noopener">Free sampler</a>
     </div>
   </aside>
 
   <header class="top">
     <div class="brand">
       <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="3" width="11" height="11" rx="2" fill="currentColor"/><rect x="18" y="3" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2.2"/><rect x="3" y="18" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2.2"/><rect x="18" y="18" width="11" height="11" rx="2" fill="currentColor" opacity=".55"/></svg>
-      <h1>PALETTE<span>EXTRACTOR</span></h1>
+      <h1>PALETTE <span>EXTRACTOR</span></h1>
     </div>
     <p class="tag">Open an image, get its colour palette with counts, download it for your art program, try the image in another palette.</p>
   </header>
@@ -128,11 +129,18 @@
     <p>Files you open here stay in your browser: nothing is uploaded, and the page makes no network calls. The palettes and images you make are yours to use in any project, free or commercial.</p>
   </section>
 
+  <section class="about" id="about">
+    <h2>What this tool does</h2>
+    <p>Palette Extractor reads the colours out of an image. Open a sprite, a tileset or a screenshot and it lists the colours with a count for each. It finds from 2 to 64 colours: the exact colours of the image, or a smaller set made by median cut when you ask for fewer than the image holds. You can change the order of the list before you save it.</p>
+    <p>It takes a PNG, GIF, WebP, BMP or JPEG up to 4096 pixels on a side. It gives you the palette as a hex list to copy, or as a file: .gpl for GIMP, .hex, or .pal in the JASC format. It can also recolour a picture: load another palette (a .gpl, .hex, .pal or plain text file) and download your image redrawn in those colours as a PNG.</p>
+    <p>It pairs with the CSAF sprite packs: read the palette of a pack, then bring your own art to the same colours. See <a href="/sprite-packs/">all sprite packs</a> and the <a href="/sprite-packs/sprite-library/">Sprite Library</a> page. To check an animation, use the <a href="/tools/sprite-sheet-previewer/">Sprite Sheet Previewer</a>. More free tools are on the <a href="/tools/">tools page</a>.</p>
+  </section>
+
   <aside class="door" id="door-bottom" aria-label="Sprite packs from the same studio">
     <p class="door-line">Every pack in the <b>Sprite Library</b> ships plain PNG files, so you can open one here and read its palette. The free sampler has four fantasy heroes to try.</p>
     <div class="door-btns">
-      <a class="btn btn-door" href="https://csaf.itch.io/sprite-library" target="_blank" rel="noopener">Sprite Library</a>
-      <a class="btn btn-ghost" href="https://csaf.itch.io/wildmark-sampler" target="_blank" rel="noopener">Free sampler</a>
+      <a class="btn btn-door" href="https://csaf.itch.io/sprite-library?utm_source=csassetfactory&amp;utm_medium=tool&amp;utm_campaign=palette-extractor" target="_blank" rel="noopener">Sprite Library</a>
+      <a class="btn btn-ghost" href="https://csaf.itch.io/wildmark-sampler?utm_source=csassetfactory&amp;utm_medium=tool&amp;utm_campaign=palette-extractor" target="_blank" rel="noopener">Free sampler</a>
     </div>
   </aside>
 

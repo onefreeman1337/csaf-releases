@@ -17,7 +17,8 @@
 <meta property="og:url" content="https://csassetfactory.com/tools/tileset-viewer/">
 <meta property="og:image" content="https://csassetfactory.com/brand/csaf_link_card_2026-12-12.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Tileset Viewer","url":"https://csassetfactory.com/tools/tileset-viewer/","applicationCategory":"DesignApplication","operatingSystem":"Any (runs in the browser)","description":"Open a tileset in your browser: set tile size, margin and spacing, see every tile index, paint a small test map, check seams on a 5 x 5 repeat, export the map as PNG.","isAccessibleForFree":true,"publisher":{"@type":"Organization","name":"Core Systems Asset Factory","url":"https://csassetfactory.com/"}}</script>
+<meta name="twitter:image" content="https://csassetfactory.com/brand/csaf_link_card_2026-12-12.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Tileset Viewer","url":"https://csassetfactory.com/tools/tileset-viewer/","applicationCategory":"DesignApplication","operatingSystem":"Any (runs in the browser)","description":"Open a tileset in your browser: set tile size, margin and spacing, see every tile index, paint a small test map, check seams on a 5 x 5 repeat, export the map as PNG.","isAccessibleForFree":true,"publisher":{"@type":"Organization","@id":"https://csassetfactory.com/#org","name":"Core Systems Asset Factory","alternateName":"CSAF","url":"https://csassetfactory.com/","logo":"https://csassetfactory.com/brand/csaf_mark.png","sameAs":["https://csaf.itch.io/","https://discord.gg/9Q83CBFUd7","https://x.com/CSAFactory","https://www.youtube.com/@csassetfactory","https://www.tiktok.com/@csassetfactory"]}}</script>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -26,15 +27,15 @@
   <aside class="door" id="door-top" aria-label="Tilesets from the same studio">
     <p class="door-line">Need tiles to test? The <b>CSAF Verdant Library</b> is every paid Verdant tileset in one download, with files for RPG Maker MZ, Tiled and Godot 4, and every new pack joins it.</p>
     <div class="door-btns">
-      <a class="btn btn-door" href="https://csaf.itch.io/verdant-library" target="_blank" rel="noopener">Verdant Library</a>
-      <a class="btn btn-ghost" href="https://csaf.itch.io/verdant-00-sample" target="_blank" rel="noopener">Free sampler</a>
+      <a class="btn btn-door" href="https://csaf.itch.io/verdant-library?utm_source=csassetfactory&amp;utm_medium=tool&amp;utm_campaign=tileset-viewer" target="_blank" rel="noopener">Verdant Library</a>
+      <a class="btn btn-ghost" href="https://csaf.itch.io/verdant-00-sample?utm_source=csassetfactory&amp;utm_medium=tool&amp;utm_campaign=tileset-viewer" target="_blank" rel="noopener">Free sampler</a>
     </div>
   </aside>
 
   <header class="top">
     <div class="brand">
       <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="3" width="26" height="26" rx="2" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M3 11.7h26M3 20.3h26M11.7 3v26M20.3 3v26" stroke="currentColor" stroke-width="1.4"/><rect x="12.5" y="12.5" width="7" height="7" fill="currentColor"/></svg>
-      <h1>TILESET<span>VIEWER</span></h1>
+      <h1>TILESET <span>VIEWER</span></h1>
     </div>
     <p class="tag">Open a tileset, cut it into tiles, paint a test map, check the seams, copy the settings for your engine.</p>
   </header>
@@ -119,11 +120,18 @@
     <p>Files you open here stay in your browser: nothing is uploaded, and the page makes no network calls. The maps and settings you make are yours to use in any project, free or commercial.</p>
   </section>
 
+  <section class="about" id="about">
+    <h2>What this tool does</h2>
+    <p>Tileset Viewer cuts a tile sheet into its grid, so you can check the tiles before you import them. Open a sheet, set the tile width and height and any margin or spacing, and every tile gets its number, counted from 0. Paint a small test map with the tiles, from 1 to 64 cells each way, to see how they sit together. The seam check repeats one tile 5 by 5, so an edge that does not join shows at once.</p>
+    <p>It takes an image up to 8192 pixels on a side. It gives you the settings to type into Godot 4 (a TileSet with a TileSetAtlasSource) and into Tiled (a .tsx tileset), and it can save your test map as a PNG.</p>
+    <p>It pairs with the CSAF tilesets. See <a href="/tilesets/">all tilesets</a> and the <a href="/tilesets/verdant-library/">Verdant Library</a> page. To bring a sheet into an engine, read <a href="/guides/godot-4-import-tileset/">How to import a tileset into Godot 4</a>, <a href="/guides/tiled-use-tileset/">How to use a tileset in Tiled</a>, <a href="/guides/unity-import-tileset/">How to import a tileset into Unity</a> or <a href="/guides/rpg-maker-mz-tileset/">How to use a tileset in RPG Maker MZ</a>. More free tools are on the <a href="/tools/">tools page</a>.</p>
+  </section>
+
   <aside class="door" id="door-bottom" aria-label="Tilesets from the same studio">
     <p class="door-line">Try the free <b>Verdant 00</b> sampler here first: a 16 x 16 top down tileset. Nearly every pack in the <b>Verdant Library</b> comes with a Godot 4 TileSet already set up.</p>
     <div class="door-btns">
-      <a class="btn btn-door" href="https://csaf.itch.io/verdant-library" target="_blank" rel="noopener">Verdant Library</a>
-      <a class="btn btn-ghost" href="https://csaf.itch.io/verdant-00-sample" target="_blank" rel="noopener">Free sampler</a>
+      <a class="btn btn-door" href="https://csaf.itch.io/verdant-library?utm_source=csassetfactory&amp;utm_medium=tool&amp;utm_campaign=tileset-viewer" target="_blank" rel="noopener">Verdant Library</a>
+      <a class="btn btn-ghost" href="https://csaf.itch.io/verdant-00-sample?utm_source=csassetfactory&amp;utm_medium=tool&amp;utm_campaign=tileset-viewer" target="_blank" rel="noopener">Free sampler</a>
     </div>
   </aside>
 
