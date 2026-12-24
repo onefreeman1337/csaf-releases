@@ -5,7 +5,8 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Kithfell Companions: 16 Animal Battlers for RPG Maker MZ  
 **Engine:** PixelLab API (REST, from Node) — engine-agnostic PNG/sheet output  
-**Docs published:** 2026-11-03
+**Store page:** https://csaf.itch.io/sprite-library  
+**Docs published:** 2026-12-24
 
 
 ---
@@ -130,7 +131,7 @@ Every frame faces left, the way MZ draws a side-view party, except `escape`, whi
 9. **Some motions are smaller than their names.** The black cat's pounce barely leaves the ground, the herd dog's `victory` is standing tall rather than a hop, the rabbit's `swing` arm is straight, and the fox's `dying` drops its head in one step between two frames. The other way, the horse's `missile` throws its head far back.
 10. **Mouths.** The bear's tongue reads pale in `spell`, the hedgehog's howl is a small square mouth, and the boar's far tusk swells when its head lifts.
 11. **Lying down.** The lion lies about 1.5 times its standing length in `sleep` and `dead`, so it fills the cell, and its tail stands up in `sleep`. The bear's `sleep` is a crouch rather than lying flat, and its dark eye does not clearly read as shut. The stag's antlers cover its hindquarters in `dead`, and the horse's mane stands up in a spike in `dead`.
-12. **Edited by hand.** The boar's, stag's and horse's `sleep` and `dead`, and the fox's, hedgehog's and lion's `dead`, came back with the eye open or half open; those eyes were painted shut afterwards, along with a fleck in the bear's `sleep`. At high zoom the painted lids look flatter than the coat. The herd dog's `damage` ear and a few small marks were repaired the same way.
+12. **Edited after generation, by the AI agent in code (scripted pixel patches; no person drew or edited any pixel).** The boar's, stag's and horse's `sleep` and `dead`, and the fox's, hedgehog's and lion's `dead`, came back with the eye open or half open; those eyes were painted shut afterwards, along with a fleck in the bear's `sleep`. At high zoom the painted lids look flatter than the coat. The herd dog's `damage` ear and a few small marks were repaired the same way.
 13. **At high zoom** the black cat's `item` frames have thin blue marks under the chin, from its shipped eat frames.
 
 ---
