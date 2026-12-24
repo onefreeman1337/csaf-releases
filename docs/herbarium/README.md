@@ -6,7 +6,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 **Product:** Herbarium: Generated Botanical Plates for RPG Maker MZ  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/herbarium  
-**Docs published:** 2026-11-29
+**Docs published:** 2026-12-24
 
 
 ---
@@ -116,7 +116,9 @@ affected.
 
 **Inventory icons are replaced per-item, never per-class.** Only an item you have declared as a
 specimen, and only once the player has actually collected it, draws our mark. Everything else in
-your game keeps its own icon exactly as before.
+your game keeps its own icon exactly as before. A specimen is matched by its **kind and id**
+together, so a weapon, an armor or a skill that happens to share a herb's id number keeps its own
+icon (fixed in 1.0.2; 1.0.1 matched the number alone).
 
 **Saves:** the study record is plain data on `$gameSystem` and persists with no help. The live
 runtime slot is deliberately **non-enumerable**, so it is invisible to `JsonEx.stringify` and
@@ -146,6 +148,10 @@ runtime slot is deliberately **non-enumerable**, so it is invisible to `JsonEx.s
 
 If no Specimens entry exists for that key, a complete specimen is derived from it and its
 morphology is stable forever after.
+
+The tag works on **items, weapons and armors**. Each is matched by its kind and id, so weapon 13 is
+never mistaken for item 13, and skills are never specimens. The same key may sit on several
+objects (a fresh leaf and a dried leaf, say); picking up any of them records the specimen.
 
 ---
 
@@ -181,6 +187,7 @@ CSAF.Herbarium.level('moonwort');       // 0..3
 CSAF.Herbarium.pressedCount();          // how many are finished
 CSAF.Herbarium.mountedCount();          // how many are started
 CSAF.Herbarium.keys();                  // every declared key
+CSAF.Herbarium.keyForItem($dataWeapons[4]); // the key on that object, or null
 ```
 
 ---
@@ -208,9 +215,9 @@ A plate is hundreds of path operations, so it is rendered **once** into a cached
 cabinet blits that. The grid is virtualised: a cabinet with four hundred specimens blits exactly as
 many plates as a cabinet with twenty — only what is on screen.
 
-Measured in the real engine over 120 stepped frames: **0 texture uploads, 0 bitmap dirties and 10
-draw calls per frame**, with the scene's update half at **0.001 ms mean** against a 2.0 ms budget.
-Sixty idle frames trigger zero redraws.
+Measured in the real engine over 120 stepped frames: **0 texture uploads, 0 bitmap dirties and 11
+draw calls per frame**, with the scene's update half well inside its 2.0 ms budget. Sixty idle
+frames trigger zero redraws.
 
 ---
 
@@ -219,6 +226,8 @@ Sixty idle frames trigger zero redraws.
 Questions, bug reports and feature requests through the original point of purchase.
 
 **Herbarium** — Core Systems Asset Factory · <https://csaf.itch.io>
+
+More packs, guides and free tools: https://csassetfactory.com/
 
 
 ---
