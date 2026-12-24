@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1197 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1199 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-24T00:46:03.039Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-24T02:15:03.878Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -792,14 +792,6 @@ Want the whole set? Verdant Side East is a 16x16 side-view platformer tileset fo
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Verdant Side Village: Town and Farm Platformer Tiles [16x16]
-
-Store: https://csaf.itch.io/verdant-side-village · Our page: https://csassetfactory.com/tilesets/verdant-side-village/ · Paid · Engines: Tiled, Godot
-
-Want the whole set?
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Verdant Side: Greenwood, Keep, Undercroft Platformer Tiles
 
 Store: https://csaf.itch.io/verdant-side · Our page: https://csassetfactory.com/tilesets/verdant-side/ · Paid · Engines: Tiled, Godot
@@ -1085,6 +1077,14 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-wonders/ · Paid (the Library's store page)
 
 Verdant Wonders — the Poison Fen, the Sky Isles and the Great Tree is a 16x16 pixel art tileset volume for RPG Maker MZ, Tiled, Godot 4 and Unity: three fantasy landmarks in one download, the Poison Fen, the Sky Isles and the Great Tree.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
+### Verdant Side Village: Market Street, Walk-In Homes & Farm, a Side-View Platformer Tileset [16x16]
+
+Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-side-village/ · Paid (the Library's store page)
+
+A side-view platformer tileset for Godot 4 (a ready TileSet with collision, one-way platforms and a terrain brush, plus three sample scenes) and Tiled (tilesets with collision shapes and terrain sets, plus three sample maps).
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
@@ -1938,7 +1938,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 154 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 155 products.
 
 ### Aerostat: 244 Airship and Zeppelin Sound Effects
 
@@ -2185,6 +2185,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/exertion-character-voice-sound-effects · Our page: https://csassetfactory.com/sound-effects/exertion-character-voice-sound-effects/ · Paid
 
 Exertion is 420 royalty free character effort sounds, ten speakers in 3 kits, for Godot, Unity, GameMaker, RPG Maker and any engine.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Exhibit Hall: 176 Museum Sound Effects
+
+Store: https://csaf.itch.io/exhibit-hall-museum-sound-effects · Our page: https://csassetfactory.com/sound-effects/exhibit-hall-museum-sound-effects/ · Paid · Engines: Unity, GameMaker, RPG Maker, Godot
+
+Exhibit Hall is 176 royalty free sound effects for a museum, from the ticket desk to the night round, for Godot, Unity, GameMaker, RPG Maker and any engine.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3962,7 +3970,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## RPG Maker MZ plugins
 
-Plugins for RPG Maker MZ, shipped as readable JavaScript source. 214 products.
+Plugins for RPG Maker MZ, shipped as readable JavaScript source. 215 products.
 
 ### After Dark: 3 Horror Scenes for RPG Maker MZ
 
@@ -4009,6 +4017,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/mz-arcade-nights · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-arcade-nights/ · Paid · Engines: RPG Maker
 
 Also inside the MZ Plugin Library: every CSAF MZ plugin in one download, and every new one joins it. Arcade Nights adds 3 complete arcade minigames to RPG Maker MZ, cast from your own NPC faces, walking sprites and enemy battlers.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Armful: Characters Carry Things for RPG Maker MZ
+
+Store: https://csaf.itch.io/mz-armful · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-armful/ · Paid · Engines: RPG Maker
+
+Armful lets your own RPG Maker MZ characters carry any of 44 drawn objects as they walk: a lantern, a tray of drinks, an umbrella, a bouquet, a sleeping cat.
 
 AI disclosure: AI Assisted, Code, Graphics
 
