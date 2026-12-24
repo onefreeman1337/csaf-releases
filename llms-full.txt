@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1194 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1197 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-23T19:06:12.831Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-24T00:46:03.039Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -1500,11 +1500,11 @@ Want the whole set? Orbital 01 is 10 sci-fi space station crew NPC sprites for R
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Paylines 01: 47 Pixel Slot Machine Symbols
+### Paylines 01: 63 Pixel Slot Symbols, Wilds and Multipliers
 
 Store: https://csaf.itch.io/paylines-01-slot-machine-symbols · Our page: https://csassetfactory.com/sprite-packs/paylines-01-slot-machine-symbols/ · Paid
 
-Want the whole set? Paylines 01 is 47 pixel art slot machine symbols in three themes for Godot 4 or any engine, each with an idle, an 8 frame win and a reel blur.
+Paylines 01 is 63 pixel art slot machine symbols in four themes for Godot 4 or any engine, with wilds, scatters, bonus triggers and multipliers. Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2244,11 +2244,11 @@ Free RPG Maker MZ sound effects: 40 royalty free default sound replacements unde
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Free Sound Effects Pack: 472 Game SFX in WAV and OGG for Godot, Unity and RPG Maker
+### Free Sound Effects Pack: 474 Game SFX in WAV and OGG for Godot, Unity and RPG Maker
 
 Store: https://csaf.itch.io/game-sound-effects-sampler · Our page: https://csassetfactory.com/sound-effects/game-sound-effects-sampler/ · Free · pay what you want
 
-A free sound effects pack for Godot, Unity, GameMaker, RPG Maker and any engine: 472 royalty free game SFX in WAV and OGG. 30 everyday sounds named for their use in 00_start_here, then two from each of the 221 packs in our Sound Library.
+A free sound effects pack for Godot, Unity, GameMaker, RPG Maker and any engine: 474 royalty free game SFX in WAV and OGG. 30 everyday sounds named for their use in 00_start_here, then two from each of the 222 packs in our Sound Library.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2640,7 +2640,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/reelhouse-slot-machine-sound-effects · Our page: https://csassetfactory.com/sound-effects/reelhouse-slot-machine-sound-effects/ · Paid
 
-Want the whole set? Reelhouse is 126 slot machine sound effects in WAV and OGG for Unity, Unreal, Godot, GameMaker and RPG Maker, from one electromechanical cabinet.
+Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2788,11 +2788,11 @@ Slipstream is 435 royalty free arcade racing sound effects in 3 packs for Godot,
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One
+### Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One
 
 Store: https://csaf.itch.io/sound-library · Our page: https://csassetfactory.com/sound-effects/sound-library/ · Paid · free browser demo on the page
 
-CSAF Sound Library is 30,294 royalty free sound effects in 221 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG. Get it here.
+CSAF Sound Library is 31,023 royalty free sound effects in 222 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG. Get it here.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2934,7 +2934,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ### Alembic — The Alchemist's Workbench
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/alembic-alchemy-workbench/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/alembic-alchemy-workbench/ · Paid · free browser demo on the page (the Library's store page)
 
 114 sounds for potion making as a place: glassware, liquids poured by viscosity into three vessels, a brew at four heats, grinding by ingredient, the burner, reactions that succeed and fail, the bench, and three workshops as stackable beds.
 
@@ -2942,7 +2942,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Dwell — Long-Form Place Beds
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/ambient-place-beds-premium/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/ambient-place-beds-premium/ · Paid · free browser demo on the page (the Library's store page)
 
 72 sounds · 12 places · 36 seamless loops. 44.1 kHz / 16-bit mono ·.wav +.ogg · beds 30 s, layers 20 s
 
@@ -2950,7 +2950,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Blip 04: Dialogue Voices, a Village Cast
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/blip-04-dialogue-voices-village-cast/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/blip-04-dialogue-voices-village-cast/ · Paid · free browser demo on the page (the Library's store page)
 
 104 dialogue sounds. 13 new speakers for village, farming, cozy and town casts, each a different synthesis method, none of them a voice from Blip 01, 02 or 03.
 
@@ -2958,7 +2958,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Harness: Cloth, Armour and Gear Movement Sound Effects
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/harness-cloth-armour-gear-movement-sfx/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/harness-cloth-armour-gear-movement-sfx/ · Paid · free browser demo on the page (the Library's store page)
 
 152 sounds for what a character's clothes, armour and kit do when the character moves: six garments (cloth, heavy cloak, leather, mail, plate, adventurer's kit) at four gaits, walk loops, six body moves, putting on and taking off, handling, and idle loops.
 
@@ -2966,7 +2966,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Shatterworks: Breakable and Destruction Sound Effects
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/shatterworks-breakable-destruction-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/shatterworks-breakable-destruction-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 110 breakable sound effects: 10 materials, and every one ships the same 6 stages, from the strain before it gives to the debris coming to rest.
 
@@ -2974,7 +2974,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Shuffle and Tell — the Deckbuilder Card Table
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/shuffle-and-tell-deckbuilder-sfx/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/shuffle-and-tell-deckbuilder-sfx/ · Paid · free browser demo on the page (the Library's store page)
 
 198 sounds for deckbuilders and card battlers. Draw, play, discard, shuffle, energy, chips, relics, potions, curses and the table they all happen on. Every file is.wav and.ogg, mono, 44.1 kHz, 16-bit.
 
@@ -2990,7 +2990,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Portcullis — Dungeon Mechanisms: Doors, Chests, Levers, Traps
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/portcullis-dungeon-mechanisms/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/portcullis-dungeon-mechanisms/ · Paid · free browser demo on the page (the Library's store page)
 
 123 sounds · 24 mechanisms · 22 seam-proven loops · WAV + OGG · royalty-free for commercial use
 
@@ -2998,7 +2998,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Dread: Horror Sound Effects
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/dread-horror-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/dread-horror-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 101 sounds of fear that your game can turn up.
 
@@ -3006,7 +3006,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Pithead: The Working Mine Sound Effects
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/pithead-working-mine-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/pithead-working-mine-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 108 sounds from one working mine: pick strikes ranked by rock hardness, the minecart, the winch and the cave-in as whole lifecycles, footsteps on four grounds in three rooms, fuses and blasts heard from each room, cave water and three room beds.
 
@@ -3014,7 +3014,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Steel and Bone — Medieval Combat Impacts
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/steel-and-bone-medieval-combat-impacts/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/steel-and-bone-medieval-combat-impacts/ · Paid · free browser demo on the page (the Library's store page)
 
 144 sounds. 8 strikers × 6 receivers = 48 material pairs. One acoustic identity.
 
@@ -3022,7 +3022,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Threshold: Metroidvania Ability Gate Sound Effects
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/threshold-metroidvania-ability-gate-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/threshold-metroidvania-ability-gate-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 104 metroidvania sound effects: 8 ability gates, and every one ships the same 5 stages, from the barrier waiting to the barrier gone, with the ability that opens it.
 
@@ -3030,7 +3030,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Tumbler: Puzzle Feedback Sound Effects
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/tumbler-puzzle-feedback-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/tumbler-puzzle-feedback-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 101 puzzle sound effects: 8 piece materials, and every one ships the same 6 answers, from picked up to taken back.
 
@@ -3038,7 +3038,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Backward — Reversed, Wrong and Uncanny Cues
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/backward-reversed-and-uncanny-cues/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/backward-reversed-and-uncanny-cues/ · Paid · free browser demo on the page (the Library's store page)
 
 141 sounds across 12 slots, every one wrong in exactly one named way.
 
@@ -3046,7 +3046,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Descent: Roguelike Run and Meta Loop Sound Effects
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/descent-roguelike-run-and-meta-loop-sfx/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/descent-roguelike-run-and-meta-loop-sfx/ · Paid · free browser demo on the page (the Library's store page)
 
 119 sounds for the part of a roguelike that no dungeon pack covers: the run itself.
 
@@ -3054,7 +3054,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Bonbon: 185 Candy World Sound Effects
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/bonbon-candy-world-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/bonbon-candy-world-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 185 candy world sound effects in WAV and OGG for any game engine: 8 candies that each answer the same 5 actions (collect, land on, bounce, bite and break), a bubble you can blow and pop at 5 sizes, a jawbreaker and a sugar glass bridge cracking in stages, a 6 step collect streak, sweets poured...
 
@@ -3062,7 +3062,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Brass and Pressure: Steampunk Combat Sound Effects
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/brass-and-pressure-steampunk-combat-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/brass-and-pressure-steampunk-combat-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 129 sound effects for steampunk battles: five steam and air guns in every state, six gadget weapons, three clockwork foes that audibly wind down as they lose health, brass armour, a battle interface and four battle beds, in one brass, iron and steam sound.
 
@@ -3070,7 +3070,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Casebook: Detective and Investigation Sound Effects
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/casebook-detective-investigation-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/casebook-detective-investigation-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 124 sound effects for detective, mystery and investigation games: examine, evidence by kind, the corkboard, the deduction, the interrogation and the accusation, in one paper, brass and rain sound.
 
@@ -3078,7 +3078,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Whelp to Elder: Monster Voices at Three Sizes
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/whelp-to-elder-monster-voice-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/whelp-to-elder-monster-voice-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 360 monster voice sound effects in WAV and OGG: 12 creatures, each at 3 sizes (whelp, adult, elder), and every creature size ships the same 6 states: idle, alert, attack, hurt, death, special.
 
@@ -3086,7 +3086,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Grindline: 149 Skateboard Sound Effects
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/grindline-skateboard-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/grindline-skateboard-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 149 skateboard sound effects in WAV and OGG for any game engine: pushing off, the board rolling on 6 surfaces at 3 speeds as seamless loops, the ollie pop as a 5 step strength ladder, kickflips, heelflips and shove its, landings as a 5 step drop height ladder from a curb to a big gap, grinds on...
 
@@ -3094,7 +3094,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Overdub II: RPG Maker MZ Default Event Sounds and Background Loops
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/overdub-ii-rpg-maker-mz-event-sounds-and-bgs/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/overdub-ii-rpg-maker-mz-event-sounds-and-bgs/ · Paid · free browser demo on the page (the Library's store page)
 
 The 208 default sound effects Overdub left playing, and all 29 default background loops, voiced again in Overdub's identity under the same file names.
 
@@ -3102,7 +3102,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Skald: Norse and Viking Sound Effects
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/sfx-skald-norse-viking-suite/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/sfx-skald-norse-viking-suite/ · Paid · free browser demo on the page (the Library's store page)
 
 125 sound effects for a Norse or viking game: the shield wall (raise, lock, brace, push, break, reform), 10 war horn signals, eight runes cast in three phases each, seidr staffs and bone charms, the raid (a barred door battered in, thatch catching fire, a pitch torch thrown, the keel grounding...
 
@@ -3110,7 +3110,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Tilt: 184 Pinball and Pachinko Sound Effects
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/tilt-pinball-and-pachinko-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/tilt-pinball-and-pachinko-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 184 pinball and pachinko sound effects in WAV and OGG for any game engine: both flippers firing, held and dropping, pop bumpers in three voices, slingshots, drop targets and their bank reset, the spinner, the plunger by pull strength, the ball rolling on wood, plastic and steel wire at three...
 
@@ -3118,7 +3118,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Trail, Ranch and Fort: Western Sound Effects
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/trail-ranch-and-fort-western-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/trail-ranch-and-fort-western-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 117 western sound effects in WAV and OGG for any game engine, from the frontier outside the town: the ranch and the cattle drive (a small and a big herd at a walk, trot, lope and stampede, a river crossing, the corral, roping, branding, fencing and the chuck wagon), the gold rush placer camp...
 
@@ -3126,7 +3126,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Undertow: Fishing Horror Sound Effects
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/undertow-fishing-horror-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/undertow-fishing-horror-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 112 fishing horror sound effects in WAV and OGG for any game engine.
 
@@ -3134,7 +3134,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Sixfold — Elemental Casting Chains
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/sixfold-elemental-casting-chains/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/sixfold-elemental-casting-chains/ · Paid · free browser demo on the page (the Library's store page)
 
 108 sound effects. 6 elements. One 12-stage casting chain, shipped complete for every single one.
 
@@ -3142,7 +3142,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Unseen: Stealth Sound Effects
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/unseen-stealth-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/unseen-stealth-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 103 sounds for a stealth game: the detection ladder (tension that stacks as suspicion rises, a filling meter, escalations and their matched de-escalations), distractions, takedowns, moving quietly, hiding, lockpicking, cameras, laser grids and alarms, light and shadow, guards, infiltration and...
 
@@ -3150,7 +3150,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Chokepoint — Tower Defense Lane Command
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/chokepoint-tower-defense-lane-command/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/chokepoint-tower-defense-lane-command/ · Paid · free browser demo on the page (the Library's store page)
 
 132 sounds. 8 escalation ladders. 4 seamless loops. One acoustic identity.
 
@@ -3158,7 +3158,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Sounding: Underwater and Deep Sea Sound Effects
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/sounding-underwater-deep-sea-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/sounding-underwater-deep-sea-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 102 sounds for a dive your game can take deeper.
 
@@ -3166,7 +3166,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Upheaval: Natural Disaster Sound Effects, Layered and Rampable
 
-Part of the Library "Sound Library: All 221 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/upheaval-natural-disaster-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 222 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/upheaval-natural-disaster-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 104 sounds for eight natural disasters: earthquake, eruption, lava flow, avalanche, landslide, tornado, flash flood and meteor storm. Each ships four loop layers that stack by intensity, six accents, and a warning, an onset and a passing.
 
@@ -3174,7 +3174,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 97 products.
+Game music packs. Formats and track counts are stated on each store page. 98 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -3528,14 +3528,6 @@ The Holy Order is a 44 track score for the holy order in a fantasy game, from th
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### The Keepsake: 42 Track Piano and Music Box Music Pack
-
-Store: https://csaf.itch.io/the-keepsake · Our page: https://csassetfactory.com/game-music/the-keepsake/ · Paid
-
-The Keepsake is a 42 track narrative music pack for RPG Maker, Godot, Unity and GameMaker: every theme played on piano, then remembered on a music box.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### The Long Campaign: European High Fantasy Score, Music Pack of 50 Tracks On One Theme
 
 Store: https://csaf.itch.io/the-long-campaign · Our page: https://csassetfactory.com/game-music/the-long-campaign/ · Paid
@@ -3667,6 +3659,14 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 ### Almanac: A Cozy Farm Score for Every Season and Hour
 
 Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/almanac-cozy-farm-seasons/ · Paid · free browser demo on the page (the Library's store page)
+
+Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
+### Stillwater: Ambient Music for Puzzle and Zen Games, Fourteen Pieces in a Bed, a Full and a Bright Version
+
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/ambient-zen-puzzle-three-density-score/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3840,6 +3840,14 @@ Most game-music packs are a grab-bag: tracks bought or bundled together that hap
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
+### The Keepsake - A Narrative Score for Piano and Music Box - 42 Tracks
+
+Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-keepsake/ · Paid · free browser demo on the page (the Library's store page)
+
+Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
 ### The Blight — A Folk Horror Score
 
 Part of the Library "Music Library: 88 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-blight/ · Paid · free browser demo on the page (the Library's store page)
@@ -3954,7 +3962,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## RPG Maker MZ plugins
 
-Plugins for RPG Maker MZ, shipped as readable JavaScript source. 213 products.
+Plugins for RPG Maker MZ, shipped as readable JavaScript source. 214 products.
 
 ### After Dark: 3 Horror Scenes for RPG Maker MZ
 
@@ -4564,6 +4572,14 @@ Want the whole set? Posture is an RPG Maker MZ plugin with 9 poses, made from ea
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Quicken: Living Battlebacks for RPG Maker MZ
+
+Store: https://csaf.itch.io/mz-quicken · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-quicken/ · Paid · Engines: RPG Maker
+
+Quicken makes the water, fire and leaves in the battlebacks you already have move in RPG Maker MZ.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Quires: Bound Book Volumes for RPG Maker MZ
 
 Store: https://csaf.itch.io/quires · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/quires/ · Paid · Engines: RPG Maker
@@ -4860,14 +4876,6 @@ Want the whole set? Topple turns weakness hits in RPG Maker MZ into knockdowns: 
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
-### Touchpaper: Elemental Surface Chemistry for RPG Maker MZ
-
-Store: https://csaf.itch.io/touchpaper · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/touchpaper/ · Paid · Engines: RPG Maker
-
-Touchpaper is an elemental surface plugin for RPG Maker MZ with 43 ground states: fire, water, frost, oil and lightning act on each tile, and the map remembers.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Township - NPC Daily Routines & Living Towns, for RPG Maker MV & MZ
 
 Store: https://csaf.itch.io/township · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/township/ · Paid · Engines: RPG Maker
@@ -4897,14 +4905,6 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 Store: https://csaf.itch.io/mz-trailblazer · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-trailblazer/ · Paid · Engines: RPG Maker
 
 Also inside the MZ Plugin Library: every CSAF MZ plugin in one download, and every new one joins it.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Tray: Wooden Packing Puzzle Minigame for RPG Maker MZ
-
-Store: https://csaf.itch.io/tray · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/tray/ · Paid · Engines: RPG Maker
-
-Want the whole set? Tray is an RPG Maker MZ plugin that adds a packing puzzle minigame: 6 tray shapes cut into 4 to 10 marquetry pieces, and every puzzle can be solved.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -5049,6 +5049,14 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "MZ Plugin Library: 191 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/cartouche/ · Paid (the Library's store page)
 
 RPG Maker MZ · five plugin files · no image assets
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
+
+### Touchpaper
+
+Part of the Library "MZ Plugin Library: 191 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/touchpaper/ · Paid (the Library's store page)
+
+The ground burns, freezes, floods and conducts, and every tile remembers.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
 
@@ -5660,17 +5668,17 @@ Mahjong solitaire, inside your game. The player sits down at a table where a sta
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
 
+### Tray
+
+Part of the Library "MZ Plugin Library: 191 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/tray/ · Paid (the Library's store page)
+
+A packing puzzle for your game, generated and drawn in inlaid wood. A shaped tray sits on the table and its pieces wait in a box beside it, turned every which way.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
+
 ## GameMaker assets
 
 GML systems and assets for GameMaker. 71 products.
-
-### Anvil - A Forging Minigame Drawn in Code, for GameMaker
-
-Store: https://csaf.itch.io/anvil-gamemaker · Our page: https://csassetfactory.com/gamemaker-assets/anvil-gamemaker/ · Paid · Engines: GameMaker
-
-Want the whole set? A forging minigame for GameMaker, drawn in code: 6 weapon families, 5 metals Anvil is a hot metal forging minigame for GameMaker crafting, written in pure GML with no sprites.
-
-AI disclosure: AI Assisted, Code, Graphics, Text
 
 ### Arcade Cabinet: 3 Minigames for GameMaker
 
@@ -5877,6 +5885,14 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "GameMaker Library: 88 GML Assets, Plus Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/gamemaker-library · Library page here: https://csassetfactory.com/gamemaker-assets/gamemaker-library/ · Our page: https://csassetfactory.com/gamemaker-assets/affliction-gamemaker/ · Paid (the Library's store page)
 
 GameMaker 2024.14+ · pure GML · no sprites, no atlas, no texture page.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
+### Anvil
+
+Part of the Library "GameMaker Library: 88 GML Assets, Plus Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/gamemaker-library · Library page here: https://csassetfactory.com/gamemaker-assets/gamemaker-library/ · Our page: https://csassetfactory.com/gamemaker-assets/anvil-gamemaker/ · Paid (the Library's store page)
+
+A hot-metal forging minigame that plugs into any crafting system.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
@@ -7308,11 +7324,27 @@ The dungeon does what the stones you carry add up to.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
 
+### Linguist of the Deep
+
+Part of the Library "CSAF Games Library: All 49 Paid Games, Plus Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/games-library · Library page here: https://csassetfactory.com/games/games-library/ · Our page: https://csassetfactory.com/games/linguist-of-the-deep/ · Paid (the Library's store page)
+
+Swim an alien reef, overhear its creatures talking in light, and work out enough of their language to ask them for help. Nothing ever unlocks except what you understand.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
+
 ### NIGHT PLOUGH
 
 Part of the Library "CSAF Games Library: All 49 Paid Games, Plus Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/games-library · Library page here: https://csassetfactory.com/games/games-library/ · Our page: https://csassetfactory.com/games/night-plough/ · Paid (the Library's store page)
 
 Clear every street. Double back as little as you can.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
+
+### PILOTAGE
+
+Part of the Library "CSAF Games Library: All 49 Paid Games, Plus Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/games-library · Library page here: https://csassetfactory.com/games/games-library/ · Our page: https://csassetfactory.com/games/pilotage/ · Paid (the Library's store page)
+
+Bring the fishing fleet home. Every boat needs a mooring of her own, and a boat once moored stays.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
 
@@ -7380,27 +7412,11 @@ A lantern is the only light on the moor. It is also the only thing that lets you
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
 
-### Linguist of the Deep
-
-Part of the Library "CSAF Games Library: All 49 Paid Games, Plus Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/games-library · Library page here: https://csassetfactory.com/games/games-library/ · Our page: https://csassetfactory.com/games/linguist-of-the-deep/ · Paid (the Library's store page)
-
-Swim an alien reef, overhear its creatures talking in light, and work out enough of their language to ask them for help. Nothing ever unlocks except what you understand.
-
-AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
-
 ### PLUMBLINE
 
 Part of the Library "CSAF Games Library: All 49 Paid Games, Plus Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/games-library · Library page here: https://csassetfactory.com/games/games-library/ · Our page: https://csassetfactory.com/games/plumbline/ · Paid (the Library's store page)
 
 A metroidvania with no keys, no upgrades and no items. Every door was already open to somebody who knew where it was.
-
-AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
-
-### PILOTAGE
-
-Part of the Library "CSAF Games Library: All 49 Paid Games, Plus Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/games-library · Library page here: https://csassetfactory.com/games/games-library/ · Our page: https://csassetfactory.com/games/pilotage/ · Paid (the Library's store page)
-
-Bring the fishing fleet home. Every boat needs a mooring of her own, and a boat once moored stays.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
 
@@ -8650,7 +8666,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## Godot 4 addons
 
-Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page. 53 products.
+Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page. 54 products.
 
 ### Augury for Godot 4: 78 Tarot Cards Drawn in Code
 
@@ -8716,14 +8732,6 @@ Want the whole set? Dungeon Forge is a Godot 4.7 addon with 48 level recipes, 16
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Emberflux: 120 2D Combat VFX for Godot 4
-
-Store: https://csaf.itch.io/emberflux · Our page: https://csassetfactory.com/godot-addons/emberflux/ · Paid · Engines: Godot
-
-Want the whole set? 120 combat effects for 2D Godot games, in six elements that are six different shapes 120 hit, slash, burst, projectile, buff and status effects for Godot 4, every one a shader computed at runtime.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Equinox: 48 Season Looks for Godot 4
 
 Store: https://csaf.itch.io/equinox-godot · Our page: https://csassetfactory.com/godot-addons/equinox-godot/ · Paid · Engines: Godot
@@ -8755,6 +8763,14 @@ Store: https://csaf.itch.io/faultline-godot · Our page: https://csassetfactory.
 Want the whole set? Faultline is a Godot 4.7 volume of four 2D destruction addons with 148 presets, working on your own TileMapLayers and sprites under Forward+ and Compatibility.
 
 AI disclosure: AI Assisted, Code, Graphics
+
+### Free PS1 Style Starter Kit for Godot 4
+
+Store: https://csaf.itch.io/free-ps1-style-starter-kit-for-godot-4 · Our page: https://csassetfactory.com/godot-addons/free-ps1-style-starter-kit-for-godot-4/ · Free · pay what you want · Engines: Godot
+
+A free PS1 style 3D project for Godot 4.7 you open and play: a third person knight, 2 talking villagers, 8 gems, title and pause screens and a looping track.
+
+AI disclosure: AI Assisted, Code, Graphics, Text
 
 ### Godot 4 Shader and VFX Sampler: 132 Free Presets
 
@@ -8905,6 +8921,14 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/gd-creel-for-godot-4-fishing-on-your-own-water-tiles-48-catches-drawn-in-code/ · Paid (the Library's store page)
 
 Creel is a fishing system for 2D Godot 4.7 games.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
+
+### Emberflux: 120 2D Combat VFX for Godot 4
+
+Part of the Library "Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/godot-collection · Library page here: https://csassetfactory.com/godot-addons/godot-collection/ · Our page: https://csassetfactory.com/godot-addons/emberflux/ · Paid (the Library's store page)
+
+120 combat effects for 2D Godot games: hits, slashes, bursts, projectiles, buffs and status marks, in six elements (Fire, Frost, Storm, Venom, Void, Radiant).
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
 
@@ -9456,7 +9480,7 @@ Want the whole set? PSX Casino is 42 rigged low poly characters for Godot 4, Uni
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Character Library: 42 Low Poly Packs + Every New One
+### PSX Character Library: 43 Low Poly Packs + Every New One
 
 Store: https://csaf.itch.io/psx-character-library · Our page: https://csassetfactory.com/3d-models/psx-character-library/ · Paid · Engines: Blender
 
@@ -9464,11 +9488,11 @@ Every new pack is added here on its launch day, free for everyone who owns the L
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Characters Sampler: 42 Free 3D Low Poly Characters
+### PSX Characters Sampler: 43 Free 3D Low Poly Characters
 
 Store: https://csaf.itch.io/psx-characters-sampler · Our page: https://csassetfactory.com/3d-models/psx-characters-sampler/ · Free · pay what you want · Engines: Blender
 
-42 free low poly characters in the PS1 style, rigged and animated, one from every pack in the PSX Character Library. Want them all?
+43 free low poly characters in the PS1 style, rigged and animated, one from every pack in the PSX Character Library. Want them all? Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -9602,7 +9626,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ### Grimsnout: 14 Animated PSX Orcs, Goblins and Brutes
 
-Part of the Library "PSX Character Library: 42 Low Poly Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-character-library · Library page here: https://csassetfactory.com/3d-models/psx-character-library/ · Our page: https://csassetfactory.com/3d-models/grimsnout-psx-orcs-goblins/ · Paid (the Library's store page)
+Part of the Library "PSX Character Library: 43 Low Poly Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-character-library · Library page here: https://csassetfactory.com/3d-models/psx-character-library/ · Our page: https://csassetfactory.com/3d-models/grimsnout-psx-orcs-goblins/ · Paid (the Library's store page)
 
 Core Systems Asset Factory - low-poly PlayStation-era 3D character pack.
 
@@ -9610,7 +9634,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Outpost: 14 Animated PSX Sci-Fi Marines and Crew
 
-Part of the Library "PSX Character Library: 42 Low Poly Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-character-library · Library page here: https://csassetfactory.com/3d-models/psx-character-library/ · Our page: https://csassetfactory.com/3d-models/outpost-psx-sci-fi-marines/ · Paid (the Library's store page)
+Part of the Library "PSX Character Library: 43 Low Poly Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-character-library · Library page here: https://csassetfactory.com/3d-models/psx-character-library/ · Our page: https://csassetfactory.com/3d-models/outpost-psx-sci-fi-marines/ · Paid (the Library's store page)
 
 Core Systems Asset Factory - low-poly PlayStation-era 3D character pack.
 
