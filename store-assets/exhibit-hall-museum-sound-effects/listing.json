@@ -1,0 +1,80 @@
+{
+  "title": "Exhibit Hall: 176 Museum Sound Effects",
+  "slug": "exhibit-hall-museum-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/exhibit-hall-museum-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "A museum in one palette: tickets, cases, skeletons, the lab, the night round. 176 sounds.",
+  "tags": [
+    "sound-effects",
+    "museum",
+    "management",
+    "simulation",
+    "cozy",
+    "point-and-click",
+    "tycoon",
+    "ambience",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 446,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "sfx-sanctum-church-and-cathedral-sound-effects",
+      "name": "Sanctum",
+      "what": "a church and a cathedral",
+      "url": "https://csaf.itch.io/sanctum-church-and-cathedral-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-cellblock-prison-sound-effects",
+      "name": "Cellblock",
+      "what": "a prison",
+      "url": "https://csaf.itch.io/cellblock-prison-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-concourse-airport-terminal-sound-effects",
+      "name": "Concourse",
+      "what": "an airport terminal",
+      "url": "https://csaf.itch.io/concourse-airport-terminal-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-matinee-movie-theater-and-projection-booth-sound-effects",
+      "name": "Matinee",
+      "what": "a movie theater",
+      "url": "https://csaf.itch.io/matinee-movie-theater-and-projection-booth-sound-effects",
+      "lib": null
+    }
+  ],
+  "siblingsCompared": 5,
+  "html": "<p>Exhibit Hall is 176 royalty free sound effects for a museum, from the ticket desk to the night round, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required. This page sells Exhibit Hall on its own; the Library adds it at its next update. Buy one or the other.</p>\n<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one.</p>\n<p><a href=\"{{IMG:shot_2_the_museum_in_order.png}}\"><img src=\"{{IMG:shot_2_the_museum_in_order.png}}\" alt=\"Five moments of a museum day in order: a ticket and the turnstile at front of house, a display case opened and a painting hung, a mammoth skeleton and a specimen jar, a crate unpacked in the lab, and the closing bell, the shutter and a case alarm, every waveform drawn from the shipped files\"></a></p>\n<h3>One palette for a whole museum</h3>\n<p>Marble under a high hall, oak plinths, glass cases with brass locks, steel shutters. Tickets print and tear, the turnstile accepts or refuses, coins drop into the donation box and the audio guide beeps.</p>\n<p><a href=\"{{IMG:shot_3_artefact_by_object_and_surface.png}}\"><img src=\"{{IMG:shot_3_artefact_by_object_and_surface.png}}\" alt=\"A grid of a plaster bone cast, a clay pot and a bronze figure set down on an oak plinth, a glass shelf and the marble floor, every waveform drawn from the shipped files, with the brightness and length each one measures\"></a></p>\n<h3>Galleries, bones and the lab</h3>\n<p>Cases unlock, open and latch, paintings hang in three sizes, and the turntable and diorama motor start, loop and stop. Skeletons settle on their mounts, jars ring lower by size, and the lab pries open a crate.</p>\n<p><a href=\"{{IMG:shot_5_start_hold_and_stop.png}}\"><img src=\"{{IMG:shot_5_start_hold_and_stop.png}}\" alt=\"Seven systems, the turntable, the diorama motor, the roller shutter, the case alarm, the case lid and two specimen drawers, each with its states, every waveform drawn from the shipped files\"></a></p>\n<p>For management and cozy games: a donation received, an exhibit unlocked, a collection completed in one, two and three strikes, and an appraisal, each one glass chime on one pitch. The night round: the closing bell, the shutter, the CCTV monitor and a case alarm that trips, rings and resets. Plus four eight second place loops.</p>\n<p>Six sets climb or fall in order, seven systems have a file per state, and 10 files loop without a seam. 113 files are takes, to play at random. No voices, no crowd, no music.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. Use them in any game or video you sell. Four things you may not do:</p>\n<ul><li>resell the sounds as sounds, or build them into an app that plays them on request (ask first)</li><li>post the files for download (audio inside your exported game is fine)</li><li>claim you made them, or register them for content ID</li><li>mint them as NFTs</li></ul>\n<p>Synthesised in code that AI tools wrote, with no samples, recordings, generative audio or speech. This text and the picture on the cover are AI generated; AI written code drew the lettering and the charts.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/exhibit-hall-museum-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 15 of the 176 sounds, the case alarm and the chimes among them.</p>\n<h3>Already own one of our packs?</h3>\n<p>We compared 43 pairs with <a href=\"https://csaf.itch.io/sanctum-church-and-cathedral-sound-effects\">Sanctum</a> (a church and a cathedral), <a href=\"https://csaf.itch.io/cellblock-prison-sound-effects\">Cellblock</a> (a prison), <a href=\"https://csaf.itch.io/sound-library\">Casebook</a> (a detective investigation, in our Library), <a href=\"https://csaf.itch.io/concourse-airport-terminal-sound-effects\">Concourse</a> (an airport terminal) and <a href=\"https://csaf.itch.io/matinee-movie-theater-and-projection-booth-sound-effects\">Matinee</a> (a movie theater): each differs by at least 9% in brightness or 18% in length.</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_the_museum_in_order.png",
+    "shot_3_artefact_by_object_and_surface.png",
+    "shot_5_start_hold_and_stop.png"
+  ],
+  "builtFrom": {
+    "sounds": 176,
+    "loops": 10,
+    "demo": 15,
+    "checks": 1605,
+    "roles": 43,
+    "ladders": 6,
+    "systems": 7
+  }
+}
