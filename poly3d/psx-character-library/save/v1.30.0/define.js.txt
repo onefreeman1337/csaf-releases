@@ -1,0 +1,57 @@
+if (!location.href.includes('/game/edit/5168100')) throw new Error('wrong page ' + location.href);
+window.__csafPlan = {"files":{"cover.png":{"url":"https://raw.githubusercontent.com/onefreeman1337/csaf-releases/0185e6a047b16696ffa35fc1a998483fbf7b2c91/poly3d/psx-character-library/store_assets/v1.30.0/cover.png","sha":"771f1a9e76b66ef8e26681e15478541a2960fbe72b8c5727063a6a1ec95d29cd"},"00_walk.gif":{"url":"https://raw.githubusercontent.com/onefreeman1337/csaf-releases/0185e6a047b16696ffa35fc1a998483fbf7b2c91/poly3d/psx-character-library/store_assets/v1.30.0/00_walk.gif","sha":"582970f80e9fac9c70ba65460b6ba957352275e66ee20be101342113a716ebbe"},"01_every_pack.png":{"url":"https://raw.githubusercontent.com/onefreeman1337/csaf-releases/0185e6a047b16696ffa35fc1a998483fbf7b2c91/poly3d/psx-character-library/store_assets/v1.30.0/01_every_pack.png","sha":"fe6dddc3c079ed6ce05ccc2c7f629a89932908a80673ccb6b58e05e0665096e9"},"02_inside_horrorcasts.png":{"url":"https://raw.githubusercontent.com/onefreeman1337/csaf-releases/0185e6a047b16696ffa35fc1a998483fbf7b2c91/poly3d/psx-character-library/store_assets/v1.30.0/02_inside_horrorcasts.png","sha":"4a0730eba99e0aee2c8ec2540abddf507d1935c15a1cafc260a92e05d1fb3ec1"},"03_inside_americana.png":{"url":"https://raw.githubusercontent.com/onefreeman1337/csaf-releases/0185e6a047b16696ffa35fc1a998483fbf7b2c91/poly3d/psx-character-library/store_assets/v1.30.0/03_inside_americana.png","sha":"efe7574d61a29ba8ac8ef59c8ad9f521764d0c90382e1ab3207c700126595c2c"},"04_inside_afterhours.png":{"url":"https://raw.githubusercontent.com/onefreeman1337/csaf-releases/0185e6a047b16696ffa35fc1a998483fbf7b2c91/poly3d/psx-character-library/store_assets/v1.30.0/04_inside_afterhours.png","sha":"33f4da097624516c102c805cec9ab399e5be49310428db0a5e570431c2af27ed"},"05_inside_easternbloc.png":{"url":"https://raw.githubusercontent.com/onefreeman1337/csaf-releases/0185e6a047b16696ffa35fc1a998483fbf7b2c91/poly3d/psx-character-library/store_assets/v1.30.0/05_inside_easternbloc.png","sha":"782dbc151615d723fee46944f4acbf2eeeaedf237db16f90987db1833c4fb422"},"06_inside_spacehorror.png":{"url":"https://raw.githubusercontent.com/onefreeman1337/csaf-releases/0185e6a047b16696ffa35fc1a998483fbf7b2c91/poly3d/psx-character-library/store_assets/v1.30.0/06_inside_spacehorror.png","sha":"524b81e9116af9cae2b5f41ada75c7066d04c191b107371c0b297ee73fc3436c"},"07_inside_occult.png":{"url":"https://raw.githubusercontent.com/onefreeman1337/csaf-releases/0185e6a047b16696ffa35fc1a998483fbf7b2c91/poly3d/psx-character-library/store_assets/v1.30.0/07_inside_occult.png","sha":"ef157878d8467eeb93c0b84c973be295628f5bb7c40a4c16a00af94dcf3fac72"},"08_inside_horror.png":{"url":"https://raw.githubusercontent.com/onefreeman1337/csaf-releases/0185e6a047b16696ffa35fc1a998483fbf7b2c91/poly3d/psx-character-library/store_assets/v1.30.0/08_inside_horror.png","sha":"cedd7b1f4a76b61c1147cc1b0861dfef9fed3aede4688c7db4dbf0f9d7380de5"},"09_inside_crime.png":{"url":"https://raw.githubusercontent.com/onefreeman1337/csaf-releases/0185e6a047b16696ffa35fc1a998483fbf7b2c91/poly3d/psx-character-library/store_assets/v1.30.0/09_inside_crime.png","sha":"1a1a8aa89b7ba3b412981196a87f36a9e05aaa9df0d34ef9286eeee8875a6190"},"10_inside_war.png":{"url":"https://raw.githubusercontent.com/onefreeman1337/csaf-releases/0185e6a047b16696ffa35fc1a998483fbf7b2c91/poly3d/psx-character-library/store_assets/v1.30.0/10_inside_war.png","sha":"ae7ce4cb968bcdcb4bac0a1a0f1449e1a9537fcd9d775cb28ea9865992bd921b"},"11_inside_darkages.png":{"url":"https://raw.githubusercontent.com/onefreeman1337/csaf-releases/0185e6a047b16696ffa35fc1a998483fbf7b2c91/poly3d/psx-character-library/store_assets/v1.30.0/11_inside_darkages.png","sha":"07a96bc1ca855cc939ed190ffad9646d33ef517435769f716f3e06fbe06bd62b"},"12_inside_wildlands.png":{"url":"https://raw.githubusercontent.com/onefreeman1337/csaf-releases/0185e6a047b16696ffa35fc1a998483fbf7b2c91/poly3d/psx-character-library/store_assets/v1.30.0/12_inside_wildlands.png","sha":"a5c545626b83c82984a114bfd6f008150a90a952719ed520342d87a8246aa3e2"},"13_inside_fantasy.png":{"url":"https://raw.githubusercontent.com/onefreeman1337/csaf-releases/0185e6a047b16696ffa35fc1a998483fbf7b2c91/poly3d/psx-character-library/store_assets/v1.30.0/13_inside_fantasy.png","sha":"2315757692ea5001aca45eac89686cabfb43f2b654ee55bdf98b6d4f39fd477d"},"14_inside_wasteland.png":{"url":"https://raw.githubusercontent.com/onefreeman1337/csaf-releases/0185e6a047b16696ffa35fc1a998483fbf7b2c91/poly3d/psx-character-library/store_assets/v1.30.0/14_inside_wasteland.png","sha":"be94e6f5b4cb9fbcf5888caed946de9728c82f9d51a3f5c2b0eaae2f068dbc48"},"15_inside_modern.png":{"url":"https://raw.githubusercontent.com/onefreeman1337/csaf-releases/0185e6a047b16696ffa35fc1a998483fbf7b2c91/poly3d/psx-character-library/store_assets/v1.30.0/15_inside_modern.png","sha":"c70be69349160c6e7763b15b80203ba05afc1cc1c7127ede8f05443d30228ed1"},"16_inside_fps.png":{"url":"https://raw.githubusercontent.com/onefreeman1337/csaf-releases/0185e6a047b16696ffa35fc1a998483fbf7b2c91/poly3d/psx-character-library/store_assets/v1.30.0/16_inside_fps.png","sha":"291f92e6097687417d8ff732585d8243ee987a5e788b8ea7785887537df5a20e"},"17_one_rig.png":{"url":"https://raw.githubusercontent.com/onefreeman1337/csaf-releases/0185e6a047b16696ffa35fc1a998483fbf7b2c91/poly3d/psx-character-library/store_assets/v1.30.0/17_one_rig.png","sha":"2e047a7b8dfe9e97e209414893f8aa4a4df430ab96c10bccf34bf04a4fd75ab1"},"18_three_skins.png":{"url":"https://raw.githubusercontent.com/onefreeman1337/csaf-releases/0185e6a047b16696ffa35fc1a998483fbf7b2c91/poly3d/psx-character-library/store_assets/v1.30.0/18_three_skins.png","sha":"6f4405605af6b5fdd843e2d1e95ede8e8163cf4ed64c0b523cf1038341894694"},"19_value.png":{"url":"https://raw.githubusercontent.com/onefreeman1337/csaf-releases/0185e6a047b16696ffa35fc1a998483fbf7b2c91/poly3d/psx-character-library/store_assets/v1.30.0/19_value.png","sha":"edd7506b6ab4cdd3b2d2869981d5158807ba39da3ef7d10e5975c8865ece8f77"}},"old":[34645314,34645317,34287708,34645318,33615862,33615871,33615872,33615874,33897272,33615879,34583030,33615890,33615891,33615895,33615897,33615898,34645321,34645326,34645330],"oldCover":34645333};
+window.__csafFile = async (name) => {
+  if (!location.href.includes('/game/edit/5168100')) throw new Error('wrong page ' + location.href);
+  const F = window.__csafPlan.files[name]; if (!F) throw new Error('not in plan ' + name);
+  const resp = await fetch(F.url, { cache: 'no-store' }); if (!resp.ok) throw new Error('carrier ' + resp.status);
+  const buf = await resp.arrayBuffer();
+  const hex = [...new Uint8Array(await crypto.subtle.digest('SHA-256', buf))].map(b => b.toString(16).padStart(2, '0')).join('');
+  if (hex !== F.sha) throw new Error('sha mismatch ' + hex);
+  return { file: new File([buf], name, { type: name.endsWith('.gif') ? 'image/gif' : 'image/png' }), bytes: buf.byteLength, hex };
+};
+window.__csafTag = (btnSel) => {
+  const tagged = []; const orig = HTMLInputElement.prototype.click;
+  HTMLInputElement.prototype.click = function () { if (this.type === 'file') { this.dataset.csafTag = String(Date.now()); tagged.push(this); return; } return orig.call(this); };
+  try { document.querySelector(btnSel).click(); } finally { HTMLInputElement.prototype.click = orig; }
+  if (tagged.length !== 1) throw new Error('tagged inputs ' + tagged.length);
+  return tagged[0];
+};
+window.__csafIds = () => [...document.querySelectorAll('.screenshot_list .screenshot')].map(e => ((e.querySelector('input[name^="screenshot["]') || {}).name || '').match(/\d+/)).filter(Boolean).map(m => m[0]);
+window.__csafUp = async (name) => {
+  const { file, bytes, hex } = await window.__csafFile(name);
+  const beforeIds = window.__csafIds(); const before = beforeIds.length;
+  const inp = window.__csafTag('.screenshot_editor button.add_screenshot_btn');
+  const dt = new DataTransfer(); dt.items.add(file); inp.files = dt.files; jQuery(inp).trigger('change');
+  let n = before, q = 1, err = null;
+  for (let i = 0; i < 80; i++) {
+    await new Promise(r => setTimeout(r, 500));
+    err = document.querySelector('.error_lightbox_widget'); if (err) break;
+    n = document.querySelectorAll('.screenshot_list .screenshot').length; q = document.querySelectorAll('.screenshot_queue > *').length;
+    if (n === before + 1 && q === 0) break;
+  }
+  const afterIds = window.__csafIds();
+  return { file: name, bytes, sha: hex.slice(0, 12), before, after: n, queue: q, error: err ? err.innerText.slice(0, 200) : null, newId: afterIds.filter(x => !beforeIds.includes(x)) };
+};
+window.__csafDel = async (id) => {
+  if (!location.href.includes('/game/edit/5168100')) throw new Error('wrong page ' + location.href);
+  if (!window.__csafPlan.old.includes(Number(id))) throw new Error('id ' + id + ' is not a planned old row');
+  window.confirm = () => true;
+  const rows = [...document.querySelectorAll('.screenshot_list .screenshot')];
+  const row = rows.find(e => ((e.querySelector('input[name^="screenshot["]') || {}).name || '').includes('[' + id + ']'));
+  if (!row) throw new Error('no row for ' + id);
+  const btn = row.querySelector('.delete_screen_btn'); if (!btn) throw new Error('no delete button in row ' + id);
+  const before = rows.length; btn.click();
+  let n = before;
+  for (let i = 0; i < 40; i++) { await new Promise(r => setTimeout(r, 500)); n = document.querySelectorAll('.screenshot_list .screenshot').length; if (n === before - 1) break; }
+  return { deleted: id, before, after: n, stillThere: window.__csafIds().includes(String(id)) };
+};
+window.__csafCover = async () => {
+  const { file, hex } = await window.__csafFile('cover.png');
+  const old = document.querySelector('input[name="game[cover_image_id]"]').value;
+  const inp = window.__csafTag('.cover_uploader_drop button');
+  const dt = new DataTransfer(); dt.items.add(file); inp.files = dt.files; jQuery(inp).trigger('change');
+  let v = old;
+  for (let i = 0; i < 80; i++) { await new Promise(r => setTimeout(r, 500)); v = (document.querySelector('input[name="game[cover_image_id]"]') || {}).value; if (v && v !== old) break; }
+  return { file: 'cover.png', sha: hex.slice(0, 12), oldCover: old, newCover: v, error: (document.querySelector('.error_lightbox_widget') || {}).innerText || null };
+};
+({ defined: Object.keys(window.__csafPlan.files).length, old: window.__csafPlan.old.length, rows: window.__csafIds().length, cover: document.querySelector('input[name="game[cover_image_id]"]').value, hasInstructions: !!document.querySelector('[name="game[instructions]"]') })
