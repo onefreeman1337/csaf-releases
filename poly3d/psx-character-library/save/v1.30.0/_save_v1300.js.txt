@@ -1,0 +1,35 @@
+if (!location.href.includes('/game/edit/5168100')) throw new Error('wrong page ' + location.href);
+const resp = await fetch("https://raw.githubusercontent.com/onefreeman1337/csaf-releases/3e644cbdbd0b2305c0ab378e6ef9446d6a3f03bf/poly3d/psx-character-library/save/v1.30.0/save_data_v1300.json", { cache: 'no-store' }); const raw = await resp.arrayBuffer();
+const hx = (b) => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
+if (hx(await crypto.subtle.digest('SHA-256', raw)) !== '9750a7a63750c52d5c09c6e6bfed3c023bd107f8331279fcef42b70cb70bec8e') throw new Error('save data sha mismatch');
+const D = JSON.parse(new TextDecoder().decode(raw));
+const form = document.querySelector('input[name="game[title]"]').form; const fd = new FormData(form);
+if (!fd.has('game[instructions]')) throw new Error('the form has no game[instructions] field');
+const live = [...fd.keys()].filter(k => /^screenshot\[\d+\]\[position\]$/.test(k)).map(k => k.match(/\d+/)[0]).sort();
+const want = Object.keys(D.pos).sort();
+if (JSON.stringify(live) !== JSON.stringify(want)) throw new Error('form screenshots ' + live.join(',') + ' != planned ' + want.join(','));
+if (fd.get('game[min_price]') !== '$24.99') throw new Error('price field ' + fd.get('game[min_price]'));
+const names = {}; const demo = [];
+for (const k of [...fd.keys()].filter(k => /^upload\[\d+\]\[display_name\]$/.test(k))) {
+  const id = k.match(/\d+/)[0]; const v = fd.get(k);
+  if (fd.get('upload[' + id + '][hidden]')) continue;
+  if (fd.get('upload[' + id + '][demo]')) { demo.push(v); continue; }
+  if (id === String(D.newUploadId)) { names[k] = D.newName; continue; }
+  const m = /^CSAF_PSX_Library_(.+)_v1\.29\.0\.zip$/.exec(v);
+  if (!m) throw new Error('unexpected archive name ' + v + ' on upload ' + id);
+  const nv = 'CSAF_PSX_Library_' + m[1] + '_v1.30.0.zip';
+  if (!D.files.includes(nv)) throw new Error('no v1.30.0 archive named ' + nv);
+  names[k] = nv;
+}
+if (demo.length !== 1) throw new Error('demo rows seen ' + demo.length);
+if (Object.keys(names).length !== D.files.length || new Set(Object.values(names)).size !== D.files.length) throw new Error('renamed ' + Object.keys(names).length + ' rows, expected ' + D.files.length + ' distinct: ' + JSON.stringify(names));
+if (!Object.values(names).includes(D.newName)) throw new Error('the After Hours upload ' + D.newUploadId + ' is not a visible row of this form');
+const instrBefore = String(fd.get('game[instructions]') || '');
+for (const [k, v] of Object.entries(D.set)) fd.set(k, v);
+for (const [k, v] of Object.entries(names)) fd.set(k, v);
+for (const [id, p] of Object.entries(D.pos)) fd.set('screenshot[' + id + '][position]', p);
+if (fd.get('game[cover_image_id]') !== String(D.set['game[cover_image_id]'])) throw new Error('cover id in form ' + fd.get('game[cover_image_id]'));
+if (hx(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(fd.get('game[description]')))) !== D.descSha) throw new Error('description sha mismatch');
+if (fd.get('game[instructions]') !== D.set['game[instructions]']) throw new Error('instructions not set');
+const r = await fetch(location.href, { method: 'POST', body: fd, headers: { 'X-Requested-With': 'XMLHttpRequest' }, credentials: 'include' });
+({ status: r.status, body: (await r.text()).slice(0, 300), shots: live.length, names, demo, instrBefore: instrBefore.slice(0, 200) })
