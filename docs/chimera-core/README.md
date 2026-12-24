@@ -1,26 +1,48 @@
-# Chimera Core: Creature Genetics and Breeding, RPG Maker MZ — Documentation
+# Chimera Core — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Chimera Core: Creature Genetics and Breeding, RPG Maker MZ  
+**Product:** Chimera Core  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/chimera-core  
-**Docs published:** 2026-11-05
+**Docs published:** 2026-12-24
 
 
 ---
 
-# Chimera Core v1.0.0
+# Chimera Core v1.1.0
 ### Creature Genetics, Breeding & Storage Engine for RPG Maker MZ
 
 Your capture plugin gets a creature into the party. **Chimera Core is everything that happens
 afterwards** — the systems that turn a ten-minute demo into a hundred-hour game.
 
-- **Genetics** — 8 stat genes (IVs), 25 natures, gender, ability slots, rare variants
+- **Genetics** — 8 stat genes (IVs), 25 natures, gender, rare variants
 - **Breeding** — parental gene inheritance, nature passing, mutation, egg groups, hatch counters
 - **Evolution** — a condition graph with genuinely **branching** outcomes
-- **Storage** — multi-box PC storage with sort, search, filter, and paging that holds frame budget
+- **Storage** — multi-box PC storage with paging on screen, plus sort and search script calls; the
+  grid draws only the slots on screen
+- **Gene blooms (new in 1.1.0)** — every creature in the storage screen is drawn as a flower of
+  eight petals, one per stat gene, so a player reads a genome at a glance. No image files.
+
+### New in 1.1.0
+
+- Gene blooms in the box grid and the genome panel (see [The gene bloom](#the-gene-bloom)).
+- The storage screen has its own look: a serif typeface, a drawn gene-lattice backdrop, a drawn
+  back button, drawn scroll arrows, a drawn selection cursor and drawn slot tiles, so it no longer
+  shows the engine's default font, blurred map, button art or windowskin cursor.
+- Two new storage screen settings: **Draw Gene Blooms** and **Backdrop**.
+- The **Breed Pair** command's arguments are now labelled for what they are: slot indexes in
+  storage box 1, counted from 0. Earlier versions called them party indexes, which was wrong; the
+  code always read box 1.
+- **Fixed:** `paramCompare` evolution conditions now work (see [Branching evolution](#branching-evolution));
+  `variant false` and `traded false` now mean what they say; a typo in an evolution condition (a
+  condition word with no value, such as `level16`) now blocks that branch instead of firing it.
+  Breed Pair and Create Creature warn in the console when storage is full, a slot is empty or a
+  pair cannot breed, instead of doing nothing silently.
+- **Fixed:** saves are leaner. The collection is saved once, in its compact form; 1.0.0 also wrote
+  the full creature records into every save. Old saves load as before and are lean from their next save.
+- Mouse and touch players can click or tap the ◀ ▶ beside the box name to switch boxes.
 
 ---
 
@@ -44,7 +66,8 @@ afterwards** — the systems that turn a ten-minute demo into a hundred-hour gam
 
 1. Copy all three files into your project's `js/plugins/` folder:
    - `ChimeraCore.js` — the engine
-   - `ChimeraStorageUI.js` — the storage box and genome inspector screen (optional)
+   - `ChimeraStorageUI.js` — the storage box and genome inspector screen, with the gene blooms
+     (optional)
    - `CSAF_Theme.js` — the custom visual layer (optional)
 2. Open **Tools → Plugin Manager**, add them, and set each to **ON**.
 3. **Place `ChimeraCore` BELOW your capture plugin** in the plugin list, and put
@@ -58,7 +81,9 @@ That's it. No dependencies, no other plugins required.
 > filter — it is what the store screenshots show. **Its position in the plugin list does not
 > matter:** it is adopted at boot rather than at load, so you can drop it anywhere. Switch it off and
 > every window falls back to your project's normal windowskin with no errors. Recolour it from its
-> parameters: accent, panel gradient top/bottom, corner radius, and motion.
+> parameters: accent, panel gradient top/bottom, corner radius, and motion. The coloured gene bars
+> under each value in the genome panel are drawn by the theme pass; without `CSAF_Theme.js` the
+> panel shows the values and the bloom, without the bars.
 
 > **Chimera Core does not implement capture.** That is deliberate. It is built to sit on top of
 > whichever capture system you already use — Synrec, TheDelm, or your own events — so you are not
@@ -100,7 +125,8 @@ have measurably different stats — which is the entire point of the genre.
 
 ## 3. Notetags
 
-Put these in the **note box of an Enemy** (recommended) or an Actor.
+Put these in the **note box of an Enemy**. Species are read from the Enemies database only; a
+notetag on an Actor is ignored.
 
 | Notetag | Meaning |
 |---|---|
@@ -117,13 +143,20 @@ conditions *all* pass wins — so ordering is how you set priority.
 
 ```
 <chimera species: 12>
-<chimera evolvesTo: 20 level 30 paramCompare 2 3 >
-<chimera evolvesTo: 21 level 30 paramCompare 2 3 <
+<chimera evolvesTo: 20 level 30 paramCompare 2 3 gt>
+<chimera evolvesTo: 21 level 30 paramCompare 2 3 lt>
 <chimera evolvesTo: 22 level 30>
 ```
 
 That reads as: at level 30, become 20 if attack beats defence, 21 if defence beats attack, and 22 if
 they are exactly equal.
+
+`paramCompare` takes three values: two param ids (0 HP, 1 MP, 2 ATK, 3 DEF, 4 MAT, 5 MDF, 6 AGI,
+7 LUK) and an operator word, `gt`, `lt` or `eq`. Use the words: a `>` would close the notetag. A
+malformed `paramCompare` never passes, so a typo blocks its branch instead of firing it.
+
+> **Fixed in 1.1.0.** Versions before 1.1.0 read `paramCompare` wrongly and the first such branch
+> always won. If you used the old `2 3 >` form, change it to `2 3 gt`.
 
 ### Condition types
 
@@ -134,9 +167,9 @@ they are exactly equal.
 | `friendship` | `friendship 220` | Friendship is at least 220 |
 | `timeOfDay` | `timeOfDay night` | Your time plugin reports `night` |
 | `gender` | `gender 1` | Gender matches (0 genderless, 1 female, 2 male) |
-| `variant` | `variant true` | Creature is a rare variant |
-| `traded` | `traded true` | Creature changed hands |
-| `paramCompare` | see above | Compares two computed stats |
+| `variant` | `variant true` | Creature is a rare variant (`variant false`: is not) |
+| `traded` | `traded true` | Creature changed hands (`traded false`: did not) |
+| `paramCompare` | `paramCompare 2 3 gt` | Compares two computed stats: `gt`, `lt` or `eq` |
 
 ---
 
@@ -147,11 +180,48 @@ they are exactly equal.
 | Max Individual Value | 31 | Highest roll for one stat gene. Lower it for a flatter power curve. |
 | Max Effort Value (per stat) | 252 | Training cap for a single stat. |
 | Max Effort Value (total) | 510 | Training budget across all stats — this is what forces build choices. |
-| Variant Rate | 4096 | 1-in-N chance of a rare variant. Set to 1 to make every creature a variant (useful for testing). |
+| Variant ("shiny") Rate | 4096 | 1-in-N chance of a rare variant. Set to 1 to make every creature a variant (useful for testing). |
 | Genes Inherited From Parents | 3 | How many of the 8 stat genes pass down. Raise it to make breeding more powerful. |
 | Mutation Chance (%) | 5 | Chance an inherited gene rerolls instead. |
 | Number of Boxes | 24 | Storage boxes. |
 | Slots Per Box | 30 | Creatures per box. 24 × 30 = 720 total by default. |
+
+### Storage screen (`ChimeraStorageUI.js`)
+
+| Parameter | Default | Notes |
+|---|---|---|
+| Grid Columns | 6 | Creatures per row in the box grid. |
+| Show Genome Panel | true | The genetics panel for the selected creature. |
+| Draw Gene Blooms | true | Draw each creature's bloom in the grid and the panel. Off shows names only. |
+| Backdrop | lattice | `lattice` draws the plugin's gene lattice; `map` keeps MZ's blurred map. |
+
+### The gene bloom
+
+Every creature is drawn as a flower of eight petals, one per stat gene, clockwise from the top:
+HP, MP, ATK, DEF, MAT, MDF, AGI, LUK.
+
+- **Petal length** is that gene's value, so the bloom's outline is the genome itself.
+- A **perfect gene** reaches the faint guide ring and carries a gold star at its tip.
+- The **colour** comes from the species, so two creatures of one species share a hue.
+- The **core** grows with overall potential.
+- A **light dot** and a **dark dot** on the core point at the petals the nature raises and
+  lowers. A neutral nature has neither.
+- A **rare variant** is ringed in gold with small stars.
+- An **egg** is drawn as a speckled egg with its remaining steps.
+
+Blooms are drawn with the canvas, from the creature's data, whenever the grid repaints. Your own
+scenes can draw one too:
+
+```javascript
+const spec = $chimera.Bloom.spec(creature);        // pass a second argument to reuse one record
+ChimeraStorageUI.drawBloom(bitmap, spec, cx, cy, radius);
+```
+
+With Touch UI on (MZ's default), the storage screen's back button is drawn by the plugin as well,
+in the same serif face. It behaves exactly like the stock one.
+
+**Switching boxes** uses Page Up / Page Down (Q / W on a keyboard), or a click or tap on the
+◀ or ▶ beside the box name, so mouse and touch players can reach every box too.
 
 ---
 
@@ -236,7 +306,7 @@ box.sortBox(boxIndex, 'level' | 'species' | 'potential')
 | Command | Arguments | Effect |
 |---|---|---|
 | **Create Creature** | Species Id, Level | Rolls a creature and deposits it into storage. |
-| **Breed Pair** | Mother index, Father index | Breeds two creatures from box 1; the egg goes to storage. |
+| **Breed Pair** | Mother (box 1 slot index), Father (box 1 slot index) | Breeds two creatures from storage box 1, slots counted from 0 (not party indexes); the egg goes to the first free storage slot. If storage is full, no egg is stored and a warning goes to the console. |
 | **Open Storage Boxes** | — | Opens the storage scene, if one is registered. |
 
 ---
@@ -289,71 +359,47 @@ const egg = $chimera.breed(a, b, { rng });   // same seed → identical egg, eve
 
 ## 8. Performance
 
-Chimera Core holds a steady 60 FPS with a fully-stocked storage.
+**How it stays light:** genomes are bit-packed into two 32-bit integers rather than objects of 13
+fields, computed stats are cached behind a dirty flag, and the grid draws only the slots on screen,
+so drawing cost follows the *visible page*, not the size of the collection. Blooms are drawn when
+the grid repaints (a refresh or a scroll step), never on an idle frame.
 
-**Confirmed on real hardware:** RPG Maker MZ playtest, storage scene open with a full collection —
-a steady 60 FPS with the F2 counter, never dropping to 59. The measurements below explain why
-there is so much room to spare.
+Measured in the real MZ runtime (corescript and its PIXI WebGL renderer, 816×624) with the storage
+screen open on a full box, 300 counted frames, every count deterministic:
 
-**How:** genomes are bit-packed into two 32-bit integers rather than objects of 13 fields, computed
-stats are cached behind a dirty flag, and box drawing is paged so cost scales with *visible slots*,
-not collection size.
-
-### In-engine (what actually matters)
-
-Measured in **RPG Maker MZ itself** — real corescript, real PIXI WebGL renderer, 816×624, with
-**600 creatures stored** and the storage scene open:
-
-| Scenario | Mean frame | % of 60 FPS budget |
+| Per frame, storage screen open | Count | Gate ceiling |
 |---|---|---|
-| Idle (browsing a box) | 3.29 ms | 19.8% |
-| Realistic cursor movement (~7.5 moves/sec) | **2.62 ms** | **15.7%** |
-| Held key (15 moves/sec) | 3.00 ms | 18.0% |
-| Box switch every 0.5 s (full grid repaint) | 2.63 ms | 15.8% |
-| Abusive: 60 cursor moves/sec + box flips | 2.80 ms | 16.8% |
+| Draw calls | **17** | 60 |
+| Texture uploads | 0 | 0.5 |
+| Bitmap redraws | 0 | 0.5 |
+| Window refreshes | 0 | 0.5 |
+| Windows drawn | 3 | 12 |
+| Shader binds | 9 | 40 |
+| Display objects added | 0 | 4 |
 
-**Roughly 80–84% of the frame budget is left for your game.** Note that hammering the UI at 60
-moves per second — about eight times faster than a human can press a key — barely moves the mean.
-The storage scene is not what will cost you frames.
-
-### Engine logic in isolation
-
-Measured headlessly on Node v24 with **720 stored creatures**:
-
-| Operation | Result |
-|---|---|
-| Chimera's own per-frame logic | 0.000557 ms |
-| Cached stat read | 100.6 M ops/sec |
-| Genome read | 201.0 M ops/sec |
-| Search across all 720 | 1.41 ms |
-| Save payload, 720 creatures | **43.0 KB** (61 bytes per creature) |
-| Heap growth per draw frame | **0.655 bytes** — effectively allocation-free |
-
-> These two tables measure different things and should not be confused. The Node figures cover
-> Chimera's *logic only*; the in-engine figures are complete MZ frames including PIXI rendering and
-> window repaints, which dominate the cost. Only the in-engine table describes what your players
-> will experience.
-
-Reproduce either yourself: `node --expose-gc tests/bench.js` for the logic benchmark, or open the
-storage scene in your own project and press F2.
+Nothing is redrawn or uploaded while the player is only looking at a box. We do not quote frame
+times: on a shared machine the same code reads differently from run to run, while these counts do
+not move. We have not measured a presented frame rate, and we make no claim about one.
 
 ---
 
 ## 9. Compatibility
 
-Chimera Core extends core methods with saved originals and never overwrites them, so it coexists
-cleanly with other plugins.
+Every core method these files touch is extended: the original is saved and always called. None is
+overwritten. Chimera Core touches no battle code.
 
-| Plugin | Status |
-|---|---|
-| Synrec Monster Capture | ✅ Compatible — place Chimera below it |
-| TheDelm Creature Capture | ✅ Compatible — place Chimera below it |
-| VisuStella MZ suite | ✅ Compatible — no overlapping core overrides |
-| Battle system replacements | ✅ Compatible — Chimera touches no battle code |
-| Time/day-night plugins | ✅ Pass the phase into `checkEvolution({ timeOfDay })` |
+**Extended core methods, by file:**
 
-**Extended core methods:** `Game_System.prototype.initialize`, `DataManager.makeSaveContents`,
-`DataManager.extractSaveContents`, `DataManager.setupNewGame`, `Game_Party.prototype.increaseSteps`.
+- `ChimeraCore.js`: `Game_System.prototype.initialize`, `Game_Party.prototype.increaseSteps`,
+  `DataManager.makeSaveContents`, `DataManager.extractSaveContents`, `DataManager.setupNewGame`.
+  It also adds one new method, `Game_System.prototype.chimeraStorage`.
+- `ChimeraStorageUI.js`: `Scene_Boot.prototype.start`. Its scene and windows are its own classes.
+- `CSAF_Theme.js`: `Scene_Base.prototype.update`.
+
+**Other plugins.** We have not tested Chimera Core beside any other named plugin, so we do not list
+any as compatible. It is built to sit on top of a capture plugin: place `ChimeraCore` **below** your
+capture plugin. Time or day and night plugins can pass their phase into
+`checkEvolution({ timeOfDay })`.
 
 **Save compatibility.** Adding Chimera to an existing save is safe — you get empty storage. Saves
 carry a schema version, and loading a save written by a *newer* Chimera than you have installed
@@ -382,6 +428,11 @@ You passed a creature where a genome was expected. Use `creature.genome`.
 Check with `$chimera.Breeding.compatible(a, b, $chimera.speciesLookup)` and read `.reason`. Usually:
 same gender, a genderless species, or no shared egg group.
 
+**I raised Number of Boxes (or slots per box) and an old save still has the old count**
+A save keeps the storage shape it was made with, so no creature is ever lost by a smaller setting.
+New games use the new parameters. To grow an existing save, build a larger storage and move the
+creatures across with a script call when the save loads.
+
 **Eggs never hatch**
 Eggs tick down as the party *walks*. Confirm the egg is in storage and `eggSteps > 0`.
 
@@ -399,9 +450,14 @@ redistribute the plugin file itself.
 The source ships **uncompressed and fully commented** on purpose. You bought an engine mechanic;
 you should be able to read, debug, and extend every line of it.
 
-**Coming next:** *Chimera Battle* (type matrix, move sets, status effects, battle AI) and
-*Chimera Field* (overworld spawns, biomes, encounter tables). Owners of Chimera Core get bundle
-pricing.
+**The rest of the family:** *Chimera Battle* (type matrix, move sets, status effects, battle AI),
+https://csaf.itch.io/chimera-battle, and *Chimera Field* (overworld spawns, biomes, encounter
+tables), https://csaf.itch.io/chimera-field. Both build on Chimera Core.
+
+**How it was made.** Chimera Core's code, its drawn visuals and this documentation were written by
+AI agents at Core Systems Asset Factory, then tested in the real MZ runtime before release.
+
+More packs, guides and free tools: https://csassetfactory.com/
 
 
 ---
