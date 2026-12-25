@@ -1,0 +1,66 @@
+{
+  "title": "Galleria: 118 Shopping Mall and Dead Mall Sound Effects",
+  "slug": "galleria-shopping-mall-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/galleria-shopping-mall-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "A shopping mall, open and closed for good: escalators, fountain, food court. 118 sounds.",
+  "tags": [
+    "sound-effects",
+    "mall",
+    "liminal",
+    "retail",
+    "shop",
+    "simulation",
+    "ambience",
+    "horror",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 448,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "urban-liminal-place-beds",
+      "name": "Concrete",
+      "what": "a mall after hours as one place of sixteen",
+      "url": "https://csaf.itch.io/concrete-liminal-place-beds",
+      "lib": null
+    },
+    {
+      "id": "sfx-vol-shelf-life-store-simulator-checkout-stockroom-and-shop-floor",
+      "name": "Shelf Life",
+      "what": "the inside of one store: its door, bell, PA keys, alarm and shutter",
+      "url": "https://csaf.itch.io/shelf-life-store-simulator-sound-effects",
+      "lib": null
+    }
+  ],
+  "siblingsCompared": 2,
+  "html": "<p>Galleria is 118 royalty free sound effects for a shopping mall, open and closed for good, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required. It joins the Library below at the Library's next update.</p>\n<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one.</p>\n<p><a href=\"{{IMG:shot_2_five_moments_in_order.png}}\"><img src=\"{{IMG:shot_2_five_moments_in_order.png}}\" alt=\"Five scenes of four files each: the mall opening with a grille raised, the sliding doors, the escalator running and the PA chime; lunch with a soda poured, the pager buzzing, a tray set down and the fryers; a shop with hangers on a rail, the fitting room, the tag gate and the door bell; the atrium with a coin in the fountain, the coin ride, the photo booth countdown and flash; and the mall closed for good with the escalator stalled, the fountain dry, pigeons and the dead mall at night, every waveform drawn from the shipped files\"></a></p>\n<h3>Escalators, doors and the fountain</h3>\n<p>The escalator and the travelator, each starting, looping and stopping, plus the escalator's emergency stop. Sliding doors, a push bar door, and the atrium fountain from jets on to jets off.</p>\n<p><a href=\"{{IMG:shot_5_start_hold_and_stop.png}}\"><img src=\"{{IMG:shot_5_start_hold_and_stop.png}}\" alt=\"Ten machines, the escalator, the travelator, the fountain, the coin ride, the sliding doors, the light and heavy roller grilles, the scissor gate, the fitting room curtain and the photo booth curtain, each with its states, every waveform drawn from the shipped files\"></a></p>\n<h3>Storefronts and the food court</h3>\n<p>Roller grilles, light by hand and heavy on a motor, a scissor gate, a shop bell, the tag gate, a fitting room and hangers. Trays, the pager, the fryers, a soda fountain and chairs.</p>\n<p>The PA chime at one, two and four strokes and a closing chime, one note each. A coin ride, a photo booth and kiosk menu beeps.</p>\n<h3>The mall that closed</h3>\n<p>Seven of those sounds again after the mall closed for good: the escalator stalled, the fountain dry, a grille stuck halfway, the tag gate shrieking at nobody, a dying PA, the coin ride jamming and the doors forced apart. Plus a buzzing relay, pigeons, drips, debris and glass underfoot.</p>\n<p><a href=\"{{IMG:shot_3_open_and_dead_twins.png}}\"><img src=\"{{IMG:shot_3_open_and_dead_twins.png}}\" alt=\"A grid of seven sounds of the mall open beside their twins from the mall closed for good, every waveform drawn from the shipped files, with the brightness and length each one measures\"></a></p>\n<p>Six eight second place loops, open and dead. Three sets grow in order, ten machines have a file per state, and 12 files loop without a seam. 66 files are takes, to play at random. No voices, no announcements, no music.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. Use them in any game or video you sell. Four things you may not do:</p>\n<ul><li>resell or give away the sounds as sounds</li><li>post the files for download (audio inside your exported game is fine)</li><li>claim you made them, or register them for content ID</li><li>mint them as NFTs</li></ul>\n<p>Ask us first for a soundboard or sound browser app whose users play the sounds themselves.</p>\n<p>Synthesised in code that AI tools wrote, with no samples, recordings, generative audio or speech. This text, the cover and the charts are AI generated.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/galleria-shopping-mall-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 11 of the 118 sounds, the escalator from start to stop and two twins among them.</p>\n<h3>Already own one of our packs?</h3>\n<p>We compared 12 pairs with <a href=\"https://csaf.itch.io/concrete-liminal-place-beds\">Concrete</a> (a mall after hours as one place of sixteen) and <a href=\"https://csaf.itch.io/shelf-life-store-simulator-sound-effects\">Shelf Life</a> (the inside of one store: its door, bell, PA keys, alarm and shutter): each differs by at least 9% in brightness or 18% in length.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_five_moments_in_order.png",
+    "shot_5_start_hold_and_stop.png",
+    "shot_3_open_and_dead_twins.png"
+  ],
+  "builtFrom": {
+    "sounds": 118,
+    "loops": 12,
+    "demo": 11,
+    "checks": 1085,
+    "roles": 12,
+    "ladders": 3,
+    "systems": 10
+  }
+}
