@@ -49,7 +49,8 @@ tiles.json            every tile — id, role, sheet slot, tiling mode, chain me
 pack.json             palette, cell size, counts, series position
 proof/repetition/     4x4 repetition renders of every ground fill, so you can check us
 importers/            ready-to-use importer files (see below)
-sample_maps/          a built scene as PNG *and* as JSON you can rebuild from
+sample_maps/          a built scene as PNG, as JSON you can rebuild from, and as
+                      sample_map_01.tmx you can open straight in Tiled
 LICENSE.txt           commercial use permitted, no attribution required</code></pre>
 <h4>The chain map, in <code>tiles.json</code></h4>
 <p>Every chain is machine-readable, so your game can look up what a state becomes:</p>
@@ -58,7 +59,7 @@ LICENSE.txt           commercial use permitted, no attribution required</code></
   &quot;drop&quot;:   { &quot;id&quot;: &quot;drop_log&quot;, &quot;groundedId&quot;: &quot;drop_log_on_meadow&quot; } }</code></pre>
 <p>Every id in that map is checked against the shipped tile list at build time. If a chain referenced a tile that did not ship, the pack would not build.</p>
 <h3>Importers</h3>
-<div class="tw"><table><thead><tr><th>Engine</th><th>File</th><th>Status</th></tr></thead><tbody><tr><td><strong>Godot 4</strong></td><td><code>importers/*.tres</code></td><td><strong>loaded and verified in Godot 4.7.2</strong> — headless load plus resource inspection, every atlas region measured against what the manifest declares</td></tr><tr><td><strong>Tiled</strong></td><td><code>importers/*.tsx</code></td><td>written to spec and parsed back for well-formedness. Not opened in Tiled — we do not have it on the build machine, and we will not claim a test we did not run</td></tr><tr><td><strong>RPG Maker MZ</strong></td><td><code>importers/*.png</code></td><td>object-layer sheets at MZ's ×3 scale</td></tr></tbody></table></div>
+<div class="tw"><table><thead><tr><th>Engine</th><th>File</th><th>Status</th></tr></thead><tbody><tr><td><strong>Godot 4</strong></td><td><code>importers/Godot/*.tres</code> (1)</td><td><strong>loaded and verified in Godot 4.7.2</strong> — headless load plus resource inspection, every atlas region measured against what the manifest declares</td></tr><tr><td><strong>Tiled</strong></td><td><code>importers/Tiled/*.tsx</code> (3), plus a <code>.tmx</code> sample map</td><td>Opened and rendered by Tiled 1.12.2's own <code>tmxrasterizer</code>, every tile compared pixel-for-pixel against the sheet shipped beside it, and the <code>.tmx</code> sample map rendered pixel-identical to <code>sample_map_01.png</code>. That is the command-line renderer, not the editor GUI.</td></tr><tr><td><strong>RPG Maker MZ</strong></td><td><code>importers/RPGMakerMZ/*_B.png</code> (1) and its <code>.slots.json</code></td><td>object-layer (B) sheet at MZ's ×3 scale, with a slot map</td></tr></tbody></table></div>
 <p><strong>This pack declares no autotile sets</strong>, so it ships no MZ A2 autotile sheet. The props are stamps and the grounds are plain seamless fills — that is the honest description of what is here.</p>
 <h3>What is proven, and what is not</h3>
 <p>This is the part most packs leave to your eye. These are machine checks that run on every build:</p>
