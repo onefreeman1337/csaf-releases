@@ -1,12 +1,12 @@
-# Visage — Documentation
+# Visage: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
 **Product:** Visage  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/visage  
-**Docs published:** 2026-11-05
+**Docs published:** 2026-12-25
 
 
 ---
@@ -182,7 +182,8 @@ Tested against RPG Maker MZ with the stock scripts unmodified, **verified by run
 in the real engine**, not only in tests.
 
 Visage adds two scenes (`Scene_VisageUnmask`, `Scene_VisageRack`) and extends **seven** core
-methods, every one of them by saving the original and calling through to it:
+methods, each by saving the original and calling through to it (the one exception is noted below
+the list):
 
 - `Game_System.prototype.initialize` — the versioned save record
 - `Scene_Boot.prototype.start` — reads your database once
@@ -193,8 +194,11 @@ methods, every one of them by saving the original and calling through to it:
 - `ImageManager.loadPicture` — hands back a carved mask for a `$csafVisage…` name, and calls
   the original for every other name
 
-**It replaces nothing and it clobbers nothing.** Because nothing is clobbered, Visage co-exists
-with other plugins that patch the same seams, including large suites such as VisuStella MZ.
+**It replaces nothing.** The one exception to calling through is `ImageManager.loadPicture` for a
+`$csafVisage…` name: Visage returns its own mask without calling the original, so a plugin loaded
+above Visage that patches `loadPicture` does not run for those names. For every other name, and
+for the other six methods, another plugin that patches the same seams keeps its own code running.
+Visage has not been run together with large plugin suites such as VisuStella MZ.
 
 Neither scene uses a `Window_Base`, so nothing in Visage inherits your windowskin, and nothing
 of yours is restyled by it.
@@ -223,8 +227,9 @@ covered by `LICENSE.txt` in this folder.
 Visage is one of a shelf of RPG Maker MZ plugins that generate what your players look at rather
 than shipping picture files. **Armorial** (<https://csaf.itch.io/armorial>) draws a coat of arms
 for every character and faction from the deeds the playthrough actually recorded — the same
-houses Visage inlays into its masks. **Elytra** (<https://csaf.itch.io/elytra>) is the same idea
-pointed at insects, with its own collection screen.
+houses Visage inlays into its masks. **Elytra** (sold in the MZ Plugin Library,
+<https://csaf.itch.io/mz-plugin-library>) is the same idea pointed at insects, with its own
+collection screen.
 
 Everything is at **https://csaf.itch.io** — questions and bug reports on the product page's
 community tab get answered.
@@ -239,4 +244,4 @@ community tab get answered.
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
