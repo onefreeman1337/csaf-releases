@@ -1,12 +1,12 @@
-# Wanted Posters: Generated Bounty Board for RPG Maker MZ — Documentation
+# Wanted Posters: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Wanted Posters: Generated Bounty Board for RPG Maker MZ  
+**Product:** Wanted Posters  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/wanted-posters  
-**Docs published:** 2026-11-05
+**Docs published:** 2026-12-25
 
 
 ---
@@ -56,8 +56,9 @@ DataManager.makeSaveContents            (save hook)
 DataManager.extractSaveContents         (load hook)
 ```
 
-**Nothing is clobbered.** No core method is overwritten outright, so Wanted Posters co-exists with
-other plugins that patch the same seams — including large suites such as VisuStella MZ Core Engine.
+**Nothing is clobbered.** No core method is overwritten outright, so another plugin that patches
+the same seams keeps its own code running. Wanted Posters has not been run together with large
+plugin suites such as VisuStella MZ Core Engine.
 If another plugin also extends `Game_System.prototype.initialize`, both run.
 
 The runtime state is stored on a **non-enumerable** property, so `JsonEx` cannot double-write it
@@ -139,4 +140,4 @@ disclosed truthfully on the store listing as required.
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
