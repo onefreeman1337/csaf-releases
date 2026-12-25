@@ -1,12 +1,12 @@
-# Plinth - Statues of Your Own Characters and Monsters, Live Petrify and Stone Battlers for RPG Maker MZ — Documentation
+# Plinth: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Plinth - Statues of Your Own Characters and Monsters, Live Petrify and Stone Battlers for RPG Maker MZ  
+**Product:** Plinth  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/plinth  
-**Docs published:** 2026-11-05
+**Docs published:** 2026-12-25
 
 
 ---
@@ -55,8 +55,13 @@ Add any of these after the source, separated by commas:
 
 Example: `<statue: actor 1, bronze, age 40, name: The Founder>`
 
-An actor statue faces the way the event faces. An event with a statue note needs no graphic of its own unless you use
-`self`. A word Plinth does not understand is reported once in the console (F8) and the statue still stands.
+An actor statue faces the way the event faces. Turn the event and the statue is struck again from the new facing, once
+per facing. An event with a statue note needs no graphic of its own unless you use `self`. A word Plinth does not
+understand is reported once in the console (F8) and the statue still stands.
+
+A statue follows its event's pages. After Erase Event, or while no page's conditions are met, the statue is gone and
+the event can be walked through, exactly as MZ treats any event with no page in force. When a page applies again, the
+statue is back.
 
 The base is cut with the letters A to Z, the digits and `! . : -`; any other character is left blank and reported. A name
 is at most 24 letters. A big battler gets a bigger base, so the plinth keeps its proportion.
@@ -73,6 +78,9 @@ Two plugin commands turn a character to stone and back:
 Stone climbs from the feet to the crown over the frames you give (90 by default, 60 = one second), with a ragged edge
 and dust at the front. A character in stone does not animate; the player cannot move and an event does not move on its
 own until Restore, which plays the stone falling away from the crown down.
+
+Petrify needs a character sheet to strike. On a statue of an actor or an enemy, which is already stone, Petrify does
+nothing and says so once in the console. An event drawn from a tile stops moving but shows no stone.
 
 ## Stone in battle
 
@@ -122,18 +130,30 @@ A plugin that replaces how battlers or event sprites are drawn may conflict; loa
 
 Performance: every statue is struck once when its map loads, one per frame while the map settles, from a copy Plinth
 makes of your image (your own images are never modified). Petrify strikes its frames once when the command starts. While
-stone climbs or stands, nothing is read and nothing is rebuilt.
+stone climbs or stands, nothing is read or rebuilt unless the stone character turns: each new facing is struck once,
+the first time it is shown, and kept for the map.
 
 ## Licence, the short version
 
 Use it in any number of commercial and non commercial RPG Maker projects, royalty free. Credit is appreciated but not
 required. You may not resell or redistribute the plugin itself. Full terms in `LICENSE.txt`.
 
-*Core Systems Asset Factory · Plinth v1.0.0*
+## Changes
+
+- 1.0.1: a statue now goes with its event's page (Erase Event, or no page in force, used to leave a statue you could
+  walk through); Petrify on an actor or enemy statue leaves it standing (it used to vanish while still blocking); a
+  turned statue event is struck from its new facing.
+- 1.0.0: first release.
+
+*Core Systems Asset Factory · Plinth v1.0.1*
+
+Made by Core Systems Asset Factory. The code in this product was written by AI; see LICENSE.txt.
+
+More packs, guides and free tools: https://csassetfactory.com/
 
 
 ---
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
