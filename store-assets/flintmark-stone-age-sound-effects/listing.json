@@ -1,0 +1,80 @@
+{
+  "title": "Flintmark: 151 Stone Age Tribe Sound Effects",
+  "slug": "flintmark-stone-age-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/flintmark-stone-age-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "A stone age tribe in one palette: flint, fire, the hunt, drums, the cave. 151 sounds.",
+  "tags": [
+    "sound-effects",
+    "prehistoric",
+    "stone-age",
+    "caveman",
+    "tribal",
+    "survival",
+    "crafting",
+    "hunting",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 448,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "sfx-sunstone-aztec-and-mesoamerican-sound-effects-in-three-packs-the-temple-the-jungle-road-the-flower-war",
+      "name": "Sunstone's Flower War",
+      "what": "weapons and war drums",
+      "url": "https://csaf.itch.io/sunstone-aztec-and-mesoamerican-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-sunstone-aztec-and-mesoamerican-sound-effects-in-three-packs-the-temple-the-jungle-road-the-flower-war",
+      "name": "Sunstone's Temple",
+      "what": "new fire, maize and stone doors",
+      "url": "https://csaf.itch.io/sunstone-aztec-and-mesoamerican-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-sunstone-aztec-and-mesoamerican-sound-effects-in-three-packs-the-temple-the-jungle-road-the-flower-war",
+      "name": "Sunstone's Jungle Road",
+      "what": "obsidian, cenotes and rivers",
+      "url": "https://csaf.itch.io/sunstone-aztec-and-mesoamerican-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "survival-craft-and-camp",
+      "name": "Longhaul",
+      "what": "survival crafting and the camp",
+      "url": "https://csaf.itch.io/longhaul-survival-crafting-sound-effects",
+      "lib": null
+    }
+  ],
+  "siblingsCompared": 5,
+  "html": "<p>Flintmark is 151 royalty free sound effects for a stone age tribe, from flint to fire to the hunt, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required. It is not in the Library until the Library's next update.</p>\n<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one.</p>\n<p><a href=\"{{IMG:shot_2_the_tribe_in_order.png}}\"><img src=\"{{IMG:shot_2_the_tribe_in_order.png}}\" alt=\"Five moments of a stone age tribe in order: a flint blade struck and ground, a fire drilled and blown to flame, the hunt called out and a dart thrown, a cave lit and painted, and a standing stone rolled and levered upright, every waveform drawn from the shipped files\"></a></p>\n<h3>One palette for a whole tribe</h3>\n<p>Flint and cobble, antler and bone, wood and rawhide. A flint core struck by three hammerstones, a blade ground on sandstone, a bow drill and a fire plough, an ember blown to flame and a hearth that catches, burns and is smothered.</p>\n<p><a href=\"{{IMG:shot_3_projectile_by_target.png}}\"><img src=\"{{IMG:shot_3_projectile_by_target.png}}\" alt=\"A grid of a thrown spear, an atlatl dart and a sling stone landing in a tree trunk, an earth bank and a hung hide, every waveform drawn from the shipped files, with the brightness and length each one measures\"></a></p>\n<h3>The hunt, the camp and the cave</h3>\n<p>A spear, an atlatl dart and a sling stone into three targets; a bola, a pit trap, a net, a club and an axe. Hides scraped, stretched and sewn. In the cave: drips, ochre ground and pigment blown through a bone tube.</p>\n<p><a href=\"{{IMG:shot_5_start_hold_and_stop.png}}\"><img src=\"{{IMG:shot_5_start_hold_and_stop.png}}\" alt=\"Five systems, the bow drill, the hearth fire, the bullroarer, the standing stone on its rollers and the hide tent flap, each with its states, every waveform drawn from the shipped files\"></a></p>\n<p>Signals: two drums, each on one pitch, rattles, a bone flute's one held note and a bullroarer that spins up, drones and spins down. A standing stone rolled on logs and levered up in one to three heaves. Plus four eight second place loops.</p>\n<p>Four sets grow in order, five systems have a file per state, and 10 files loop without a seam. 107 files are takes, to play at random. No voices, no animal calls, no music.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. Use them in any game or video you sell. Five things you may not do:</p>\n<ul><li>resell the sounds as sounds</li><li>build them into an app that plays them on request, unless we agree in writing</li><li>post the files for download (audio inside your exported game is fine)</li><li>claim you made them, or register them for content ID</li><li>mint them as NFTs</li></ul>\n<p>Synthesised in code that AI tools wrote, with no samples, recordings, generative audio or speech. This text and the picture on the cover are AI generated; AI written code drew the lettering and the charts.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/flintmark-stone-age-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 12 of the 151 sounds, the hearth fire among them.</p>\n<h3>Already own one of our packs?</h3>\n<p>We compared 44 pairs with <a href=\"https://csaf.itch.io/sunstone-aztec-and-mesoamerican-sound-effects\">Sunstone's Flower War</a> (weapons and war drums), <a href=\"https://csaf.itch.io/sunstone-aztec-and-mesoamerican-sound-effects\">Sunstone's Temple</a> (new fire, maize and stone doors), <a href=\"https://csaf.itch.io/sunstone-aztec-and-mesoamerican-sound-effects\">Sunstone's Jungle Road</a> (obsidian, cenotes and rivers), <a href=\"https://csaf.itch.io/longhaul-survival-crafting-sound-effects\">Longhaul</a> (survival crafting and the camp) and <a href=\"https://csaf.itch.io/sound-library\">Lodestone</a> (a working mine, in our Library): each differs by at least 9% in brightness or 18% in length.</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_the_tribe_in_order.png",
+    "shot_3_projectile_by_target.png",
+    "shot_5_start_hold_and_stop.png"
+  ],
+  "builtFrom": {
+    "sounds": 151,
+    "loops": 10,
+    "demo": 12,
+    "checks": 1380,
+    "roles": 44,
+    "ladders": 4,
+    "systems": 5
+  }
+}
