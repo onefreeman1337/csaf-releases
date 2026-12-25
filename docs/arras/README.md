@@ -1,12 +1,12 @@
-# Arras: the playthrough, woven, a Tapestry Plugin for RPG Maker MZ — Documentation
+# Arras: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Arras: the playthrough, woven, a Tapestry Plugin for RPG Maker MZ  
+**Product:** Arras  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/arras  
-**Docs published:** 2026-11-29
+**Docs published:** 2026-12-25
 
 
 ---
@@ -199,8 +199,8 @@ in the real engine rather than only in tests.
 **Core methods extended — both by saved-original prototype extension, *none replaced*:**
 `Game_Switches.prototype.onChange`, `Game_Variables.prototype.onChange`.
 
-Because nothing is clobbered, Arras co-exists with other plugins that patch the same seams,
-including large suites such as VisuStella MZ.
+Because nothing is clobbered, another plugin that patches the same seams keeps its own code
+running. Arras has not been run together with large plugin suites such as VisuStella MZ.
 
 ---
 
@@ -215,4 +215,4 @@ Post on the product's itch.io page and you will get an answer.
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
