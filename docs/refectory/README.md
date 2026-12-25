@@ -1,6 +1,6 @@
-# Refectory — Documentation
+# Refectory: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
 **Product:** Refectory  
@@ -175,8 +175,9 @@ original and calling through to it:
 - `Game_Party.prototype.gainItem`
 - `Scene_Map.prototype.update`
 
-**It replaces nothing.** Because nothing is clobbered, Refectory co-exists with other plugins
-that patch the same seams, including large suites such as VisuStella MZ.
+**It replaces nothing.** Because nothing is clobbered, another plugin that patches the same seams
+keeps its own code running. Refectory has not been run together with large plugin suites such as
+VisuStella MZ.
 
 Saves are versioned and forward-compatible: a save made before Refectory was added loads
 normally, and a save made with Refectory loads in a project where it has been switched off.
@@ -217,4 +218,4 @@ community tab get answered.
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
