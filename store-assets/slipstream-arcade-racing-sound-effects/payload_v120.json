@@ -1,0 +1,37 @@
+{
+ "version": "1.2.0",
+ "title": "Slipstream: 525 Arcade Racing Sound Effects",
+ "short_text": "Arcade racing sound effects with kart battles and cup tracks: 525 WAV and OGG sounds.",
+ "description": "<p>Slipstream is 525 royalty free arcade racing sound effects in 3 packs for Godot, Unity, GameMaker and any engine that plays WAV or OGG.</p>\n<p><img src=\"https://img.itch.zone/aW1hZ2UvNTUxNDg2MC8zNDc4ODU2OC5naWY=/original/3AuqqA.gif\" alt=\"The three packs: Item Box, Maglev and Wake, then each pack's plates drawn from its own files\"></p>\n<p>Also inside the <a href=\"https://csaf.itch.io/sound-library\">CSAF Sound Library</a>: every sound effects pack from the studio in one download, plus every new one.</p>\n<p>Each pack is complete in its own folder: Readme, licence, naming manifest and proof.</p>\n<h3>Item Box: the kart racer (295 sounds)</h3>\n<p>The game layer of a toy kart racer: item boxes and the roulette, eight items from use to impact (peel, shell, homing shell, oil slick, rocket, shield, spike trap, lightning bolt), boost tiers, drift sparks by tier, a coin streak, hit reactions, the race, three toy engines and six horns.</p>\n<p>Version 1.1 added battle mode (79 sounds): balloons, the coin runner and flag runner with score ladders, the arena clock, and six battle items.</p>\n<p>New in version 1.2: the track and the cup (90 sounds). Terrain loops in a 4 by 3 grid (four surfaces, three paces), a cannon, a wall ride, an underwater section, jump pads, hazards from a crushing block to a whirlwind, the grand prix with points by place and three trophies, and the kart garage.</p>\n<p><img src=\"https://img.itch.zone/aW1hZ2UvNTUxNDg2MC8zNDc4ODUzOC5wbmc=/original/ke1GeV.png\" alt=\"Item Box track and cup plate drawn from the pack's own files\"></p>\n<h3>Maglev: the anti gravity racer (124 sounds)</h3>\n<p>A craft on a magnetic track: three hover drives (thrum, whine, pulse) with five seamless speed loops each; boost pads, airbrakes, a shield hit ladder, a recharge lane, a 3 by 2 wall grid (steel rail, energy fence, glass wall), pickups, four weapons and race cues.</p>\n<p><img src=\"https://img.itch.zone/aW1hZ2UvNTUxNDg2MC8zMzI3MTU3OC5wbmc=/original/t6IiOA.png\" alt=\"Maglev plate drawn from the pack's own files\"></p>\n<h3>Wake: powerboats and jet skis (106 sounds)</h3>\n<p>Racing on open water: four craft (an outboard runabout, an offshore inboard, a two stroke jet ski, a turbine hydroplane) from start to flat out in seamless load loops; a 4 by 2 hull slap grid of speed by flat or choppy water, spray, carves, jumps, landings, capsizes, race horns and water beds.</p>\n<p><img src=\"https://img.itch.zone/aW1hZ2UvNTUxNDg2MC8zMzI3MTU4MS5wbmc=/original/ger252.png\" alt=\"Wake plate drawn from the pack's own files\"></p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 119 seamless loops with loop points in both formats, import notes for Godot, Unity, Unreal, GameMaker, RPG Maker and the web. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; the code and the cover were made with AI tools. There are no voices, no crowd and no music.</p>\n<h3>Try it free</h3>\n<p>The free demo is a small cut, 51 of the 525 sounds, one from each of 49 of the 66 groups across the three packs (6 from battle mode, 10 from the track and the cup), the same files as the full download.</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>\n",
+ "tags": "sound-effects,racing,kart,arcade,futuristic,boat,asset-pack,royalty-free,wav,ogg",
+ "cover_image_id": 34788595,
+ "positions": {
+  "33271576": 7,
+  "33271578": 8,
+  "33271580": 9,
+  "33271581": 10,
+  "34624840": 3,
+  "34624875": 5,
+  "34788538": 1,
+  "34788544": 2,
+  "34788551": 6,
+  "34788559": 4,
+  "34788568": 0
+ },
+ "uploadLabels": {
+  "21077457": "Slipstream SFX v1.2.0 (Item Box with battle mode and the track and the cup, Maglev, Wake: WAV + OGG)"
+ },
+ "order": [
+  "gif_1_slipstream.gif",
+  "kart_track_and_cup.png",
+  "kart_track_every_sound.png",
+  "kart_battle_mode.png",
+  "kart_battle_every_sound.png",
+  "kart_ladders_and_lifecycles.png",
+  "kart_every_sound.png",
+  "maglev_every_sound.png",
+  "maglev_drives_ladders_and_walls.png",
+  "wake_every_sound.png",
+  "wake_craft_slaps_and_ladders.png"
+ ]
+}
