@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1208 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1210 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-25T06:48:30.437Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-25T09:28:33.778Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -405,14 +405,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/verdant-46-orc-warband · Our page: https://csassetfactory.com/tilesets/verdant-46-orc-warband/ · Paid · Engines: RPG Maker, Tiled, Godot
 
 An orc war camp, complete enough to build a level from, in the Verdant series' 16x16 pixel-art look: 509 tiles, 35 objects and a finished 40x26 sample map.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Verdant 47: Museum Interior Tileset [16x16]
-
-Store: https://csaf.itch.io/verdant-47-museum · Our page: https://csassetfactory.com/tilesets/verdant-47-museum/ · Paid · Engines: RPG Maker, Tiled, Godot
-
-Want the whole set? Verdant 47 is a 354 tile 16x16 museum interior tileset for RPG Maker MZ, Tiled and Godot 4, with 50 exhibits and paintings.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1085,6 +1077,14 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-wonders/ · Paid (the Library's store page)
 
 Verdant Wonders — the Poison Fen, the Sky Isles and the Great Tree is a 16x16 pixel art tileset volume for RPG Maker MZ, Tiled, Godot 4 and Unity: three fantasy landmarks in one download, the Poison Fen, the Sky Isles and the Great Tree.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
+### Verdant 47 — Museum
+
+Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-47-museum/ · Paid (the Library's store page)
+
+354 tiles at 16x16, in one palette of 112 colours, locked.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
@@ -1946,7 +1946,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 157 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 158 products.
 
 ### Aerostat: 244 Airship and Zeppelin Sound Effects
 
@@ -2145,6 +2145,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/cul-de-sac-suburban-yard-and-street-sound-effects · Our page: https://csassetfactory.com/sound-effects/cul-de-sac-suburban-yard-and-street-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
 Want the whole set? Cul-de-sac is 168 royalty free suburban sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 41 seamless loops.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Devaloka: 153 Indian Myth Sound Effects
+
+Store: https://csaf.itch.io/devaloka-indian-myth-sound-effects · Our page: https://csassetfactory.com/sound-effects/devaloka-indian-myth-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Devaloka is 153 royalty free sound effects for Indian myth, from the temple to the battlefield, for Godot, Unity, GameMaker, RPG Maker and any engine.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -9150,7 +9158,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## 3D model packs
 
-Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 72 products.
+Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 73 products.
 
 ### After Dark: 14 Animated PSX College Campus Horror Characters
 
@@ -9229,6 +9237,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/camp-redfern-psx-summer-camp · Our page: https://csassetfactory.com/3d-models/camp-redfern-psx-summer-camp/ · Paid · Engines: Blender
 
 Want the whole set? Camp Redfern is also sold on the Last Shift page, together with 13 PSX survival horror survivors on the same skeleton.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Clip Stepper: PSX Held-Key Animation Tool for GLB and glTF
+
+Store: https://csaf.itch.io/clip-stepper-psx-animation-glb-gltf · Our page: https://csassetfactory.com/3d-models/clip-stepper-psx-animation-glb-gltf/ · Paid · Engines: Blender
+
+Clip Stepper cuts every animation in a rigged GLB or glTF model to PS1-style held poses, for Godot 4 or any glTF 2.0 engine.
 
 AI disclosure: AI Assisted, Code, Graphics
 

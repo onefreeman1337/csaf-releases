@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF)
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1208 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1210 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Each product page gives the product title, its line, the engines it is made for, the opening of its public description, its tags, its AI disclosure exactly as the store page states it, whether it is free or paid, and one link to its itch.io page. 822 product pages also carry documentation taken from the Readme that ships in the download: setup, parameters and what is in the pack. 367 of the product pages are for products that are not sold on a store page of their own: each is inside a Library, says which, and links that Library's store page instead.
+Each product page gives the product title, its line, the engines it is made for, the opening of its public description, its tags, its AI disclosure exactly as the store page states it, whether it is free or paid, and one link to its itch.io page. 823 product pages also carry documentation taken from the Readme that ships in the download: setup, parameters and what is in the pack. 368 of the product pages are for products that are not sold on a store page of their own: each is inside a Library, says which, and links that Library's store page instead.
 
 ## Libraries: a whole line on one store page
 
@@ -34,7 +34,7 @@ Each product page gives the product title, its line, the engines it is made for,
 
 - [Tilesets](https://csassetfactory.com/tilesets/): 134 products. Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page.
 - [Sprite packs](https://csassetfactory.com/sprite-packs/): 107 products. Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page.
-- [Sound effect packs](https://csassetfactory.com/sound-effects/): 157 products. Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page.
+- [Sound effect packs](https://csassetfactory.com/sound-effects/): 158 products. Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page.
 - [Game music packs](https://csassetfactory.com/game-music/): 98 products. Game music packs. Formats and track counts are stated on each store page.
 - [RPG Maker MZ plugins](https://csassetfactory.com/rpg-maker-mz-plugins/): 216 products. Plugins for RPG Maker MZ, shipped as readable JavaScript source.
 - [GameMaker assets](https://csassetfactory.com/gamemaker-assets/): 71 products. GML systems and assets for GameMaker.
@@ -45,7 +45,7 @@ Each product page gives the product title, its line, the engines it is made for,
 - [Voice packs](https://csassetfactory.com/voice-packs/): 20 products. Spoken line packs for games, voiced with AI text to speech. Each pack has a free sampler; line counts and formats are stated on each store page.
 - [UI kits](https://csassetfactory.com/ui-kits/): 64 products. Game UI and GUI kits built from one theme: widgets with every state, nine-slice panels and exports for Godot, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py. Widget counts and formats are stated on each store page.
 - [Godot 4 addons](https://csassetfactory.com/godot-addons/): 54 products. Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page.
-- [3D model packs](https://csassetfactory.com/3d-models/): 72 products. Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page.
+- [3D model packs](https://csassetfactory.com/3d-models/): 73 products. Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page.
 - [Free game assets and games](https://csassetfactory.com/free-game-assets-and-games/): 130 free entries from every line on one page.
 
 ## Guides
@@ -68,30 +68,30 @@ Each product page gives the product title, its line, the engines it is made for,
 
 ## Catalogue by engine
 
-- [Godot 4 tilesets](https://csassetfactory.com/godot-4-tilesets/): 96 tileset packs for Godot 4.
-- [Tiled tilesets](https://csassetfactory.com/tiled-tilesets/): 96 tileset packs for Tiled.
-- [RPG Maker MZ tilesets](https://csassetfactory.com/rpg-maker-mz-tilesets/): 83 tileset packs for RPG Maker MZ.
+- [Godot 4 tilesets](https://csassetfactory.com/godot-4-tilesets/): 95 tileset packs for Godot 4.
+- [Tiled tilesets](https://csassetfactory.com/tiled-tilesets/): 95 tileset packs for Tiled.
+- [RPG Maker MZ tilesets](https://csassetfactory.com/rpg-maker-mz-tilesets/): 82 tileset packs for RPG Maker MZ.
 - [Unity tilesets](https://csassetfactory.com/unity-tilesets/): 45 tileset packs for Unity.
 - [GameMaker tilesets](https://csassetfactory.com/gamemaker-tilesets/): 19 tileset packs for GameMaker.
 - [Godot 4 sprite packs](https://csassetfactory.com/godot-4-sprite-packs/): 3 pixel art sprite packs for Godot 4.
-- [Godot sound effect packs](https://csassetfactory.com/godot-sound-effects/): 28 sound effect packs for Godot.
-- [GameMaker sound effect packs](https://csassetfactory.com/gamemaker-sound-effects/): 27 sound effect packs for GameMaker.
-- [RPG Maker sound effect packs](https://csassetfactory.com/rpg-maker-sound-effects/): 27 sound effect packs for RPG Maker.
-- [Unity sound effect packs](https://csassetfactory.com/unity-sound-effects/): 27 sound effect packs for Unity.
-- [Unreal Engine sound effect packs](https://csassetfactory.com/unreal-engine-sound-effects/): 26 sound effect packs for Unreal Engine.
+- [Godot sound effect packs](https://csassetfactory.com/godot-sound-effects/): 29 sound effect packs for Godot.
+- [GameMaker sound effect packs](https://csassetfactory.com/gamemaker-sound-effects/): 28 sound effect packs for GameMaker.
+- [RPG Maker sound effect packs](https://csassetfactory.com/rpg-maker-sound-effects/): 28 sound effect packs for RPG Maker.
+- [Unity sound effect packs](https://csassetfactory.com/unity-sound-effects/): 28 sound effect packs for Unity.
+- [Unreal Engine sound effect packs](https://csassetfactory.com/unreal-engine-sound-effects/): 27 sound effect packs for Unreal Engine.
 - [GameMaker UI kits](https://csassetfactory.com/gamemaker-ui-kits/): 32 game UI kits for GameMaker.
 - [Godot 4 UI kits](https://csassetfactory.com/godot-4-ui-kits/): 32 game UI kits for Godot 4.
 - [RPG Maker MZ UI kits](https://csassetfactory.com/rpg-maker-mz-ui-kits/): 32 game UI kits for RPG Maker MZ.
 - [Unity UI kits](https://csassetfactory.com/unity-ui-kits/): 32 game UI kits for Unity.
 - [Unreal Engine UI kits](https://csassetfactory.com/unreal-engine-ui-kits/): 32 game UI kits for Unreal Engine.
 - [Ren'Py UI kits](https://csassetfactory.com/ren-py-ui-kits/): 31 game UI kits for Ren'Py.
-- [Blender 3D model packs](https://csassetfactory.com/blender-3d-models/): 68 3D model packs for Blender.
+- [Blender 3D model packs](https://csassetfactory.com/blender-3d-models/): 69 3D model packs for Blender.
 
 ## Catalogue by theme
 
 - [Game assets by theme](https://csassetfactory.com/themes/): every theme page below on one page.
 - [Horror game assets](https://csassetfactory.com/horror-game-assets/): 82 products in 10 kinds (33 3D models, 20 sound effects, 8 music, 5 RPG Maker plugins, 4 tilesets, 4 sprites, 3 browser games, 2 voice packs, 2 UI kits, 1 games).
-- [Fantasy game assets](https://csassetfactory.com/fantasy-game-assets/): 144 products in 12 kinds (25 sprites, 22 music, 21 sound effects, 15 tilesets, 14 RPG Maker plugins, 14 3D models, 9 voice packs, 8 games, 6 UI kits, 4 Unity tools, 4 Godot addons, 2 browser games).
+- [Fantasy game assets](https://csassetfactory.com/fantasy-game-assets/): 145 products in 12 kinds (25 sprites, 22 sound effects, 22 music, 15 tilesets, 14 RPG Maker plugins, 14 3D models, 9 voice packs, 8 games, 6 UI kits, 4 Unity tools, 4 Godot addons, 2 browser games).
 - [Medieval game assets](https://csassetfactory.com/medieval-game-assets/): 69 products in 12 kinds (14 tilesets, 12 3D models, 8 RPG Maker plugins, 7 sprites, 7 music, 6 sound effects, 5 browser games, 3 games, 2 Unity tools, 2 voice packs, 2 UI kits, 1 Godot addons).
 - [Sci fi game assets](https://csassetfactory.com/sci-fi-game-assets/): 32 products in 7 kinds (11 sound effects, 10 3D models, 4 sprites, 2 tilesets, 2 voice packs, 2 UI kits, 1 browser games).
 - [Space game assets](https://csassetfactory.com/space-game-assets/): 15 products in 7 kinds (5 sound effects, 4 3D models, 2 music, 1 sprites, 1 Unity tools, 1 browser games, 1 voice packs).
@@ -107,12 +107,12 @@ Each product page gives the product title, its line, the engines it is made for,
 - [Military game assets](https://csassetfactory.com/military-game-assets/): 21 products in 7 kinds (5 music, 5 3D models, 4 RPG Maker plugins, 3 sound effects, 2 voice packs, 1 sprites, 1 Godot addons).
 - [Zombie game assets](https://csassetfactory.com/zombie-game-assets/): 9 products in 2 kinds (5 sprites, 4 3D models).
 - [JRPG game assets](https://csassetfactory.com/jrpg-game-assets/): 86 products in 8 kinds (57 RPG Maker plugins, 10 music, 5 sound effects, 4 tilesets, 3 games, 3 voice packs, 2 sprites, 2 Godot addons).
-- [Retro game assets](https://csassetfactory.com/retro-game-assets/): 62 products in 9 kinds (19 games, 13 3D models, 8 sound effects, 7 music, 6 tilesets, 5 RPG Maker plugins, 2 sprites, 1 browser games, 1 Godot addons).
+- [Retro game assets](https://csassetfactory.com/retro-game-assets/): 63 products in 9 kinds (19 games, 14 3D models, 8 sound effects, 7 music, 6 tilesets, 5 RPG Maker plugins, 2 sprites, 1 browser games, 1 Godot addons).
 - [Game Boy assets and games](https://csassetfactory.com/game-boy-assets/): 31 products in 4 kinds (16 games, 10 tilesets, 4 music, 1 UI kits).
-- [PS1 style game assets](https://csassetfactory.com/ps1-style-game-assets/): 80 products in 6 kinds (69 3D models, 6 music, 2 sound effects, 1 games, 1 UI kits, 1 Godot addons).
-- [16x16 pixel art](https://csassetfactory.com/16x16-pixel-art/): 121 products in 2 kinds (120 tilesets, 1 UI kits).
+- [PS1 style game assets](https://csassetfactory.com/ps1-style-game-assets/): 81 products in 6 kinds (70 3D models, 6 music, 2 sound effects, 1 games, 1 UI kits, 1 Godot addons).
+- [16x16 pixel art](https://csassetfactory.com/16x16-pixel-art/): 120 products in 2 kinds (119 tilesets, 1 UI kits).
 - [Platformer game assets](https://csassetfactory.com/platformer-game-assets/): 15 products in 6 kinds (6 tilesets, 3 sound effects, 2 sprites, 2 browser games, 1 RPG Maker plugins, 1 games).
-- [Top down game assets](https://csassetfactory.com/top-down-game-assets/): 160 products in 6 kinds (86 tilesets, 55 sprites, 7 games, 5 RPG Maker plugins, 5 browser games, 2 Godot addons).
+- [Top down game assets](https://csassetfactory.com/top-down-game-assets/): 159 products in 6 kinds (85 tilesets, 55 sprites, 7 games, 5 RPG Maker plugins, 5 browser games, 2 Godot addons).
 - [Visual novel assets](https://csassetfactory.com/visual-novel-assets/): 34 products in 5 kinds (24 UI kits, 5 sound effects, 3 music, 1 sprites, 1 voice packs).
 - [Cozy game assets](https://csassetfactory.com/cozy-game-assets/): 44 products in 9 kinds (13 browser games, 12 sound effects, 5 music, 5 games, 3 RPG Maker plugins, 2 sprites, 2 voice packs, 1 UI kits, 1 3D models).
 - [Farming game assets](https://csassetfactory.com/farming-game-assets/): 35 products in 10 kinds (9 browser games, 7 sprites, 6 tilesets, 3 music, 3 games, 2 sound effects, 2 RPG Maker plugins, 1 GameMaker assets, 1 Unity tools, 1 UI kits).
