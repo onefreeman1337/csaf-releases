@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1210 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1212 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-25T09:28:33.778Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-25T13:19:11.327Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -1090,7 +1090,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## Sprite packs
 
-Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 107 products.
+Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 108 products.
 
 ### 6 Free RPG Maker Character Sprites: Hearthhands Sampler
 
@@ -1540,7 +1540,7 @@ Want the whole set? Skyfoundling 01 is 10 flying bird and insect sprites with gr
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One
+### Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One
 
 Store: https://csaf.itch.io/sprite-library · Our page: https://csassetfactory.com/sprite-packs/sprite-library/ · Paid
 
@@ -1662,7 +1662,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ### Brinemark: Pirate Crew, Crown Navy and Smugglers
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/brinemark-pirate-crew-navy-smugglers/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/brinemark-pirate-crew-navy-smugglers/ · Paid (the Library's store page)
 
 Thirteen top-down sea-faring characters, combat-complete: idle, walk, attack, hurt and death in four directions.
 
@@ -1670,7 +1670,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Cloud & Rail 01: The Sky
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/cloud-and-rail-01-the-sky/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/cloud-and-rail-01-the-sky/ · Paid (the Library's store page)
 
 12 fantasy airships, balloons and flying machines in four directions, each with a moving loop and its own ground shadow.
 
@@ -1678,7 +1678,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Cloud & Rail 02: The World Map
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/cloud-and-rail-02-the-world-map/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/cloud-and-rail-02-the-world-map/ · Paid (the Library's store page)
 
 24 world map vehicles for RPG Maker MZ on 48 px cells: the 12 Cloud & Rail airships and balloons and the 12 Cart & Keel boats and ships, four directions and three frames each.
 
@@ -1686,7 +1686,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Cloud & Rail 03: Mine and Rail
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/cloud-and-rail-03-mine-and-rail/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/cloud-and-rail-03-mine-and-rail/ · Paid (the Library's store page)
 
 8 rail vehicles in four directions with a moving loop: mine carts, a handcar, a steam engine and three wagons.
 
@@ -1694,7 +1694,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Draught & Saddle 01: The Team
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/draught-saddle-01-the-team/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/draught-saddle-01-the-team/ · Paid (the Library's store page)
 
 Three harnessed draught animals for Cart & Keel: two draught horses and a long-horned ox, each with idle, walk and a head-low straining pull, four directions, 200x200 and 100x100.
 
@@ -1702,7 +1702,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Draught & Saddle 02: Donkeys and Mules
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/draught-saddle-02-donkeys-and-mules/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/draught-saddle-02-donkeys-and-mules/ · Paid (the Library's store page)
 
 Four long-eared working animals for Cart & Keel: two donkeys and two mules, harnessed or under a pack saddle, each with idle, walk and a head-low straining pull, four directions, 200x200 and 100x100.
 
@@ -1710,7 +1710,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Draught & Saddle 03: Hitched
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/draught-saddle-03-hitched/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/draught-saddle-03-hitched/ · Paid (the Library's store page)
 
 Eleven Cart & Keel road vehicles hitched to their animals, wagon and team as one sprite: idle and a hauling loop in four directions, 320x320 and 160x160.
 
@@ -1718,7 +1718,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Farmstead 01 Actions - the Byre and Barn cast lies down, sleeps, grazes and runs, four directions (144x144 & 72x72)
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/farmstead-01-actions-rest-graze-and-run/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/farmstead-01-actions-rest-graze-and-run/ · Paid (the Library's store page)
 
 The Farmstead 01 livestock lie down, fall asleep, graze and run, in four directions, on pack 01's own palette and cell.
 
@@ -1726,7 +1726,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Farmstead 02 — Coop and Paddock: poultry, draught and pack stock with a GRAZE/EAT state (144x144 & 72x72)
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/farmstead-02-coop-and-paddock/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/farmstead-02-coop-and-paddock/ · Paid (the Library's store page)
 
 Poultry, draught and pack stock with a real GRAZE state, on the Farmstead palette, in four directions.
 
@@ -1734,7 +1734,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Farmstead 03: Spring Young
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/farmstead-03-spring-young/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/farmstead-03-spring-young/ · Paid (the Library's store page)
 
 The farmyard's young at true scale beside the Farmstead adults, on the Farmstead palette, in four directions.
 
@@ -1742,7 +1742,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Pixel Font Pairs Vol. 1: Kettle & Clover, Signal & Static, Brine & Chart
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/font-vol-cozy-scifi-sea-pixel-font-pairs/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/font-vol-cozy-scifi-sea-pixel-font-pairs/ · Paid (the Library's store page)
 
 Six original 1x pixel fonts in three pairs, each pair a dialogue face and a display face drawn for one kind of game, by Core Systems Asset Factory. Version 1.0.0.
 
@@ -1750,7 +1750,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Greenskin Muster — a whole goblinoid faction in one unbroken style
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/greenskin-01-the-muster/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/greenskin-01-the-muster/ · Paid (the Library's store page)
 
 A whole goblinoid warband in one unbroken style, and every species drawn at its true size beside the others.
 
@@ -1758,7 +1758,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Hearthhands 02 — Market and Craft
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/hearthhands-02-market-and-craft/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/hearthhands-02-market-and-craft/ · Paid (the Library's store page)
 
 Ten more tradesfolk from the same village, on the same palette. Idle and walk in four directions, and the job they are named for in three.
 
@@ -1766,7 +1766,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Hearthhands 03 — Watch and Ward: the town guard, watch captain, butcher, bouncer and militia with STRIKE and HURT, plus the crier, mayor, beggar, gravedigger and rat-catcher (200x200 & 100x100)
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/hearthhands-03-watch-and-ward/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/hearthhands-03-watch-and-ward/ · Paid (the Library's store page)
 
 The town guard, the watch and the rest of the town, on the same palette. The armed ones strike and flinch.
 
@@ -1774,7 +1774,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Hearthhands 04: Hearth and Kin
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/hearthhands-04-hearth-and-kin/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/hearthhands-04-hearth-and-kin/ · Paid (the Library's store page)
 
 The village at home: children, grandparents and the household. Idle and walk in four directions, and a small move each.
 
@@ -1782,7 +1782,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Hearthhands Hallowtide — the village in All Hallows' Eve costume: scarecrow, witch, sheet-ghost, pumpkin-head and more, four directions with a JOB loop (200x200 & 100x100)
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/hearthhands-hallowtide/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/hearthhands-hallowtide/ · Paid (the Library's store page)
 
 The village on All Hallows' Eve, in homemade costume. Idle and walk in four directions, and a costume move.
 
@@ -1790,7 +1790,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Hearthhands Side: Town, Keep and Road
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/hearthhands-side-town-keep-road/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/hearthhands-side-town-keep-road/ · Paid (the Library's store page)
 
 Twenty-nine medieval townsfolk drawn for a side camera. Every one idles, walks and works; four fighters attack, flinch and fall.
 
@@ -1798,7 +1798,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Kithfell Companions: 16 Animal Battlers for RPG Maker MZ
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/kithfell-companions-mz-battlers/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/kithfell-companions-mz-battlers/ · Paid (the Library's store page)
 
 The 16 Kithfell animals as RPG Maker MZ side-view party members: all 18 battle motions, ready for img/sv_actors. 16 sheets at 720×480 and 16 more at 1440×960, 800 frames per grid.
 
@@ -1806,13 +1806,13 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Mill and Dairy
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/mill-and-dairy/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/mill-and-dairy/ · Paid (the Library's store page)
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
 ### Mourncrest 05: Grave Goods — 45 graveyard object sprites, 64x64 & 128x128
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/mourncrest-05-grave-goods/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/mourncrest-05-grave-goods/ · Paid (the Library's store page)
 
 45 graveyard props on one shared scale, every pixel proven inside a 70-colour palette.
 
@@ -1820,7 +1820,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Mourncrest Portraits [128x128 + 64x64]
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/mourncrest-portraits/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/mourncrest-portraits/ · Paid (the Library's store page)
 
 44 dialogue portraits for all 22 Mourncrest characters, each drawn from the character's own sprite, on the series' 70-colour palette.
 
@@ -1828,7 +1828,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Mourncrest Reforged: The Pale Choir, Barrow Beasts and Iron Wardens
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/mourncrest-reforged-choir-beasts-wardens/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/mourncrest-reforged-choir-beasts-wardens/ · Paid (the Library's store page)
 
 Eleven top-down gothic characters, combat-complete: idle, walk, strike, hurt and death in four directions.
 
@@ -1836,15 +1836,23 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Sigilcast 01: Ember School
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/sigilcast-01-ember-school/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/sigilcast-01-ember-school/ · Paid (the Library's store page)
 
 47 fire ability and spell icons at 64 and 32 pixels, every pixel inside one 32-colour palette, with a named index.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
+### Dogtag Faces: 24 WW2 Soldier Dialogue Portraits, Allied and Axis, Five Expressions Each, With Talk Frames (128x128 and 64x64, Commercial Game Licence)
+
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/dogtag-faces/ · Paid (the Library's store page)
+
+144 Second World War dialogue portraits for RPG Maker MZ, Ren'Py, Godot, Unity, GameMaker or any engine: 24 characters in two 1944 kits, US Army and German Army, each in five expressions (neutral, determined, angry, afraid, wounded) plus a talk frame, at 128x128 and 64x64, in colour and in a...
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
 ### Fernback: 8 Dinosaurs, Top-Down in Four Directions, Each With Idle, Walk and an Eat Loop (144 px and 72 px)
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/fernback/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/fernback/ · Paid (the Library's store page)
 
 Eight dinosaurs on one warm jungle palette, top-down in four directions: idle, a 6-frame walk and one eat loop each, at 144 and 72.
 
@@ -1852,7 +1860,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Siege Train - Medieval Siege Engine and War Wagon Sprites in Four Directions: Artillery, Assault Engines and the Baggage Train
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/siege-train/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/siege-train/ · Paid (the Library's store page)
 
 6 medieval siege engines in four directions, each with a still, a rolling loop and a firing one-shot.
 
@@ -1860,7 +1868,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Home Crowd Players - Side-View Pixel Soccer, Basketball and American Football Sprites in Three Sets, With Team Colours, Officials and the Pitch, Court and Field
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/home-crowd-players/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/home-crowd-players/ · Paid (the Library's store page)
 
 Two soccer teams, a goalkeeper and a referee drawn for a side camera: run, pass, kick, slide, fall, celebrate, hurt, defeat, header, dive, catch, walk, whistle, point and card, at one scale on one ground line.
 
@@ -1868,7 +1876,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Matchday - Side-View Pixel Sports Players Volume: Volleyball, Baseball and Ice Hockey, Animated With Team Colours, Officials, Courts and a Row-by-Row Reference Sheet
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/matchday/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/matchday/ · Paid (the Library's store page)
 
 Two volleyball teams and a referee drawn for a side camera: run, spike, block, bump, celebrate, hurt, defeat, set and dig, at one scale on one ground line.
 
@@ -1876,7 +1884,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Tamewild - Monster-Taming Creatures With Overworld Walkers: 45 Original Creatures in 15 Evolution Lines, Four-Direction Walk and Idle, Matched Battle Front and Back, Party Icons
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/tamewild/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/tamewild/ · Paid (the Library's store page)
 
 Fifteen original monster-taming creatures in five three-stage evolution lines from the meadow and the wood: a four-direction overworld walk for followers and wild encounters, a matched battle FRONT and BACK, and a party icon.
 
@@ -1884,7 +1892,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Sparkfall 01 - Status Auras: 48 looping pixel buff, debuff and status effects, drop-in for RPG Maker MZ state overlays, Godot 4 and GameMaker
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/sparkfall-01-status-auras/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/sparkfall-01-status-auras/ · Paid (the Library's store page)
 
 48 looping pixel-art status effects (25 ailments and 23 buffs) for 2D games, at 96x96 and 48x48, on transparent ground. Each is an 8-frame loop at 7.5 frames per second.
 
@@ -1892,7 +1900,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Sparkfall 02 - Game Feel VFX: 60 pixel pickups, coin bursts, sparkles, dust puffs, dash trails, hit flashes, level-ups and spawn poofs, with Godot 4 scenes
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/sparkfall-02-game-feel/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/sparkfall-02-game-feel/ · Paid (the Library's store page)
 
 60 pixel-art game-feel effects for 2D games, at 64x64 and 32x32 on a transparent ground: movement dust and trails, hits and impacts, pickups, pop-up marks and level-ups, and ambient environment loops.
 
@@ -1900,7 +1908,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Wildmark 03: The Far Kin
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-03-the-far-kin/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-03-the-far-kin/ · Paid (the Library's store page)
 
 Four adventurers of other folk. Four directions each. A standing pose and a six-frame walk cycle in every direction. Two grid sizes.
 
@@ -1908,7 +1916,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Wildmark 04: Dragonkin
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-04-dragonkin/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-04-dragonkin/ · Paid (the Library's store page)
 
 Six dragonborn adventurers. Four directions each. A standing pose and a six-frame walk cycle in every direction. Two grid sizes.
 
@@ -1916,7 +1924,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Wildmark Actions 02 — Strike, Cast, Hurt, Death for the Second Rank, in FOUR facings, plus the missing north for the first party (128x128 & 64x64)
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-actions-02/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-actions-02/ · Paid (the Library's store page)
 
 Combat states for the whole Wildmark company, in every facing. 68 new animation cycles, 388 frames per grid, at 64×64 and 128×128. It is built to drop onto sprites you already own:
 
@@ -1924,7 +1932,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Wildmark Actions 03 — Everyday Verbs: pick up, interact, knocked down and get up for the Wildmark 01 party in FOUR facings (128x128 & 64x64)
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-actions-03/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-actions-03/ · Paid (the Library's store page)
 
 Pick up, interact, knocked down and get up for the Wildmark 01 party, in all four facings. 64 new animation cycles, 384 frames per grid, at 128×128 and 64×64.
 
@@ -1932,7 +1940,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Wildmark Actions 04: Roll and Guard
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-actions-04/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-actions-04/ · Paid (the Library's store page)
 
 A dodge roll and an unarmed block for the Wildmark 01 party, in all four facings. 64 new animation cycles, 432 frames per grid, at 128×128 and 64×64.
 
@@ -1940,13 +1948,13 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Woods and Quarry
 
-Part of the Library "Sprite Library: 87 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/woods-and-quarry/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 88 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/woods-and-quarry/ · Paid (the Library's store page)
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 158 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 159 products.
 
 ### Aerostat: 244 Airship and Zeppelin Sound Effects
 
@@ -2153,6 +2161,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/devaloka-indian-myth-sound-effects · Our page: https://csassetfactory.com/sound-effects/devaloka-indian-myth-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
 Devaloka is 153 royalty free sound effects for Indian myth, from the temple to the battlefield, for Godot, Unity, GameMaker, RPG Maker and any engine.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Dockside: 139 Container Port Sound Effects
+
+Store: https://csaf.itch.io/dockside-container-port-sound-effects · Our page: https://csassetfactory.com/sound-effects/dockside-container-port-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Dockside is 139 royalty free sound effects for a container port, from the quay crane to the gate, for Godot, Unity, GameMaker, RPG Maker and any engine.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4508,7 +4524,7 @@ Want the whole set? Metamorph draws transformations for RPG Maker MZ in 40 style
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
-### MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One
+### MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One
 
 Store: https://csaf.itch.io/mz-plugin-library · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Paid · Engines: RPG Maker
 
@@ -5062,7 +5078,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ### Barrow
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/barrow/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/barrow/ · Paid (the Library's store page)
 
 For RPG Maker MZ. Version 1.0.0 · Core Systems Asset Factory · <https://csaf.itch.io>
 
@@ -5070,7 +5086,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Bivouac
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/bivouac/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/bivouac/ · Paid (the Library's store page)
 
 For RPG Maker MZ. Three plugin files, no image files, no configuration required.
 
@@ -5078,7 +5094,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Bracket
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/bracket/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/bracket/ · Paid (the Library's store page)
 
 Bracket reads the Shop Processing already in your events.
 
@@ -5086,7 +5102,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Cartouche
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/cartouche/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/cartouche/ · Paid (the Library's store page)
 
 RPG Maker MZ · five plugin files · no image assets
 
@@ -5094,7 +5110,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Creel
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/creel/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/creel/ · Paid (the Library's store page)
 
 RPG Maker MZ · seven plugin files · no image assets
 
@@ -5102,7 +5118,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Touchpaper
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/touchpaper/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/touchpaper/ · Paid (the Library's store page)
 
 The ground burns, freezes, floods and conducts, and every tile remembers.
 
@@ -5110,7 +5126,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Elytra
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/elytra/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/elytra/ · Paid (the Library's store page)
 
 RPG Maker MZ · eight plugin files · no image assets
 
@@ -5118,7 +5134,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Ephemeris
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/ephemeris/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/ephemeris/ · Paid (the Library's store page)
 
 Every month your project declares prints its own almanac leaf.
 
@@ -5126,7 +5142,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Goose — party board games on boards the plugin lays out
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/goose/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/goose/ · Paid (the Library's store page)
 
 Party board games for RPG Maker MZ, laid out and drawn by the plugin. v1.0.0.
 
@@ -5134,7 +5150,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Incantation — typing battles for RPG Maker MZ, the words taken from your own database
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/incantation/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/incantation/ · Paid (the Library's store page)
 
 Typing battles for RPG Maker MZ, the words written from your own database. v1.0.0.
 
@@ -5142,7 +5158,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Intertitle
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/intertitle/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/intertitle/ · Paid (the Library's store page)
 
 Intertitle replaces RPG Maker MZ's plain map-name strip with a composed title card, and holds the start of a boss battle for the boss's own card.
 
@@ -5150,7 +5166,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Journeywork
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/journeywork/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/journeywork/ · Paid (the Library's store page)
 
 RPG Maker MZ. Put <journeywork: smith> in an event's note.
 
@@ -5158,7 +5174,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Living Icons
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/living-icons/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/living-icons/ · Paid (the Library's store page)
 
 Living Icons makes every icon in your menus move by what it is. Blades glint, gems twinkle, potions bubble, fire flickers with embers, key items pulse.
 
@@ -5166,7 +5182,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Aloft
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/aloft/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/aloft/ · Paid (the Library's store page)
 
 Aloft turns any RPG Maker MZ map into an island in the sky. Put <aloft> in the map's note and leave the sky empty (or paint it with a region).
 
@@ -5174,7 +5190,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Ascent
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/ascent/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/ascent/ · Paid (the Library's store page)
 
 Climbing minigames for RPG Maker MZ. Your own hero climbs a sea cliff, an ice wall, a castle wall under siege, a great tree, a ship's rigging or a round tower, hold by hold, against a grip that drains while they hang.
 
@@ -5182,7 +5198,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Aside
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-aside/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-aside/ · Paid (the Library's store page)
 
 Part of Storied Systems by Core Systems Asset Factory (https://csaf.itch.io).
 
@@ -5190,7 +5206,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Askew
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/askew/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/askew/ · Paid (the Library's store page)
 
 Exit 8-style anomaly loops on maps you already made. The player walks the same corridor, room or street again and again. Each pass the map is either exactly as you built it, or one thing in it has changed.
 
@@ -5198,7 +5214,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Brawl Bonus: a smash-it bonus stage from your own picture, for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-brawl-bonus/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-brawl-bonus/ · Paid (the Library's store page)
 
 The belt brawler's bonus stage inside your game. Your party has a few seconds to smash one of your own pictures to pieces, and the picture breaks the way its material would: wood into splinters, stone into chunks, ceramic into sherds.
 
@@ -5206,7 +5222,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Brawl Ring: a survival round in a ring from your own party and troops, for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-brawl-ring/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-brawl-ring/ · Paid (the Library's store page)
 
 A survival round inside your game. Your party holds a ring drawn over your own battlebacks while the troops you name come in through the ropes from both sides, one troop after another, until the clock runs out.
 
@@ -5214,7 +5230,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Brawl Street: a side-scrolling beat 'em up from your own party and troops, for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-brawl-street/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-brawl-street/ · Paid (the Library's store page)
 
 A side-scrolling beat 'em up scene inside your game. Your party walks right along a street drawn from your own battlebacks, screen by screen, and each screen holds a wave from one of your troops.
 
@@ -5222,7 +5238,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Byplay Company
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-byplay-company/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-byplay-company/ · Paid (the Library's store page)
 
 In a stock MZ cutscene a crowd stands still while the speaker talks, and the only sign that anyone heard is a balloon icon.
 
@@ -5230,7 +5246,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Byplay Moods
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-byplay-moods/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-byplay-moods/ · Paid (the Library's store page)
 
 A walking sprite in MZ stands the same way whatever the scene is about: the grieving widow and the cheerful shopkeeper hold the same pose.
 
@@ -5238,7 +5254,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Byplay Reactions
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-byplay-reactions/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-byplay-reactions/ · Paid (the Library's store page)
 
 A walking sprite in MZ can walk and stand. It cannot nod, shrug or put its head in its hands, so a cutscene has to say it in words or with a balloon icon.
 
@@ -5246,7 +5262,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Clemency Act and Mercy
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-clemency-act/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-clemency-act/ · Paid (the Library's store page)
 
 Part 2 of Clemency, the Undertale-style battle frame, by Core Systems Asset Factory (https://csaf.itch.io). It is a layer on Clemency Box (part 1, version 1.0.0 or later), which draws the box it talks through.
 
@@ -5254,7 +5270,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Clemency Box
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-clemency-box/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-clemency-box/ · Paid (the Library's store page)
 
 Part 1 of Clemency, the Undertale-style battle frame, by Core Systems Asset Factory (https://csaf.itch.io). It works on its own.
 
@@ -5262,7 +5278,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Clemency Strike
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-clemency-strike/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-clemency-strike/ · Paid (the Library's store page)
 
 Part 3 of Clemency, the Undertale-style battle frame, by Core Systems Asset Factory (https://csaf.itch.io). It works on its own.
 
@@ -5270,7 +5286,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Delve
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-delve/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-delve/ · Paid (the Library's store page)
 
 Part of Storied Systems by Core Systems Asset Factory (https://csaf.itch.io).
 
@@ -5278,7 +5294,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Emaki
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/emaki/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/emaki/ · Paid (the Library's store page)
 
 Emaki paints what your playthrough actually did as a Japanese handscroll. Each act your game marks becomes a text sheet with the act's own words brushed on it, then a picture of it in ink and mineral colour between bands of gold cloud.
 
@@ -5286,7 +5302,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Encore
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/encore-boss-second-phases/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/encore-boss-second-phases/ · Paid (the Library's store page)
 
 Boss second phases, drawn from the boss you already have.
 
@@ -5294,7 +5310,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Foresight
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-foresight/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-foresight/ · Paid (the Library's store page)
 
 Part of Storied Systems by Core Systems Asset Factory (https://csaf.itch.io).
 
@@ -5302,7 +5318,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Fray
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/fray/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/fray/ · Paid (the Library's store page)
 
 Your party wears the fight, drawn into your own heroes' faces and side-view battlers, for RPG Maker MZ. v1.0.0.
 
@@ -5310,7 +5326,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Gargoyle
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/gargoyle/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/gargoyle/ · Paid (the Library's store page)
 
 Statues of your own monsters that move only while nobody is looking. Each time the player looks back, a statue is nearer, standing in a different pose, with a fresh crack in its stone and grit settling at its feet.
 
@@ -5318,7 +5334,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Grudge Board: the rival board of every nemesis, for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-grudge-board/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-grudge-board/ · Paid (the Library's store page)
 
 The rival board of every nemesis, for RPG Maker MZ. v1.0.0. Part 3 of the Grudge volume.
 
@@ -5326,7 +5342,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Grudge Marks: healed scars on the enemies that come back, for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-grudge-marks/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-grudge-marks/ · Paid (the Library's store page)
 
 Healed scars on the enemies that come back, for RPG Maker MZ. v1.0.0. Part 2 of the Grudge volume.
 
@@ -5334,7 +5350,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Grudge Memory: enemies that remember the party, for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-grudge-memory/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-grudge-memory/ · Paid (the Library's store page)
 
 Enemies that remember the party, for RPG Maker MZ. v1.0.0.
 
@@ -5342,7 +5358,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Hedgerow
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/hedgerow/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/hedgerow/ · Paid (the Library's store page)
 
 Hedgerow fills your maps with the animals that walk a real place.
 
@@ -5350,7 +5366,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Ident
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/ident/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/ident/ · Paid (the Library's store page)
 
 Your studio's animated ident before the title screen, set from your studio name. Forty treatments, each a worked material with its own arrival.
 
@@ -5358,7 +5374,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Inscribe
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/inscribe/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/inscribe/ · Paid (the Library's store page)
 
 Names and answers, written onto an object. The stock name screen is a grid of letters in a window.
 
@@ -5366,7 +5382,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Last Orders: Bar, a bartending minigame for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-last-orders-bar/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-last-orders-bar/ · Paid (the Library's store page)
 
 A bartending minigame for RPG Maker MZ: your player steps behind a lamp-lit bar and makes real drinks for the people of your world.
 
@@ -5374,7 +5390,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Last Orders: Counter, a coffee bar minigame for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-last-orders-counter/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-last-orders-counter/ · Paid (the Library's store page)
 
 A coffee counter minigame for RPG Maker MZ: your player works the morning rush at a copper-domed espresso machine and pours the latte art by hand.
 
@@ -5382,7 +5398,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Last Orders: Review, the critic's newspaper clipping for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-last-orders-review/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-last-orders-review/ · Paid (the Library's store page)
 
 The critic's review of the night, printed as a newspaper clipping.
 
@@ -5390,7 +5406,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Bone: your town turned to bone and ash for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-nightfold-bone/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-nightfold-bone/ · Paid (the Library's store page)
 
 Your own town buried in fallen ash, or burnt down to an ossuary of skulls and bone, and embers in its empty windows that kindle as the player comes near and follow them.
 
@@ -5398,7 +5414,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Flesh: your town grown over with living flesh for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-nightfold-flesh/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-nightfold-flesh/ · Paid (the Library's store page)
 
 Your own town with flesh creeping through it, or wholly grown over with living flesh, and eyes in its windows that open as the player comes near and follow them.
 
@@ -5406,7 +5422,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Rust: your town re-struck as its rust otherworld for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-nightfold-rust/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-nightfold-rust/ · Paid (the Library's store page)
 
 Your own town, weeping rust, or turned into its rust otherworld. Part 1 of the Nightfold volume (horror states for your own maps, from your own tileset).
 
@@ -5414,7 +5430,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Papercut
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-papercut/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-papercut/ · Paid (the Library's store page)
 
 Part of Storied Systems by Core Systems Asset Factory (https://csaf.itch.io).
 
@@ -5422,7 +5438,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Pennant
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/pennant/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/pennant/ · Paid (the Library's store page)
 
 Capture the flag inside your game.
 
@@ -5430,7 +5446,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Rally Actors
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-rally-actors/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-rally-actors/ · Paid (the Library's store page)
 
 Side-view battlers built from your walking sprites.
 
@@ -5438,7 +5454,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Rally Field
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-rally-field/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-rally-field/ · Paid (the Library's store page)
 
 Your map characters fight where they stand.
 
@@ -5446,7 +5462,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Rally Foes
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-rally-foes/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-rally-foes/ · Paid (the Library's store page)
 
 Any character sheet fights as a side-view enemy.
 
@@ -5454,7 +5470,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Rearguard Duels
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-rearguard-duels/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-rearguard-duels/ · Paid (the Library's store page)
 
 Part 3 of Rearguard by Core Systems Asset Factory (https://csaf.itch.io). An add-on for Over the Shoulder.
 
@@ -5462,7 +5478,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Rearguard Foes
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-rearguard-foes/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-rearguard-foes/ · Paid (the Library's store page)
 
 Part 2 of Rearguard by Core Systems Asset Factory (https://csaf.itch.io). An add-on for Over the Shoulder.
 
@@ -5470,7 +5486,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Rearguard Motions
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-rearguard-motions/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-rearguard-motions/ · Paid (the Library's store page)
 
 Part 1 of Rearguard by Core Systems Asset Factory (https://csaf.itch.io). An add-on for Over the Shoulder.
 
@@ -5478,7 +5494,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Rebus
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/rebus/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/rebus/ · Paid (the Library's store page)
 
 Picture word puzzles for RPG Maker MZ, built from your own database. v1.0.0.
 
@@ -5486,7 +5502,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Rummage
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/rummage/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/rummage/ · Paid (the Library's store page)
 
 A seek-and-find scene is a lovely thing to put in a game: a dragon's hoard to pick through, a merchant's cloth covered in trinkets, a crowded market where one face is the one you want.
 
@@ -5494,7 +5510,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Sandbag Cover: breakable cover for Sandbag Line
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-sandbag-cover/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-sandbag-cover/ · Paid (the Library's store page)
 
 Breakable cover for Sandbag Line, painted from your own battlebacks. RPG Maker MZ. v1.0.0.
 
@@ -5502,7 +5518,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Sandbag Line: cover shooter battles for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-sandbag-line/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-sandbag-line/ · Paid (the Library's store page)
 
 Cover shooter battles for RPG Maker MZ. v1.0.0.
 
@@ -5510,7 +5526,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Sandbag Poses: shooter poses for Sandbag Line
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-sandbag-poses/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-sandbag-poses/ · Paid (the Library's store page)
 
 Shooter poses for Sandbag Line, built from your own side-view battlers. RPG Maker MZ. v1.0.0.
 
@@ -5518,7 +5534,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Stride Gaits
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-stride-gaits/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-stride-gaits/ · Paid (the Library's store page)
 
 In MZ a character walks the same way whatever is happening to it.
 
@@ -5526,7 +5542,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Stride Idle
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-stride-idle/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-stride-idle/ · Paid (the Library's store page)
 
 In MZ a character that stands still is a frozen picture.
 
@@ -5534,7 +5550,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Stride Run
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-stride-run/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-stride-run/ · Paid (the Library's store page)
 
 When the player dashes, MZ plays the walking animation faster. Stride Run gives every character a real run cycle instead: six drawings in each of the four facings, made from that character's own walking sheet when it is first needed.
 
@@ -5542,7 +5558,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Drift: your town drifted with sand or buried in it, for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-sunscour-drift/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-sunscour-drift/ · Paid (the Library's store page)
 
 Your own town drifted with sand, or buried in it. Part 2 of the Sunscour volume (desert maps from your own tileset).
 
@@ -5550,7 +5566,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Haboob: sandstorms that roll across your map for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-sunscour-haboob/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-sunscour-haboob/ · Paid (the Library's store page)
 
 Sandstorms that roll across your own map. Part 1 of the Sunscour volume (desert maps from your own tileset).
 
@@ -5558,7 +5574,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Mirage: heat shimmer and phantom oases from your own tiles, for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-sunscour-mirage/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-sunscour-mirage/ · Paid (the Library's store page)
 
 Heat shimmer over your own map, and phantom oases built from your own tiles that vanish as the party walks up. Part 3 of the Sunscour volume (desert maps from your own tileset).
 
@@ -5566,7 +5582,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Temperament (personality quizzes for RPG Maker MZ: no right answers, the player is sorted into your own classes, heroes or houses)
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/temperament/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/temperament/ · Paid (the Library's store page)
 
 A personality quiz for your game. The player answers situational questions where no answer is right, and is sorted into one of YOUR outcomes: your classes, your actors, or houses you name.
 
@@ -5574,7 +5590,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Tension Graze: a Deltarune-style party TP gauge filled by grazing bullets, for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-tension-graze/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-tension-graze/ · Paid (the Library's store page)
 
 Version 1.0.0 · Part 2 of the Tension volume · Core Systems Asset Factory · https://csaf.itch.io
 
@@ -5582,7 +5598,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Tension Lanes: a Deltarune-style multi-member timing FIGHT for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-tension-lanes/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-tension-lanes/ · Paid (the Library's store page)
 
 Version 1.0.0 · Part 3 of the Tension volume · Core Systems Asset Factory · https://csaf.itch.io
 
@@ -5590,7 +5606,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Tension Stage: the Deltarune-style party battle layout for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-tension-stage/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-tension-stage/ · Paid (the Library's store page)
 
 Version 1.0.2 · Part 1 of the Tension volume · Core Systems Asset Factory · https://csaf.itch.io
 
@@ -5598,7 +5614,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Trailblazer Blast
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-trailblazer-blast/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-trailblazer-blast/ · Paid (the Library's store page)
 
 Bombs that open your own walls. Mark a wall or a rock and the plugin draws a crack into it, from its own pixels, so the player can spot it.
 
@@ -5606,7 +5622,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Trailblazer Reap: cut tall grass, reeds and vines from your own tileset, for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-trailblazer-reap/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-trailblazer-reap/ · Paid (the Library's store page)
 
 A swing that cuts your own map. The tall grass your Database already marks as Bush, and any bush, fern, reed, vine or bramble you mark, can be cut.
 
@@ -5614,7 +5630,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Trailblazer Vault
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-trailblazer-vault/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-trailblazer-vault/ · Paid (the Library's store page)
 
 Hops over your own map, drawn from your own tiles. Walk off a ledge and the party drops over it at once. Push against a fence, a log or a narrow stream and the party vaults it.
 
@@ -5622,7 +5638,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Vigil — Souls-like rest shrines for RPG Maker MZ: rest to heal and raise the fallen enemies again, lose what you carried where you fell, and walk back for it
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/vigil/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/vigil/ · Paid (the Library's store page)
 
 Rest at shrines to heal and bring the fallen enemies back. Spend what you carry at the altar.
 
@@ -5630,7 +5646,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Warhost March: a drawn campaign map where your armies march and every meeting opens a battle, for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-warhost-march/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-warhost-march/ · Paid (the Library's store page)
 
 A drawn campaign map for your armies. The plugin paints the land (coast, hills, woods, rivers), the roads between your strongholds, every castle, town, fort and village, and the ground each side holds, washed in its banner's colour.
 
@@ -5638,7 +5654,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Warhost Muster: a drawn war camp and order of battle for your armies, for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-warhost-muster/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-warhost-muster/ · Paid (the Library's store page)
 
 Version 1.0. The second of three parts of the Warhost Campaign volume. It works on its own: you do not need Warhost (the open-field battle) to use the camp.
 
@@ -5646,7 +5662,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Warhost Siege: storm or hold a drawn fortress with armies of drawn soldiers, for RPG Maker MZ
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-warhost-siege/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-warhost-siege/ · Paid (the Library's store page)
 
 Version 1.0. The first of three parts of the Warhost Campaign volume. It works on its own: you do not need Warhost (the open-field battle) to use it.
 
@@ -5654,7 +5670,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Patina
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/patina/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/patina/ · Paid (the Library's store page)
 
 RPG Maker MZ · five plugin files · no image assets · raw readable JavaScript
 
@@ -5662,7 +5678,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Pinfall
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/pinfall/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/pinfall/ · Paid (the Library's store page)
 
 Generated pachinko and plinko boards. The player slides a launcher along the rail, stakes gold and drops a steel ball through brass pins and jewelled bumpers into a row of prize pockets, each paying a multiple of the stake.
 
@@ -5670,7 +5686,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Rebuttal
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/rebuttal/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/rebuttal/ · Paid (the Library's store page)
 
 Class-trial debates, inside your game. The cast sits in a ring. One after another they make their statements, and every statement flies across the stage as big moving type.
 
@@ -5678,7 +5694,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Scales
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/scales/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/scales/ · Paid (the Library's store page)
 
 Weighing puzzles for your game, on a brass balance at a money-changer's counter. Two puzzles:
 
@@ -5686,7 +5702,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Song Sheets
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/song-sheets/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/song-sheets/ · Paid (the Library's store page)
 
 Every song your player collects becomes a real engraved score — and the sheet plays what it shows.
 
@@ -5694,7 +5710,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Specie
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/specie/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/specie/ · Paid (the Library's store page)
 
 RPG Maker MZ · eight plugin files · no image assets
 
@@ -5702,7 +5718,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Strata
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/strata/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/strata/ · Paid (the Library's store page)
 
 Generated excavation digs. Give the player a rock face and two tools. Every blow cuts the rock back and puts stress on the face; somewhere under it lie fossils, relics, crystals or ore.
 
@@ -5710,7 +5726,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Strew
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/strew/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/strew/ · Paid (the Library's store page)
 
 Strew dresses the maps you made by hand, from your own tileset, in one keypress. Flowers gather in drifts, one kind of flower to a drift. Bushes, rocks and stumps settle against trees, walls and water.
 
@@ -5718,7 +5734,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Tilestack
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/tilestack/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/tilestack/ · Paid (the Library's store page)
 
 Mahjong solitaire, inside your game. The player sits down at a table where a stack of carved tiles is laid out, and clears it two at a time: remove any two FREE tiles that match.
 
@@ -5726,7 +5742,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Tray
 
-Part of the Library "MZ Plugin Library: 194 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/tray/ · Paid (the Library's store page)
+Part of the Library "MZ Plugin Library: 196 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/tray/ · Paid (the Library's store page)
 
 A packing puzzle for your game, generated and drawn in inlaid wood. A shaped tray sits on the table and its pieces wait in a box beside it, turned every which way.
 
