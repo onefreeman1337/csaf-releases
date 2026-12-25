@@ -1,10 +1,11 @@
-# Galleria: Shopping Mall and Dead Mall Sound Effects: Documentation
+# Galleria: 118 Shopping Mall and Dead Mall Sound Effects: Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Galleria: Shopping Mall and Dead Mall Sound Effects  
+**Product:** Galleria: 118 Shopping Mall and Dead Mall Sound Effects  
 **Engine:** Procedural audio synthesis from Node (ZzFX-class oscillators/noise + layered DSP, deterministic, licence-clean - NO third-party samples) rendered to WAV + OGG via ffmpeg - engine-agnostic sound-effect packs. Inherits the music wing’s cannot-hear discipline and signal gates; see Wings/SoundFX/CLAUDE.md.  
+**Store page:** https://csaf.itch.io/galleria-shopping-mall-sound-effects  
 **Docs published:** 2026-12-25
 
 
