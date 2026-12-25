@@ -1,12 +1,12 @@
-# Cloudshadow — weather that throws a real shadow, for RPG Maker MZ — Documentation
+# Cloudshadow: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Cloudshadow — weather that throws a real shadow, for RPG Maker MZ  
+**Product:** Cloudshadow  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/cloudshadow  
-**Docs published:** 2026-11-05
+**Docs published:** 2026-12-25
 
 
 ---
@@ -99,11 +99,11 @@ classification layer over your art exactly like this and Cloudshadow will read i
 | Parameter | What it does |
 | --- | --- |
 | **Surface responses** | How much each kind of surface changes when it loses skylight. The defaults are the designed look; override per project. |
-| **Wind degrees** | Fix the wind direction, or leave it at −1 to let each map keep its own. |
-| **Intensity** | Scales the whole effect. Raise it for a stylised look, lower it for subtlety. |
-| **Interior mode** | `auto` opts a map out when almost none of it is open to the sky. |
+| **Wind direction** | Fix the wind direction in degrees clockwise from east, or leave it at −1 to let each map keep its own. |
+| **Shadow strength** | Scales the whole effect. Raise it for a stylised look, lower it for subtlety. |
+| **Interiors** | `Auto` opts a map out when almost none of it is open to the sky. |
 | **Sky variable** | The id of a variable you drive from your own weather system. Blank or 0 means unused. |
-| **Terrain tag for "no sky"** | Mark tiles that are under cover but are not roof tiles. |
+| **Terrain tag: under cover** | Mark tiles that are under cover but are not roof tiles. |
 
 ## Plugin commands
 
@@ -151,8 +151,9 @@ in the real engine rather than only in tests.
 `Spriteset_Map.prototype.createLowerLayer`, `Spriteset_Map.prototype.update`,
 `Spriteset_Map.prototype.destroy`.
 
-Because nothing is clobbered, Cloudshadow co-exists with other plugins that patch the same seams,
-including large suites such as VisuStella MZ Core Engine.
+Because nothing is clobbered, another plugin that patches the same seams keeps its own code
+running. Cloudshadow has not been run together with large plugin suites such as VisuStella MZ
+Core Engine.
 
 **It appends one filter** to the map's existing filter chain rather than replacing it, so overlay,
 fog and lighting plugins that add their own filters keep working. If another plugin takes the
@@ -177,4 +178,4 @@ Copyright © 2026 Core Systems Asset Factory.
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
