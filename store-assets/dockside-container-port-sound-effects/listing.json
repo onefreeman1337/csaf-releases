@@ -1,0 +1,66 @@
+{
+  "title": "Dockside: 139 Container Port Sound Effects",
+  "slug": "dockside-container-port-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/dockside-container-port-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "A container port in one palette: crane, boxes, yard, reefers, berth, ship. 139 sounds.",
+  "tags": [
+    "sound-effects",
+    "industrial",
+    "harbor",
+    "port",
+    "ship",
+    "machines",
+    "simulation",
+    "ambience",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 448,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "vehicle-industrial-machines",
+      "name": "Haulage",
+      "what": "trucks, forklifts and workshop machines",
+      "url": "https://csaf.itch.io/haulage-vehicle-motor-machine-sfx",
+      "lib": null
+    },
+    {
+      "id": "sfx-leeward-03-steam-and-iron-steamship-sound-effects",
+      "name": "Leeward 03",
+      "what": "a steamship's whistles, engine room and windlass",
+      "url": "https://csaf.itch.io/leeward-03-steamship-sound-effects",
+      "lib": null
+    }
+  ],
+  "siblingsCompared": 2,
+  "html": "<p>Dockside is 139 royalty free sound effects for a container port, from the quay crane to the gate, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required. It joins the Library below at the Library's next update.</p>\n<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one.</p>\n<p><a href=\"{{IMG:shot_2_five_moments_in_order.png}}\"><img src=\"{{IMG:shot_2_five_moments_in_order.png}}\" alt=\"Five scenes of four files each: the spreader seated, four twistlocks locked, the hoist running and a box landed on a truck under the crane; a straddle carrier driving, grabbing a box, reversing and braking in the yard; a reefer plugged in, a row humming, a fault alarm and a reefer unplugged; a tug horn, a heaving line, a hawser eye on a bollard and a fender squeezed at the berth; the gate portal, the barrier and the PA chime at the gate, every waveform drawn from the shipped files\"></a></p>\n<h3>The crane and the box</h3>\n<p>The ship to shore crane's trolley and hoist, each starting, looping and stopping, its travel bell, the spreader telescoping and seating on a box, and twistlocks locked at one, two and four corners and released. Container doors, seals, a box dragged on concrete and a stack creaking in the wind.</p>\n<p><a href=\"{{IMG:shot_3_load_by_landing.png}}\"><img src=\"{{IMG:shot_3_load_by_landing.png}}\" alt=\"A grid of an empty box and a laden box landed on the ship's deck, a truck chassis and the stack, every waveform drawn from the shipped files, with the brightness and length each one measures\"></a></p>\n<h3>The yard, the reefers and the berth</h3>\n<p>Straddle carriers and terminal tractors that set off, drive and halt, a reach stacker's boom, a reversing alarm and air brakes. Reefers plugged in and humming in three sizes, with a fault alarm. The mooring winch, hawsers on bollards, fenders, the gangway and a heaving line.</p>\n<p><a href=\"{{IMG:shot_5_start_hold_and_stop.png}}\"><img src=\"{{IMG:shot_5_start_hold_and_stop.png}}\" alt=\"Ten machines, the crane trolley, the hoist, the straddle carrier, the terminal tractor, the reefer compressor, the mooring winch, the bow thruster, the spreader, the container doors and the gate barrier, each with its states, every waveform drawn from the shipped files\"></a></p>\n<p>The freighter's horn in four signals, its bow thruster and anchor chain, the tugs, the lashing gear, the gate barrier, a PA chime and a shift siren. Plus menu beeps and five eight second place loops: the quay by day, at night, in fog and in rain, and an engine room.</p>\n<p>Three sets grow in order, ten machines have a file per state, and 15 files loop without a seam. 85 files are takes, to play at random. No voices, no announcements, no music.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. Use them in any game or video you sell. Four things you may not do:</p>\n<ul><li>resell or give away the sounds as sounds</li><li>post the files for download (audio inside your exported game is fine)</li><li>claim you made them, or register them for content ID</li><li>mint them as NFTs</li></ul>\n<p>Ask us first for a soundboard or sound browser app whose users play the sounds themselves.</p>\n<p>Synthesised in code that AI tools wrote, with no samples, recordings, generative audio or speech. This text is AI generated; AI written code drew the cover picture, its lettering and the charts.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/dockside-container-port-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 12 of the 139 sounds, the crane hoist from lift to stop among them.</p>\n<h3>Already own one of our packs?</h3>\n<p>We compared 29 pairs with <a href=\"https://csaf.itch.io/haulage-vehicle-motor-machine-sfx\">Haulage</a> (trucks, forklifts and workshop machines) and <a href=\"https://csaf.itch.io/leeward-03-steamship-sound-effects\">Leeward 03</a> (a steamship's whistles, engine room and windlass): each differs by at least 9% in brightness or 18% in length.</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_five_moments_in_order.png",
+    "shot_3_load_by_landing.png",
+    "shot_5_start_hold_and_stop.png"
+  ],
+  "builtFrom": {
+    "sounds": 139,
+    "loops": 15,
+    "demo": 12,
+    "checks": 1277,
+    "roles": 29,
+    "ladders": 3,
+    "systems": 10
+  }
+}
