@@ -1,12 +1,12 @@
-# Formulary — Generated Recipe Plates for RPG Maker MZ — Documentation
+# Formulary (generated recipe plates) — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Formulary — Generated Recipe Plates for RPG Maker MZ  
+**Product:** Formulary (generated recipe plates)  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/formulary  
-**Docs published:** 2026-11-05
+**Docs published:** 2026-12-25
 
 
 ---
@@ -214,6 +214,10 @@ Free for use in commercial and non-commercial RPG Maker MZ projects. Credit is a
 required. Do not resell or redistribute the plugin files themselves.
 
 Copyright (c) 2026 Core Systems Asset Factory.
+
+AI disclosure: an AI agent (Claude, by Anthropic) wrote all of the code in this product, including
+the 58 motifs, the nine palettes and the rules that combine them. Every plate is drawn by that code at
+run time. No sounds and no authored narrative text ship with it.
 
 ---
 
