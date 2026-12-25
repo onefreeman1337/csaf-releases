@@ -1,12 +1,12 @@
-# Hearsay: Rumour Maps of Unvisited Places for RPG Maker MZ — Documentation
+# Hearsay: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Hearsay: Rumour Maps of Unvisited Places for RPG Maker MZ  
+**Product:** Hearsay  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/hearsay  
-**Docs published:** 2026-11-05
+**Docs published:** 2026-12-25
 
 
 ---
@@ -95,8 +95,9 @@ the real engine rather than only in tests.
 
 **Three core methods are extended by saved-original prototype extension, and none is replaced:**
 `Game_System.prototype.initialize`, `Game_Player.prototype.performTransfer`,
-`Game_Map.prototype.setup`. Each saved original is actually called through. Because nothing is
-clobbered, Hearsay co-exists with other plugins that patch the same seams, including large suites.
+`Game_Map.prototype.setup`. Each saved original is actually called through, so another plugin
+that patches the same methods keeps its own code running. Hearsay has not been run together with
+the large plugin suites.
 
 Switch `Hearsay.js` off and nothing is patched at all — the other three files do not know the engine
 exists.
@@ -154,4 +155,4 @@ dialog: none ship. Stated here as well as on the store page.
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
