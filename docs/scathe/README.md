@@ -1,19 +1,19 @@
-# Scathe - Battle Damage Drawn Into Your Own Enemy Art, for RPG Maker MZ — Documentation
+# Scathe: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Scathe - Battle Damage Drawn Into Your Own Enemy Art, for RPG Maker MZ  
+**Product:** Scathe  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/scathe  
-**Docs published:** 2026-11-05
+**Docs published:** 2026-12-25
 
 
 ---
 
 # SCATHE
 
-**Battle damage you can see, drawn into your own enemy art, for RPG Maker MZ.** v1.0.0.
+**Battle damage you can see, drawn into your own enemy art, for RPG Maker MZ.** v1.0.1.
 
 Every enemy shows the damage it takes. A sword leaves a gash that bleeds, an earth spell cracks it, fire chars it, ice
 frosts it, thunder burns a fern of lightning into it, poison and darkness spread a bruise with veins. As its HP falls
@@ -39,7 +39,8 @@ That is all. Every enemy in every battle now shows its damage. If `ScatheCore.js
 with the message **Scathe needs ScatheCore.js enabled**.
 
 To try the demo art, copy the `Demo/img` folders into your project's `img` folder and give an enemy one of the
-battlers (for example `CSAF_Golem`, with `<Scathe Material: stone>` in its note).
+battlers (for example `CSAF_Golem`, with `<Scathe Material: stone>` in its note). In a side-view project, copy the
+battlers from `Demo/img/enemies` into `img/sv_enemies` as well: in side view RPG Maker reads enemy images from there.
 
 ## The kind of mark comes from the element
 
@@ -56,8 +57,12 @@ own element; a skill set to "Normal Attack" uses the attacker's first attack ele
 | anything else (Physical, Wind, Light, none) | **cut**: a gash, or a **crack** on stone, metal and shell |
 
 The size of a mark follows the damage: a hit for a third of the enemy's max HP or more draws the biggest mark. Each new
-hit lands away from the marks already on the enemy, on a part of the body thick enough to hold it. Only damage to HP
-leaves a mark (MP damage, healing and misses do not).
+hit lands away from the marks already on the enemy, on a part of the body thick enough to hold it.
+
+A mark is drawn when a skill, an attack or an item takes HP from the enemy (HP drain included). MP damage, healing,
+misses and 0 damage leave none. HP lost any other way leaves no mark either: a state's turn damage (poison set as a
+negative HP regeneration rate) and the **Change Enemy HP** event command move the HP bands but draw nothing. To mark an
+enemy from an event, use the **Mark an enemy** plugin command.
 
 ## Materials
 
@@ -66,7 +71,7 @@ leaves a mark (MP damage, healing and misses do not).
 | flesh (the default) | a gash that bleeds and runs |
 | stone | a crack with a chipped crater at the blow |
 | shell | a fracture with a chipped crater |
-| metal | a score through to bare bright metal |
+| metal | a branching crack with no crater: bright bare metal inside it on dark metal, a dark crack on bright metal |
 | slime | a dark split in the gel |
 | spirit | a violet tear |
 
@@ -109,20 +114,38 @@ A troop member number past the end of the troop does nothing.
   RPG Maker's image cache are never changed.
 - The damaged picture is redrawn only when a hit lands or the HP band changes, never every frame. A new hit is drawn on
   top of the last picture rather than redrawing every mark.
-- Pixel art keeps its pixels: art scaled up 2x, 3x or 4x is detected and the marks are drawn on the same grid.
-- Marks are never drawn outside the battler's outline, and never on a semi-transparent ground shadow painted under it.
+- Pixel art scaled up 2x, 3x or 4x is detected, and the line marks (the strokes of a cut, a crack, a lightning fern,
+  frost needles and bruise veins) are drawn on the art's own enlarged grid. The area effects (char, the frost coat, the
+  spread of a bruise, the burn where lightning struck) and the HP band wear are drawn per image pixel, so inside one
+  enlarged pixel they can show a gradient or a step.
+- Marks are never drawn outside the battler's outline. Parts of the image that are both near black (brightness under
+  20 of 255) and semi-transparent (opacity under about 90%) get no marks either: that is how a soft ground shadow
+  painted under a battler is skipped. A grey, coloured or opaque painted shadow does get marks, and a near-black,
+  semi-transparent part of the creature itself (a smoke or shadow body) gets none.
+- An enemy recoloured with the database **Hue** setting: RPG Maker applies the hue to the whole battler picture, marks
+  included, so the marks change colour with it (at hue 180 blood reads cyan, the orange edge of a char reads blue and
+  frost reads warm). Enemies left at hue 0 show the marks in their own colours.
 - Works in front view (`img/enemies`) and side view (`img/sv_enemies`).
-- An enemy that transforms starts clean with its new image. Every battle starts clean.
+- An enemy that transforms starts clean with its new image, and each form gets its own budget of images (see
+  Compatibility), so a boss with five forms shows damage on every form. An enemy that transforms into one tagged
+  `<Scathe: off>` shows that enemy's plain image. Every battle starts clean.
 - Nothing is added to save files.
 
 ## Compatibility
 
-Scathe extends `Game_Action.prototype.executeHpDamage`, `Game_Enemy.prototype.transform` and `Sprite_Enemy`'s
-`initMembers`, `update` and `destroy`, always calling the original first. It adds methods named `scathe...` and replaces
-no core method. Collapse, blink and whiten effects stay with RPG Maker or with your collapse plugin, and work on the
-damaged picture. A plugin that keeps replacing an enemy's image (animated battlers) is left alone after four images, so
-it never costs a pixel read per frame; an image that holds several animation frames in one sheet is treated as one
-battler.
+Scathe extends four core methods, `Game_Action.prototype.executeHpDamage`, `Game_Enemy.prototype.transform` and
+`Sprite_Enemy`'s `initMembers` and `update`, always calling the original first. MZ's `Sprite_Enemy` has no `destroy` of
+its own (it inherits `Sprite`'s), so Scathe defines one: it frees Scathe's copy and calls the inherited `destroy` it
+captured when it loaded. A plugin that patches `destroy` on `Sprite`, `Sprite_Battler` or `Sprite_Enemy` should
+therefore sit ABOVE Scathe in the Plugin Manager (the order of `ScatheCore.js` and `Scathe.js` between themselves
+does not matter). The methods Scathe adds are `scatheRecord`, `scatheAddHit` and `scatheMend` on `Game_Enemy`, and
+`updateScathe`, `scatheAnalyse` and `scatheBake` on `Sprite_Enemy`; it replaces no core method.
+
+RPG Maker's own collapse, blink and whiten effects run on the damaged picture. A plugin that changes the collapse
+effect has not been tested with it. A plugin that keeps replacing an enemy's image (animated battlers) is left alone
+after four images per form, so it never costs a pixel read per frame. An image that holds several animation frames in
+one sheet is treated as one battler: a mark lands inside one frame of the sheet, so it shows only while that frame
+does.
 
 ## Credits
 
@@ -130,9 +153,11 @@ Made by Core Systems Asset Factory. The code was written with AI assistance. The
 battleback were generated with AI image tools. Nothing else ships: every mark is drawn in code at run time from your
 own battler art.
 
+More packs, guides and free tools: https://csassetfactory.com/
+
 
 ---
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
