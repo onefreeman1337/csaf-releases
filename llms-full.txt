@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1217 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1219 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-25T19:25:58.840Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-25T23:17:22.995Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -288,14 +288,6 @@ Verdant 33 is a 527 tile 16x16 fungal cavern tileset for RPG Maker MZ, Tiled and
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Verdant 34: Neon District Street Tileset [16x16]
-
-Store: https://csaf.itch.io/verdant-34-neon-district · Our page: https://csassetfactory.com/tilesets/verdant-34-neon-district/ · Paid · Engines: RPG Maker, Tiled, Godot
-
-Verdant 34 is a 365 tile 16x16 night street tileset for RPG Maker MZ, Tiled and Godot 4: wet asphalt, a kerbed sidewalk, neon signs and puddles. Want the whole set?
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Verdant 35 — Festival Fair Tileset for RPG Maker MZ, Tiled & Godot: Tents, Stalls, Carousel, Stage & Bunting [16x16]
 
 Store: https://csaf.itch.io/verdant-35-festival-fair · Our page: https://csassetfactory.com/tilesets/verdant-35-festival-fair/ · Paid · Engines: RPG Maker, Tiled, Godot
@@ -365,14 +357,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/verdant-46-orc-warband · Our page: https://csassetfactory.com/tilesets/verdant-46-orc-warband/ · Paid · Engines: RPG Maker, Tiled, Godot
 
 An orc war camp, complete enough to build a level from, in the Verdant series' 16x16 pixel-art look: 509 tiles, 35 objects and a finished 40x26 sample map.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Verdant 48: Digital World Cyberspace Tileset [16x16]
-
-Store: https://csaf.itch.io/verdant-48-digital-world · Our page: https://csassetfactory.com/tilesets/verdant-48-digital-world/ · Paid · Engines: RPG Maker, Tiled, Godot
-
-Want the whole set? Verdant 48 is a 389 tile 16x16 cyberspace tileset for RPG Maker MZ, Tiled and Godot 4.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1085,6 +1069,22 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-53-works/ · Paid (the Library's store page)
 
 2,490 tiles at 16x16, in one palette of 74 colours, locked. 242 animations, 8 frames each.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
+### Verdant 48 — Digital World
+
+Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-48-digital-world/ · Paid (the Library's store page)
+
+389 tiles at 16x16, in one palette of 62 colours, locked.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
+### Verdant — neon district
+
+Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-34-neon-district/ · Paid (the Library's store page)
+
+365 tiles at 16x16, in one palette of 70 colours, locked. 235 of them (64%) are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
@@ -1954,7 +1954,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 159 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 161 products.
 
 ### Aerostat: 244 Airship and Zeppelin Sound Effects
 
@@ -2009,14 +2009,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/black-bell-plague-town-sound-effects · Our page: https://csassetfactory.com/sound-effects/black-bell-plague-town-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
 Want the whole set? Black Bell is 138 royalty free plague town sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 15 seamless loops.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Blip 00: Free Dialogue Voices Sampler
-
-Store: https://csaf.itch.io/blip-00-free-dialogue-voices-sampler · Our page: https://csassetfactory.com/sound-effects/blip-00-free-dialogue-voices-sampler/ · Free · pay what you want
-
-From the same studio: the Sound Library holds the CSAF sound effects packs on one page, plus every new one. Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2284,11 +2276,35 @@ Want the whole set? Forecourt is 138 royalty free gas station and car wash sound
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Free Casino Sound Effects: 46 Sounds (Reelhouse 00)
+
+Store: https://csaf.itch.io/reelhouse-00-free-casino-sound-effects-sampler · Our page: https://csassetfactory.com/sound-effects/reelhouse-00-free-casino-sound-effects-sampler/ · Free · pay what you want
+
+Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Free Dialogue Voice Blips for Text Boxes (Blip 00)
+
+Store: https://csaf.itch.io/blip-00-free-dialogue-voices-sampler · Our page: https://csassetfactory.com/sound-effects/blip-00-free-dialogue-voices-sampler/ · Free · pay what you want
+
+From the same studio: the Sound Library holds the CSAF sound effects packs on one page, plus every new one. Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Free Monster Sound Effects: 44 Creature and Dinosaur Sounds
 
 Store: https://csaf.itch.io/free-monster-sound-effects-sampler · Our page: https://csassetfactory.com/sound-effects/free-monster-sound-effects-sampler/ · Free · pay what you want
 
 Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Free Racing Sound Effects: 86 Kart, Car, Boat and Bike SFX
+
+Store: https://csaf.itch.io/free-racing-sound-effects-sampler · Our page: https://csassetfactory.com/sound-effects/free-racing-sound-effects-sampler/ · Free · pay what you want · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+From the same studio: the Sound Library holds the CSAF sound effects packs on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2313,6 +2329,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/front-office-management-sim-sound-effects · Our page: https://csassetfactory.com/sound-effects/front-office-management-sim-sound-effects/ · Paid
 
 Front Office is 357 royalty free sound effects in 3 kits for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Galleria: 118 Shopping Mall and Dead Mall Sound Effects
+
+Store: https://csaf.itch.io/galleria-shopping-mall-sound-effects · Our page: https://csassetfactory.com/sound-effects/galleria-shopping-mall-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Galleria is 118 royalty free sound effects for a shopping mall, open and closed for good, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2665,14 +2689,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/red-dust-mars-colony-and-surface-sound-effects · Our page: https://csassetfactory.com/sound-effects/red-dust-mars-colony-and-surface-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
 Want the whole set? Red Dust is 103 royalty free Mars colony sound effects in 147 files for Godot, Unity, GameMaker, RPG Maker and any engine, with 31 loops.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Reelhouse 00: 46 Free Casino Sound Effects
-
-Store: https://csaf.itch.io/reelhouse-00-free-casino-sound-effects-sampler · Our page: https://csassetfactory.com/sound-effects/reelhouse-00-free-casino-sound-effects-sampler/ · Free · pay what you want
-
-Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3336,6 +3352,14 @@ Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Free Game Music: 68 Tracks, 34 Albums (Overture Sampler)
+
+Store: https://csaf.itch.io/free-game-music-sampler · Our page: https://csassetfactory.com/game-music/free-game-music-sampler/ · Free · pay what you want
+
+Overture is a free game music sampler: 68 tracks, two from each of 34 of our game music albums, as OGG Vorbis (44.1 kHz stereo) with loop points in the file, plus the editable MIDI source of every track.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Gaslight and Crimson: 132 Gothic Game Music Tracks
 
 Store: https://csaf.itch.io/gaslight-and-crimson · Our page: https://csassetfactory.com/game-music/gaslight-and-crimson/ · Paid
@@ -3501,14 +3525,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/oathfield · Our page: https://csassetfactory.com/game-music/oathfield/ · Paid
 
 Want the whole set? Oathfield is 44 royalty free music tracks for a medieval fantasy war in an RPG or strategy game made in Godot, Unity, GameMaker or RPG Maker.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Overture: 68 Free Game Music Tracks from 34 Albums
-
-Store: https://csaf.itch.io/free-game-music-sampler · Our page: https://csassetfactory.com/game-music/free-game-music-sampler/ · Free · pay what you want
-
-Overture is a free game music sampler: 68 tracks, two from each of 34 of our game music albums, as OGG Vorbis (44.1 kHz stereo) with loop points in the file, plus the editable MIDI source of every track.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -8132,6 +8148,14 @@ Four fantasy shopkeepers, voiced for your whole shop screen 120 spoken lines by 
 
 AI disclosure: AI Assisted, Code, Graphics, Sounds, Text
 
+### Free Game Voice Lines: 100 AI Voices (Voices 00)
+
+Store: https://csaf.itch.io/voices-00-free-voice-line-sampler · Our page: https://csassetfactory.com/voice-packs/voices-00-free-voice-line-sampler/ · Free · pay what you want
+
+100 free voice lines from every Core Systems voice pack 100 spoken lines by twenty five invented characters, ten from each of our ten voice packs, free to use in your games: a fighting game announcer, a fantasy hero party, two villains, shopkeepers, villagers, a fantasy system voice, a storybook...
+
+AI disclosure: AI Assisted, Code, Graphics, Sounds, Text
+
 ### GM Screen 01: Dungeon Narrator Voice Pack
 
 Store: https://csaf.itch.io/gm-screen-01-dungeon-narrator-voice-pack · Our page: https://csassetfactory.com/voice-packs/gm-screen-01-dungeon-narrator-voice-pack/ · Paid · free browser demo on the page
@@ -8225,14 +8249,6 @@ AI disclosure: AI Assisted, Code, Graphics, Sounds, Text
 Store: https://csaf.itch.io/tally-01-numbers-and-letters-voice-pack · Our page: https://csassetfactory.com/voice-packs/tally-01-numbers-and-letters-voice-pack/ · Paid · free browser demo on the page
 
 Every number from zero to one hundred, the alphabet and the words a learning game needs, in one voice 269 spoken lines by one invented announcer on one built in voice, in eleven word sets: every number to one hundred, round numbers, ordinals, the alphabet, colors, shapes, the calendar, maths...
-
-AI disclosure: AI Assisted, Code, Graphics, Sounds, Text
-
-### Voices 00: Free AI Voice Line Sampler (100 Lines, 25 Characters)
-
-Store: https://csaf.itch.io/voices-00-free-voice-line-sampler · Our page: https://csassetfactory.com/voice-packs/voices-00-free-voice-line-sampler/ · Free · pay what you want
-
-100 free voice lines from every Core Systems voice pack 100 spoken lines by twenty five invented characters, ten from each of our ten voice packs, free to use in your games: a fighting game announcer, a fantasy hero party, two villains, shopkeepers, villagers, a fantasy system voice, a storybook...
 
 AI disclosure: AI Assisted, Code, Graphics, Sounds, Text
 
@@ -9376,11 +9392,11 @@ Free Low Poly Characters is 14 free rigged and animated PS1 style low poly chara
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Free Low Poly Weapons: 40 PSX Melee, Guns and Magic
+### Free Low Poly Weapons: 44 PSX Melee, Guns and Magic
 
 Store: https://csaf.itch.io/free-low-poly-weapons · Our page: https://csassetfactory.com/3d-models/free-low-poly-weapons/ · Free · pay what you want · Engines: Blender
 
-Free Low Poly Weapons is 40 free PS1 style low poly weapons for Godot 4, Unity and Unreal, four from each of our ten PSX weapon packs.
+Free Low Poly Weapons is 44 free PS1 style low poly weapons for Godot 4, Unity and Unreal, four from each of our eleven PSX weapon packs.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -9616,7 +9632,7 @@ Want the whole set? PSX Casino is 42 rigged low poly characters for Godot 4, Uni
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Character Library: 44 Low Poly Packs + Every New One
+### PSX Character Library: 45 Low Poly Packs + Every New One
 
 Store: https://csaf.itch.io/psx-character-library · Our page: https://csassetfactory.com/3d-models/psx-character-library/ · Paid · Engines: Blender
 
@@ -9624,11 +9640,11 @@ Every new pack is added here on its launch day, free for everyone who owns the L
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Characters Sampler: 44 Free 3D Low Poly Characters
+### PSX Characters Sampler: 45 Free 3D Low Poly Characters
 
 Store: https://csaf.itch.io/psx-characters-sampler · Our page: https://csassetfactory.com/3d-models/psx-characters-sampler/ · Free · pay what you want · Engines: Blender
 
-44 free low poly characters in the PS1 style, rigged and animated, one from every pack in the PSX Character Library. Want them all? Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
+45 free low poly characters in the PS1 style, rigged and animated, one from every pack in the PSX Character Library. Want them all? Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -9770,7 +9786,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ### Grimsnout: 14 Animated PSX Orcs, Goblins and Brutes
 
-Part of the Library "PSX Character Library: 44 Low Poly Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-character-library · Library page here: https://csassetfactory.com/3d-models/psx-character-library/ · Our page: https://csassetfactory.com/3d-models/grimsnout-psx-orcs-goblins/ · Paid (the Library's store page)
+Part of the Library "PSX Character Library: 45 Low Poly Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-character-library · Library page here: https://csassetfactory.com/3d-models/psx-character-library/ · Our page: https://csassetfactory.com/3d-models/grimsnout-psx-orcs-goblins/ · Paid (the Library's store page)
 
 Core Systems Asset Factory - low-poly PlayStation-era 3D character pack.
 
@@ -9786,7 +9802,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Outpost: 14 Animated PSX Sci-Fi Marines and Crew
 
-Part of the Library "PSX Character Library: 44 Low Poly Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-character-library · Library page here: https://csassetfactory.com/3d-models/psx-character-library/ · Our page: https://csassetfactory.com/3d-models/outpost-psx-sci-fi-marines/ · Paid (the Library's store page)
+Part of the Library "PSX Character Library: 45 Low Poly Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-character-library · Library page here: https://csassetfactory.com/3d-models/psx-character-library/ · Our page: https://csassetfactory.com/3d-models/outpost-psx-sci-fi-marines/ · Paid (the Library's store page)
 
 Core Systems Asset Factory - low-poly PlayStation-era 3D character pack.
 

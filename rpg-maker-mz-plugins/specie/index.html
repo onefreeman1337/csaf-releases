@@ -52,7 +52,7 @@
 <h3>Compatibility</h3>
 <p><strong>Tested against a stock RPG Maker MZ project.</strong> Seven of the eight files touch <strong>no core RPG Maker method at all</strong> — they are pure corpora and geometry. The eighth, <code>SpecieScene.js</code>, extends exactly one:</p>
 <ul><li><code>Scene_Map.prototype.updateScene</code> — by <strong>saved-original prototype extension, calling through in every case</strong>, only to watch for the optional open key.</li></ul>
-<p>Nothing is replaced and nothing is clobbered, so Specie co-exists with other plugins that patch the same seam, including large suites.</p>
+<p>Nothing is replaced and nothing is clobbered, so another plugin that patches the same seam keeps its own code running. Specie has not been run together with the large plugin suites.</p>
 <p><strong>It never writes your gold.</strong> It calls <code>$gameParty.gold()</code> and draws what that number is made of. Breaking a total into pieces is a display step: value is conserved exactly, and the remainder below the smallest coin is shown rather than hidden.</p>
 <p><strong>Saved data</strong> is two settings — a realm override and the debased flag — in a plain slot on <code>$gameSystem</code>, created the first time you open the purse. A save made before you installed Specie loads without migration. Nothing is stored per coin: a piece's identity is its realm, denomination and position in the purse, so the same purse always looks the same and spending money removes coins rather than reshuffling the drawer.</p>
 <h3>Notes</h3>

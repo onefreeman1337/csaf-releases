@@ -42,7 +42,7 @@
 <pre><code>Game_System.prototype.initialize        (original saved and called)
 DataManager.makeSaveContents            (save hook)
 DataManager.extractSaveContents         (load hook)</code></pre>
-<p><strong>Nothing is clobbered.</strong> No core method is overwritten outright, so Wanted Posters co-exists with other plugins that patch the same seams — including large suites such as VisuStella MZ Core Engine. If another plugin also extends <code>Game_System.prototype.initialize</code>, both run.</p>
+<p><strong>Nothing is clobbered.</strong> No core method is overwritten outright, so another plugin that patches the same seams keeps its own code running. Wanted Posters has not been run together with large plugin suites such as VisuStella MZ Core Engine. If another plugin also extends <code>Game_System.prototype.initialize</code>, both run.</p>
 <p>The runtime state is stored on a <strong>non-enumerable</strong> property, so <code>JsonEx</code> cannot double-write it into your save file.</p>
 <h3>Quick start</h3>
 <p>Post a bounty from an event with a Plugin Command:</p>

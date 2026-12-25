@@ -42,7 +42,7 @@
 <pre><code>Scene_Boot.prototype.start          parse notetags once, after the database has loaded
 Game_System.prototype.initialize    create the discovery record
 Game_Troop.prototype.setup          only when &quot;Discover On Encounter&quot; is ON</code></pre>
-<p>Because nothing is clobbered, Lineage co-exists with other plugins that patch the same seams — including large suites. <strong>It adds no battle logic, no menu replacement and no map behaviour</strong>, so there is very little of anyone else's surface for it to collide with.</p>
+<p>Because nothing is clobbered, another plugin that patches the same seams keeps its own code running. Lineage has not been run together with the large plugin suites. <strong>It adds no battle logic, no menu replacement and no map behaviour</strong>, so there is very little of anyone else's surface for it to collide with.</p>
 <p><strong>It does NOT provide an evolution mechanic.</strong> It does not decide when a creature evolves, change stats, or touch your battle system. If you already have evolution logic — your own, or another plugin's — Lineage is the display layer over it. That is deliberate: it means Lineage sits happily beside a monster-catching suite, a breeding plugin, or nothing at all.</p>
 <h3>Install</h3>
 <ol><li>Copy the three files from <code>js/plugins/</code> into your project's <code>js/plugins/</code> folder.</li><li>Open the Plugin Manager and add all three, in the order above.</li><li>Tag some enemies (below).</li><li>Call the <strong>Open Atlas</strong> plugin command from an event.</li></ol>

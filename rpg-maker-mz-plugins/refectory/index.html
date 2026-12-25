@@ -63,7 +63,7 @@ CSAF.Refectory.read(spec);      // the dish profile, for your own UI</code></pre
 <p>Tested against RPG Maker MZ with the stock scripts unmodified, <strong>verified by running the plugin in the real engine</strong>, not only in tests.</p>
 <p>Refectory adds two scenes and extends <strong>five</strong> core methods, every one of them by saving the original and calling through to it:</p>
 <ul><li><code>Game_System.prototype.initialize</code></li><li><code>Scene_Boot.prototype.start</code></li><li><code>Scene_Item.prototype.useItem</code></li><li><code>Game_Party.prototype.gainItem</code></li><li><code>Scene_Map.prototype.update</code></li></ul>
-<p><strong>It replaces nothing.</strong> Because nothing is clobbered, Refectory co-exists with other plugins that patch the same seams, including large suites such as VisuStella MZ.</p>
+<p><strong>It replaces nothing.</strong> Because nothing is clobbered, another plugin that patches the same seams keeps its own code running. Refectory has not been run together with large plugin suites such as VisuStella MZ.</p>
 <p>Saves are versioned and forward-compatible: a save made before Refectory was added loads normally, and a save made with Refectory loads in a project where it has been switched off.</p>
 <h3>Fonts and licences</h3>
 <p>Both typefaces ship under the <strong>SIL Open Font Licence 1.1</strong>, which permits redistribution inside a game:</p>
