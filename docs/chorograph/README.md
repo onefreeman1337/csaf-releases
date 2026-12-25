@@ -1,12 +1,12 @@
-# Chorograph: Inked Exploration Map for RPG Maker MZ — Documentation
+# Chorograph — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Chorograph: Inked Exploration Map for RPG Maker MZ  
+**Product:** Chorograph  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/chorograph  
-**Docs published:** 2026-11-29
+**Docs published:** 2026-12-25
 
 
 ---
@@ -14,7 +14,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 # Chorograph — the explored world, redrawn as an inked survey map
 
 **For RPG Maker MZ.** As the party walks, Chorograph remembers the ground they have seen. Open the
-survey and it is redrawn as a hand-inked land document on aged paper — relief, woodland, marsh,
+survey and it is redrawn as an inked land document on aged paper — relief, woodland, marsh,
 coastline, settlements, roads, rivers, borders, a compass rose and a lettered cartouche — composed
 from the tiles they actually revealed, with everything they have not found left as bare parchment.
 
@@ -179,7 +179,7 @@ for your own projects. **Do not resell or redistribute the plugin itself.** Full
 
 **Core Systems Asset Factory** · <https://csaf.itch.io>
 
-*Made with AI assistance: code yes, graphics yes, sounds no, text and dialog no.*
+*AI disclosure: an AI agent (Claude, by Anthropic) wrote all of the code, including the generator, its marks and its rules. Code yes, graphics yes (every mark is drawn by that code at run time), sounds no, text and dialog no.*
 
 
 ---
