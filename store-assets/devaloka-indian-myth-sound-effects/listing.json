@@ -1,0 +1,87 @@
+{
+  "title": "Devaloka: 153 Indian Myth Sound Effects",
+  "slug": "devaloka-indian-myth-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/devaloka-indian-myth-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "Indian myth in one palette: temple, festival, epic war, divine weapons, court. 153 sounds.",
+  "tags": [
+    "sound-effects",
+    "indian",
+    "mythology",
+    "fantasy",
+    "rpg",
+    "temple",
+    "battle",
+    "festival",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 445,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "sfx-thousand-nights-arabian-nights-sound-effects",
+      "name": "Thousand Nights",
+      "what": "a palace, a bazaar and a caravan",
+      "url": "https://csaf.itch.io/thousand-nights-arabian-nights-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-vol-hellas-greek-myth-sound-effects-in-three-packs-the-gods-the-heroes-the-labyrinth-and-its-monsters",
+      "name": "Hellas's Heroes",
+      "what": "chariots, bows and the arena",
+      "url": "https://csaf.itch.io/hellas-greek-myth-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-vol-hellas-greek-myth-sound-effects-in-three-packs-the-gods-the-heroes-the-labyrinth-and-its-monsters",
+      "name": "Hellas's Gods",
+      "what": "temples, offerings and divine strikes",
+      "url": "https://csaf.itch.io/hellas-greek-myth-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "jianghu-wuxia-xianxia-sfx",
+      "name": "Jianghu",
+      "what": "wuxia casts, strikes and wards",
+      "url": "https://csaf.itch.io/jianghu-wuxia-xianxia-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-duat-ancient-egypt-suite",
+      "name": "Duat",
+      "what": "an ancient Egypt temple and tomb",
+      "url": "https://csaf.itch.io/duat-ancient-egypt-sound-effects",
+      "lib": null
+    }
+  ],
+  "siblingsCompared": 5,
+  "html": "<p>Devaloka is 153 royalty free sound effects for Indian myth, from the temple to the battlefield, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required. It is not in the Library until the Library's next update.</p>\n<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one.</p>\n<p><a href=\"{{IMG:shot_2_five_moments_in_order.png}}\"><img src=\"{{IMG:shot_2_five_moments_in_order.png}}\" alt=\"Five scenes of four files each: the great bell, camphor, ghee and the fire offering at the shrine, a sparkler, firecrackers, a rocket and the temple chariot in the street, war conchs, a racing chariot, a volley and an elephant charge on the field, two divine weapons and a flying chariot in the air, and the court announced, danced, opened and paid, every waveform drawn from the shipped files\"></a></p>\n<h3>The temple and the festival</h3>\n<p>A temple hand bell rung one to three times, the great bell, a conch call, camphor, lamps and incense lit, a coconut broken, and a fire offering that catches, burns and dies down. Firecrackers, rockets, sparklers, colour powder and the great temple chariot.</p>\n<p><a href=\"{{IMG:shot_3_weapon_by_target.png}}\"><img src=\"{{IMG:shot_3_weapon_by_target.png}}\" alt=\"A grid of an arrow, a mace and a spinning discus against a bronze shield, a chariot side and packed earth, every waveform drawn from the shipped files, with the brightness and length each one measures\"></a></p>\n<h3>The epic war and divine weapons</h3>\n<p>War conchs blown by one to three warriors, a war chariot that sets off, races and is reined in, longbows and volleys, maces, a discus thrown and caught, a war elephant. Divine weapons of fire, water, wind and serpent, invoked and released, and a flying chariot.</p>\n<p><a href=\"{{IMG:shot_5_start_hold_and_stop.png}}\"><img src=\"{{IMG:shot_5_start_hold_and_stop.png}}\" alt=\"Five systems, the fire offering, the temple chariot, the war chariot, the flying chariot and the carved shutters, each with its states, every waveform drawn from the shipped files\"></a></p>\n<p>The palace court: kettle drums, carved shutters, anklet bells, a jewel casket and the treasury's gold, elephant bells, a palanquin and palm leaf pages. Plus menu cues on a plucked string and four eight second place loops.</p>\n<p>Four sets grow in order, five systems have a file per state, and 9 files loop without a seam. 97 files are takes, to play at random. No voices, no chanting, no music.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. Use them in any game or video you sell. Four things you may not do:</p>\n<ul><li>resell or give away the sounds as sounds</li><li>post the files for download (audio inside your exported game is fine)</li><li>claim you made them, or register them for content ID</li><li>mint them as NFTs</li></ul>\n<p>Ask us first for a soundboard or sound browser app whose users play the sounds themselves.</p>\n<p>Synthesised in code that AI tools wrote, with no samples, recordings, generative audio or speech. This text and the picture on the cover are AI generated; AI written code drew the lettering and the charts.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/devaloka-indian-myth-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 14 of the 153 sounds, the fire offering among them.</p>\n<h3>Already own one of our packs?</h3>\n<p>We compared 72 pairs with <a href=\"https://csaf.itch.io/thousand-nights-arabian-nights-sound-effects\">Thousand Nights</a> (a palace, a bazaar and a caravan), <a href=\"https://csaf.itch.io/hellas-greek-myth-sound-effects\">Hellas's Heroes</a> (chariots, bows and the arena), <a href=\"https://csaf.itch.io/hellas-greek-myth-sound-effects\">Hellas's Gods</a> (temples, offerings and divine strikes), <a href=\"https://csaf.itch.io/jianghu-wuxia-xianxia-sound-effects\">Jianghu</a> (wuxia casts, strikes and wards) and <a href=\"https://csaf.itch.io/duat-ancient-egypt-sound-effects\">Duat</a> (an ancient Egypt temple and tomb): each differs by at least 9% in brightness or 18% in length.</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_five_moments_in_order.png",
+    "shot_3_weapon_by_target.png",
+    "shot_5_start_hold_and_stop.png"
+  ],
+  "builtFrom": {
+    "sounds": 153,
+    "loops": 9,
+    "demo": 14,
+    "checks": 1397,
+    "roles": 72,
+    "ladders": 4,
+    "systems": 5
+  }
+}
