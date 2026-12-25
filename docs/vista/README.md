@@ -1,19 +1,19 @@
-# Vista: Generated Battle Backgrounds for RPG Maker MZ — Documentation
+# Vista — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Vista: Generated Battle Backgrounds for RPG Maker MZ  
+**Product:** Vista  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/vista  
-**Docs published:** 2026-11-05
+**Docs published:** 2026-12-25
 
 
 ---
 
 # Vista — Procedural Illustrated Battle Arenas
 
-**for RPG Maker MZ · version 1.0.1**
+**for RPG Maker MZ · version 1.0.2**
 Core Systems Asset Factory
 
 ---
@@ -237,8 +237,9 @@ See `LICENSE.txt`. Short version: use it in unlimited games, commercial or
 free, keep 100% of your revenue, modify it freely for your own projects. Do not
 resell or republish the plugin itself.
 
-**AI disclosure.** The code and the generated graphics in this product were
-produced with AI assistance. Sound: none. Text and dialogue: none.
+**AI disclosure.** An AI agent (Claude, by Anthropic) wrote all of the code in this product,
+including the 44 motifs, the palettes and the rules that compose every arena; every graphic is
+drawn by that code at run time. Sound: none. Text and dialogue: none.
 
 ---
 
