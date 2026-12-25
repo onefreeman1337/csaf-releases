@@ -6,7 +6,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 **Product:** Refectory  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/refectory  
-**Docs published:** 2026-11-05
+**Docs published:** 2026-12-25
 
 
 ---
@@ -18,7 +18,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
   │              ──────────  ◆  ──────────        │
   │             The finished dish, plated.        │
   │                                               │
-  │              RPG MAKER MZ PLUGIN · v1.0.0     │
+  │              RPG MAKER MZ PLUGIN · v1.0.1     │
   │                                               │
   └───────────────────────────────────────────────┘
 ```
@@ -27,7 +27,7 @@ Whatever your cooking or crafting system makes, **Refectory plates it.** It read
 ingredients that actually went into a dish and draws the meal your players see: a service
 vessel chosen from the kind of dish and how grand it is, a principal component built from
 those ingredients, a sauce that behaves like a sauce, garnish placed by rules, steam if it
-is hot, and a hand-set menu card naming the dish and listing what went in.
+is hot, and a typeset menu card naming the dish and listing what went in.
 
 Change the ingredients and the picture changes. **Nothing here is an image file.** Every
 plate is drawn in code at run time, so a dish you invent tomorrow is drawn tomorrow without
@@ -209,8 +209,8 @@ community tab get answered.
 
 ---
 
-*Refectory · Core Systems Asset Factory · v1.0.0*
-*Built with AI assistance: code yes, graphics yes, sounds no, text and dialog no.*
+*Refectory · Core Systems Asset Factory · v1.0.1*
+*AI disclosure: an AI agent (Claude, by Anthropic) wrote all of the code, including the drawing code for every vessel, dish and garnish. Code yes, graphics yes, sounds no, text and dialog no.*
 
 
 ---
