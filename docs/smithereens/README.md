@@ -1,11 +1,12 @@
-# Smithereens — every pot, crate, rock and bush breaks the way its material would — Documentation
+# Smithereens — every pot, crate, rock and bush breaks the way its material would: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
 **Product:** Smithereens — every pot, crate, rock and bush breaks the way its material would  
 **Engine:** RPG Maker MZ  
-**Docs published:** 2026-09-19
+**Store page:** https://csaf.itch.io/smithereens  
+**Docs published:** 2026-12-25
 
 
 ---
@@ -133,7 +134,7 @@ plugin detects the hit, and you pass it on:
 - **From a script call** or another plugin:
 
   ```
-  CSAF.Smithereens.smash(eventId, { dirX: 1, dirY: 0 });   // returns 'struck', 'broke' or ''
+  CSAF.Smithereens.smash(eventId, { dirX: 1, dirY: 0 });   // returns 'struck', 'broke', 'queued' or ''
   CSAF.Smithereens.smash(eventId, { force: true });         // break a node at once
   CSAF.Smithereens.hitsLeft(eventId);                       // hits left before it breaks
   ```
@@ -157,7 +158,7 @@ This order reads sensibly in the list and **nothing depends on it**. Every file 
 
 **Core methods extended — 4 by saved-original prototype extension, *none replaced*:** `Spriteset_Map.prototype.createLowerLayer`, `Spriteset_Map.prototype.update`, `Sprite_Character.prototype.updatePosition`, `Game_Map.prototype.setup`.
 
-Because nothing is clobbered, Smithereens — every pot, crate, rock and bush breaks the way its material would co-exists with other plugins that patch the same seams, including large suites.
+Because nothing is clobbered, another plugin that patches the same seams keeps its own code running. Smithereens has not been run together with the large plugin suites.
 
 - **MOG_CharShatterEffect** and other shatter plugins: no shared code. Smithereens only acts on events with a
   `<smash>` tag, so both can run in one project.
@@ -168,9 +169,13 @@ Because nothing is clobbered, Smithereens — every pot, crate, rock and bush br
 ## Performance
 
 Fragments come from a fixed pool made once per map, and every break is baked into one shared texture, so the scene does
-not grow and the per-frame update allocates nothing. Measured in RPG Maker MZ with the engine stepped frame by frame
+not grow and the per-frame update allocates nothing. Each breakable graphic on a map is read once while the map
+settles, one per frame, so the first strike on an object never waits for its artwork. At most **one** object is cut
+in any one frame: if more are
+hit in the same frame (a bomb in a room full of pots), the rest wait their turn, still showing whole, and break over
+the next few frames in the order they were hit, which reads as a chain reaction. `smash` returns `'queued'` for those. Measured in RPG Maker MZ with the engine stepped frame by frame
 (these are frame **costs**, not a frame rate): mowing a field of 40 bushes at one break every three frames cost
-0.4 ms of update time per frame on average, with 10 draw calls per frame and no growth in the scene's object count.
+0.6 ms of update time per frame on average, with 10 draw calls per frame and no growth in the scene's object count.
 
 ## Save files
 
@@ -193,4 +198,4 @@ of this download.
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
