@@ -5,6 +5,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Low Poly Cyberpunk Megablock Kit - 60+ Stackable Modules, Walkways and Neon Signs, in 3 Neon Palettes  
 **Engine:** Godot 4, Unity and Unreal: 67 flat colour low poly pieces as GLB, FBX and OBJ, three 256 px palettes, a Godot 4 demo scene  
+**Store page:** https://csaf.itch.io/low-poly-cyberpunk-megablock-kit  
 **Docs published:** 2026-12-25
 
 
