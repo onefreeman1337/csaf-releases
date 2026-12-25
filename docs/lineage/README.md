@@ -1,12 +1,12 @@
-# Lineage: Branching Evolution Atlas for RPG Maker MZ — Documentation
+# Lineage: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Lineage: Branching Evolution Atlas for RPG Maker MZ  
+**Product:** Lineage  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/lineage  
-**Docs published:** 2026-11-05
+**Docs published:** 2026-12-25
 
 
 ---
@@ -48,8 +48,8 @@ Game_System.prototype.initialize    create the discovery record
 Game_Troop.prototype.setup          only when "Discover On Encounter" is ON
 ```
 
-Because nothing is clobbered, Lineage co-exists with other plugins that patch the same seams —
-including large suites. **It adds no battle logic, no menu replacement and no map behaviour**, so
+Because nothing is clobbered, another plugin that patches the same seams keeps its own code
+running. Lineage has not been run together with the large plugin suites. **It adds no battle logic, no menu replacement and no map behaviour**, so
 there is very little of anyone else's surface for it to collide with.
 
 **It does NOT provide an evolution mechanic.** It does not decide when a creature evolves, change
@@ -209,4 +209,4 @@ Copyright (c) 2026 Core Systems Asset Factory. All rights reserved.
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
