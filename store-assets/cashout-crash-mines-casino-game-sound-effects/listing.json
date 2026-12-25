@@ -1,0 +1,87 @@
+{
+  "title": "Cashout: Crash, Mines and Peg Drop Casino Sound Effects",
+  "slug": "cashout-crash-mines-casino-game-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/cashout-crash-mines-casino-game-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "199 instant casino game sounds: crash, mines, peg drop, dice, keno, coin flip, tower.",
+  "tags": [
+    "sound-effects",
+    "game-audio",
+    "casino",
+    "mobile",
+    "ui",
+    "dice",
+    "card-game",
+    "arcade",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 448,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "sfx-lucky-draw-scratch-cards-prize-wheels-lottery-and-bingo",
+      "name": "Lucky Draw",
+      "what": "prize wheels",
+      "keys": [
+        "Lucky Draw"
+      ],
+      "url": "https://csaf.itch.io/lucky-draw-scratch-card-and-lottery-sound-effects"
+    },
+    {
+      "id": "sfx-lucky-lobby-social-casino-and-mobile-slot-app-sound-effects-coin-showers-balance-count-ups-big-win-tiers-daily-bonus-wheel-level-up-vip-piggy-bank-card-album-and-store-180-sounds",
+      "name": "Lucky Lobby",
+      "what": "the app shell",
+      "keys": [
+        "Lucky Lobby"
+      ],
+      "url": "https://csaf.itch.io/lucky-lobby-social-casino-app-sound-effects"
+    },
+    {
+      "id": "sfx-reelhouse-slot-machine",
+      "name": "Reelhouse",
+      "what": "slots",
+      "keys": [
+        "Reelhouse ("
+      ],
+      "url": "https://csaf.itch.io/reelhouse-slot-machine-sound-effects"
+    },
+    {
+      "id": "sfx-vol-reelhouse-tables-roulette-dice-and-the-felt",
+      "name": "Reelhouse Tables",
+      "what": "tables",
+      "keys": [
+        "Reelhouse Tables, the dice kit",
+        "Reelhouse Tables, the felt kit"
+      ],
+      "url": "https://csaf.itch.io/reelhouse-tables-roulette-dice-chip-sound-effects"
+    }
+  ],
+  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one.</p>\n<p>Cashout is 199 royalty free sound effects for crash, mines, peg drop and six more instant casino games, for Godot, Unity, GameMaker and any engine. Commercial use, no credit required. Made for social casino and play money games.</p>\n<p><a href=\"{{IMG:shot_2_a_crash_round_start_to_bust.png}}\"><img src=\"{{IMG:shot_2_a_crash_round_start_to_bust.png}}\" alt=\"A crash round from the betting phase loop through the countdown, take off, five flight loops and five cash outs to the bust, drawn from the shipped files\"></a></p>\n<p>A whole crash round ships: a betting loop, a countdown from five to one, the take off, a flight loop for each of five multiplier bands (1x, 2x, 5x, 10x and 50x), a sixteen rung multiplier tick, cash outs in five sizes, other players cashing out and three busts. Twelve ladders climb in order and 8 files are seamless loops.</p>\n<h3>Mines and peg drop</h3>\n<p>Mines: the grid, tile hovers, a twelve rung safe reveal with a gem sparkle tail, three mine hits and five cash out sizes. Peg drop: three ball releases, four peg pings, bounce runs, nine buckets from a 0.2x loss to the 1000x edge, and the rows and risk selects.</p>\n<p><a href=\"{{IMG:shot_3_every_ladder_climbs_in_order.png}}\"><img src=\"{{IMG:shot_3_every_ladder_climbs_in_order.png}}\" alt=\"Twelve ladders, every rung drawn from the shipped files, each climbing in order\"></a></p>\n<h3>Six more games and the bets</h3>\n<p>Dice and limbo: the target slider, rolls, wins, losses, over and under. Hilo, the higher or lower card game: flips, both picks, a ten rung streak and a wrong call. Tower: a ten floor climb, the trap, the fall and the top. Coin flip: spins, heads, tails and a ten rung streak. Keno: picks, the draw loop, misses, ten hit rungs and the round end. Bets: placed, raise, lower, half, double, max, the auto bet and not enough balance.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both, per engine import notes. LICENSE.txt sets four limits: never sell or share the sounds as sounds, never post the files for download, no content ID, no NFTs. Synthesised in code written by an AI agent; the same code draws the store charts, and the cover image is AI generated. No samples, recordings, generative audio, voices or music, and nothing named after a real casino, app or game.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/cashout-crash-mines-casino-game-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 18 of the 199 sounds, unaltered: a crash take off, flight loop and cash out, the countdown, a bust, a peg drop, mines, a bet and a keno hit.</p>\n<h3>Already own one of our packs?</h3>\n<p>We measured 79 of our files against the nearest file in <a href=\"https://csaf.itch.io/sound-library\">Tilt</a> (pinball, sold on our Library page), <a href=\"https://csaf.itch.io/lucky-draw-scratch-card-and-lottery-sound-effects\">Lucky Draw</a> (prize wheels), <a href=\"https://csaf.itch.io/lucky-lobby-social-casino-app-sound-effects\">Lucky Lobby</a> (the app shell), <a href=\"https://csaf.itch.io/reelhouse-slot-machine-sound-effects\">Reelhouse</a> (slots) and <a href=\"https://csaf.itch.io/reelhouse-tables-roulette-dice-chip-sound-effects\">Reelhouse Tables</a> (tables): each pair measures apart in brightness or length (with a loop, brightness alone).</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_a_crash_round_start_to_bust.png",
+    "shot_3_every_ladder_climbs_in_order.png"
+  ],
+  "builtFrom": {
+    "sounds": 199,
+    "loops": 8,
+    "demo": 18,
+    "checks": 1809,
+    "roles": 79,
+    "ladders": 12,
+    "systems": 4
+  }
+}
