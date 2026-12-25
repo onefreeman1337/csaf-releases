@@ -1,10 +1,10 @@
-# Devaloka: 153 Indian Myth Sound Effects — Documentation
+# Devaloka: 153 Indian Myth Sound Effects: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
 **Product:** Devaloka: 153 Indian Myth Sound Effects  
-**Engine:** Procedural audio synthesis from Node (ZzFX-class oscillators/noise + layered DSP, deterministic, licence-clean - NO third-party samples) rendered to WAV + OGG via ffmpeg - engine-agnostic sound-effect packs. Inherits the music wing’s cannot-hear discipline and signal gates; see Wings/SoundFX/CLAUDE.md.  
+**Engine:** Procedural sound synthesis in code, rendered to 16 bit 44.1 kHz mono WAV and OGG; works in any engine  
 **Docs published:** 2026-12-25
 
 
@@ -87,7 +87,7 @@ So you can set your music around them. Each holds a single pitch, never a tune:
 | the menu close pluck | `string_ui_close` | 247 Hz |
 | the menu cancel pluck | `string_ui_cancel` | 196 Hz |
 
-Other pitched sounds move a little from take to take, so a random take never repeats one note exactly: the great bell's strike note (`great_bell_struck_01` to `_03`, 349 to 439 Hz across its three takes, with a hum an octave below), the conch call (333 to 334 Hz across its two takes), the temple reed (468 to 469 Hz across its two takes), the barrel drum (150 to 152 Hz across its three takes), the kettle drum struck (75 to 76 Hz across its three takes), the kettle drum roll (74 to 83 Hz across its two takes, one pitch inside each take) and the menu cursor (440 to 466 Hz across its three takes). The war elephant's trumpet climbs and falls between about 260 and 560 Hz and holds no note.
+Other pitched sounds move from take to take, so a random take never repeats one note exactly. The great bell moves most, its three takes on three different strike notes, so pick one take where a bell must sit in your music's key. The great bell's strike note (`great_bell_struck_01` to `_03`, 349 to 439 Hz across its three takes, with a hum an octave below), the conch call (333 to 334 Hz across its two takes), the temple reed (468 to 469 Hz across its two takes), the barrel drum (150 to 152 Hz across its three takes), the kettle drum struck (75 to 76 Hz across its three takes), the kettle drums announcing the court (74 to 83 Hz across its two takes, one pitch inside each take) and the menu cursor (440 to 466 Hz across its three takes). The war elephant's trumpet climbs and falls between about 260 and 560 Hz and holds no note.
 
 ## Five systems, every state
 
@@ -173,7 +173,7 @@ The loops repeat, so anything in them comes round again:
 
 ## Nobody speaks, and there is no music
 
-There are no voices: no chanting, no prayers, no words, no crowd, no battle cries. That is deliberate, so that you can add your own. The only animal voice is the war elephant's trumpet. The conch and the reed are signals, not music: each holds one note. Each drum is tuned to one pitch, the bells ring, and the menu cues are single plucks.
+There are no voices: no chanting, no prayers, no words, no crowd, no battle cries. That is deliberate, so that you can add your own. The only animal voice is the war elephant's trumpet. The conch and the reed are signals, not music: each holds one note. Each drum is tuned near one pitch (the Pitches section gives every take), the bells ring, and the menu cues are single plucks.
 
 ## If you also own our other packs
 
@@ -203,15 +203,15 @@ That is 72 comparisons over 50 different sounds of this pack. It is not a compar
 
 ## How it was made
 
-Everything is synthesised from code: no recordings, no third party samples and no library clips. Each material is its own struck body with its own partials: bell bronze rings long and bright, brass rings thinner and shorter, teak and rosewood knock, granite thuds low and dry, iron clangs and steel bites high. The conch and the reed are one held note each, with the breath and the rasp of a blown shell or a double reed. Fire is breath noise, crackle and the flame's flutter; a firecracker is a broadband crack with its low body. Each drum is one membrane tuned to one pitch, and the menu string is one plucked string with a buzzing bridge. Each loop is built so that its end runs straight on into its start, so it wraps without a seam or a change of level. The synthesis is deterministic, so the same code run twice produces identical audio. There is no upstream rights holder behind this pack.
+Everything is synthesised from code: no recordings, no third party samples and no library clips. Each material is its own struck body with its own partials: bell bronze rings long and bright, brass rings thinner and shorter, teak and rosewood knock, granite thuds low and dry, iron clangs and steel bites high. The conch and the reed are one held note each, with the breath and the rasp of a blown shell or a double reed. Fire is breath noise, crackle and the flame's flutter; a firecracker is a broadband crack with its low body. Each drum is one membrane tuned near one pitch, and the menu string is one plucked string with a buzzing bridge. Each loop is built so that its end runs straight on into its start, so it wraps without a seam or a change of level. The synthesis is deterministic, so the same code run twice produces identical audio. There is no upstream rights holder behind this pack.
 
 **AI disclosure, stated truthfully:** the code that generates these sounds was written by AI tools, and so were this document and the store page text. The sounds themselves are self contained procedural synthesis, and no generative audio model was used at any point. The picture on the cover was painted by an AI image model; the lettering and the store charts are drawn by AI written code.
 
 ## Honest limits
 
-- These are **synthesised** sounds, not field recordings. They are made for games, film and video. They are inspired by Indian myth and its temples, festivals, wars and courts; they imitate no real ritual, site, person, film or game, and no god or epic is named.
-- Not in the pack: voices of any kind (no chanting, prayers, words, crowd or battle cries), music (no melody, no rhythm pattern beyond a drum roll), animal voices other than the war elephant, horses heard only as hooves, footsteps other than the dancer's stamps and the elephants' footfalls, and weather.
-- The conch and the reed hold one note each. There are two drums (a barrel drum and a kettle drum, each near one pitch), and the grid is three weapons against three targets. There are no dry versions: each one shot keeps its place. Every file is mono, the four place loops included.
+- These are **synthesised** sounds, not field recordings. They are made for games, film and video. They are inspired by Indian myth and its temples, festivals, wars and courts; they evoke temple practice in general and reproduce no specific rite, chant or recording; they imitate no real site, person, film or game, and no god or epic is named.
+- Not in the pack: voices of any kind (no chanting, prayers, words, crowd or battle cries), music (no melody, no rhythm pattern beyond a drum roll), animal voices other than the war elephant, horses heard only as hooves, footsteps other than the dancer's stamps and the elephants' footfalls, and rain, thunder or storms (wind does blow, in three of the four place loops and in the wind weapon).
+- The conch and the reed hold one note each. There are two drums (a barrel drum and a kettle drum, each tuned near one pitch; the Pitches section gives every take), and the grid is three weapons against three targets. There are no dry versions: each one shot keeps its place. Every file is mono, the four place loops included.
 - The place loops are eight seconds long and mono, and they repeat: the festival night carries seven far firecrackers that come round every eight seconds. For a long stay in one place, play it under an ambience of your own, or let it rest between scenes.
 - The measurements in `pack_proof.json` (1397 checks) are **signal** measurements: no clipping, no silence, edges trimmed, seams that close, one loudness band, and the grid, sets and systems above. They are not a judgement that the pack sounds good. Listen to the free demo before you buy.
 
@@ -228,4 +228,4 @@ More packs, guides and free tools: https://csassetfactory.com/
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
