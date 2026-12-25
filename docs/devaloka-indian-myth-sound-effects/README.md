@@ -4,7 +4,8 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 
 **Product:** Devaloka: 153 Indian Myth Sound Effects  
-**Engine:** Procedural sound synthesis in code, rendered to 16 bit 44.1 kHz mono WAV and OGG; works in any engine  
+**Engine:** Procedural audio synthesis from Node (ZzFX-class oscillators/noise + layered DSP, deterministic, licence-clean - NO third-party samples) rendered to WAV + OGG via ffmpeg - engine-agnostic sound-effect packs. Inherits the music wing’s cannot-hear discipline and signal gates; see Wings/SoundFX/CLAUDE.md.  
+**Store page:** https://csaf.itch.io/devaloka-indian-myth-sound-effects  
 **Docs published:** 2026-12-25
 
 
