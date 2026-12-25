@@ -1,24 +1,24 @@
-# Sentiment - Omori-Style Emotion Battles for RPG Maker MZ — Documentation
+# Sentiment — Omori-style emotion battles: happy, sad and angry as a rock-paper-scissors, drawn on every portrait — Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
 
 
-**Product:** Sentiment - Omori-Style Emotion Battles for RPG Maker MZ  
+**Product:** Sentiment — Omori-style emotion battles: happy, sad and angry as a rock-paper-scissors, drawn on every portrait  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/sentiment  
-**Docs published:** 2026-11-05
+**Docs published:** 2026-12-25
 
 
 ---
 
 # SENTIMENT
 
-**Happy, sad and angry, drawn on every portrait.** RPG Maker MZ plugin, v1.0.0.
+**Happy, sad and angry, drawn on every portrait.** RPG Maker MZ plugin, v1.0.1.
 
 Sentiment gives every battler a feeling and draws it. Your own face art is never replaced: the face is
 drawn first and the feeling is drawn over it, the way an artist marks up a sheet. A wash that reads the
 picture under it (happy lifts and warms it, sad drains its colour toward blue, angry darkens it toward
-red from the edges in), an outline scribbled by hand around the portrait or the creature, and the
+red from the edges in), a scribbled outline drawn in code around the portrait or the creature, and the
 feeling's marks: gold stars for happy, falling streaks for sad, popped veins and jagged ticks for angry.
 Each rung is heavier than the one before, so a player can read a whole party's mood at a glance.
 
@@ -135,7 +135,8 @@ over side-view actors** off: the rules, the portraits and the wheel keep working
 
 ## Credits
 
-Made by Core Systems Asset Factory. The code and the drawing code were written with AI assistance. No
+Made by Core Systems Asset Factory. An AI agent (Claude, by Anthropic) wrote all of the code, including
+the drawing code that makes every mark. No
 image, font or sound ships with the plugin: every mark is drawn in code over your own art.
 
 
