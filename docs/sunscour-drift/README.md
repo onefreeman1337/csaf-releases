@@ -1,12 +1,12 @@
-# Drift: your town drifted with sand or buried in it, for RPG Maker MZ — Documentation
+# Drift: your town drifted with sand or buried in it, for RPG Maker MZ: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
 **Product:** Drift: your town drifted with sand or buried in it, for RPG Maker MZ  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/mz-plugin-library  
-**Docs published:** 2026-12-15
+**Docs published:** 2026-12-26
 
 
 ---
@@ -144,9 +144,12 @@ loads).
 
 Core Systems Asset Factory. See `LICENSE.txt`. Drift's engine glue is forked from Wrack, by the same studio.
 
+AI disclosure: an AI agent (Claude, by Anthropic) wrote all of Drift's code. The store images are captures of it, and the cover illustration was generated
+by an AI image model.
+
 
 ---
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
