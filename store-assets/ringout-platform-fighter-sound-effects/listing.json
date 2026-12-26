@@ -1,0 +1,73 @@
+{
+  "title": "Ringout: Platform Fighter Sound Effects",
+  "slug": "ringout-platform-fighter-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/ringout-platform-fighter-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "Platform fighter SFX: knockouts and launches. Shields, items and stages. 152 sounds.",
+  "tags": [
+    "platform-fighter",
+    "fighting",
+    "sound-effects",
+    "commercial-use",
+    "game-assets",
+    "arcade",
+    "brawler",
+    "local-multiplayer",
+    "retro",
+    "royalty-free"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 442,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "sfx-haymaker-fighting-game",
+      "name": "Haymaker",
+      "what": "a traditional fighter: hits by strength to body and face, guard, parry, throws, the super and the KO",
+      "url": "https://csaf.itch.io/haymaker-fighting-game-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-brawl-street-beat-em-up-sound-effects",
+      "name": "Brawl",
+      "what": "a street beat em up: weapons picked up and swung, food eaten, enemies thrown into the scenery",
+      "url": "https://csaf.itch.io/brawl-street-beat-em-up-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-ringside-boxing-and-cage-fighting-sound-effects",
+      "name": "Ringside",
+      "what": "boxing and cage fighting: gloves, bags, the ropes, the canvas and the cage",
+      "url": "https://csaf.itch.io/ringside-boxing-and-cage-fighting-sound-effects",
+      "lib": null
+    }
+  ],
+  "siblingsCompared": 3,
+  "html": "<p>Ringout is 152 royalty free sound effects for platform fighters, for Godot, Unity, GameMaker or any engine. Commercial use, no credit required. It joins the Library below at the Library's next update.</p>\n<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one.</p>\n<p><a href=\"{{IMG:shot_3_heat_and_launch_in_order.png}}\"><img src=\"{{IMG:shot_3_heat_and_launch_in_order.png}}\" alt=\"The same hit at four percent bands and the launch on six knockback rungs from a nudge to kill power, every waveform drawn from the shipped files with its length\"></a></p>\n<h3>The hit and the launch</h3>\n<p>The same hit at four percent bands, its heat longer as the damage climbs. Launches on six knockback rungs, from a nudge to kill power, each longer than the last.</p>\n<h3>Knockouts and more</h3>\n<p>Four knockouts: off the side, off the top, off the bottom and into the screen. The shield from raised to broken, ledge grabs and recoveries, the charged attack at three levels, capsules, crates, the home run bat, bombs and the power orb.</p>\n<p><a href=\"{{IMG:shot_2_five_moments_in_order.png}}\"><img src=\"{{IMG:shot_2_five_moments_in_order.png}}\" alt=\"Five scenes of four files each: a charged attack from the charge to the launch; a stock lost from the hit through the launch and the blast off the side; a recovery from a launch through a midair jump and the burst up to the ledge grab; a shield raised, struck, broken and dazed; and a home run from the capsule and the bat swing to the twinkle off the top, every waveform drawn from the shipped files\"></a></p>\n<p>Stage hazards, moving platforms, stocks, the respawn platform, sudden death and menu cues.</p>\n<p><a href=\"{{IMG:shot_5_start_hold_and_stop.png}}\"><img src=\"{{IMG:shot_5_start_hold_and_stop.png}}\" alt=\"Five systems, the shield, invincibility, a moving platform, the respawn platform and the knockout by where the fighter leaves, each with its states, every waveform drawn from the shipped files\"></a></p>\n<p>Four stage bed loops, from a stage floating in the sky to a space station. Four sets grow in order, 12 files loop seamlessly and 119 are takes to play at random. No voices, announcer, crowd or music: each pitched cue is one pitch or one sweep, never a tune.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. Use them in any game or video you sell. Four things you may not do:</p>\n<ul><li>resell or give away the sounds as sounds</li><li>post the files for download (audio inside your exported game is fine)</li><li>claim you made them, or register them for content ID</li><li>mint them as NFTs</li></ul>\n<p>Ask us first for a soundboard or sound browser app whose users play the sounds themselves.</p>\n<p>Synthesised in code that AI tools wrote, with no samples, recordings, generative audio or speech. Every figure here is measured, not judged by ear. This text, the cover and the charts are AI generated.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/ringout-platform-fighter-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 10 of the 152 sounds.</p>\n<h3>Already own one of our packs?</h3>\n<p>Ringout is the platform fighter layer beside Haymaker. It leaves out Haymaker's hits graded by strength to body and face, its grab throws, projectiles, combo counter and round bell. The two packs share sixteen jobs, a perfect block and a daze among them, each pair measured apart. We compared 29 pairs with <a href=\"https://csaf.itch.io/haymaker-fighting-game-sound-effects\">Haymaker</a>, <a href=\"https://csaf.itch.io/brawl-street-beat-em-up-sound-effects\">Brawl</a> (a street beat em up: weapons picked up and swung, food eaten, enemies thrown into the scenery) and <a href=\"https://csaf.itch.io/ringside-boxing-and-cage-fighting-sound-effects\">Ringside</a> (boxing and cage fighting: gloves, bags, the ropes, the canvas and the cage): each differs by at least 9% in brightness or 18% in length.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_3_heat_and_launch_in_order.png",
+    "shot_2_five_moments_in_order.png",
+    "shot_5_start_hold_and_stop.png"
+  ],
+  "builtFrom": {
+    "sounds": 152,
+    "loops": 12,
+    "demo": 10,
+    "checks": 1390,
+    "roles": 29,
+    "ladders": 4,
+    "systems": 5
+  }
+}
