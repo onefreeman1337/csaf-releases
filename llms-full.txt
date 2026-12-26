@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1225 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1230 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-26T10:18:21.840Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-26T13:37:56.355Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -14,7 +14,7 @@ A free MCP server that lets an AI coding assistant search this catalogue by word
 
 ## Tilesets
 
-Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 134 products.
+Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 135 products.
 
 ### Free 16x16 Platformer Tileset: Verdant Side Sampler
 
@@ -360,14 +360,6 @@ Verdant 55 is a Wild West tileset at 16x16 for RPG Maker MZ, Tiled, Godot 4 and 
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Verdant 57: Castle Keep Interior Tileset [16x16]
-
-Store: https://csaf.itch.io/verdant-57-keep · Our page: https://csassetfactory.com/tilesets/verdant-57-keep/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
-
-Want the whole set? Verdant 57 is a 326 tile, 16x16 pixel art tileset for RPG Maker MZ, Tiled, Godot 4 and Unity: a castle keep with its great hall, kitchens and barracks.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Verdant 60 — Arcane Academy: Library Tileset, Bookcases, Alchemy Hall & Observatory, RPG Maker, Godot [16x16]
 
 Store: https://csaf.itch.io/verdant-60-arcane-academy · Our page: https://csassetfactory.com/tilesets/verdant-60-arcane-academy/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
@@ -608,11 +600,11 @@ Want the whole set? Verdant Iso Town is 156 isometric pixel art tiles on a 64x32
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One
+### Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One
 
 Store: https://csaf.itch.io/verdant-library · Our page: https://csassetfactory.com/tilesets/verdant-library/ · Paid · Engines: Unity, Tiled, Godot
 
-Verdant Library is every paid Verdant tileset in one download: 122 packs and 80,310 tiles for RPG Maker MZ, Tiled and Godot 4. Commercial use permitted, no attribution required; you may not resell the tiles as a tile pack.
+Verdant Library is every paid Verdant tileset in one download: 123 packs and 81,325 tiles for RPG Maker MZ, Tiled and Godot 4. Commercial use permitted, no attribution required; you may not resell the tiles as a tile pack.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -624,11 +616,11 @@ Want the whole set? Verdant Nightspire is a vampire castle tileset at 16x16 for 
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Verdant Overworld Library: 12 Top Down Town/Castle Tilesets
+### Verdant Overworld Library: 13 Top Down Town/Castle Tilesets
 
 Store: https://csaf.itch.io/verdant-overworld-library · Our page: https://csassetfactory.com/tilesets/verdant-overworld-library/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
 
-A top down tileset family for RPG Maker MZ, Tiled and Godot 4: 12 packs and 7,956 tiles. Commercial use permitted, no attribution required; you may not resell the tiles as a tile pack.
+A top down tileset family for RPG Maker MZ, Tiled and Godot 4: 13 packs and 8,971 tiles. Commercial use permitted, no attribution required; you may not resell the tiles as a tile pack.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -722,7 +714,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 65 — Alien Planet Tileset for RPG Maker MZ, Tiled, Godot & Unity: Sludge Marsh, Craters & Xeno Jungle [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-65-alien-worlds/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-65-alien-worlds/ · Paid (the Library's store page)
 
 296 tiles at 16x16, in one palette of 41 colours, locked.
 
@@ -730,7 +722,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 74 — Dungeon Charts: Parchment Dungeon Map Tileset, Autotiled Rooms, Caves, Doors, Stairs & Symbols [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-74-dungeon-charts/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-74-dungeon-charts/ · Paid (the Library's store page)
 
 760 tiles at 16x16, in two palettes of 32 colours, locked (21 in paper, 17 in blue).
 
@@ -738,7 +730,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Battlebacks: 40 Pixel Battle Backgrounds, 10 Biomes x 4 Times of Day, RPG Maker MZ, 1280x720 & VX Ace
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-battlebacks/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-battlebacks/ · Paid (the Library's store page)
 
 40 battle backgrounds: 10 biomes, each at 4 times of day (Dawn, Day, Dusk, Night).
 
@@ -746,7 +738,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 50 — Bloom & Blight Tileset for RPG Maker MZ, Tiled, Godot & Unity: Flower Forest & Blighted Wood [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-50-bloom-and-blight/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-50-bloom-and-blight/ · Paid (the Library's store page)
 
 431 tiles at 16x16, in one palette of 65 colours, locked. 329 of them — 76% — are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
@@ -754,7 +746,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 58 — Castle Ruin: Ruined Castle Tileset, Verdant 13 Castle After the Siege, Tile for Tile [16x16]
 
-Part of the Library "Verdant Overworld Library: 12 Top Down Town/Castle Tilesets", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-overworld-library · Library page here: https://csassetfactory.com/tilesets/verdant-overworld-library/ · Our page: https://csassetfactory.com/tilesets/verdant-58-castle-ruin/ · Paid (the Library's store page)
+Part of the Library "Verdant Overworld Library: 13 Top Down Town/Castle Tilesets", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-overworld-library · Library page here: https://csassetfactory.com/tilesets/verdant-overworld-library/ · Our page: https://csassetfactory.com/tilesets/verdant-58-castle-ruin/ · Paid (the Library's store page)
 
 616 tiles at 16x16, in one palette of 65 colours, locked.
 
@@ -762,7 +754,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 69 — Caverns: Cave Tileset with Underground Lake, Limestone & Cave Mouths for RPG Maker MZ & Godot [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-69-caverns/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-69-caverns/ · Paid (the Library's store page)
 
 675 tiles at 16x16, in one palette of 68 colours, locked.
 
@@ -770,7 +762,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant — Crossings: the ground-to-ground transitions the core packs lack (dirt meets sand, stone meets water, snow meets dirt) [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-39-crossings/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-39-crossings/ · Paid (the Library's store page)
 
 592 tiles at 16x16, in one palette of 29 colours, locked. 564 of them — 95% — are transitions, because the transitions are the whole point of this pack.
 
@@ -778,7 +770,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 28 — Deep Forest
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-28-deep-forest/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-28-deep-forest/ · Paid (the Library's store page)
 
 554 tiles at 16x16, in one palette of 84 colours, locked. 376 of them (68%) are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
@@ -786,7 +778,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 52 — Delves: Dungeon Tileset for RPG Maker MZ, Tiled, Godot & Unity [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-52-delves/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-52-delves/ · Paid (the Library's store page)
 
 493 tiles at 16x16, in one palette of 81 colours, locked. 8 animations, 8 frames each.
 
@@ -794,7 +786,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 48 — Digital World
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-48-digital-world/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-48-digital-world/ · Paid (the Library's store page)
 
 389 tiles at 16x16, in one palette of 62 colours, locked.
 
@@ -802,7 +794,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 72 — Domes: Arabian City Tileset with Domes, Minarets, Covered Bazaar & Palace Court [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-72-domes/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-72-domes/ · Paid (the Library's store page)
 
 535 tiles at 16x16, in one palette of 81 colours, locked.
 
@@ -810,23 +802,39 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant — elemental dungeon
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-27-elemental-dungeon/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-27-elemental-dungeon/ · Paid (the Library's store page)
 
 864 tiles at 16x16, in one palette of 74 colours, locked. 611 of them — 71% — are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
+### Verdant Front: WW1 Trenches & WW2 Military Tileset [16x16]
+
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-front-ww1-trenches-ww2-field-base-and-bombed-town/ · Paid (the Library's store page)
+
+Verdant Front: WW1 Trenches & WW2 Military Tileset is a 16x16 pixel art tileset for RPG Maker MZ, Tiled and Godot 4, in three settings: a First World War trench front of 1916, a Second World War field base and airfield of 1943, and a bombed town of 1944 whose buildings stand whole, holed and gutted.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
 ### Verdant 59 — Frost Ruins: Snowy Ruins Tileset, Verdant 23 Ruins Under Snow, Frozen Cistern, Tile for Tile [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-59-frost-ruins/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-59-frost-ruins/ · Paid (the Library's store page)
 
 698 tiles at 16x16, in one palette of 45 colours, locked.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
+### Verdant — fungal hollows
+
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-33-fungal-hollows/ · Paid (the Library's store page)
+
+527 tiles at 16x16, in one palette of 71 colours, locked. 376 of them (71%) are transitions, because the transitions are the part that takes the time and the part most packs leave out.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
 ### Verdant 49 — Hallowfield Halloween Tileset for RPG Maker MZ, Tiled, Godot & Unity: Pumpkins & Jack-o'-Lanterns [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-49-hallowfield/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-49-hallowfield/ · Paid (the Library's store page)
 
 313 tiles at 16x16, in one palette of 67 colours, locked.
 
@@ -834,7 +842,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Hex 02 — Volcanic, Jungle & Wetland Hex Tileset for Godot & Tiled: Lava, Swamp & Autumn Woods [32x32]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-hex-02-volcanic-jungle-wetland/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-hex-02-volcanic-jungle-wetland/ · Paid (the Library's store page)
 
 This pack is for Godot 4 and Tiled. RPG Maker MZ cannot draw hex maps at all, so there is no RPG Maker importer in this download. Everything else in the Verdant series ships an MZ sheet; this one cannot.
 
@@ -842,7 +850,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Hex 01: Hex Terrain [32x32 hex]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-hex-01-hex-terrain/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-hex-01-hex-terrain/ · Paid (the Library's store page)
 
 This pack is for Godot 4 and Tiled. RPG Maker MZ cannot draw hex maps at all, so there is no RPG Maker importer in this download. Everything else in the Verdant series ships an MZ sheet; this one cannot.
 
@@ -850,7 +858,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 63 — Ice Palace: a Castle Made of Ice, Frozen Moat, Crystal Spires & Ice Throne [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-63-ice-palace/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-63-ice-palace/ · Paid (the Library's store page)
 
 A castle built of ice at 16x16: glassy ice wall walks with a battlement, glacial ice towers, ice-plate roofs, a frozen moat of black ice, a trodden ward and a snowfield, crowned with crystal spires and furnished with ice: a throne, knights, a frozen fountain, braziers of cold cyan fire, royal...
 
@@ -858,7 +866,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Iso Halls: Smithy, Chapel and Great Hall Tileset
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-interiors-smithy-chapel-great-hall/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-interiors-smithy-chapel-great-hall/ · Paid (the Library's store page)
 
 This pack is for Godot 4 and Tiled. RPG Maker MZ cannot draw isometric maps, so there is no RPG Maker importer in this download, and there is no Unity or GameMaker importer either.
 
@@ -866,7 +874,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Iso 01: 240 Isometric Tiles for Godot and Tiled
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-01-meadow-river-highland/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-01-meadow-river-highland/ · Paid (the Library's store page)
 
 This pack is for Godot 4 and Tiled. RPG Maker MZ cannot draw isometric maps, so there is no RPG Maker importer in this download, and there is no Unity or GameMaker importer either.
 
@@ -874,7 +882,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Iso Rooms: Tavern, Cottage and Bookshop Tileset
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-rooms-tavern-cottage-bookshop/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-rooms-tavern-cottage-bookshop/ · Paid (the Library's store page)
 
 This pack is for Godot 4 and Tiled. RPG Maker MZ cannot draw isometric maps, so there is no RPG Maker importer in this download, and there is no Unity or GameMaker importer either.
 
@@ -882,15 +890,23 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Iso Vaults: Cellar, Crypt and Jail
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-vaults-cellar-crypt-jail/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-vaults-cellar-crypt-jail/ · Paid (the Library's store page)
 
 This pack is for Godot 4 and Tiled. RPG Maker MZ cannot draw isometric maps, so there is no RPG Maker importer in this download, and there is no Unity or GameMaker importer either.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
+### Verdant 57 — Keep: Castle Interior Tileset for RPG Maker MZ, Tiled, Godot & Unity, Hall, Kitchens, Barracks [16x16]
+
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-57-keep/ · Paid (the Library's store page)
+
+326 tiles at 16x16, in one palette of 81 colours, locked.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
 ### Verdant 42 — Market
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-42-market/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-42-market/ · Paid (the Library's store page)
 
 444 tiles at 16x16, in one palette of 92 colours, locked.
 
@@ -898,7 +914,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 56 — Mechanisms: Dungeon Puzzle Tileset, Switches, Plates, Spike Traps, Push Blocks, Breakable Walls [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-56-mechanisms/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-56-mechanisms/ · Paid (the Library's store page)
 
 185 tiles at 16x16, in one palette of 46 colours, locked.
 
@@ -906,7 +922,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 47 — Museum
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-47-museum/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-47-museum/ · Paid (the Library's store page)
 
 354 tiles at 16x16, in one palette of 112 colours, locked.
 
@@ -914,7 +930,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 45 — Walls & Roofs
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-45-walls-roofs/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-45-walls-roofs/ · Paid (the Library's store page)
 
 2024 tiles at 16x16, in one palette of 145 colours, locked.
 
@@ -922,7 +938,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant — neon district
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-34-neon-district/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-34-neon-district/ · Paid (the Library's store page)
 
 365 tiles at 16x16, in one palette of 70 colours, locked. 235 of them (64%) are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
@@ -930,7 +946,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Openables — 34 Doors, Chests, Gates & Hatches That Open: RPG Maker MZ Event Sheets, Tiled & Godot [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-openables/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-openables/ · Paid (the Library's store page)
 
 34 openable objects from the Verdant series, each in 4 states: closed, opening, opening, open. 136 tiles at 16x16, every pixel inside one locked palette of 72 colours.
 
@@ -938,7 +954,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 15 — Palace Tileset for RPG Maker MZ, Tiled & Godot: Throne Hall, State Rooms & Gilded Court [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-15-palace/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-15-palace/ · Paid (the Library's store page)
 
 546 tile files · 16x16 · 69 colours, locked · commercial use permitted.
 
@@ -946,7 +962,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 51 — Pyramid Tombs: Egyptian Dungeon Tileset for RPG Maker MZ, Tiled, Godot & Unity [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-51-pyramid-tombs/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-51-pyramid-tombs/ · Paid (the Library's store page)
 
 516 tiles at 16x16, in one palette of 52 colours, locked. 13 animations, 8 frames each.
 
@@ -954,7 +970,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 30 — Rail Terminus
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-30-rail-terminus/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-30-rail-terminus/ · Paid (the Library's store page)
 
 541 tiles at 16x16, in one palette of 95 colours, locked. 329 of them (61%) are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
@@ -962,7 +978,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 64 — Royal Gardens: Formal Garden Tileset, Hedge Maze, Parterre, Topiary & Glasshouse [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-64-royal-gardens/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-64-royal-gardens/ · Paid (the Library's store page)
 
 A formal palace garden at 16x16: raked gravel walks, a clipped box hedge for mazes, parterre beds, a lily canal, a herbaceous border, topiary, statuary, a balustraded terrace, a gazebo and a glasshouse.
 
@@ -970,7 +986,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 67 — Scarp Slopes: Diagonal Cliffs, Cliff Stairs & Ramps for Verdant 12 Scarp [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-67-scarp-slopes/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-67-scarp-slopes/ · Paid (the Library's store page)
 
 This is an add-on for Verdant 12 Scarp. Every piece here joins one of Scarp's seven autotile sets; the straight edges, corners and fills around it are Scarp's own tiles, which this download does not include.
 
@@ -978,7 +994,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Side Depths: Infernal Halls, Desert Tomb & Crypt, a Side-View Platformer Tileset [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-side-depths/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-side-depths/ · Paid (the Library's store page)
 
 A side-view platformer tileset for Godot 4 (a ready TileSet with collision, one-way platforms and a terrain brush, plus three sample scenes) and Tiled (tilesets with collision shapes and terrain sets, plus three sample maps).
 
@@ -986,7 +1002,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Side Village: Market Street, Walk-In Homes & Farm, a Side-View Platformer Tileset [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-side-village/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-side-village/ · Paid (the Library's store page)
 
 A side-view platformer tileset for Godot 4 (a ready TileSet with collision, one-way platforms and a terrain brush, plus three sample scenes) and Tiled (tilesets with collision shapes and terrain sets, plus three sample maps).
 
@@ -994,7 +1010,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 75 — Springs: Hot Springs Tileset, Travertine Terraces, Geyser, Mud Pots & Open-Air Bath [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-75-springs/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-75-springs/ · Paid (the Library's store page)
 
 1,137 tiles at 16x16, in one palette of 86 colours, locked.
 
@@ -1002,7 +1018,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 68 — Storeys: Stairs, Stairwells, Banisters, Ladders & Cellars for Verdant 07 Interiors [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-68-storeys/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-68-storeys/ · Paid (the Library's store page)
 
 This is an add-on for Verdant 07 Interiors. The stairwell openings are cut into Verdant 07's plank and flagstone floors, the objects stand on its floor variants, and the sample map uses its walls, floors and furniture.
 
@@ -1010,7 +1026,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 70 — Sweetlands: Candy Tileset with Chocolate River & Frosted Peaks for RPG Maker MZ & Godot [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-70-sweetlands/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-70-sweetlands/ · Paid (the Library's store page)
 
 A candy world in three biomes for top-down games, at 16x16: a mint sugar-grass meadow under gumdrop trees, a chocolate river that flows, and frosted peaks of lavender icing with amethyst rock-candy crags.
 
@@ -1026,7 +1042,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 62 — Tamer Routes: Tall Grass, Ledges, Route Town & Cave for Monster-Tamer RPGs [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-62-tamer-routes/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-62-tamer-routes/ · Paid (the Library's store page)
 
 490 tiles at 16x16, in one palette of 55 colours, locked.
 
@@ -1034,7 +1050,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 73 — Tavern: Taproom & Inn Tileset, a Bar Counter That Turns Any Corner, Booths & Bard Stage [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-73-tavern/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-73-tavern/ · Paid (the Library's store page)
 
 428 tiles at 16x16, in one palette of 98 colours, locked.
 
@@ -1042,7 +1058,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 44 — Aftermath
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-44-aftermath/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-44-aftermath/ · Paid (the Library's store page)
 
 510 tiles at 16x16, in one palette of 65 colours, locked.
 
@@ -1050,7 +1066,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Showground — Sports Grounds, Playhouse and Aquarium Tilesets [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-showground/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-showground/ · Paid (the Library's store page)
 
 Verdant Showground — Sports Grounds, Playhouse and Aquarium Tilesets is a 16x16 pixel art tileset volume for RPG Maker MZ, Tiled, Godot 4 and Unity: three town venues in one download, the Sports Grounds, the Playhouse and the Big Top and the Aquarium.
 
@@ -1058,7 +1074,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Wonders — the Poison Fen, the Sky Isles and the Great Tree [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-wonders/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-wonders/ · Paid (the Library's store page)
 
 Verdant Wonders — the Poison Fen, the Sky Isles and the Great Tree is a 16x16 pixel art tileset volume for RPG Maker MZ, Tiled, Godot 4 and Unity: three fantasy landmarks in one download, the Poison Fen, the Sky Isles and the Great Tree.
 
@@ -1066,7 +1082,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 53 — Works: Factory Automation Tileset, Animated Conveyor Belts, Inserter Arms, Machines & Ore Fields [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-53-works/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-53-works/ · Paid (the Library's store page)
 
 2,490 tiles at 16x16, in one palette of 74 colours, locked. 242 animations, 8 frames each.
 
@@ -1074,17 +1090,9 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 43 Snowbound — Yuletide: Christmas Tileset with Wreaths, Gifts & String Lights for RPG Maker & Tiled [16x16]
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-43-snowbound-yuletide/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-43-snowbound-yuletide/ · Paid (the Library's store page)
 
 226 tiles at 16x16, in one palette of 102 colours, locked.
-
-AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
-
-### Verdant — fungal hollows
-
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-33-fungal-hollows/ · Paid (the Library's store page)
-
-527 tiles at 16x16, in one palette of 71 colours, locked. 376 of them (71%) are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
@@ -1992,7 +2000,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/balloon-emote-sound-effects · Our page: https://csassetfactory.com/sound-effects/balloon-emote-sound-effects/ · Paid
 
-Balloon is a pack of 120 emote sound effects for RPG Maker MZ and any game engine: a cue for every speech balloon, in 4 matched voices. Royalty free for commercial games, no credit required.
+Balloon is a pack of 120 emote sound effects for RPG Maker MZ and any game engine: a cue for every speech balloon, in 4 matched voices. Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2020,7 +2028,7 @@ Want the whole set? Black Bell is 138 royalty free plague town sound effects for
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Blip 02 — Dialogue Voices, a Second Cast
+### Blip 02: 104 Dialogue Sound Effects, a Second Cast
 
 Store: https://csaf.itch.io/blip-02-dialogue-voices · Our page: https://csassetfactory.com/sound-effects/blip-02-dialogue-voices/ · Paid
 
@@ -2216,7 +2224,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/exclusion-irradiated-zone-sound-effects · Our page: https://csassetfactory.com/sound-effects/exclusion-irradiated-zone-sound-effects/ · Paid
 
-Want the whole set?
+Want the whole set? The Sound Library holds the CSAF sound effects packs on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2264,7 +2272,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/footfall-footstep-sfx · Our page: https://csassetfactory.com/sound-effects/footfall-footstep-sfx/ · Paid
 
-Want the whole set? Footfall is 576 footstep sound effects for Unity, Godot, Unreal, GameMaker and the web, on 12 surfaces at 4 gaits and 3 weights. Royalty free, with a free demo.
+Want the whole set? The Sound Library holds the CSAF sound effects packs on one page, plus every new one. Footfall is 576 footstep sound effects for Unity, Godot, Unreal, GameMaker and the web, on 12 surfaces at 4 gaits and 3 weights.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3278,7 +3286,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## Game music packs
 
-Game music packs. Formats and track counts are stated on each store page. 99 products.
+Game music packs. Formats and track counts are stated on each store page. 100 products.
 
 ### Adversary: 10 Track Battle and Boss Music Pack
 
@@ -3520,11 +3528,11 @@ Want the whole set? Lost Cities is 132 royalty free adventure game music tracks:
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One
+### Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One
 
 Store: https://csaf.itch.io/music-library · Our page: https://csassetfactory.com/game-music/music-library/ · Paid · free browser demo on the page
 
-CSAF Music Library is 89 royalty free game music albums, 4,057 tracks as OGG and MIDI, for Godot, Unity, GameMaker, RPG Maker and any engine. Get it here.
+CSAF Music Library is 90 royalty free game music albums, 4,101 tracks as OGG and MIDI, for Godot, Unity, GameMaker, RPG Maker and any engine. Get it here.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3706,7 +3714,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ### Aero Days: Aquatic, A Frutiger Aero Ocean and Sky Score
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/aero-days-aquatic/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/aero-days-aquatic/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3714,7 +3722,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Aero Days: Desktop, A Frutiger Aero Menu and Desktop Score
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/aero-days-desktop/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/aero-days-desktop/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3722,7 +3730,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Aero Days: Plaza, A Frutiger Aero Bossa and Lounge Score
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/aero-days-plaza/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/aero-days-plaza/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3730,7 +3738,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Aetherbound Vol. II - The Dark Half - JRPG Music Pack
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/aetherbound-vol-2/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/aetherbound-vol-2/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3738,7 +3746,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### After Class: A Lofi Visual Novel Score, Every Scene With a Talk Take
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/after-class-lofi-story-talk-takes/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/after-class-lofi-story-talk-takes/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3746,7 +3754,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Airship — Steam, Sky & the Clockwork Kingdom
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/airship/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/airship/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3754,7 +3762,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### All Hours: A Cozy Life-Sim Jazz Score
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/all-hours-cozy-lifesim-jazz/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/all-hours-cozy-lifesim-jazz/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3762,7 +3770,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Almanac: A Cozy Farm Score for Every Season and Hour
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/almanac-cozy-farm-seasons/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/almanac-cozy-farm-seasons/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3770,7 +3778,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Stillwater: Ambient Music for Puzzle and Zen Games, Fourteen Pieces in a Bed, a Full and a Bright Version
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/ambient-zen-puzzle-three-density-score/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/ambient-zen-puzzle-three-density-score/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3778,7 +3786,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Bright & Cute — A Casual Game Score
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/bright-and-cute/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/bright-and-cute/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3786,7 +3794,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Wildwood — A Wilderness Exploration Score
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/wildwood/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/wildwood/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3794,7 +3802,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Dramatis Personae — Twelve Character Themes, Built to Be Quoted
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/dramatis-personae/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/dramatis-personae/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3802,7 +3810,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Unfathomed — A Score of Cosmic Horror
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/unfathomed/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/unfathomed/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3810,7 +3818,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Counter: A Lofi Shop Sim Score, Every Phase in Sun, Rain and Snow
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/counter-lofi-shop-day-weather-takes/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/counter-lofi-shop-day-weather-takes/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3818,7 +3826,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Candlecrypt: Dungeon Synth Music for Dark Fantasy and Dungeon Crawlers, Twelve Floors in Three Depths
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/dungeon-synth-dark-fantasy-score/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/dungeon-synth-dark-fantasy-score/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3826,7 +3834,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Compliance — A Megacorp Dystopia Score
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/compliance/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/compliance/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3834,7 +3842,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Elven Realms — Deepwood & the High Court
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/elven-realms/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/elven-realms/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3842,7 +3850,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Errands: A Cozy Life Sim Score for Every Place, by Day and by Night
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/errands-cozy-lifesim-places/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/errands-cozy-lifesim-places/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3850,7 +3858,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Storybook: A Fairy Tale Score
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/storybook/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/storybook/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3858,7 +3866,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Fieldfare: A Game Boy Farm and Town Score, 42 Tracks as Native.uge for GB Studio
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/fieldfare-gb-farm-town-score/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/fieldfare-gb-farm-town-score/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3866,7 +3874,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Frostfall — The White North
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/frostfall/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/frostfall/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3874,7 +3882,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### FM Drive — A 16-Bit Action Score
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/fm-drive/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/fm-drive/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3882,7 +3890,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Spooky Season — A Halloween Score
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/spooky-season/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/spooky-season/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3890,7 +3898,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Horror Manor — PSX
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/horror-manor/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/horror-manor/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3898,7 +3906,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### The Lantern Road - Eastern Fantasy Score - 42 Tracks On One Theme
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-lantern-road/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-lantern-road/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3906,7 +3914,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Sortie — A Mecha War Score
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/sortie/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/sortie/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3914,7 +3922,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Nightward: A Game Boy Gothic Score, 42 Tracks as Native.uge for GB Studio
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/nightward-gb-gothic-score/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/nightward-gb-gothic-score/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3922,7 +3930,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Longships — A Norse Saga Score
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/longships/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/longships/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3930,7 +3938,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### The Turning Sky — An Open World Score (Day, Night and Weather)
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-turning-sky/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-turning-sky/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3938,7 +3946,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Outbreak: A PlayStation-Era Survival Action Score, Every Area in an Explore and a Danger Take
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/outbreak-ps1-survival-action/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/outbreak-ps1-survival-action/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3946,7 +3954,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Astral Grimoire: A PC-98 Fantasy RPG Score
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/astral-grimoire/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/astral-grimoire/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3954,7 +3962,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### The Keepsake - A Narrative Score for Piano and Music Box - 42 Tracks
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-keepsake/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-keepsake/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3962,7 +3970,15 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### The Blight — A Folk Horror Score
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-blight/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-blight/ · Paid · free browser demo on the page (the Library's store page)
+
+Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
+### Ashland: Post-Apocalyptic Game Music, Twelve Wasteland Places in an Explore and a Danger Version, Four Bosses and Six Old-Radio Tunes
+
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/post-apocalyptic-wasteland-score/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3970,7 +3986,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Quarantine Zone: A PlayStation-Era Survival Action Score for a Sealed Military Zone, Every Area in an Explore and a Danger Take
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/quarantine-ps1-survival-action/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/quarantine-ps1-survival-action/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3978,7 +3994,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Apex: A Racing Game Score
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/racing-apex-score/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/racing-apex-score/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3986,7 +4002,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Gunmetal MIDI: A 90s Metal Score for Retro Shooters
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/retro-fps-midi-metal-score/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/retro-fps-midi-metal-score/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -3994,7 +4010,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Click Track: A Rhythm Game Score With Note Charts
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/rhythm-click-track-charted-score/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/rhythm-click-track-charted-score/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -4002,7 +4018,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### The Run — Escalating Roguelike Layers
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-run/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-run/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -4010,7 +4026,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Throne and Shadow — A Score of Court Intrigue
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/throne-and-shadow/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/throne-and-shadow/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -4018,7 +4034,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Overdub Score — RPG Maker MZ Default Music Replacement
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/overdub-score/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/overdub-score/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -4026,7 +4042,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Sengoku — A Samurai Score
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/sengoku/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/sengoku/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -4034,7 +4050,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Deep Space — Bridge, Drift & the Derelict
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/deep-space/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/deep-space/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -4042,7 +4058,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Station: A PlayStation-Era Survival Action Score for a Space Station, Every Area in an Explore and a Danger Take
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/station-ps1-survival-action/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/station-ps1-survival-action/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -4050,7 +4066,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Ticking Over: A Lofi Idle Game Score, Every Loop at Three Levels
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/ticking-over-lofi-idle-levels/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/ticking-over-lofi-idle-levels/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -4058,7 +4074,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### The Common Route — A Visual Novel Score
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-common-route/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/the-common-route/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -4066,7 +4082,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Four Riders — A Western Score
 
-Part of the Library "Music Library: 89 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/four-riders/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Music Library: 90 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/four-riders/ · Paid · free browser demo on the page (the Library's store page)
 
 Most game-music packs are a grab-bag: tracks bought or bundled together that happen to share a genre. Drop three of them into one project and the player hears the seams — different rooms, different instruments, different composers.
 
@@ -4074,7 +4090,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## RPG Maker MZ plugins
 
-Plugins for RPG Maker MZ, shipped as readable JavaScript source. 219 products.
+Plugins for RPG Maker MZ, shipped as readable JavaScript source. 220 products.
 
 ### After Dark: 3 Horror Scenes for RPG Maker MZ
 
@@ -4251,6 +4267,14 @@ Store: https://csaf.itch.io/mz-castling · Our page: https://csassetfactory.com/
 Castling is an RPG Maker MZ plugin for chess and checkers against the people of your world, every piece carved from your own cast. Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics, Text
+
+### Changeling: Horns, Ears, Tails and Wings for RPG Maker MZ
+
+Store: https://csaf.itch.io/mz-changeling · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-changeling/ · Paid · Engines: RPG Maker
+
+Want the whole set? The MZ Plugin Library holds the CSAF RPG Maker MZ plugins on one page, plus every new one. Horns, ears, tails and wings, drawn onto your own sprites.
+
+AI disclosure: AI Assisted, Code, Graphics
 
 ### Chimera Battle: Monster Type Chart and AI for RPG Maker MZ
 
@@ -4649,14 +4673,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/pendant · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/pendant/ · Paid · Engines: RPG Maker
 
 Want the whole set? Pendant is a spot the difference plugin for RPG Maker MZ and MV: any picture, hung twice in a drawn gallery, with 1 to 12 generated differences.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Picross Cross-Stitch Minigame for RPG Maker MZ
-
-Store: https://csaf.itch.io/sampler · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/sampler/ · Paid · Engines: RPG Maker
-
-Want the whole set? Sampler is 3 RPG Maker MZ plugins that add generated picross puzzles, each one finished as a cross-stitch sampler in an embroidery hoop.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -5761,6 +5777,14 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "MZ Plugin Library: 198 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/rebuttal/ · Paid (the Library's store page)
 
 Class-trial debates, inside your game. The cast sits in a ring. One after another they make their statements, and every statement flies across the stage as big moving type.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
+
+### Sampler
+
+Part of the Library "MZ Plugin Library: 198 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/sampler/ · Paid (the Library's store page)
+
+Picross for your game, finished as needlework. The player fills a chart from the number clues along its rows and columns: each number is a run of stitches, in order.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
 
@@ -8388,7 +8412,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/free-game-icon-pack · Our page: https://csassetfactory.com/ui-kits/free-game-icon-pack/ · Free · pay what you want · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-Follow the studio and add this to a collection: itch tells followers about every new pack and every sale. A free game icon pack: 117 pixel icons for inventories, shops, hotbars and menus.
+A free game icon pack: 117 pixel icons for inventories, shops, hotbars and menus.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -8396,7 +8420,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/free-pixel-font-sampler · Our page: https://csassetfactory.com/ui-kits/free-pixel-font-sampler/ · Free · pay what you want · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
+Free pixel fonts for Godot, Unity, GameMaker, RPG Maker MZ and Ren'Py: 2 complete game fonts, 677 glyphs, as TrueType, BMFont and Godot 4 FontFile.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -8476,7 +8500,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/pocketful-modern-item-icons · Our page: https://csassetfactory.com/ui-kits/pocketful-modern-item-icons/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-Want the whole family? Pocketful is 432 pixel icons of everyday modern items for Godot 4, RPG Maker MZ and four more engines, with a free sampler on this page.
+Pocketful is 432 pixel icons of everyday modern items for Godot 4, RPG Maker MZ and four more engines, with a free sampler on this page.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -8484,7 +8508,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/prompt-keys-input-prompt-icons · Our page: https://csassetfactory.com/ui-kits/prompt-keys-input-prompt-icons/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-Want the whole family? Prompt Keys is 120 pixel input prompts for keyboard, mouse and gamepad, for Godot 4 and five more engines, with a free sampler on this page.
+Prompt Keys is 120 pixel input prompts for keyboard, mouse and gamepad, for Godot 4 and five more engines, with a free sampler on this page.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -8500,7 +8524,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/satchel-fantasy-rpg-item-icons · Our page: https://csassetfactory.com/ui-kits/satchel-fantasy-rpg-item-icons/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-Want the whole family? Satchel is 794 pixel item icons for fantasy RPGs, for Godot 4, RPG Maker MZ and four more engines, with a free sampler on this page.
+Satchel is 794 pixel item icons for fantasy RPGs, for Godot 4, RPG Maker MZ and four more engines, with a free sampler on this page.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -8928,7 +8952,7 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 
 Store: https://csaf.itch.io/godot-sampler · Our page: https://csassetfactory.com/godot-addons/godot-sampler/ · Free · pay what you want · Engines: Godot
 
-Godot 4 Shader and VFX Sampler: 132 free presets from 11 addons A free download for Godot 4.7: 11 2D addons with 132 ready presets between them, MIT licensed.
+Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -9254,7 +9278,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## 3D model packs
 
-Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 76 products.
+Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 78 products.
 
 ### After Dark: 14 Animated PSX College Campus Horror Characters
 
@@ -9365,6 +9389,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/courtyard-psx-post-soviet-residents · Our page: https://csassetfactory.com/3d-models/courtyard-psx-post-soviet-residents/ · Paid · Engines: Blender
 
 Want the whole set? Courtyard is 14 low poly PS1-style residents of a 1990s post-Soviet apartment block courtyard, for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Crimson Court: 14 Animated PSX Vampires
+
+Store: https://csaf.itch.io/crimson-court-psx-vampires · Our page: https://csassetfactory.com/3d-models/crimson-court-psx-vampires/ · Paid · Engines: Blender
+
+Crimson Court is 14 low poly PS1-style vampires for Godot 4, Unity and Unreal, rigged and animated.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -9493,6 +9525,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/hardsuit-psx-space-suit-characters · Our page: https://csassetfactory.com/3d-models/hardsuit-psx-space-suit-characters/ · Paid · Engines: Blender
 
 Want the whole set? Hardsuit is 14 low poly PS1-style characters in pressure suits, the people who work outside the hull of a deep space station, for Godot 4, Unity and Unreal, rigged and animated, with a free sampler on this page.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Hardwire: 40 PSX Cyberpunk Weapons + FPS Arms
+
+Store: https://csaf.itch.io/hardwire-psx-cyberpunk-weapons-fps-arms · Our page: https://csassetfactory.com/3d-models/hardwire-psx-cyberpunk-weapons-fps-arms/ · Paid · Engines: Blender
+
+Hardwire is 40 low poly PS1-style cyberpunk weapons and devices for Godot 4, Unity and Unreal, with rigged first-person arms and 50 clips.
 
 AI disclosure: AI Assisted, Code, Graphics
 
