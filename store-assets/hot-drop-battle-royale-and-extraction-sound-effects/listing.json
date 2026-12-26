@@ -1,0 +1,68 @@
+{
+  "title": "Hot Drop: Battle Royale and Extraction Sound Effects",
+  "slug": "hot-drop-battle-royale-and-extraction-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/hot-drop-battle-royale-and-extraction-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "Battle royale SFX: the drop and the zone. Supply drops, raids and loot. 151 sounds.",
+  "tags": [
+    "battle-royale",
+    "sound-effects",
+    "commercial-use",
+    "game-assets",
+    "royalty-free",
+    "multiplayer",
+    "shooter",
+    "survival",
+    "inventory",
+    "loot"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 420,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "sfx-vol-reticle-shooter-hit-feedback-tactical-retro-toon",
+      "key": "Reticle",
+      "name": "Reticle",
+      "what": "shooter hit feedback: hit markers, kill confirms, armour hits and breaks, downed and revive, pings, round start, win and lose",
+      "url": "https://csaf.itch.io/reticle-shooter-hit-feedback-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-dogfight-propeller-plane-air-combat-sound-effects",
+      "key": "Dogfight",
+      "name": "Dogfight",
+      "what": "propeller air combat: engines by throttle, guns, flak, the bail out and the parachute",
+      "url": "https://csaf.itch.io/dogfight-propeller-plane-air-combat-sound-effects",
+      "lib": null
+    }
+  ],
+  "siblingsCompared": 3,
+  "html": "<p>Hot Drop is 151 royalty free sound effects for battle royale and extraction games, for Godot, Unity, GameMaker or any engine. Commercial use, no credit required. It joins the Library below at the Library's next update.</p>\n<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one.</p>\n<p><a href=\"{{IMG:shot_2_five_moments_in_order.png}}\"><img src=\"{{IMG:shot_2_five_moments_in_order.png}}\" alt=\"Five scenes of four files each: the drop from the jump through freefall and the chute to the ground; a supply drop from the flare to the lid thrown back; the zone from its warning to a player caught outside; the endgame from three left to the win; and a raid from the extraction call to extracted, every waveform drawn from the shipped files\"></a></p>\n<h3>The drop and the zone</h3>\n<p>The whole drop: the lobby countdown, the cabin, the ramp, the jump, freefall, the chute, the canopy and three landings. The zone revealed, warned, shrinking, moving and halting, and the damage pulse outside it at eight phases, each longer than the last.</p>\n<p><a href=\"{{IMG:shot_4_zone_players_and_grid_in_order.png}}\"><img src=\"{{IMG:shot_4_zone_players_and_grid_in_order.png}}\" alt=\"The damage pulse outside the zone at eight phases, players left at six counts from fifty to two, and an item set into the grid at three sizes, each rung longer than the last, every waveform drawn from the shipped files\"></a></p>\n<h3>Supply drops and the endgame</h3>\n<p>A flare, the plane, the crate falling, landing, beeping and opened. Players left from fifty to two, the elimination feed, the placement, the win and the loss.</p>\n<h3>The raid and the loot</h3>\n<p>The raid timer, the extraction call, the exfil countdown, and three ways out: extracted, missing in action, killed in action. Five containers searched by hand, a grid inventory, the stash, insurance and a trader.</p>\n<p><a href=\"{{IMG:shot_5_start_hold_and_stop.png}}\"><img src=\"{{IMG:shot_5_start_hold_and_stop.png}}\" alt=\"Six systems: the zone, the freefall, the supply crate and the extraction each start, hold on a loop and stop; the raid ends three ways; the search is a loop per container, every waveform drawn from the shipped files\"></a></p>\n<p>Six sets grow in order, 14 files loop seamlessly and 86 are takes to play at random. There are no guns, voices or music in the pack, so it sits beside the weapons and callouts your game already has.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. Use them in any game or video you sell. Four things you may not do:</p>\n<ul><li>resell or give away the sounds as sounds</li><li>post the files for download (audio inside your exported game is fine)</li><li>claim you made them, or register them for content ID</li><li>mint them as NFTs</li></ul>\n<p>Ask us first for a soundboard or sound browser app whose users play the sounds themselves.</p>\n<p>Synthesised in code that AI tools wrote, with no samples, recordings, generative audio or speech. Every figure here is measured, not judged by ear. This text, the cover and the charts are AI generated.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/hot-drop-battle-royale-and-extraction-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 14 of the 151 sounds.</p>\n<h3>Already own one of our packs?</h3>\n<p>Hot Drop leaves out the hit feedback in Reticle: its hit sounds, kill confirms, armour, downed and revive, and pings. We compared 24 pairs of files that do the same job with <a href=\"https://csaf.itch.io/reticle-shooter-hit-feedback-sound-effects\">Reticle</a> (shooter hit feedback), <a href=\"https://csaf.itch.io/dogfight-propeller-plane-air-combat-sound-effects\">Dogfight</a> (propeller air combat) and <a href=\"https://csaf.itch.io/sound-library\">Descent</a> (roguelike runs, in our Library): each differs by at least 9% in brightness or 18% in length.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_five_moments_in_order.png",
+    "shot_4_zone_players_and_grid_in_order.png",
+    "shot_5_start_hold_and_stop.png"
+  ],
+  "builtFrom": {
+    "sounds": 151,
+    "loops": 14,
+    "demo": 14,
+    "checks": 1383,
+    "roles": 24,
+    "ladders": 6,
+    "systems": 6
+  }
+}
