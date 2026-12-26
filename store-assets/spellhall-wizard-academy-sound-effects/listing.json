@@ -1,0 +1,59 @@
+{
+  "title": "Spellhall: 123 Wizard Academy Sound Effects",
+  "slug": "spellhall-wizard-academy-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/spellhall-wizard-academy-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "A magic school day: wand practice, brooms, owl post and the class bell. 123 sounds.",
+  "tags": [
+    "sound-effects",
+    "magic",
+    "fantasy",
+    "wizard",
+    "school",
+    "spells",
+    "rpg",
+    "ambience",
+    "royalty-free",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 443,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "sfx-vol-glimmerwood-mushroom-crystal-fairy-worlds",
+      "name": "Glimmerwood",
+      "what": "a fairy glade: dust, charms, wings, rings and wisps",
+      "url": "https://csaf.itch.io/glimmerwood-fantasy-world-sound-effects",
+      "lib": null
+    }
+  ],
+  "siblingsCompared": 3,
+  "html": "<p>Spellhall is 123 royalty free sound effects for the school day of a magic school, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required. It joins the Library below at the Library's next update.</p>\n<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one.</p>\n<p><a href=\"{{IMG:shot_3_three_charms_four_steps.png}}\"><img src=\"{{IMG:shot_3_three_charms_four_steps.png}}\" alt=\"The spark, levitation and change charms at four practice steps each, a fizzle, a sputter, a misfire and the clean cast, every waveform drawn from the shipped files with its length\"></a></p>\n<h3>Wand practice, step by step</h3>\n<p>Three charms, each at four steps of a student learning it: a fizzle, a sputter, a misfire and the clean cast, each longer than the last. Misfires that puff into smoke, bounce off a wall or singe a desk.</p>\n<h3>Lessons</h3>\n<p>A feather lifted, the charm held as a loop, and a quill, a book and a desk let fall. A half change, a full change and a teacup that runs away. A broom called to the hand, laps at three speeds, the hover, a hard landing and a crash.</p>\n<p><a href=\"{{IMG:shot_2_five_moments_in_order.png}}\"><img src=\"{{IMG:shot_2_five_moments_in_order.png}}\" alt=\"Five scenes of four files each: the first bell with the class bell and the moving stairs starting, swinging and settling; a wand lesson from the wand drawn through a fizzle and a misfire to the clean cast; flying lessons with the broom called up, the kick off, the hover and the crash; the library with a book flying home, pages turning, the ward humming and a book snapping shut; and owl post with wings, the owl landing, a parcel and a seal, every waveform drawn from the shipped files\"></a></p>\n<h3>The castle and the library</h3>\n<p>The class bell, the moving stairs from start to settle, floating candles, house points at three sizes and the common room door. Books flying home, pages turning by themselves and the restricted section ward raised, humming and lowered. Owl post, a dueling club, and menu cues made of single wand sparks.</p>\n<p><a href=\"{{IMG:shot_5_start_hold_and_stop.png}}\"><img src=\"{{IMG:shot_5_start_hold_and_stop.png}}\" alt=\"Four systems, the moving stairs, the restricted section ward, the common room door and the owlery window, each with its states, every waveform drawn from the shipped files\"></a></p>\n<p>Six place loops, from the great hall at breakfast to a corridor at night. Six sets grow in order, 10 files loop without a seam and 80 are takes to play at random. No voices, no owl calls, no music.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. Use them in any game or video you sell. Four things you may not do:</p>\n<ul><li>resell or give away the sounds as sounds</li><li>post the files for download (audio inside your exported game is fine)</li><li>claim you made them, or register them for content ID</li><li>mint them as NFTs</li></ul>\n<p>Ask us first for a soundboard or sound browser app whose users play the sounds themselves.</p>\n<p>Synthesised in code that AI tools wrote, with no samples, recordings, generative audio or speech. This text, the cover and the charts are AI generated.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/spellhall-wizard-academy-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 10 of the 123 sounds.</p>\n<h3>Already own one of our packs?</h3>\n<p>We compared 13 pairs with <a href=\"https://csaf.itch.io/sound-library\">Sixfold</a> (combat casting in six elements: charge, release, travel, impact, ward, in our Library), <a href=\"https://csaf.itch.io/sound-library\">Alembic</a> (potion brewing at a bench: pours, boils, reactions, glassware, in our Library) and <a href=\"https://csaf.itch.io/glimmerwood-fantasy-world-sound-effects\">Glimmerwood</a> (a fairy glade: dust, charms, wings, rings and wisps): each differs by at least 9% in brightness or 18% in length.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_3_three_charms_four_steps.png",
+    "shot_2_five_moments_in_order.png",
+    "shot_5_start_hold_and_stop.png"
+  ],
+  "builtFrom": {
+    "sounds": 123,
+    "loops": 10,
+    "demo": 10,
+    "checks": 1127,
+    "roles": 13,
+    "ladders": 6,
+    "systems": 4
+  }
+}
