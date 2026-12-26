@@ -1,10 +1,11 @@
-# Spellhall: Wizard Academy Sound Effects (the school day of a magic school: the enchanted bell, wand practice from fizzle to misfire to success, levitation and transfiguration lessons, broom lessons from hover to crash, the flying books of the library, owl post, moving stairs, the house points tally and the dueling club, 100+ sounds): Documentation
+# Spellhall: 123 Wizard Academy Sound Effects: Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Spellhall: Wizard Academy Sound Effects (the school day of a magic school: the enchanted bell, wand practice from fizzle to misfire to success, levitation and transfiguration lessons, broom lessons from hover to crash, the flying books of the library, owl post, moving stairs, the house points tally and the dueling club, 100+ sounds)  
+**Product:** Spellhall: 123 Wizard Academy Sound Effects  
 **Engine:** Procedural audio synthesis from Node (ZzFX-class oscillators/noise + layered DSP, deterministic, licence-clean - NO third-party samples) rendered to WAV + OGG via ffmpeg - engine-agnostic sound-effect packs. Inherits the music wing’s cannot-hear discipline and signal gates; see Wings/SoundFX/CLAUDE.md.  
+**Store page:** https://csaf.itch.io/spellhall-wizard-academy-sound-effects  
 **Docs published:** 2026-12-26
 
 
