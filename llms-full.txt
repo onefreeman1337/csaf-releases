@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1223 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1225 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-26T08:17:20.034Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-26T10:18:21.840Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -277,14 +277,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/verdant-32-orbital-station · Our page: https://csassetfactory.com/tilesets/verdant-32-orbital-station/ · Paid · Engines: RPG Maker, Tiled, Godot
 
 Want the whole set? Verdant 32 is 637 16x16 tiles for RPG Maker MZ, Tiled and Godot 4: a station's hangar bay, command deck and engineering space, with 10 autotile sets.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Verdant 33: Fungal Hollows Tileset, Giant Caps [16x16]
-
-Store: https://csaf.itch.io/verdant-33-fungal-hollows · Our page: https://csassetfactory.com/tilesets/verdant-33-fungal-hollows/ · Paid · Engines: RPG Maker, Tiled, Godot
-
-Verdant 33 is a 527 tile 16x16 fungal cavern tileset for RPG Maker MZ, Tiled and Godot 4: giant caps painted as a mass, with mycelium and spore drifts.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -904,6 +896,14 @@ Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
+### Verdant 56 — Mechanisms: Dungeon Puzzle Tileset, Switches, Plates, Spike Traps, Push Blocks, Breakable Walls [16x16]
+
+Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-56-mechanisms/ · Paid (the Library's store page)
+
+185 tiles at 16x16, in one palette of 46 colours, locked.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
 ### Verdant 47 — Museum
 
 Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-47-museum/ · Paid (the Library's store page)
@@ -1080,11 +1080,11 @@ Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
-### Verdant 56 — Mechanisms: Dungeon Puzzle Tileset, Switches, Plates, Spike Traps, Push Blocks, Breakable Walls [16x16]
+### Verdant — fungal hollows
 
-Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-56-mechanisms/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-33-fungal-hollows/ · Paid (the Library's store page)
 
-185 tiles at 16x16, in one palette of 46 colours, locked.
+527 tiles at 16x16, in one palette of 71 colours, locked. 376 of them (71%) are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
@@ -1962,7 +1962,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 163 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 164 products.
 
 ### Aerostat: 244 Airship and Zeppelin Sound Effects
 
@@ -2449,6 +2449,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/horde-survivors-like-sound-effects · Our page: https://csassetfactory.com/sound-effects/horde-survivors-like-sound-effects/ · Paid
 
 Want the whole set? Horde is 326 royalty free survivors like sound effects for Godot, Unity, GameMaker and any engine, in 3 packs.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Hot Drop: Battle Royale and Extraction Sound Effects
+
+Store: https://csaf.itch.io/hot-drop-battle-royale-and-extraction-sound-effects · Our page: https://csassetfactory.com/sound-effects/hot-drop-battle-royale-and-extraction-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Hot Drop is 151 royalty free sound effects for battle royale and extraction games, for Godot, Unity, GameMaker or any engine. Commercial use, no credit required.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4066,7 +4074,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## RPG Maker MZ plugins
 
-Plugins for RPG Maker MZ, shipped as readable JavaScript source. 218 products.
+Plugins for RPG Maker MZ, shipped as readable JavaScript source. 219 products.
 
 ### After Dark: 3 Horror Scenes for RPG Maker MZ
 
@@ -5123,6 +5131,14 @@ Store: https://csaf.itch.io/wrack · Our page: https://csassetfactory.com/rpg-ma
 Want the whole set? Wrack is a 2 file RPG Maker MZ plugin that shows your own town burned, ruined, overgrown or abandoned, made from the tileset it already uses.
 
 AI disclosure: AI Assisted, Code, Graphics
+
+### Anvil: Hot-Metal Forging Minigame for RPG Maker MZ
+
+Part of the Library "MZ Plugin Library: 198 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/anvil/ · Paid (the Library's store page)
+
+A hot-metal forging minigame that plugs into your crafting. The player works a glowing bar on the anvil toward a pattern chalked on its face.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
 
 ### Barrow
 
@@ -9412,7 +9428,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/free-low-poly-characters · Our page: https://csassetfactory.com/3d-models/free-low-poly-characters/ · Free · pay what you want · Engines: Blender
 
-Free Low Poly Characters is 14 free rigged and animated PS1 style low poly characters (GLB and FBX, tested in Godot 4 and Blender), one from each of 14 of our paid PSX character packs.
+Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -9428,7 +9444,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/free-psx-props · Our page: https://csassetfactory.com/3d-models/free-psx-props/ · Free · pay what you want · Engines: Blender
 
-Free PSX Props is 21 free PS1 style low poly props and a rigged, animated hellhound for Godot 4, Unity and Unreal, cut from four of our paid PSX packs.
+Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -9436,7 +9452,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/free-psx-textures · Our page: https://csassetfactory.com/3d-models/free-psx-textures/ · Free · pay what you want · Engines: Blender
 
-Want the whole set? Free PSX Textures is 13 free PS1 style horror textures for Godot 4, Unity and Unreal, plus 2 blood decals and a cube skybox.
+Want the whole set? Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
 
 AI disclosure: AI Assisted, Code, Graphics
 
