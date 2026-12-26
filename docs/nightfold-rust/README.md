@@ -1,12 +1,12 @@
-# Rust: your town re-struck as its rust otherworld for RPG Maker MZ — Documentation
+# Rust: your town re-struck as its rust otherworld for RPG Maker MZ: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
 **Product:** Rust: your town re-struck as its rust otherworld for RPG Maker MZ  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/mz-plugin-library  
-**Docs published:** 2026-12-15
+**Docs published:** 2026-12-26
 
 
 ---
@@ -148,6 +148,9 @@ renders in fewer than 20 draw calls a frame, with no texture uploads and no grow
 Core Systems Asset Factory. See `LICENSE.txt`. Rust's engine glue is forked from Drift and Wrack, by the same
 studio.
 
+AI disclosure: an AI agent (Claude, by Anthropic) wrote all of Rust's code. The store images are captures of it, and the cover illustration was generated
+by an AI image model.
+
 More packs, guides and free tools: https://csassetfactory.com/
 
 
@@ -155,4 +158,4 @@ More packs, guides and free tools: https://csassetfactory.com/
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
