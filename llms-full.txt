@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1230 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1232 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-26T13:37:56.355Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-26T18:34:50.308Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -14,7 +14,7 @@ A free MCP server that lets an AI coding assistant search this catalogue by word
 
 ## Tilesets
 
-Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 135 products.
+Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 136 products.
 
 ### Free 16x16 Platformer Tileset: Verdant Side Sampler
 
@@ -360,27 +360,11 @@ Verdant 55 is a Wild West tileset at 16x16 for RPG Maker MZ, Tiled, Godot 4 and 
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Verdant 60 — Arcane Academy: Library Tileset, Bookcases, Alchemy Hall & Observatory, RPG Maker, Godot [16x16]
-
-Store: https://csaf.itch.io/verdant-60-arcane-academy · Our page: https://csassetfactory.com/tilesets/verdant-60-arcane-academy/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
-
-A wizard school's library, alchemy hall and observatory: 382 tiles at 16x16 in one 97-colour palette. Commercial use permitted in unlimited projects, no attribution required; you may not resell the tiles themselves as an asset pack.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Verdant 61: Bridge, Ford and Stepping Stone Tileset [16x16]
 
 Store: https://csaf.itch.io/verdant-61-spans · Our page: https://csassetfactory.com/tilesets/verdant-61-spans/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
 
 Want the whole set? Verdant 61 is a 644 tile 16x16 bridge tileset for RPG Maker MZ, Tiled, Godot 4 and Unity. It holds 9 bridge styles over water and chasm, every one both ways, plus an animated ford and stepping stones.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Verdant 66 Bounds: Connecting Fence Tileset with Gates on Every Side [16x16]
-
-Store: https://csaf.itch.io/verdant-66-bounds · Our page: https://csassetfactory.com/tilesets/verdant-66-bounds/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
-
-Want the whole set? Connecting fences for a 16x16 map: 729 tiles in one 55-colour palette. Commercial use permitted in unlimited projects, no attribution required; you may not resell the tiles themselves as an asset pack.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -704,6 +688,14 @@ Want the whole set? Verdant Weather is 43 animated weather overlays for 16x16 ma
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Verdant for RPG Maker U2U: Overworld, Dungeon, Interior and Coast Tileset Volume
+
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/ts-u2u-verdant-p2d-volume/ · Paid (the Library's store page)
+
+Four Verdant biomes in one download, as tileset folders in RPG Maker U2U's own format:
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
 ### Verdant 8-Bit: NES RPG Tileset for RPG Maker MZ [16x16]
 
 Part of the Library "Verdant Retro Library: 9 Game Boy, GB Studio & NES Tilesets", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-retro-library · Library page here: https://csassetfactory.com/tilesets/verdant-retro-library/ · Our page: https://csassetfactory.com/tilesets/verdant-8bit/ · Paid (the Library's store page)
@@ -717,6 +709,14 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-65-alien-worlds/ · Paid (the Library's store page)
 
 296 tiles at 16x16, in one palette of 41 colours, locked.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
+### Verdant 60 — Arcane Academy: Library Tileset, Bookcases, Alchemy Hall & Observatory, RPG Maker, Godot [16x16]
+
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-60-arcane-academy/ · Paid (the Library's store page)
+
+382 tiles at 16x16, in one palette of 97 colours, locked.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
@@ -741,6 +741,14 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-50-bloom-and-blight/ · Paid (the Library's store page)
 
 431 tiles at 16x16, in one palette of 65 colours, locked. 329 of them — 76% — are transitions, because the transitions are the part that takes the time and the part most packs leave out.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
+### Verdant 66 Bounds: Connecting Fence Tileset with Gates on Every Side [16x16]
+
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-66-bounds/ · Paid (the Library's store page)
+
+Fences that paint in one stroke in Godot and Tiled.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
@@ -8326,7 +8334,7 @@ AI disclosure: AI Assisted, Code, Graphics, Sounds, Text
 
 ## UI kits
 
-Game UI and GUI kits built from one theme: widgets with every state, nine-slice panels and exports for Godot, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py. Widget counts and formats are stated on each store page. 64 products.
+Game UI and GUI kits built from one theme: widgets with every state, nine-slice panels and exports for Godot, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py. Widget counts and formats are stated on each store page. 65 products.
 
 ### App Drawer: Dating App + Social Feed Phone UI Kit, 6 Looks
 
@@ -8568,11 +8576,11 @@ Want the whole set? Triple Stack is three UI kits for casual and idle games, for
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One
+### UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One
 
 Store: https://csaf.itch.io/ui-kit-collection · Our page: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-UI Kit Library: every CSAF UI kit in one download, 51 kits, 72 themes and 6,929 widgets for Godot 4, Unity and RPG Maker MZ. Royalty free in your games.
+UI Kit Library: every CSAF UI kit in one download, 52 kits, 73 themes and 7,024 widgets for Godot 4, Unity and RPG Maker MZ. Royalty free in your games.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -8586,7 +8594,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ### Dead Air: 107 Analog Horror UI Widgets
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-analog-horror-ui-kit-vhs-camcorder-overlay-tape-menu-and-cctv-night-shift-monitor-screens/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-analog-horror-ui-kit-vhs-camcorder-overlay-tape-menu-and-cctv-night-shift-monitor-screens/ · Paid (the Library's store page)
 
 An analog horror UI kit: a found tape from 1990s consumer video. Every heavy frame is a tape-black screen inside a thin warm-grey plastic band, with the camcorder's viewfinder mark (an OSD-white L with a black rim) floating in each corner.
 
@@ -8594,7 +8602,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Bobber: 117 Widget Fishing Game UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-bobber-fishing-game-ui-kit-cast-power-meter-reel-tension-bar-bite-alert-catch-card-fish-journal-and-tackle-box/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-bobber-fishing-game-ui-kit-cast-power-meter-reel-tension-bar-bite-alert-catch-card-fish-journal-and-tackle-box/ · Paid (the Library's store page)
 
 A fishing-game UI kit: a lakeside dock at golden hour. Sun-bleached driftwood bands with a lit edge round deep lake-water panels, a red-and-white bobber on every heavy frame, cork-amber buttons, cream journal paper, reed green and steel.
 
@@ -8602,7 +8610,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Bone and Brass - Dark Fantasy UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/bone-and-brass-dark-fantasy-ui-kit/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/bone-and-brass-dark-fantasy-ui-kit/ · Paid (the Library's store page)
 
 One theme, rendered from one specification into every format below.
 
@@ -8610,7 +8618,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Bonus Round: Casual Game Shop, Rewards and Level Map UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-bonus-round-casual-game-shop-rewards-and-level-map-ui-kit/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-bonus-round-casual-game-shop-rewards-and-level-map-ui-kit/ · Paid (the Library's store page)
 
 A casual game UI kit for the game AROUND the puzzle: the level map, the three-star result screen, the shop and the daily rewards.
 
@@ -8618,7 +8626,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Bookbinder: Grimoire, Bestiary and Field Journal Book UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/bookbinder-grimoire-bestiary-and-field-journal-book-ui-kit/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/bookbinder-grimoire-bestiary-and-field-journal-book-ui-kit/ · Paid (the Library's store page)
 
 Three book UIs in one kit, each a complete kit of its own (pixel AND HD, files for Godot 4, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py), sharing every widget name, state name, page margin and Godot theme type with each other.
 
@@ -8626,7 +8634,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Velvet Reel: Casino and Slot Machine UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-casino-and-slot-machine-ui-kit-reel-window-paytable-bet-and-spin-buttons-chip-stacks-and-win-banners/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-casino-and-slot-machine-ui-kit-reel-window-paytable-bet-and-spin-buttons-chip-stacks-and-win-banners/ · Paid (the Library's store page)
 
 A casino and slot machine UI kit: a slot cabinet on a night casino floor.
 
@@ -8634,7 +8642,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Compound: Idle and Incremental Game UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-compound-idle-and-incremental-ui-kit/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-compound-idle-and-incremental-ui-kit/ · Paid (the Library's store page)
 
 An idle and incremental game UI kit: a cobalt enamel adding machine with brass cogs, chrome bezels and black odometer wheels. Finished PNG atlases with 9-slice margins, rendered from one specification into every format below.
 
@@ -8642,7 +8650,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Crucible - Crafting, Cooking and Alchemy UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/crucible-crafting-cooking-and-alchemy-ui-kit/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/crucible-crafting-cooking-and-alchemy-ui-kit/ · Paid (the Library's store page)
 
 A crafting, cooking and alchemy UI kit for RPG, survival and cozy games: an alchemist's workbench in verdigris copper pipe, dark oak and amber glass.
 
@@ -8650,7 +8658,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Ingothold: Dwarf Hold UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ingothold/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ingothold/ · Paid (the Library's store page)
 
 A dwarf hold UI kit: a hold carved out of the mountain.
 
@@ -8658,7 +8666,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Duct Tape - Grunge and Distressed UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/duct-tape-grunge-and-distressed-ui-kit/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/duct-tape-grunge-and-distressed-ui-kit/ · Paid (the Library's store page)
 
 A grunge UI kit for survival, horror, post-apocalyptic, punk and street games: torn cardboard frames held by duct tape, tape labels, a notebook page, marker scrawls and spray paint, plus a full game UI in the same theme, rendered from one specification into every format below.
 
@@ -8666,7 +8674,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Dusk, Mint and Contrast: Dark Mode and High Contrast UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/dusk-mint-and-contrast-modern-minimal-ui-kit-volume/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/dusk-mint-and-contrast-modern-minimal-ui-kit-volume/ · Paid (the Library's store page)
 
 Three modern minimal UI themes in one kit, each a complete kit of its own (pixel AND HD, files for Godot 4, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py), sharing every widget name, state name and Godot theme type with each other.
 
@@ -8674,7 +8682,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Ember Court - Pixel RPG Dialogue and Menu UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ember-court-pixel-rpg-dialogue-and-menu-ui-kit/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ember-court-pixel-rpg-dialogue-and-menu-ui-kit/ · Paid (the Library's store page)
 
 One theme, rendered from one specification into every format below.
 
@@ -8682,7 +8690,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Feed Line: 140 Widget Social Feed Phone UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-feed-line-social-feed-and-chat-phone-ui-kit-three-app-looks/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-feed-line-social-feed-and-chat-phone-ui-kit-three-app-looks/ · Paid (the Library's store page)
 
 The social app a character scrolls inside your game, in three app looks, each a complete kit of its own (pixel AND HD, files for Godot 4, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py), sharing every widget name, state name, 9-slice margin and Godot theme type with each other.
 
@@ -8690,7 +8698,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Felt Table - Card Game and Deckbuilder UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/felt-table-card-game-and-deckbuilder-ui-kit/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/felt-table-card-game-and-deckbuilder-ui-kit/ · Paid (the Library's store page)
 
 One theme, rendered from one specification into every format below.
 
@@ -8698,7 +8706,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Fingerpost: RPG Mouse Cursor and Selection UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/fingerpost-rpg-cursor-and-selection-ui-kit/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/fingerpost-rpg-cursor-and-selection-ui-kit/ · Paid (the Library's store page)
 
 A cursor and selection kit for RPGs: plated gauntlet and RPG mouse cursors with their hot pixels, animated menu fingers, battle target arrows and a selection frame that stretches to any slot or menu row, plus a full game UI in the same armoured steel and gilt theme, rendered from one...
 
@@ -8706,7 +8714,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Flintmark: Stone Age UI Kit - Hide Panels on Lashed Sticks, Bone and Flint Buttons, Cave Painting Frames, Tally Counters and a Campfire HUD
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-firestone-stone-age-ui-kit-flint-and-hide-panels-bone-buttons-cave-painting-frames-tally-counters-and-a-campfire-hud/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-firestone-stone-age-ui-kit-flint-and-hide-panels-bone-buttons-cave-painting-frames-tally-counters-and-a-campfire-hud/ · Paid (the Library's store page)
 
 A Stone Age UI kit: a hunter-gatherer camp at night, lit by the fire.
 
@@ -8714,7 +8722,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Hearthwood - Cozy Farming UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/hearthwood-cozy-farming-ui-kit/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/hearthwood-cozy-farming-ui-kit/ · Paid (the Library's store page)
 
 One theme, rendered from one specification into every format below.
 
@@ -8722,7 +8730,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Iron Bastion - Medieval Strategy UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/iron-bastion-medieval-strategy-ui-kit/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/iron-bastion-medieval-strategy-ui-kit/ · Paid (the Library's store page)
 
 One theme, rendered from one specification into every format below.
 
@@ -8730,7 +8738,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Mutual: 129 Widget Dating App UI Kit, 3 Themes
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-mutual-dating-app-ui-kit-volume/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-mutual-dating-app-ui-kit-volume/ · Paid (the Library's store page)
 
 The dating app a character opens inside your game, in three app looks, each a complete kit of its own (pixel AND HD, files for Godot 4, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py), sharing every widget name, state name, 9-slice margin and Godot theme type with each other.
 
@@ -8738,7 +8746,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### One Bit: 1-Bit UI Kit with Dither Tiles and Playdate Files
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/one-bit-1-bit-ui-kit/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/one-bit-1-bit-ui-kit/ · Paid (the Library's store page)
 
 One theme, rendered from one specification into every format below, in exactly two colours: ink and paper.
 
@@ -8746,15 +8754,23 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Glasshouse: Phone OS Screens UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-phone-os-screens-lock-screen-home-calls-gallery-mail-map-and-settings-ui-kit-for-found-phone-games/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-phone-os-screens-lock-screen-home-calls-gallery-mail-map-and-settings-ui-kit-for-found-phone-games/ · Paid (the Library's store page)
 
 A phone OS screens UI kit for found-phone games, mystery games and mock phones: a phone in daylight.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
+### Prism Cart: Colour Handheld UI Kit
+
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-prism-cart-game-boy-color-style-ui-kit-eight-four-colour-palettes-battle-menu-bag-and-dialogue-screens-on-the-8x8-grid/ · Paid (the Library's store page)
+
+A colour-handheld style UI kit: one theme, rendered from one specification into every format below, in eight colours read as five four-colour palettes, the way a colour handheld coloured its screen tile by tile.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
 ### Proscenium - Title, Settings, Pause and Save Screen UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/proscenium-title-settings-and-save-screen-ui-kit/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/proscenium-title-settings-and-save-screen-ui-kit/ · Paid (the Library's store page)
 
 The front of your game, already built: a title screen on a theatre stage whose curtain opens, settings with real audio and key rebinding, pause, save and load slots, a confirm dialog, game over, rolling credits and a loading screen, in oxblood velvet and pewter, rendered from one specification...
 
@@ -8762,7 +8778,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Save Room: PSX Survival Horror UI Kit, 111 Widgets
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-psx-survival-horror-ui-kit-inventory-grid-examine-screen-files-save-room-and-heart-monitor-hud/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-psx-survival-horror-ui-kit-inventory-grid-examine-screen-files-save-room-and-heart-monitor-hud/ · Paid (the Library's store page)
 
 A PSX-style survival horror UI kit: a late-90s pause and inventory screen.
 
@@ -8770,7 +8786,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Silverpoint - Minimal Fantasy UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/silverpoint-minimal-fantasy-ui-kit/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/silverpoint-minimal-fantasy-ui-kit/ · Paid (the Library's store page)
 
 One theme, rendered from one specification into every format below.
 
@@ -8778,7 +8794,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Night Fixture: Sports Betting App UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/night-fixture/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/night-fixture/ · Paid (the Library's store page)
 
 A sports betting app UI kit for games, prototypes and mock apps: a pitch at night seen from above.
 
@@ -8786,7 +8802,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Status Line: HP, MP and Boss Bar UI Kit, 7 Bar Styles
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/status-line-hp-mp-and-boss-bar-ui-kit/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/status-line-hp-mp-and-boss-bar-ui-kit/ · Paid (the Library's store page)
 
 A health, mana and boss bar kit, plus a full game UI in the same steel theme, rendered from one specification into every format below.
 
@@ -8794,7 +8810,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Steamwright: 105 Widget Steampunk UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-steampunk-ui-kit-riveted-brass-panels-pressure-gauges-valve-wheel-buttons-and-clockwork-menus/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/ui-steampunk-ui-kit-riveted-brass-panels-pressure-gauges-valve-wheel-buttons-and-clockwork-menus/ · Paid (the Library's store page)
 
 A steampunk UI kit: a Victorian boiler-room instrument panel.
 
@@ -8802,7 +8818,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Sundial - Clock, Day-Night and Weather HUD Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/sundial-clock-day-night-and-weather-hud-ui-kit/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/sundial-clock-day-night-and-weather-hud-ui-kit/ · Paid (the Library's store page)
 
 A time-of-day HUD kit for farming, life-sim and cozy RPG games: a clock, a day-night arc, season and weather badges and a calendar, plus a full game UI in the same brass-and-night-sky theme, rendered from one specification into every format below.
 
@@ -8810,7 +8826,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Tiny Delve - 16px Dungeon Crawler UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/tiny-delve-16px-dungeon-crawler-ui-kit/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/tiny-delve-16px-dungeon-crawler-ui-kit/ · Paid (the Library's store page)
 
 One theme, rendered from one specification into every format below.
 
@@ -8818,7 +8834,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Unfurl - Animated Scroll, Map and Letter UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/unfurl-animated-scroll-map-and-letter-ui-kit/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/unfurl-animated-scroll-map-and-letter-ui-kit/ · Paid (the Library's store page)
 
 A scroll, map and letter UI kit for fantasy, pirate, adventure and RPG games, built around containers that OPEN on screen: the window is a scroll of vellum hung between two turned walnut rollers with brass finials, the dialogue box is a sideways scroll, and a scroll unrolls at whatever size your...
 
@@ -8826,7 +8842,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Frame - UI Kit for the Verdant Tilesets
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/verdant-frame-ui-kit-for-the-verdant-tilesets/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/verdant-frame-ui-kit-for-the-verdant-tilesets/ · Paid (the Library's store page)
 
 One theme, rendered from one specification into every format below.
 
@@ -8834,7 +8850,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Wellglass: Action RPG Health and Mana Orb HUD UI Kit
 
-Part of the Library "UI Kit Library: All 51 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/wellglass-action-rpg-orb-hud-ui-kit/ · Paid (the Library's store page)
+Part of the Library "UI Kit Library: All 52 Pixel Art GUI Kits, Icons and Fonts, Files for Godot, Unity, GameMaker + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/ui-kit-collection · Library page here: https://csassetfactory.com/ui-kits/ui-kit-collection/ · Our page: https://csassetfactory.com/ui-kits/wellglass-action-rpg-orb-hud-ui-kit/ · Paid (the Library's store page)
 
 An action-RPG HUD kit: glass health and mana orbs that your engine fills, plus a full game UI in the same runed obsidian theme, rendered from one specification into every format below.
 
@@ -9320,14 +9336,6 @@ Want the whole set? Blackwater is also sold on the Last Shift page, together wit
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Bladewright: 44 PSX Medieval Weapons + FPS Hands
-
-Store: https://csaf.itch.io/bladewright-psx-medieval-weapons-fps-hands · Our page: https://csassetfactory.com/3d-models/bladewright-psx-medieval-weapons-fps-hands/ · Paid · Engines: Blender
-
-Want the whole set? Bladewright is 44 low poly PS1-style medieval and fantasy weapons for Godot 4, Unity and Unreal, plus a rigged pair of first-person arms with 40 animation clips.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Bloom: 14 Animated PSX Space Horror Infected Characters
 
 Store: https://csaf.itch.io/bloom-psx-space-horror-infected-crew · Our page: https://csassetfactory.com/3d-models/bloom-psx-space-horror-infected-crew/ · Paid · Engines: Blender
@@ -9464,11 +9472,11 @@ Follow the studio and add this to a collection: itch tells followers about every
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Free Low Poly Weapons: 44 PSX Melee, Guns and Magic
+### Free Low Poly Weapons: 52 PSX Melee, Guns and Magic
 
 Store: https://csaf.itch.io/free-low-poly-weapons · Our page: https://csassetfactory.com/3d-models/free-low-poly-weapons/ · Free · pay what you want · Engines: Blender
 
-Free Low Poly Weapons is 44 free PS1 style low poly weapons for Godot 4, Unity and Unreal, four from each of our eleven PSX weapon packs.
+Free Low Poly Weapons is 52 free PS1 style low poly weapons for Godot 4, Unity and Unreal, four from each of our thirteen PSX weapon packs.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -9720,7 +9728,7 @@ Want the whole set? PSX Casino is 42 rigged low poly characters for Godot 4, Uni
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Character Library: 45 Low Poly Packs + Every New One
+### PSX Character Library: 46 Low Poly Packs + Every New One
 
 Store: https://csaf.itch.io/psx-character-library · Our page: https://csassetfactory.com/3d-models/psx-character-library/ · Paid · Engines: Blender
 
@@ -9728,11 +9736,11 @@ Every new pack is added here on its launch day, free for everyone who owns the L
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Characters Sampler: 45 Free 3D Low Poly Characters
+### PSX Characters Sampler: 46 Free 3D Low Poly Characters
 
 Store: https://csaf.itch.io/psx-characters-sampler · Our page: https://csassetfactory.com/3d-models/psx-characters-sampler/ · Free · pay what you want · Engines: Blender
 
-45 free low poly characters in the PS1 style, rigged and animated, one from every pack in the PSX Character Library. Want them all? Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
+46 free low poly characters in the PS1 style, rigged and animated, one from every pack in the PSX Character Library. Want them all? Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -9744,11 +9752,11 @@ Want the whole set? PSX Dark Americana bundles our three PS1-style horror packs,
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Weapons and Worlds Library: 17 Packs + Every New One
+### PSX Weapons and Worlds Library: 18 Packs + Every New One
 
 Store: https://csaf.itch.io/psx-weapons-and-worlds-library · Our page: https://csassetfactory.com/3d-models/psx-weapons-and-worlds-library/ · Paid · Engines: Blender
 
-Every CSAF PSX weapon, prop, creature and texture pack in one download: 17 packs of low poly models for Godot, Unity and Unreal.
+Every CSAF PSX weapon, prop, creature and texture pack in one download: 18 packs of low poly models for Godot, Unity and Unreal.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -9872,9 +9880,17 @@ Wulin is 40 low poly PS1-style wuxia martial arts weapons for Godot 4, Unity and
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Bladewright: 44 PSX Medieval Weapons + FPS Hands
+
+Part of the Library "PSX Weapons and Worlds Library: 18 Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-weapons-and-worlds-library · Library page here: https://csassetfactory.com/3d-models/psx-weapons-and-worlds-library/ · Our page: https://csassetfactory.com/3d-models/bladewright-psx-medieval-weapons-fps-hands/ · Paid (the Library's store page)
+
+Low poly PlayStation 1 style weapons with AI painted textures, every one ready to drop into a character's hand, plus a rigged pair of first-person arms that hold them.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
 ### Grimsnout: 14 Animated PSX Orcs, Goblins and Brutes
 
-Part of the Library "PSX Character Library: 45 Low Poly Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-character-library · Library page here: https://csassetfactory.com/3d-models/psx-character-library/ · Our page: https://csassetfactory.com/3d-models/grimsnout-psx-orcs-goblins/ · Paid (the Library's store page)
+Part of the Library "PSX Character Library: 46 Low Poly Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-character-library · Library page here: https://csassetfactory.com/3d-models/psx-character-library/ · Our page: https://csassetfactory.com/3d-models/grimsnout-psx-orcs-goblins/ · Paid (the Library's store page)
 
 Core Systems Asset Factory - low-poly PlayStation-era 3D character pack.
 
@@ -9890,7 +9906,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Outpost: 14 Animated PSX Sci-Fi Marines and Crew
 
-Part of the Library "PSX Character Library: 45 Low Poly Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-character-library · Library page here: https://csassetfactory.com/3d-models/psx-character-library/ · Our page: https://csassetfactory.com/3d-models/outpost-psx-sci-fi-marines/ · Paid (the Library's store page)
+Part of the Library "PSX Character Library: 46 Low Poly Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-character-library · Library page here: https://csassetfactory.com/3d-models/psx-character-library/ · Our page: https://csassetfactory.com/3d-models/outpost-psx-sci-fi-marines/ · Paid (the Library's store page)
 
 Core Systems Asset Factory - low-poly PlayStation-era 3D character pack.
 
