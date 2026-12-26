@@ -1,0 +1,76 @@
+{
+  "title": "Deck Oven: Pizzeria and Pizza Delivery Sound Effects",
+  "slug": "deck-oven-pizzeria-and-pizza-delivery-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/deck-oven-pizzeria-and-pizza-delivery-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "Pizza shop SFX: dough, oven and delivery. Toppings by type and a night run. 145 sounds.",
+  "tags": [
+    "sound-effects",
+    "commercial-use",
+    "game-assets",
+    "royalty-free",
+    "pizza",
+    "restaurant",
+    "cooking",
+    "food",
+    "delivery",
+    "kitchen"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 445,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "sfx-hearthlight-02-cozy-kitchen",
+      "key": "Hearthlight",
+      "name": "Hearthlight 02",
+      "what": "a cozy kitchen: the stove, pans and pots, the oven door and tray, the kettle, the till and the order bell",
+      "url": "https://csaf.itch.io/hearthlight-02-cozy-kitchen-cooking-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-holeshot-motocross-superbike-and-trials-racing-sound-effects",
+      "key": "Holeshot",
+      "name": "Holeshot",
+      "what": "racing bikes: three full engine sets by throttle, the start gate, jumps, landings and crashes",
+      "url": "https://csaf.itch.io/holeshot-motocross-and-motorbike-racing-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-cul-de-sac-suburban-yard-and-street-sound-effects",
+      "key": "Cul",
+      "name": "Cul-de-sac",
+      "what": "the suburban yard and street: mowers, the grill, the hose, the garage door, doorbells, knocks and the screen door",
+      "url": "https://csaf.itch.io/cul-de-sac-suburban-yard-and-street-sound-effects",
+      "lib": null
+    }
+  ],
+  "siblingsCompared": 3,
+  "html": "<p>Deck Oven is 145 royalty free sound effects for a pizza shop and its delivery run, for Godot, Unity, GameMaker or any engine. Commercial use, no credit required. It joins the Library below at the Library's next update.</p>\n<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one.</p>\n<p><a href=\"{{IMG:shot_2_five_moments_in_order.png}}\"><img src=\"{{IMG:shot_2_five_moments_in_order.png}}\" alt=\"Five scenes of four files each: a pie made from the dough slapped to the pepperoni laid; into the oven from the door to the pie out golden; at the counter from the phone ringing to the card approved; out the door from the scooter started to the on time chime; and the night delivery from the doorbell ringing by itself to the scooter that will not start, every waveform drawn from the shipped files\"></a></p>\n<h3>The dough and the toppings</h3>\n<p>Flour, the dough slapped at three sizes, kneaded, tossed at three heights and caught, a rolling pin. Sauce spread in a spiral on three pie sizes, cheese light and heavy, and seven toppings, each its own sound.</p>\n<p><a href=\"{{IMG:shot_3_the_dough_sets_in_order.png}}\"><img src=\"{{IMG:shot_3_the_dough_sets_in_order.png}}\" alt=\"The dough slapped by size, the dough tossed by height and the sauce spiral by pie size, each rung longer than the last, every waveform drawn from the shipped files\"></a></p>\n<h3>The oven and the counter</h3>\n<p>The oven door and the peel, a conveyor oven that starts, runs and stops, a wood fire at three heats, the bake timer and a pie at four bakes from pale to charred. The cutter for four, six and eight slices, the box, the order phone, the card reader and the bells.</p>\n<h3>The delivery, and the night it goes wrong</h3>\n<p>A small scooter started, idling, riding and braking, the hot bag, three doorbells by door, a knock and the tip. Then the same street at night: the doorbell ringing by itself, a porch light dying, a door already open and a scooter that will not start.</p>\n<p><a href=\"{{IMG:shot_5_start_hold_and_stop.png}}\"><img src=\"{{IMG:shot_5_start_hold_and_stop.png}}\" alt=\"Five systems: the conveyor oven and the scooter each start, hold on a loop and stop; the wood fire is a loop per heat; the toppings and the doorbells each play once, every waveform drawn from the shipped files\"></a></p>\n<p>Five sets grow in order, 10 files loop seamlessly and 94 are takes to play at random. Nobody speaks and there is no music.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. Use them in any game or video you sell. Four things you may not do:</p>\n<ul><li>resell or give away the sounds as sounds</li><li>post the files for download (audio inside your exported game is fine)</li><li>claim you made them, or register them for content ID</li><li>mint them as NFTs</li></ul>\n<p>Ask us first for a soundboard or sound browser app whose users play the sounds themselves.</p>\n<p>Synthesised in code that AI tools wrote, with no samples, recordings, generative audio or speech. Every figure here is measured, not judged by ear. This text, the cover and the charts are AI generated.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/deck-oven-pizzeria-and-pizza-delivery-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 14 of the 145 sounds.</p>\n<h3>Already own one of our packs?</h3>\n<p>Deck Oven leaves out the stove and pans of Hearthlight 02, the engine sets by throttle of Holeshot and the yard tools of Cul-de-sac. We compared 25 pairs of files that do the same job with <a href=\"https://csaf.itch.io/hearthlight-02-cozy-kitchen-cooking-sound-effects\">Hearthlight 02</a> (cozy kitchen cooking), <a href=\"https://csaf.itch.io/holeshot-motocross-and-motorbike-racing-sound-effects\">Holeshot</a> (racing bikes) and <a href=\"https://csaf.itch.io/cul-de-sac-suburban-yard-and-street-sound-effects\">Cul-de-sac</a> (suburban yard and street): each differs by at least 9% in brightness or 18% in length.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_five_moments_in_order.png",
+    "shot_3_the_dough_sets_in_order.png",
+    "shot_5_start_hold_and_stop.png"
+  ],
+  "builtFrom": {
+    "sounds": 145,
+    "loops": 10,
+    "demo": 14,
+    "checks": 1325,
+    "roles": 25,
+    "ladders": 5,
+    "systems": 5
+  }
+}
