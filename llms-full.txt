@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1222 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1223 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-26T05:48:22.272Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-26T08:17:20.034Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -365,14 +365,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/verdant-55-frontier · Our page: https://csassetfactory.com/tilesets/verdant-55-frontier/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
 
 Verdant 55 is a Wild West tileset at 16x16 for RPG Maker MZ, Tiled, Godot 4 and Unity: 344 tiles in one 67 colour palette. It covers a boomtown, open prairie and a red rock canyon.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Verdant 56: Dungeon Puzzle Mechanisms Tileset [16x16]
-
-Store: https://csaf.itch.io/verdant-56-mechanisms · Our page: https://csassetfactory.com/tilesets/verdant-56-mechanisms/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
-
-Want the whole set? Verdant 56 is a 16x16 dungeon puzzle tileset for RPG Maker MZ, Tiled, Godot 4 and Unity: 12 mechanisms in 25 states, each state its own tile.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1085,6 +1077,14 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-43-snowbound-yuletide/ · Paid (the Library's store page)
 
 226 tiles at 16x16, in one palette of 102 colours, locked.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
+### Verdant 56 — Mechanisms: Dungeon Puzzle Tileset, Switches, Plates, Spike Traps, Push Blocks, Breakable Walls [16x16]
+
+Part of the Library "Verdant Library: All 122 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-56-mechanisms/ · Paid (the Library's store page)
+
+185 tiles at 16x16, in one palette of 46 colours, locked.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
@@ -1962,7 +1962,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 162 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 163 products.
 
 ### Aerostat: 244 Airship and Zeppelin Sound Effects
 
@@ -2745,6 +2745,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/reticle-shooter-hit-feedback-sound-effects · Our page: https://csassetfactory.com/sound-effects/reticle-shooter-hit-feedback-sound-effects/ · Paid
 
 Reticle is 353 royalty free shooter hit feedback sound effects in 3 kits for Godot, Unity, Unreal, GameMaker and any engine that plays WAV or OGG.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Ringout: Platform Fighter Sound Effects
+
+Store: https://csaf.itch.io/ringout-platform-fighter-sound-effects · Our page: https://csassetfactory.com/sound-effects/ringout-platform-fighter-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Ringout is 152 royalty free sound effects for platform fighters, for Godot, Unity, GameMaker or any engine. Commercial use, no credit required. It joins the Library below at the Library's next update.
 
 AI disclosure: AI Assisted, Code, Graphics
 
