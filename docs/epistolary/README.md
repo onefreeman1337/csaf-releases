@@ -1,12 +1,12 @@
-# Epistolary - Draws Every Letter Your Game Sends as a Physical Document — Documentation
+# Epistolary (the letter as a drawn object): Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Epistolary - Draws Every Letter Your Game Sends as a Physical Document  
+**Product:** Epistolary (the letter as a drawn object)  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/epistolary  
-**Docs published:** 2026-11-05
+**Docs published:** 2026-12-27
 
 
 ---
@@ -203,6 +203,8 @@ console names the letter and the id it could not find.
 See `LICENSE.txt`. Short version: use it in unlimited games, commercial or free, keep 100% of your
 revenue, modify it however you like. Do not resell or republish the plugin itself.
 
+AI disclosure: an AI agent (Claude, by Anthropic) wrote all of the code in this product and this guide.
+
 ---
 
 ## Other Core Systems Asset Factory plugins for MZ
@@ -221,4 +223,4 @@ The full catalogue is at **https://csaf.itch.io**.
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
