@@ -1,0 +1,77 @@
+{
+  "title": "Body Shop: Car Paint, Dent Repair, Detailing Sound Effects",
+  "slug": "body-shop-car-paint-dent-repair-detailing-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/body-shop-car-paint-dent-repair-detailing-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "Body shop SFX: dents, paint and detailing. Grit by grit, primer to clear. 173 sounds.",
+  "tags": [
+    "sound-effects",
+    "commercial-use",
+    "royalty-free",
+    "cars",
+    "car-repair",
+    "mechanic",
+    "vehicles",
+    "simulation",
+    "painting",
+    "game-assets"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 449,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "sfx-garage-car-mechanic-workshop-sound-effects",
+      "key": "Garage",
+      "name": "Garage",
+      "what": "the mechanical half of car repair: the lift, jacks, the compressor, the impact wrench and ratchets, the engine, the tyre bay and the job paid",
+      "url": "https://csaf.itch.io/garage-car-mechanic-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-forecourt-gas-station-and-car-wash-sound-effects",
+      "key": "Forecourt",
+      "name": "Forecourt",
+      "what": "the gas station and car wash: the pumps, the tunnel wash, the self serve wand and the vacuum bay",
+      "url": "https://csaf.itch.io/forecourt-gas-station-and-car-wash-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-makeover-home-renovation-sim-sound-effects",
+      "key": "Makeover",
+      "name": "Makeover",
+      "what": "home renovation: house painting with brush and roller, wall sanding, plaster, tiling, flooring and wallpaper",
+      "url": "https://csaf.itch.io/makeover-home-renovation-sound-effects",
+      "lib": null
+    }
+  ],
+  "siblingsCompared": 3,
+  "html": "<p>Body Shop is 173 royalty free sound effects for car paint, dent repair and detailing, for Godot, Unity, GameMaker or any engine. Commercial use, no credit required. It joins the Library below at the Library's next update.</p>\n<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one.</p>\n<p><a href=\"{{IMG:shot_2_five_moments_in_order.png}}\"><img src=\"{{IMG:shot_2_five_moments_in_order.png}}\" alt=\"Five scenes of four files each: the dent from the panel tapped to the panel popping out; frame and panel from the sill clamp to the weld dressed; the filler from the tin opened to the sander at high speed; the booth from the masking tape to the bake done tone; and the detail and reveal from the finishing pad to the reveal sparkle, every waveform drawn from the shipped files\"></a></p>\n<h3>The dent and the frame</h3>\n<p>A panel tapped for damage, a dent beaten out at three sizes, the slide hammer at three depths, glue tabs and the stud welder. The frame rack pull starts, runs and releases. Trim clips, spot welds, the grinder and the cut off wheel.</p>\n<p><a href=\"{{IMG:shot_4_dent_and_slide_hammer_in_order.png}}\"><img src=\"{{IMG:shot_4_dent_and_slide_hammer_in_order.png}}\" alt=\"The dent beaten out by size and the slide hammer by dent depth, each rung longer than the last, every waveform drawn from the shipped files\"></a></p>\n<h3>The filler and the booth</h3>\n<p>Filler mixed, spread and filed, the block sanded at 80, 180, 320 and 600 grit, and the dual action sander at three speeds. Then the masking, the booth fans, a primer, base and clear coat, a coat in one, two and three passes, the bake cycle and the mixing room.</p>\n<p><a href=\"{{IMG:shot_3_grit_and_passes_in_order.png}}\"><img src=\"{{IMG:shot_3_grit_and_passes_in_order.png}}\" alt=\"The block sanded at 80, 180, 320 and 600 grit, each finer paper measuring brighter, and a coat in one, two and three passes, each longer, every waveform drawn from the shipped files\"></a></p>\n<h3>The finish, the detail bay and the reveal</h3>\n<p>Wet sanding, the rotary polisher with compound and a finishing pad, wax and the buff. The clay bar, iron remover, the carpet extractor, steam, seat brushes, a headlight and a windscreen chip. The quality check and the reveal.</p>\n<p><a href=\"{{IMG:shot_5_start_hold_and_stop.png}}\"><img src=\"{{IMG:shot_5_start_hold_and_stop.png}}\" alt=\"Five systems: the frame rack, the booth fans and the rotary polisher each start, hold on a loop and stop; the dual action sander is a loop per speed; the spray coats each play once, every waveform drawn from the shipped files\"></a></p>\n<p>Four sets grow in order, 11 files loop seamlessly and 129 are takes to play at random. Nobody speaks and there is no music.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. Use them in any game or video you sell. Four things you may not do:</p>\n<ul><li>resell or give away the sounds as sounds</li><li>post the files for download (audio inside your exported game is fine)</li><li>claim you made them, or register them for content ID</li><li>mint them as NFTs</li></ul>\n<p>Ask us first for a soundboard or sound browser app whose users play the sounds themselves.</p>\n<p>Synthesised in code that AI tools wrote, with no samples, recordings, generative audio or speech. Every figure here is measured, not judged by ear. This text, the cover and the charts are AI generated.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/body-shop-car-paint-dent-repair-detailing-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 15 of the 173 sounds.</p>\n<h3>Already own one of our packs?</h3>\n<p>Body Shop leaves out the lift, jacks, compressor, impact wrench and engine of Garage, the fuel pumps, car wash and vacuum of Forecourt and the house painting, plaster, tiles and wallpaper of Makeover. We compared 23 pairs of files that do the same job with <a href=\"https://csaf.itch.io/garage-car-mechanic-sound-effects\">Garage</a> (mechanical car repair), <a href=\"https://csaf.itch.io/forecourt-gas-station-and-car-wash-sound-effects\">Forecourt</a> (gas station and car wash) and <a href=\"https://csaf.itch.io/makeover-home-renovation-sound-effects\">Makeover</a> (home renovation): each differs by at least 9% in brightness or 18% in length.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_five_moments_in_order.png",
+    "shot_4_dent_and_slide_hammer_in_order.png",
+    "shot_3_grit_and_passes_in_order.png",
+    "shot_5_start_hold_and_stop.png"
+  ],
+  "builtFrom": {
+    "sounds": 173,
+    "loops": 11,
+    "demo": 15,
+    "checks": 1578,
+    "roles": 23,
+    "ladders": 4,
+    "systems": 5
+  }
+}
