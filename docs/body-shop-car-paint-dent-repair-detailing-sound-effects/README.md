@@ -5,6 +5,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Body Shop: Car Paint, Dent Repair and Detailing Sound Effects (the dent beaten and pulled, the frame rack, filler mixed and sanded by grit, the masking and the spray booth from primer to clear, the polisher, the detail bay from clay bar to steam, the reveal, 100+ sounds)  
 **Engine:** Procedural audio synthesis from Node (ZzFX-class oscillators/noise + layered DSP, deterministic, licence-clean - NO third-party samples) rendered to WAV + OGG via ffmpeg - engine-agnostic sound-effect packs. Inherits the music wing’s cannot-hear discipline and signal gates; see Wings/SoundFX/CLAUDE.md.  
+**Store page:** https://csaf.itch.io/body-shop-car-paint-dent-repair-detailing-sound-effects  
 **Docs published:** 2026-12-27
 
 
