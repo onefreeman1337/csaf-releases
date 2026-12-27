@@ -1,19 +1,19 @@
-# Shipwright — Documentation
+# Shipwright: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
 **Product:** Shipwright  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/shipwright  
-**Docs published:** 2026-11-05
+**Docs published:** 2026-12-27
 
 
 ---
 
 # Shipwright — every ship is drawn from her name
 
-**For RPG Maker MZ.** Version 1.0.0
+**For RPG Maker MZ.** Version 1.0.2
 © 2026 Core Systems Asset Factory
 
 Every vessel your project names is drawn as a **shipwright's draught**: a hull
@@ -215,6 +215,8 @@ the comments.
 See `LICENSE.txt`. Short version: use it in as many games as you like,
 commercial or free, keep all your revenue, never resell the plugin itself.
 
+AI disclosure: an AI agent (Claude, by Anthropic) wrote all of the code in this product and this guide.
+
 ## Support
 
 Through the store page you bought it from.
@@ -224,4 +226,4 @@ Through the store page you bought it from.
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
