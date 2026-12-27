@@ -1,19 +1,19 @@
-# Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One: Documentation
+# Godot Library: All 47 Godot 4 Shader, 2D VFX and Addon Packs + Every New One: Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Godot Library: All 46 Godot 4 Shader, 2D VFX and Addon Packs + Every New One  
+**Product:** Godot Library: All 47 Godot 4 Shader, 2D VFX and Addon Packs + Every New One  
 **Engine:** Godot 4.7.2 addon packs (Tools/godot, GDScript + .gdshader, 2D-first): Line A1 VFX and shader packs of 40+ runtime-computed presets with exported parameters, compiling under BOTH Forward+ and Compatibility; Line A2 ports of CSAF's SOLD RPG Maker winners (sigil-core, wrack, jigsaw); Line B Chronicle's systems re-shipped with their designed look after the JRPG has played them (M1). PROVEN by Kernel/godot/gd_gate.js (headless import + --check-only parse + demo run, then every preset photographed WINDOWED under forward_plus and gl_compatibility against an empty-stage control, two visibility instruments, dedupe.js + a pixel-level pair check, raw-source, docs, no .godot cache; the agent then LOOKS). See Wings/Godot/CLAUDE.md.  
 **Store page:** https://csaf.itch.io/godot-collection  
-**Docs published:** 2026-12-25
+**Docs published:** 2026-12-27
 
 
 ---
 
-# CSAF Godot Collection - 46 addon packs for Godot 4 in one project
+# CSAF Godot Collection - 47 addon packs for Godot 4 in one project
 
-Every paid Godot addon pack from Core Systems Asset Factory in one download: **46 addons, 2,375 presets**, all loading together in one
+Every paid Godot addon pack from Core Systems Asset Factory in one download: **47 addons, 2,431 presets**, all loading together in one
 Godot 4.7 project. Weather, water, fog of war, lighting, shadows, occlusion, movement dust, combat VFX, spell seals, breakables, doors, small life,
 sea life, journey maps, tapestries, tarot, notices, jigsaw puzzles, battle damage, material ageing, trees that fall and statues struck from your own sprites. 2D only. Every preset is computed at runtime by
 shaders, particles or `_draw()` code, with its parameters exposed.
@@ -36,7 +36,7 @@ The first time a scene opens, the screen says it is drawing while shaders compil
 ## Use one in your game
 
 Copy `godot/addons/<name>/` into your own project's `addons/` folder, as that pack's Readme says. There is no plugin to enable; the classes register themselves. Keep the folder name, because each addon's scenes reference
-`res://addons/<name>/` by path. Copy one, some or all of them: no addon depends on another, none uses `demos/` or `collection/`, and all 46 load together with no class name clash.
+`res://addons/<name>/` by path. Copy one, some or all of them: no addon depends on another, none uses `demos/` or `collection/`, and all 47 load together with no class name clash.
 
 ## Memory
 
@@ -52,7 +52,7 @@ Every addon loads and runs alone and together. One stress case is not safe under
 
 | addon | what it is | presets | page |
 | --- | --- | --- | --- |
-| `addons/emberflux/` | Combat VFX: slashes, bursts, projectiles, auras and status marks | 120 | [its page](https://csaf.itch.io/emberflux) |
+| `addons/emberflux/` | Combat VFX: slashes, bursts, projectiles, auras and status marks | 120 | only in this collection |
 | `addons/sigil_core/` | Procedural magic circles and spell seals that cast, hold and break | 60 | [its page](https://csaf.itch.io/sigil-core-godot) |
 | `addons/weatherglass/` | 2D weather and atmosphere shaders: rain, snow, fog, storms | 48 | only in this collection |
 | `addons/verdigris/` | Material ageing shaders: rust, patina, frost, moss and wear on your own sprites | 48 | only in this collection |
@@ -98,8 +98,9 @@ Every addon loads and runs alone and together. One stress case is not safe under
 | `addons/overworlds/` | Level select maps generated from a seed: trails, run charts, islands and hubs, paths that ink in, 48 styles | 48 | [its page](https://csaf.itch.io/overworlds-godot) |
 | `addons/clemency/` | Mercy battles: fight, talk or spare, your own enemies redrawn in one bit, 48 styles | 48 | only in this collection |
 | `addons/reels/` | Slot machines drawn in code: 8 themes, 6 cabinets, 48 machines, exact pay tables and a result for every spin | 48 | only in this collection |
+| `addons/kept_battle/` | ATB battles from JSON: 48 techs and 8 chords drawn in code, enemy AI tables, a battle UI and a demo encounter | 56 | only in this collection |
 
-That is **2,375 presets** in all. Each addon's full preset list and every parameter are in `docs/<name>/Readme_for_Users.md`.
+That is **2,431 presets** in all. Each addon's full preset list and every parameter are in `docs/<name>/Readme_for_Users.md`.
 
 ## New packs
 
