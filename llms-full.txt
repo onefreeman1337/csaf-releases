@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1236 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1237 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-27T01:38:41.668Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-27T03:35:44.075Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -285,14 +285,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/verdant-35-festival-fair · Our page: https://csassetfactory.com/tilesets/verdant-35-festival-fair/ · Paid · Engines: RPG Maker, Tiled, Godot
 
 A village fair tileset for RPG Maker MZ, Tiled and Godot 4: 372 tiles at 16x16 Verdant 35 is a 16x16 tileset for a village fair on a green: trodden paths, straw, a plank stage and striped marquees, with bell tents, market stalls, a carousel whose roof and horses turn, a high striker, a coconut...
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Verdant 36: Mediterranean Coast Tileset [16x16]
-
-Store: https://csaf.itch.io/verdant-36-mediterranean-coast · Our page: https://csassetfactory.com/tilesets/verdant-36-mediterranean-coast/ · Paid · Engines: RPG Maker, Tiled, Godot
-
-Verdant 36 is a 347 tile 16x16 Mediterranean coast tileset for RPG Maker MZ, Tiled and Godot 4: a harbour village with a beach, a quay and a windmill.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1085,6 +1077,14 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-43-snowbound-yuletide/ · Paid (the Library's store page)
 
 226 tiles at 16x16, in one palette of 102 colours, locked.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
+### Verdant 36 — Mediterranean Coast
+
+Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-36-mediterranean-coast/ · Paid (the Library's store page)
+
+347 tiles at 16x16, in one palette of 81 colours, locked. 235 of them (68%) are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
@@ -1978,7 +1978,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 165 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 166 products.
 
 ### Aerostat: 244 Airship and Zeppelin Sound Effects
 
@@ -2065,6 +2065,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/blip-dialogue-voices · Our page: https://csassetfactory.com/sound-effects/blip-dialogue-voices/ · Paid
 
 Blip is 104 dialogue sound effects in 13 voices for text boxes, in WAV and OGG for RPG Maker, Godot, Unity, GameMaker, Unreal or the web. Royalty free, with a free demo of 4 complete voices.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Body Shop: Car Paint, Dent Repair, Detailing Sound Effects
+
+Store: https://csaf.itch.io/body-shop-car-paint-dent-repair-detailing-sound-effects · Our page: https://csassetfactory.com/sound-effects/body-shop-car-paint-dent-repair-detailing-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
+
+Body Shop is 173 royalty free sound effects for car paint, dent repair and detailing, for Godot, Unity, GameMaker or any engine. Commercial use, no credit required.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -8508,7 +8516,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/phone-line-visual-novel-phone-and-chat-ui-kit · Our page: https://csassetfactory.com/ui-kits/phone-line-visual-novel-phone-and-chat-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-Phone Line is a pixel art phone and chat UI kit for visual novels, for Ren'Py, Godot 4, Unity, Unreal, GameMaker and RPG Maker MZ: 102 widgets, a stretchable handset and chat bubbles among them.
+Phone Line is a pixel art phone and chat UI kit for visual novels that works in Ren'Py 8.6, Godot 4, Unity and RPG Maker MZ, with files for Unreal and GameMaker too: 102 widgets, a stretchable handset and chat bubbles among them.
 
 AI disclosure: AI Assisted, Code, Graphics
 
