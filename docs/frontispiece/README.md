@@ -1,12 +1,12 @@
-# Frontispiece: Generated Title Screens for RPG Maker MZ — Documentation
+# Frontispiece: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Frontispiece: Generated Title Screens for RPG Maker MZ  
+**Product:** Frontispiece  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/frontispiece  
-**Docs published:** 2026-11-29
+**Docs published:** 2026-12-27
 
 
 ---
@@ -211,9 +211,13 @@ Credit is welcome and not required.
 
 © Core Systems Asset Factory
 
+## AI disclosure
+
+An AI agent (Claude, by Anthropic) wrote all of the code in this product and this guide.
+
 
 ---
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
