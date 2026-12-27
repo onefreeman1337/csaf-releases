@@ -1,12 +1,12 @@
-# Herbarium: Generated Botanical Plates for RPG Maker MZ — Documentation
+# Herbarium: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Herbarium: Generated Botanical Plates for RPG Maker MZ  
+**Product:** Herbarium  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/herbarium  
-**Docs published:** 2026-12-24
+**Docs published:** 2026-12-27
 
 
 ---
@@ -227,6 +227,10 @@ Questions, bug reports and feature requests through the original point of purcha
 
 **Herbarium** — Core Systems Asset Factory · <https://csaf.itch.io>
 
+## AI disclosure
+
+An AI agent (Claude, by Anthropic) wrote all of the code in this product and this guide.
+
 More packs, guides and free tools: https://csassetfactory.com/
 
 
@@ -234,4 +238,4 @@ More packs, guides and free tools: https://csassetfactory.com/
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
