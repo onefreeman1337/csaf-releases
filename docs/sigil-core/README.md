@@ -1,12 +1,12 @@
-# Sigil Core - Procedural Spell Seals & Magic Circle Generator for RPG Maker MV & MZ — Documentation
+# Sigil Core: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Sigil Core - Procedural Spell Seals & Magic Circle Generator for RPG Maker MV & MZ  
+**Product:** Sigil Core  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/sigil-core  
-**Docs published:** 2026-11-05
+**Docs published:** 2026-12-27
 
 
 ---
@@ -94,7 +94,7 @@ were objectively more varied and looked like noise.
 | **Base complexity** | 4 | How much geometry the plainest skill gets. |
 | **Complexity per 10 MP** | 2 | What an expensive spell earns. |
 | **Complexity cap** | 11 | Past this a sigil reads as noise. Raise it with your eyes open. |
-| **Minimum / maximum symmetry** | 3 / 8 | 3 gives triangles, 8 gives dense stars. Narrow the range to make your game's magic feel consistent. |
+| **Minimum symmetry order / Maximum symmetry order** | 3 / 8 | 3 gives triangles, 8 gives dense stars. Narrow the range to make your game's magic feel consistent. |
 | **Seed salt** | `sigil` | **Change this to reroll every sigil in the game at once.** Same salt always gives the same art. |
 
 ### SigilRender
@@ -207,4 +207,4 @@ in-game text or dialogue ship with this product.
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
