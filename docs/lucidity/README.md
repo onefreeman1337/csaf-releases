@@ -1,12 +1,12 @@
-# Lucidity: Sanity and Hallucinations for RPG Maker MZ — Documentation
+# Lucidity (sanity, stress & hallucination director): Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Lucidity: Sanity and Hallucinations for RPG Maker MZ  
+**Product:** Lucidity (sanity, stress & hallucination director)  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/lucidity  
-**Docs published:** 2026-11-05
+**Docs published:** 2026-12-27
 
 
 ---
@@ -177,9 +177,13 @@ Browse them all at <https://csaf.itch.io>.
 
 © 2026 CSAF — Core Systems Asset Factory. See `LICENSE.txt` for terms.
 
+## AI disclosure
+
+An AI agent (Claude, by Anthropic) wrote all of the code in this product and this guide.
+
 
 ---
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
