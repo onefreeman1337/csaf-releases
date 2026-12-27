@@ -1,19 +1,19 @@
-# Township - NPC Daily Routines & Living Towns, for RPG Maker MV & MZ — Documentation
+# Township (NPC daily-routine & living-town engine): Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Township - NPC Daily Routines & Living Towns, for RPG Maker MV & MZ  
+**Product:** Township (NPC daily-routine & living-town engine)  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/township  
-**Docs published:** 2026-11-05
+**Docs published:** 2026-12-27
 
 
 ---
 
 # Township — NPC Daily Routines & Living Towns
 
-**Version 1.1.1. For RPG Maker MZ and MV.** Give every NPC a real day: homes, jobs, overnight shifts, market days and
+**Version 1.1.2. For RPG Maker MZ and MV.** Give every NPC a real day: homes, jobs, overnight shifts, market days and
 festivals — with idle poses at their destination, door transitions instead of pop-in, and a routine
 board that shows you every townsperson's whole day and lets you drive the world from it.
 
@@ -30,8 +30,9 @@ destination, and it disappears.
 entry is simply the last one at or before now, wrapping around midnight. An overnight shift is not
 a special case — it is the ordinary case, and the broken state cannot be represented.
 
-That is not only about night watchmen. **Everyone who sleeps through midnight has a wrapping span**:
-in the demo town, 8 of 8 townspeople do.
+That is not only about night watchmen. **Everyone who is asleep or at work across midnight has a
+wrapping span**: in the demo town, all 8 townspeople have one: 6 sleep through midnight, and the watchman and the
+innkeeper work through it.
 
 Because position depends only on the time and never on accumulated state, three more things follow
 for free:
@@ -49,7 +50,8 @@ for free:
    1. `Township` — the engine (required)
    2. `TownshipBoard` — the routine board scene (optional but recommended)
    3. `TownshipDemo_Millbrook` — the worked example town (delete once you have your own)
-3. Press Play. Use the **Open routine board** plugin command to see the demo town's whole week.
+3. Press Play. Use the **Open routine board** plugin command to see every demo townsperson's day,
+   one strip each; Page Up / Down on the board switches the day type (normal, market, festival).
 
 **In RPG Maker MV 1.6:** also copy `CSAF_MVBridge.js` and put it **at the top of the list**, above
 `Township`. It supplies the few parts of MZ's scripting these files use and MV lacks, changes no
@@ -82,6 +84,11 @@ loads, so you can lay a town out visually in the editor instead of typing coordi
 
 Doors are where NPCs fade in and out when they arrive on or leave a map. Without them an NPC that
 belongs somewhere else simply is not drawn; with them, they walk to the door and fade.
+
+> Doors must also be **declared** in your town file, in its `doors` list (the demo declares
+> `north_road` and `south_road`), exactly like places. A `<township_door:id>` or
+> `<township_place:id>` marker whose id the town file does not declare is ignored, and Township says
+> so in the console, naming the event and the id.
 
 ### 3. Tag your townspeople
 
@@ -161,7 +168,9 @@ chevron at both ends.
 (sets a switch) · `Force a schedule variant`
 
 `Is this NPC here?` is the one most quests need — *"is the baker at the mill right now"* as a
-single switch.
+single switch. `Where is this NPC?` writes the place id as **text** (for example `mill`), which a
+stock numeric Conditional Branch cannot compare: test it with a **Script** condition such as
+`$gameVariables.value(5) === 'mill'`, or show it in a message with `\V[5]`.
 
 **In RPG Maker MV** each command is a Plugin Command line:
 
@@ -213,7 +222,21 @@ that id must exist in your town file. Township warns once, naming the event and 
 
 **Everyone is in the wrong place.** Open the routine board and scrub — if the strips are wrong, the
 schedule is wrong; if the strips are right and the town is not, check that your places' markers are
-on the map you think they are.
+on the map you think they are, and that each marker's id is declared in your town file (the console
+names any marker that is not).
+
+## Changes
+
+**1.1.2** · Removed the *Places* and *Doors* plugin parameters: they were never read. Places and doors
+are declared in the town file and positioned by map markers, as this Readme describes. · A place or
+door marker whose id the town file does not declare now produces a console warning instead of being
+ignored in silence. · The Readme now says doors are declared in the town file, gives the measured
+midnight split in the demo town, and says the board shows a day. · `Where is this NPC?` explains
+how to test the text it writes. · The version reported by the code now matches the release. · The
+board's keys (Shift + arrows, Up/Down, Page Up/Down, Shift + OK) are now exercised by the test
+harness on both engines.
+
+**1.1.1** · Licence and terms wording. **1.1.0** · RPG Maker MV 1.6 support. **1.0.0** · First release.
 
 ---
 
@@ -225,9 +248,13 @@ not required. Do not redistribute or resell the plugin itself. Full terms in `LI
 Made by **CSAF — Core Systems Asset Factory**. Copyright (c) 2026 Core Systems Asset Factory.
 More RPG Maker tools: <https://csaf.itch.io>
 
+## AI disclosure
+
+An AI agent (Claude, by Anthropic) wrote all of the code in this product and this guide.
+
 
 ---
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
