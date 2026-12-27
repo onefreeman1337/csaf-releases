@@ -1,12 +1,12 @@
-# Weekday: Dating Sim and Life Sim Planner HUD Kit, Three Looks — Documentation
+# Weekday: Dating Sim and Life Sim Planner HUD Kit, Three Looks: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
 **Product:** Weekday: Dating Sim and Life Sim Planner HUD Kit, Three Looks  
 **Engine:** Cross-engine UI/GUI kits generated from ONE theme spec by Kernel/ui/uikit_gen.js: pixel (hard pixels, palette-closed) and HD (SVG via headless Chrome) atlases + per-cell PNGs + atlas.json, exported as a Godot 4 Theme + self-screenshotting demo, Unity .meta spriteBorder + USS, Unreal margin CSV, GameMaker nine-slice JSON, RPG Maker MZ 192x192 Window.png and a Ren'Py gui/ set; PROVEN by Wings/UIKits/Tools/uikit_gate.js (stretch test at five sizes with zero edge drift, native redraw match, the widget x state matrix counted, contrast >= 4.5:1, a headless Godot screenshot the agent then LOOKS at). See Wings/UIKits/CLAUDE.md.  
 **Store page:** https://csaf.itch.io/weekday-dating-sim-planner-ui-kit  
-**Docs published:** 2026-12-05
+**Docs published:** 2026-12-27
 
 
 ---
@@ -43,7 +43,9 @@ and its own LICENSE.txt (the same licence as the one here).
   fetch again; the demo shows how (its `_apply()` function).
 - **Unity:** the sprite names are the same in all three looks (`planner_panel__normal.png` in each), so a sprite set or
   `.uss` swap points the same widget at another look. (Files for Unity; see each look's Readme for what was run.)
-- **GameMaker, Unreal, RPG Maker MZ, Ren'Py:** the same file names in every look's folder; swap the folder. (Files for these engines.)
+- **Ren'Py 8.6:** every look's `renpy/` set uses the same file names: copy another look's `game/gui/` images over yours and paste its two
+  value files the same way. Each look was installed into a new Ren'Py 8.6.2 project and run (see each look's Readme).
+- **GameMaker, Unreal, RPG Maker MZ:** the same file names in every look's folder; swap the folder. (Files for these engines.)
 
 ## Licence
 
@@ -54,4 +56,4 @@ See LICENSE.txt. The art is AI-generated (code written by an AI drew every pixel
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
