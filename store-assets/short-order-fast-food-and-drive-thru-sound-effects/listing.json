@@ -1,0 +1,77 @@
+{
+  "title": "Short Order: Fast Food Line and Drive-Thru Sound Effects",
+  "slug": "short-order-fast-food-and-drive-thru-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/short-order-fast-food-and-drive-thru-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "Fast food SFX: fryer, griddle, drive-thru. Fries by load, sear to burnt. 146 sounds.",
+  "tags": [
+    "sound-effects",
+    "commercial-use",
+    "royalty-free",
+    "cooking",
+    "restaurant",
+    "food",
+    "kitchen",
+    "fast-food",
+    "simulation",
+    "game-assets"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 450,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "sfx-hearthlight-02-cozy-kitchen",
+      "key": "Hearthlight",
+      "name": "Hearthlight 02",
+      "what": "a cozy home kitchen: eight dishes cooked from prep to plate, the pan from raw to burning, the stove, the oven, the sink, the kettle and a small cafe counter",
+      "url": "https://csaf.itch.io/hearthlight-02-cozy-kitchen-cooking-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-deck-oven-pizzeria-and-pizza-delivery-sound-effects-dough-slapped-tossed-and-caught-the-sauce-spiral-and-toppings-by-type-the-peel-and-the-oven-door-wood-fire-by-heat-and-a-pie-from-pale-to-burnt-the-cutter-and-the-box-the-scooter-and-the-hot-bag-the-doorbell-the-tip-and-the-night-delivery-that-goes-wrong-100-sounds",
+      "key": "Deck Oven",
+      "name": "Deck Oven",
+      "what": "a pizzeria: dough slapped and tossed, sauce and toppings, the deck oven and the wood fire, pizza boxes, the order phone and the delivery run",
+      "url": "https://csaf.itch.io/deck-oven-pizzeria-and-pizza-delivery-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-matinee-movie-theater-and-projection-booth-sound-effects",
+      "key": "Matinee",
+      "name": "Matinee",
+      "what": "a movie theater: the projection booth, the auditorium, and a concession stand with popcorn, a butter pump and sodas poured by cup",
+      "url": "https://csaf.itch.io/matinee-movie-theater-and-projection-booth-sound-effects",
+      "lib": null
+    }
+  ],
+  "siblingsCompared": 3,
+  "html": "<p>Short Order is 146 royalty free sound effects for a fast food kitchen and drive-thru, for Godot, Unity, GameMaker or any engine. Commercial use, no credit required. It is not in the Library yet: it joins the Library below at the Library's next update.</p>\n<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one.</p>\n<p><a href=\"{{IMG:shot_2_five_moments_in_order.png}}\"><img src=\"{{IMG:shot_2_five_moments_in_order.png}}\" alt=\"Five scenes of four files each: at the window from the car sensor to the bag handed out; the fryer from a full basket to fries salted; the griddle from a large patty to the sear; the drink from the ice to the straw; and up and out from the burger wrapped to the order complete tone, every waveform drawn from the shipped files\"></a></p>\n<h3>The fryer and the griddle</h3>\n<p>A basket lowered empty, half and full, and the oil at three loads and recovering, four loops. Patties at three sizes, the sear from raw to burnt in four loops, each brighter, smashed, flipped and scraped.</p>\n<p><a href=\"{{IMG:shot_3_sear_and_cups_by_brightness.png}}\"><img src=\"{{IMG:shot_3_sear_and_cups_by_brightness.png}}\" alt=\"The sear raw, searing, done and burnt, each loop brighter, and a paper cup set down small, medium and large, each bigger cup darker, every waveform drawn from the shipped files\"></a></p>\n<h3>The drinks station and the pass</h3>\n<p>Cups set down at three sizes, ice, the fountain by cup, lids, straws and the milkshake spindle. At the pass a burger is built, wrapped and boxed, and the bag stapled.</p>\n<p><a href=\"{{IMG:shot_4_four_sets_by_length.png}}\"><img src=\"{{IMG:shot_4_four_sets_by_length.png}}\" alt=\"The fryer basket by load, the patty by size, the fountain pour by cup and the order timer by age, each rung longer than the last, every waveform drawn from the shipped files\"></a></p>\n<h3>The orders and the drive-thru</h3>\n<p>The new order tone, the order timer from new to expired, the bump bar and the wrong order buzz. At the window: the car sensor, the headset alert, a wordless speaker squawk, the window and the payment terminal.</p>\n<h3>Back of house and the rush</h3>\n<p>The walk in freezer, the sprayer and the hood fan. The kitchen line comes in three stacking layers, opening to slammed, each sum measured clean.</p>\n<p><a href=\"{{IMG:shot_5_start_hold_and_stop.png}}\"><img src=\"{{IMG:shot_5_start_hold_and_stop.png}}\" alt=\"Three systems and the rush: the fryer oil is a loop per load; the milkshake spindle and the hood fan each start, hold on a loop and stop; the three rush layers summed one tier at a time, every waveform drawn from the shipped files\"></a></p>\n<p>16 files loop seamlessly and 107 are takes to play at random. Nobody speaks; no music.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. Use them in any game or video you sell. Four things you may not do:</p>\n<ul><li>resell or give away the sounds as sounds</li><li>post the files for download (audio inside your exported game is fine)</li><li>claim you made them, or register them for content ID</li><li>mint them as NFTs</li></ul>\n<p>Ask us first for a soundboard or sound browser app whose users play the sounds themselves.</p>\n<p>Synthesised in code that AI tools wrote, with no samples, recordings, generative audio or speech. Every figure here is measured, not judged by ear. This text, the cover and the charts are AI generated.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/short-order-fast-food-and-drive-thru-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 14 of the 146 sounds.</p>\n<h3>Already own one of our packs?</h3>\n<p>Short Order leaves out the stove, oven, sink and kettle of Hearthlight 02, the dough, deck oven and delivery scooter of Deck Oven and the popcorn, butter pump and projector of Matinee. We compared 36 pairs of files that do the same job with <a href=\"https://csaf.itch.io/hearthlight-02-cozy-kitchen-cooking-sound-effects\">Hearthlight 02</a> (cozy home kitchen), <a href=\"https://csaf.itch.io/deck-oven-pizzeria-and-pizza-delivery-sound-effects\">Deck Oven</a> (pizzeria and delivery) and <a href=\"https://csaf.itch.io/matinee-movie-theater-and-projection-booth-sound-effects\">Matinee</a> (movie theater): each differs by at least 9% in brightness or 18% in length.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_five_moments_in_order.png",
+    "shot_3_sear_and_cups_by_brightness.png",
+    "shot_4_four_sets_by_length.png",
+    "shot_5_start_hold_and_stop.png"
+  ],
+  "builtFrom": {
+    "sounds": 146,
+    "loops": 16,
+    "demo": 14,
+    "checks": 1341,
+    "roles": 36,
+    "ladders": 6,
+    "systems": 3
+  }
+}
