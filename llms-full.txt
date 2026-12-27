@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1243 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1244 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-27T11:27:22.660Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-27T19:15:06.147Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -14,7 +14,7 @@ A free MCP server that lets an AI coding assistant search this catalogue by word
 
 ## Tilesets
 
-Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 136 products.
+Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 137 products.
 
 ### Free 16x16 Platformer Tileset: Verdant Side Sampler
 
@@ -512,11 +512,11 @@ Verdant HD 02 is 490 32x32 farm tiles for Godot 4, Tiled and any engine that tak
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Verdant Interiors Library: All 8 Interior Tileset Packs
+### Verdant Interiors Library: All 9 Interior Tileset Packs
 
 Store: https://csaf.itch.io/verdant-interiors-library · Our page: https://csassetfactory.com/tilesets/verdant-interiors-library/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
 
-Verdant Interiors Library is the Verdant interiors family in one download: 8 packs and 3,568 tiles for Tiled and Godot 4. Commercial use permitted, no attribution required; you may not resell the tiles as a tile pack.
+Verdant Interiors Library is the Verdant interiors family in one download: 9 packs and 4,246 tiles for Tiled and Godot 4. Commercial use permitted, no attribution required; you may not resell the tiles as a tile pack.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -552,11 +552,11 @@ Want the whole set? Verdant Iso Town is 156 isometric pixel art tiles on a 64x32
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One
+### Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One
 
 Store: https://csaf.itch.io/verdant-library · Our page: https://csassetfactory.com/tilesets/verdant-library/ · Paid · Engines: Unity, Tiled, Godot
 
-Verdant Library is every paid Verdant tileset in one download: 123 packs and 81,325 tiles for RPG Maker MZ, Tiled and Godot 4. Commercial use permitted, no attribution required; you may not resell the tiles as a tile pack.
+Verdant Library is every paid Verdant tileset in one download: 124 packs and 82,003 tiles for RPG Maker MZ, Tiled and Godot 4. Commercial use permitted, no attribution required; you may not resell the tiles as a tile pack.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -658,7 +658,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ### Verdant for RPG Maker U2U: Overworld, Dungeon, Interior and Coast Tileset Volume
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/ts-u2u-verdant-p2d-volume/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/ts-u2u-verdant-p2d-volume/ · Paid (the Library's store page)
 
 Four Verdant biomes in one download, as tileset folders in RPG Maker U2U's own format:
 
@@ -674,7 +674,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 65 — Alien Planet Tileset for RPG Maker MZ, Tiled, Godot & Unity: Sludge Marsh, Craters & Xeno Jungle [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-65-alien-worlds/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-65-alien-worlds/ · Paid (the Library's store page)
 
 296 tiles at 16x16, in one palette of 41 colours, locked.
 
@@ -682,7 +682,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 60 — Arcane Academy: Library Tileset, Bookcases, Alchemy Hall & Observatory, RPG Maker, Godot [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-60-arcane-academy/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-60-arcane-academy/ · Paid (the Library's store page)
 
 382 tiles at 16x16, in one palette of 97 colours, locked.
 
@@ -690,7 +690,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 74 — Dungeon Charts: Parchment Dungeon Map Tileset, Autotiled Rooms, Caves, Doors, Stairs & Symbols [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-74-dungeon-charts/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-74-dungeon-charts/ · Paid (the Library's store page)
 
 760 tiles at 16x16, in two palettes of 32 colours, locked (21 in paper, 17 in blue).
 
@@ -698,7 +698,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Battlebacks: 40 Pixel Battle Backgrounds, 10 Biomes x 4 Times of Day, RPG Maker MZ, 1280x720 & VX Ace
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-battlebacks/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-battlebacks/ · Paid (the Library's store page)
 
 40 battle backgrounds: 10 biomes, each at 4 times of day (Dawn, Day, Dusk, Night).
 
@@ -706,7 +706,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 50 — Bloom & Blight Tileset for RPG Maker MZ, Tiled, Godot & Unity: Flower Forest & Blighted Wood [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-50-bloom-and-blight/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-50-bloom-and-blight/ · Paid (the Library's store page)
 
 431 tiles at 16x16, in one palette of 65 colours, locked. 329 of them — 76% — are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
@@ -714,7 +714,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 66 Bounds: Connecting Fence Tileset with Gates on Every Side [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-66-bounds/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-66-bounds/ · Paid (the Library's store page)
 
 Fences that paint in one stroke in Godot and Tiled.
 
@@ -730,7 +730,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 69 — Caverns: Cave Tileset with Underground Lake, Limestone & Cave Mouths for RPG Maker MZ & Godot [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-69-caverns/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-69-caverns/ · Paid (the Library's store page)
 
 675 tiles at 16x16, in one palette of 68 colours, locked.
 
@@ -738,7 +738,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant — Crossings: the ground-to-ground transitions the core packs lack (dirt meets sand, stone meets water, snow meets dirt) [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-39-crossings/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-39-crossings/ · Paid (the Library's store page)
 
 592 tiles at 16x16, in one palette of 29 colours, locked. 564 of them — 95% — are transitions, because the transitions are the whole point of this pack.
 
@@ -746,7 +746,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 28 — Deep Forest
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-28-deep-forest/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-28-deep-forest/ · Paid (the Library's store page)
 
 554 tiles at 16x16, in one palette of 84 colours, locked. 376 of them (68%) are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
@@ -754,7 +754,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 52 — Delves: Dungeon Tileset for RPG Maker MZ, Tiled, Godot & Unity [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-52-delves/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-52-delves/ · Paid (the Library's store page)
 
 493 tiles at 16x16, in one palette of 81 colours, locked. 8 animations, 8 frames each.
 
@@ -762,7 +762,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 48 — Digital World
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-48-digital-world/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-48-digital-world/ · Paid (the Library's store page)
 
 389 tiles at 16x16, in one palette of 62 colours, locked.
 
@@ -770,7 +770,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 72 — Domes: Arabian City Tileset with Domes, Minarets, Covered Bazaar & Palace Court [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-72-domes/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-72-domes/ · Paid (the Library's store page)
 
 535 tiles at 16x16, in one palette of 81 colours, locked.
 
@@ -778,7 +778,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant — elemental dungeon
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-27-elemental-dungeon/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-27-elemental-dungeon/ · Paid (the Library's store page)
 
 864 tiles at 16x16, in one palette of 74 colours, locked. 611 of them — 71% — are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
@@ -786,7 +786,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Front: WW1 Trenches & WW2 Military Tileset [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-front-ww1-trenches-ww2-field-base-and-bombed-town/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-front-ww1-trenches-ww2-field-base-and-bombed-town/ · Paid (the Library's store page)
 
 Verdant Front: WW1 Trenches & WW2 Military Tileset is a 16x16 pixel art tileset for RPG Maker MZ, Tiled and Godot 4, in three settings: a First World War trench front of 1916, a Second World War field base and airfield of 1943, and a bombed town of 1944 whose buildings stand whole, holed and gutted.
 
@@ -794,7 +794,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 59 — Frost Ruins: Snowy Ruins Tileset, Verdant 23 Ruins Under Snow, Frozen Cistern, Tile for Tile [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-59-frost-ruins/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-59-frost-ruins/ · Paid (the Library's store page)
 
 698 tiles at 16x16, in one palette of 45 colours, locked.
 
@@ -802,7 +802,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant — fungal hollows
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-33-fungal-hollows/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-33-fungal-hollows/ · Paid (the Library's store page)
 
 527 tiles at 16x16, in one palette of 71 colours, locked. 376 of them (71%) are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
@@ -810,7 +810,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 49 — Hallowfield Halloween Tileset for RPG Maker MZ, Tiled, Godot & Unity: Pumpkins & Jack-o'-Lanterns [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-49-hallowfield/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-49-hallowfield/ · Paid (the Library's store page)
 
 313 tiles at 16x16, in one palette of 67 colours, locked.
 
@@ -818,7 +818,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Hex 02 — Volcanic, Jungle & Wetland Hex Tileset for Godot & Tiled: Lava, Swamp & Autumn Woods [32x32]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-hex-02-volcanic-jungle-wetland/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-hex-02-volcanic-jungle-wetland/ · Paid (the Library's store page)
 
 This pack is for Godot 4 and Tiled. RPG Maker MZ cannot draw hex maps at all, so there is no RPG Maker importer in this download. Everything else in the Verdant series ships an MZ sheet; this one cannot.
 
@@ -826,7 +826,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Hex 01: Hex Terrain [32x32 hex]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-hex-01-hex-terrain/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-hex-01-hex-terrain/ · Paid (the Library's store page)
 
 This pack is for Godot 4 and Tiled. RPG Maker MZ cannot draw hex maps at all, so there is no RPG Maker importer in this download. Everything else in the Verdant series ships an MZ sheet; this one cannot.
 
@@ -834,7 +834,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 63 — Ice Palace: a Castle Made of Ice, Frozen Moat, Crystal Spires & Ice Throne [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-63-ice-palace/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-63-ice-palace/ · Paid (the Library's store page)
 
 A castle built of ice at 16x16: glassy ice wall walks with a battlement, glacial ice towers, ice-plate roofs, a frozen moat of black ice, a trodden ward and a snowfield, crowned with crystal spires and furnished with ice: a throne, knights, a frozen fountain, braziers of cold cyan fire, royal...
 
@@ -842,7 +842,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Iso Halls: Smithy, Chapel and Great Hall Tileset
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-interiors-smithy-chapel-great-hall/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-interiors-smithy-chapel-great-hall/ · Paid (the Library's store page)
 
 This pack is for Godot 4 and Tiled. RPG Maker MZ cannot draw isometric maps, so there is no RPG Maker importer in this download, and there is no Unity or GameMaker importer either.
 
@@ -850,7 +850,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Iso 01: 240 Isometric Tiles for Godot and Tiled
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-01-meadow-river-highland/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-01-meadow-river-highland/ · Paid (the Library's store page)
 
 This pack is for Godot 4 and Tiled. RPG Maker MZ cannot draw isometric maps, so there is no RPG Maker importer in this download, and there is no Unity or GameMaker importer either.
 
@@ -858,7 +858,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Iso Rooms: Tavern, Cottage and Bookshop Tileset
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-rooms-tavern-cottage-bookshop/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-rooms-tavern-cottage-bookshop/ · Paid (the Library's store page)
 
 This pack is for Godot 4 and Tiled. RPG Maker MZ cannot draw isometric maps, so there is no RPG Maker importer in this download, and there is no Unity or GameMaker importer either.
 
@@ -866,15 +866,23 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Iso Vaults: Cellar, Crypt and Jail
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-vaults-cellar-crypt-jail/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-vaults-cellar-crypt-jail/ · Paid (the Library's store page)
 
 This pack is for Godot 4 and Tiled. RPG Maker MZ cannot draw isometric maps, so there is no RPG Maker importer in this download, and there is no Unity or GameMaker importer either.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
+### Verdant Japanese Interiors: Feudal Japan Tileset [16x16]
+
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-japanese-interiors-tatami-dojo-tea-room-bathhouse-and-castle-hall/ · Paid (the Library's store page)
+
+678 tiles at 16x16, in one palette of 118 colours, locked.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
 ### Verdant 57 — Keep: Castle Interior Tileset for RPG Maker MZ, Tiled, Godot & Unity, Hall, Kitchens, Barracks [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-57-keep/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-57-keep/ · Paid (the Library's store page)
 
 326 tiles at 16x16, in one palette of 81 colours, locked.
 
@@ -882,7 +890,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 42 — Market
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-42-market/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-42-market/ · Paid (the Library's store page)
 
 444 tiles at 16x16, in one palette of 92 colours, locked.
 
@@ -890,7 +898,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 56 — Mechanisms: Dungeon Puzzle Tileset, Switches, Plates, Spike Traps, Push Blocks, Breakable Walls [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-56-mechanisms/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-56-mechanisms/ · Paid (the Library's store page)
 
 185 tiles at 16x16, in one palette of 46 colours, locked.
 
@@ -898,7 +906,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 47 — Museum
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-47-museum/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-47-museum/ · Paid (the Library's store page)
 
 354 tiles at 16x16, in one palette of 112 colours, locked.
 
@@ -906,7 +914,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 45 — Walls & Roofs
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-45-walls-roofs/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-45-walls-roofs/ · Paid (the Library's store page)
 
 2024 tiles at 16x16, in one palette of 145 colours, locked.
 
@@ -914,7 +922,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant — neon district
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-34-neon-district/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-34-neon-district/ · Paid (the Library's store page)
 
 365 tiles at 16x16, in one palette of 70 colours, locked. 235 of them (64%) are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
@@ -922,7 +930,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Openables — 34 Doors, Chests, Gates & Hatches That Open: RPG Maker MZ Event Sheets, Tiled & Godot [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-openables/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-openables/ · Paid (the Library's store page)
 
 34 openable objects from the Verdant series, each in 4 states: closed, opening, opening, open. 136 tiles at 16x16, every pixel inside one locked palette of 72 colours.
 
@@ -930,7 +938,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 15 — Palace Tileset for RPG Maker MZ, Tiled & Godot: Throne Hall, State Rooms & Gilded Court [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-15-palace/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-15-palace/ · Paid (the Library's store page)
 
 546 tile files · 16x16 · 69 colours, locked · commercial use permitted.
 
@@ -938,7 +946,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 51 — Pyramid Tombs: Egyptian Dungeon Tileset for RPG Maker MZ, Tiled, Godot & Unity [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-51-pyramid-tombs/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-51-pyramid-tombs/ · Paid (the Library's store page)
 
 516 tiles at 16x16, in one palette of 52 colours, locked. 13 animations, 8 frames each.
 
@@ -946,7 +954,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 30 — Rail Terminus
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-30-rail-terminus/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-30-rail-terminus/ · Paid (the Library's store page)
 
 541 tiles at 16x16, in one palette of 95 colours, locked. 329 of them (61%) are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
@@ -954,7 +962,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 64 — Royal Gardens: Formal Garden Tileset, Hedge Maze, Parterre, Topiary & Glasshouse [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-64-royal-gardens/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-64-royal-gardens/ · Paid (the Library's store page)
 
 A formal palace garden at 16x16: raked gravel walks, a clipped box hedge for mazes, parterre beds, a lily canal, a herbaceous border, topiary, statuary, a balustraded terrace, a gazebo and a glasshouse.
 
@@ -962,7 +970,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 67 — Scarp Slopes: Diagonal Cliffs, Cliff Stairs & Ramps for Verdant 12 Scarp [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-67-scarp-slopes/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-67-scarp-slopes/ · Paid (the Library's store page)
 
 This is an add-on for Verdant 12 Scarp. Every piece here joins one of Scarp's seven autotile sets; the straight edges, corners and fills around it are Scarp's own tiles, which this download does not include.
 
@@ -970,7 +978,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Side Depths: Infernal Halls, Desert Tomb & Crypt, a Side-View Platformer Tileset [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-side-depths/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-side-depths/ · Paid (the Library's store page)
 
 A side-view platformer tileset for Godot 4 (a ready TileSet with collision, one-way platforms and a terrain brush, plus three sample scenes) and Tiled (tilesets with collision shapes and terrain sets, plus three sample maps).
 
@@ -978,7 +986,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Side Village: Market Street, Walk-In Homes & Farm, a Side-View Platformer Tileset [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-side-village/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-side-village/ · Paid (the Library's store page)
 
 A side-view platformer tileset for Godot 4 (a ready TileSet with collision, one-way platforms and a terrain brush, plus three sample scenes) and Tiled (tilesets with collision shapes and terrain sets, plus three sample maps).
 
@@ -986,7 +994,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 75 — Springs: Hot Springs Tileset, Travertine Terraces, Geyser, Mud Pots & Open-Air Bath [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-75-springs/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-75-springs/ · Paid (the Library's store page)
 
 1,137 tiles at 16x16, in one palette of 86 colours, locked.
 
@@ -994,7 +1002,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 68 — Storeys: Stairs, Stairwells, Banisters, Ladders & Cellars for Verdant 07 Interiors [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-68-storeys/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-68-storeys/ · Paid (the Library's store page)
 
 This is an add-on for Verdant 07 Interiors. The stairwell openings are cut into Verdant 07's plank and flagstone floors, the objects stand on its floor variants, and the sample map uses its walls, floors and furniture.
 
@@ -1002,7 +1010,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 70 — Sweetlands: Candy Tileset with Chocolate River & Frosted Peaks for RPG Maker MZ & Godot [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-70-sweetlands/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-70-sweetlands/ · Paid (the Library's store page)
 
 A candy world in three biomes for top-down games, at 16x16: a mint sugar-grass meadow under gumdrop trees, a chocolate river that flows, and frosted peaks of lavender icing with amethyst rock-candy crags.
 
@@ -1010,7 +1018,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 71 — Tamer Interiors: Indoor Tileset, Healing Hall, Mart, Gym & Lab for Monster-Tamer RPGs [16x16]
 
-Part of the Library "Verdant Interiors Library: All 8 Interior Tileset Packs", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-interiors-library · Library page here: https://csassetfactory.com/tilesets/verdant-interiors-library/ · Our page: https://csassetfactory.com/tilesets/verdant-71-tamer-interiors/ · Paid (the Library's store page)
+Part of the Library "Verdant Interiors Library: All 9 Interior Tileset Packs", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-interiors-library · Library page here: https://csassetfactory.com/tilesets/verdant-interiors-library/ · Our page: https://csassetfactory.com/tilesets/verdant-71-tamer-interiors/ · Paid (the Library's store page)
 
 694 tiles at 16x16, in one palette of 92 colours, locked.
 
@@ -1018,7 +1026,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 62 — Tamer Routes: Tall Grass, Ledges, Route Town & Cave for Monster-Tamer RPGs [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-62-tamer-routes/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-62-tamer-routes/ · Paid (the Library's store page)
 
 490 tiles at 16x16, in one palette of 55 colours, locked.
 
@@ -1026,7 +1034,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 73 — Tavern: Taproom & Inn Tileset, a Bar Counter That Turns Any Corner, Booths & Bard Stage [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-73-tavern/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-73-tavern/ · Paid (the Library's store page)
 
 428 tiles at 16x16, in one palette of 98 colours, locked.
 
@@ -1034,7 +1042,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 44 — Aftermath
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-44-aftermath/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-44-aftermath/ · Paid (the Library's store page)
 
 510 tiles at 16x16, in one palette of 65 colours, locked.
 
@@ -1042,7 +1050,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 43 — Snowbound
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-43-snowbound/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-43-snowbound/ · Paid (the Library's store page)
 
 510 tiles at 16x16, in one palette of 78 colours, locked.
 
@@ -1050,7 +1058,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Showground — Sports Grounds, Playhouse and Aquarium Tilesets [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-showground/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-showground/ · Paid (the Library's store page)
 
 Verdant Showground — Sports Grounds, Playhouse and Aquarium Tilesets is a 16x16 pixel art tileset volume for RPG Maker MZ, Tiled, Godot 4 and Unity: three town venues in one download, the Sports Grounds, the Playhouse and the Big Top and the Aquarium.
 
@@ -1058,7 +1066,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Wonders — the Poison Fen, the Sky Isles and the Great Tree [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-wonders/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-wonders/ · Paid (the Library's store page)
 
 Verdant Wonders — the Poison Fen, the Sky Isles and the Great Tree is a 16x16 pixel art tileset volume for RPG Maker MZ, Tiled, Godot 4 and Unity: three fantasy landmarks in one download, the Poison Fen, the Sky Isles and the Great Tree.
 
@@ -1066,7 +1074,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 53 — Works: Factory Automation Tileset, Animated Conveyor Belts, Inserter Arms, Machines & Ore Fields [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-53-works/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-53-works/ · Paid (the Library's store page)
 
 2,490 tiles at 16x16, in one palette of 74 colours, locked. 242 animations, 8 frames each.
 
@@ -1074,7 +1082,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 43 Snowbound — Yuletide: Christmas Tileset with Wreaths, Gifts & String Lights for RPG Maker & Tiled [16x16]
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-43-snowbound-yuletide/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-43-snowbound-yuletide/ · Paid (the Library's store page)
 
 226 tiles at 16x16, in one palette of 102 colours, locked.
 
@@ -1082,7 +1090,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 29 — Crystal Hollows
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-29-crystal-hollows/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-29-crystal-hollows/ · Paid (the Library's store page)
 
 498 tiles at 16x16, in one palette of 79 colours, locked. 329 of them (66%) are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
@@ -1090,7 +1098,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 36 — Mediterranean Coast
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-36-mediterranean-coast/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-36-mediterranean-coast/ · Paid (the Library's store page)
 
 347 tiles at 16x16, in one palette of 81 colours, locked. 235 of them (68%) are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
@@ -1098,7 +1106,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 46 — Orc Warband
 
-Part of the Library "Verdant Library: All 123 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-46-orc-warband/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-46-orc-warband/ · Paid (the Library's store page)
 
 509 tiles at 16x16, in one palette of 78 colours, locked.
 
@@ -1128,7 +1136,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/cart-and-keel · Our page: https://csassetfactory.com/sprite-packs/cart-and-keel/ · Paid
 
-Want the whole set? Cart & Keel is 25 pixel art medieval vehicle sprites for Godot 4, RPG Maker MZ and any engine that reads PNG sheets: carts, wagons, riverboats and small ships.
+Cart & Keel is 25 pixel art medieval vehicle sprites for Godot 4, RPG Maker MZ and any engine that reads PNG sheets: carts, wagons, riverboats and small ships.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4428,14 +4436,6 @@ Want the whole set? Colosseum Core is a 3 file tournament plugin for RPG Maker M
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Courtcard: Generated Card Art for RPG Maker MZ
-
-Store: https://csaf.itch.io/courtcard · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/courtcard/ · Paid · Engines: RPG Maker
-
-Want the whole set? Courtcard is 9 RPG Maker MZ plugin files that draw a face for every card in your game from your own skill and item data: 480 faces, 6 stocks, no image files.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Derby - Snail Racing and Betting for RPG Maker MZ
 
 Store: https://csaf.itch.io/derby · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/derby/ · Paid · Engines: RPG Maker
@@ -4940,14 +4940,6 @@ Want the whole set? Smithereens is a breakable objects plugin for RPG Maker MZ: 
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Spellwright - In-Game Spell Crafting With Generated Magic Circles, for RPG Maker MZ
-
-Store: https://csaf.itch.io/spellwright · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/spellwright/ · Paid · Engines: RPG Maker
-
-Want the whole set? Spellwright is a spell crafting plugin for RPG Maker MZ: players combine spells their hero knows, pick 1 of 5 magnitudes, name the result and watch its circle draw itself.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Stature - Taller Side-View Battlers From Your Own Sheets for RPG Maker MZ
 
 Store: https://csaf.itch.io/stature · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/stature/ · Paid · Engines: RPG Maker
@@ -5257,6 +5249,14 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "MZ Plugin Library: 201 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/cartouche/ · Paid (the Library's store page)
 
 RPG Maker MZ · five plugin files · no image assets
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
+
+### Courtcard
+
+Part of the Library "MZ Plugin Library: 201 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/courtcard/ · Paid (the Library's store page)
+
+RPG Maker MZ · nine plugin files · no image assets
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
 
@@ -5689,6 +5689,14 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "MZ Plugin Library: 201 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-sandbag-poses/ · Paid (the Library's store page)
 
 Shooter poses for Sandbag Line, built from your own side-view battlers. RPG Maker MZ. v1.0.0.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
+
+### Spellwright
+
+Part of the Library "MZ Plugin Library: 201 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/spellwright/ · Paid (the Library's store page)
+
+Your players write their own spells.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
 
@@ -9816,11 +9824,11 @@ Every new pack is added here on its launch day, free for everyone who owns the L
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Characters Sampler: 46 Free 3D Low Poly Characters
+### PSX Characters Sampler: 47 Free 3D Low Poly Characters
 
 Store: https://csaf.itch.io/psx-characters-sampler · Our page: https://csassetfactory.com/3d-models/psx-characters-sampler/ · Free · pay what you want · Engines: Blender
 
-46 free low poly characters in the PS1 style, rigged and animated, one from every pack in the PSX Character Library. Want them all? Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
+47 free low poly characters in the PS1 style, rigged and animated, one from every pack in the PSX Character Library. Want them all? Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
 
 AI disclosure: AI Assisted, Code, Graphics
 
