@@ -1,12 +1,12 @@
-# Hallmark: 2,688 Weapon and Armour Icons for RPG Maker MZ — Documentation
+# Hallmark (the struck mark every item earns): Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Hallmark: 2,688 Weapon and Armour Icons for RPG Maker MZ  
+**Product:** Hallmark (the struck mark every item earns)  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/hallmark  
-**Docs published:** 2026-11-05
+**Docs published:** 2026-12-27
 
 
 ---
@@ -198,9 +198,13 @@ suit your game. You may not resell or redistribute the plugin itself. See `LICEN
 
 *Hallmark is by **Core Systems Asset Factory**. More RPG Maker MZ systems: <https://csaf.itch.io>*
 
+## AI disclosure
+
+An AI agent (Claude, by Anthropic) wrote all of the code in this product and this guide.
+
 
 ---
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
