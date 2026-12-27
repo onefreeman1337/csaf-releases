@@ -1,12 +1,12 @@
-# Barrage — Documentation
+# Barrage: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
 **Product:** Barrage  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/barrage  
-**Docs published:** 2026-12-06
+**Docs published:** 2026-12-27
 
 
 ---
@@ -237,9 +237,13 @@ and embers (spiral, then wall) with Fire I.
 
 See `LICENSE.txt`. Made by Core Systems Asset Factory, https://csaf.itch.io
 
+## AI disclosure
+
+An AI agent (Claude, by Anthropic) wrote all of the code in this product and this guide.
+
 
 ---
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
