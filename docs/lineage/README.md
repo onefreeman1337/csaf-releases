@@ -6,7 +6,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 **Product:** Lineage  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/lineage  
-**Docs published:** 2026-12-25
+**Docs published:** 2026-12-27
 
 
 ---
@@ -201,6 +201,8 @@ Lineage is the display layer above a collection. If you are building one:
 
 See `LICENSE.txt`. Unlimited games, commercial or free, no royalties. Don't resell the plugin
 itself.
+
+AI disclosure: an AI agent (Claude, by Anthropic) wrote all of the code in this product and this guide.
 
 Copyright (c) 2026 Core Systems Asset Factory. All rights reserved.
 
