@@ -1,12 +1,12 @@
-# Matinee: Movie Theater and Projection Booth Sound Effects — Documentation
+# Matinee: Movie Theater and Projection Booth Sound Effects: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
 **Product:** Matinee: Movie Theater and Projection Booth Sound Effects  
-**Engine:** Procedural audio synthesis from Node (ZzFX-class oscillators/noise + layered DSP, deterministic, licence-clean - NO third-party samples) rendered to WAV + OGG via ffmpeg - engine-agnostic sound-effect packs. Inherits the music wing’s cannot-hear discipline and signal gates; see Wings/SoundFX/CLAUDE.md.  
+**Engine:** Any engine (WAV and OGG)  
 **Store page:** https://csaf.itch.io/matinee-movie-theater-and-projection-booth-sound-effects  
-**Docs published:** 2026-12-13
+**Docs published:** 2026-12-28
 
 
 ---
@@ -117,4 +117,4 @@ Credit is appreciated, never required: "Assets: Core Systems Asset Factory, csas
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
