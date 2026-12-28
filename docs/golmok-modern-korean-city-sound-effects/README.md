@@ -5,6 +5,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Golmok: Modern Korean City Sound Effects  
 **Engine:** Any engine (WAV and OGG)  
+**Store page:** https://csaf.itch.io/golmok-modern-korean-city-sound-effects  
 **Docs published:** 2026-12-28
 
 
