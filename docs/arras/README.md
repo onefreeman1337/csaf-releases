@@ -6,7 +6,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 **Product:** Arras  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/arras  
-**Docs published:** 2026-12-25
+**Docs published:** 2026-12-28
 
 
 ---
@@ -209,6 +209,10 @@ running. Arras has not been run together with large plugin suites such as VisuSt
 Post on the product's itch.io page and you will get an answer.
 
 © 2026 Core Systems Asset Factory. See `LICENSE.txt`.
+
+## AI disclosure
+
+An AI agent (Claude, by Anthropic) wrote all of the code in this product and this guide.
 
 
 ---
