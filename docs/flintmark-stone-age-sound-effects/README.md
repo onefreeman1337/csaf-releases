@@ -1,12 +1,12 @@
-# Flintmark: Stone Age Tribe Sound Effects (flint knapped, fire drilled and blown to flame, spears, atlatl, sling and bola, the hunt's pit and net, hide drums, bone flute and the bullroarer, the cave and its paintings, the hide tent and the standing stone raised, 100+ sounds) — Documentation
+# Flintmark: Stone Age Tribe Sound Effects (flint knapped, fire drilled and blown to flame, spears, atlatl, sling and bola, the hunt's pit and net, hide drums, bone flute and the bullroarer, the cave and its paintings, the hide tent and the standing stone raised, 100+ sounds): Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
 **Product:** Flintmark: Stone Age Tribe Sound Effects (flint knapped, fire drilled and blown to flame, spears, atlatl, sling and bola, the hunt's pit and net, hide drums, bone flute and the bullroarer, the cave and its paintings, the hide tent and the standing stone raised, 100+ sounds)  
-**Engine:** Procedural audio synthesis from Node (ZzFX-class oscillators/noise + layered DSP, deterministic, licence-clean - NO third-party samples) rendered to WAV + OGG via ffmpeg - engine-agnostic sound-effect packs. Inherits the music wing’s cannot-hear discipline and signal gates; see Wings/SoundFX/CLAUDE.md.  
+**Engine:** Any engine (WAV and OGG)  
 **Store page:** https://csaf.itch.io/flintmark-stone-age-sound-effects  
-**Docs published:** 2026-12-25
+**Docs published:** 2026-12-28
 
 
 ---
@@ -229,4 +229,4 @@ More packs, guides and free tools: https://csassetfactory.com/
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
