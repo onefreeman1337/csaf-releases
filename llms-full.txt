@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1246 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1247 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-28T05:12:37.677Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-28T06:39:29.142Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -4680,7 +4680,7 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 
 Store: https://csaf.itch.io/mz-plugin-library · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Paid · Engines: RPG Maker
 
-Already own it? A rating on this page helps the next developer decide.
+Already own it? A rating on this page helps the next developer decide. Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -8250,7 +8250,7 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 
 ## Voice packs
 
-Spoken line packs for games, voiced with AI text to speech. Each pack has a free sampler; line counts and formats are stated on each store page. 20 products.
+Spoken line packs for games, voiced with AI text to speech. Each pack has a free sampler; line counts and formats are stated on each store page. 21 products.
 
 ### Arena Call 01: Fighting Game Announcer Voice Pack
 
@@ -8401,6 +8401,14 @@ AI disclosure: AI Assisted, Code, Graphics, Sounds, Text
 Store: https://csaf.itch.io/tally-01-numbers-and-letters-voice-pack · Our page: https://csassetfactory.com/voice-packs/tally-01-numbers-and-letters-voice-pack/ · Paid · free browser demo on the page
 
 Every number from zero to one hundred, the alphabet and the words a learning game needs, in one voice 269 spoken lines by one invented announcer on one built in voice, in eleven word sets: every number to one hundred, round numbers, ordinals, the alphabet, colors, shapes, the calendar, maths...
+
+AI disclosure: AI Assisted, Code, Graphics, Sounds, Text
+
+### Voice Library: 19 Voice Over Packs for Games + Every New One
+
+Store: https://csaf.itch.io/voice-library · Our page: https://csassetfactory.com/voice-packs/voice-library/ · Paid · free browser demo on the page
+
+Every CSAF voice pack in one download: 19 packs of game voice lines, 3,023 spoken lines and 47 characters. Get the Library here. Every new voice pack joins this page on its launch day.
 
 AI disclosure: AI Assisted, Code, Graphics, Sounds, Text
 
@@ -8580,7 +8588,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/ui-glyphs-pixel-game-icons · Our page: https://csassetfactory.com/ui-kits/ui-glyphs-pixel-game-icons/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-Want the whole set? Already own it? A rating on this page helps the next developer decide. 1,758 pixel game icons in four packs, with files for Godot 4, RPG Maker MZ, Unity, Unreal, GameMaker and Ren'Py.
+Want the whole set? Already own it? A rating on this page helps the next developer decide. Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
 
 AI disclosure: AI Assisted, Code, Graphics
 
