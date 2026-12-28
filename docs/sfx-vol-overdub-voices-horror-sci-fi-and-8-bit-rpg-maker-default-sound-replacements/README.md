@@ -1,12 +1,12 @@
-# Overdub Voices: RPG Maker MZ and MV Default Sound Replacement in Three Styles (Horror, Sci-Fi, 8-Bit) — Documentation
+# Overdub Voices: RPG Maker MZ and MV Default Sound Replacement in Three Styles (Horror, Sci-Fi, 8-Bit): Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
 **Product:** Overdub Voices: RPG Maker MZ and MV Default Sound Replacement in Three Styles (Horror, Sci-Fi, 8-Bit)  
-**Engine:** Procedural audio synthesis from Node (ZzFX-class oscillators/noise + layered DSP, deterministic, licence-clean - NO third-party samples) rendered to WAV + OGG via ffmpeg - engine-agnostic sound-effect packs. Inherits the music wing’s cannot-hear discipline and signal gates; see Wings/SoundFX/CLAUDE.md.  
+**Engine:** Any engine (WAV and OGG)  
 **Store page:** https://csaf.itch.io/overdub-voices-rpg-maker-mz-default-sound-replacement  
-**Docs published:** 2026-11-18
+**Docs published:** 2026-12-28
 
 
 ---
@@ -39,4 +39,4 @@ source was used. The code was written with AI assistance; no generative audio mo
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
