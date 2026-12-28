@@ -1,12 +1,12 @@
-# Clamber 00: Free Climbing, Traversal and Parkour Sound Effects Sampler — Documentation
+# Clamber 00: Free Climbing, Traversal and Parkour Sound Effects Sampler: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
 **Product:** Clamber 00: Free Climbing, Traversal and Parkour Sound Effects Sampler  
-**Engine:** Procedural audio synthesis from Node (ZzFX-class oscillators/noise + layered DSP, deterministic, licence-clean - NO third-party samples) rendered to WAV + OGG via ffmpeg - engine-agnostic sound-effect packs. Inherits the music wing’s cannot-hear discipline and signal gates; see Wings/SoundFX/CLAUDE.md.  
+**Engine:** Any engine (WAV and OGG)  
 **Store page:** https://csaf.itch.io/clamber-00-free-climbing-traversal-and-parkour-sound-effects-sampler  
-**Docs published:** 2026-12-09
+**Docs published:** 2026-12-28
 
 
 ---
@@ -259,4 +259,4 @@ and no generative audio model was used at any point. The cover art and store gra
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
