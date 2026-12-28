@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1244 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1246 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-27T19:15:06.147Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-28T05:12:37.677Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -1114,7 +1114,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## Sprite packs
 
-Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 110 products.
+Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 111 products.
 
 ### 6 Free RPG Maker Character Sprites: Hearthhands Sampler
 
@@ -1129,6 +1129,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/bestiary-dragons-yokai-giant-bugs · Our page: https://csassetfactory.com/sprite-packs/bestiary-dragons-yokai-giant-bugs/ · Paid · Engines: Godot
 
 Want the whole set? Bestiary is 12 top-down pixel art monster sprites for Godot 4, RPG Maker MZ and any engine that reads PNG sheets: dragons, yokai and giant bugs.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Bridge Faces: 14 Sci-Fi Crew Pixel Art Dialogue Portraits
+
+Store: https://csaf.itch.io/bridge-faces-sci-fi-crew-portraits · Our page: https://csassetfactory.com/sprite-packs/bridge-faces-sci-fi-crew-portraits/ · Paid
+
+Bridge Faces is 14 sci-fi crew dialogue portraits for RPG Maker MZ, Ren'Py or any engine: five expressions and a talk frame each, at 128 and 64 px. Commercial use allowed.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1564,14 +1572,6 @@ Two original pixel fonts drawn as a pair for horror games. Sallow is the dialogu
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Skyfoundling 01: 10 Bird and Insect Sprites [128 & 64 px]
-
-Store: https://csaf.itch.io/skyfoundling-01-flying-fauna · Our page: https://csassetfactory.com/sprite-packs/skyfoundling-01-flying-fauna/ · Paid
-
-Want the whole set? Skyfoundling 01 is 10 flying bird and insect sprites with ground shadows for Godot 4 or any engine, at 128 and 64 px. Use them in commercial and non commercial games, unlimited projects and units, no credit required.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One
 
 Store: https://csaf.itch.io/sprite-library · Our page: https://csassetfactory.com/sprite-packs/sprite-library/ · Paid
@@ -1863,6 +1863,14 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/sigilcast-01-ember-school/ · Paid (the Library's store page)
 
 47 fire ability and spell icons at 64 and 32 pixels, every pixel inside one 32-colour palette, with a named index.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
+### Skyfoundling — flying fauna with a separate ground-shadow layer
+
+Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/skyfoundling-01-flying-fauna/ · Paid (the Library's store page)
+
+Ten birds and flying insects on one palette. A looping wing-flap in four directions and a separate ground shadow for every frame.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
@@ -2248,7 +2256,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/escapement-clockwork-sfx · Our page: https://csassetfactory.com/sound-effects/escapement-clockwork-sfx/ · Paid
 
-Want the whole set? Escapement is 109 clockwork, steam and machine sound effects in WAV and OGG for RPG Maker, Godot, Unity, GameMaker or Unreal. Royalty free, with a free demo.
+Want the whole set? The Sound Library holds the CSAF sound effects packs on one page, plus every new one. Escapement is 109 clockwork, steam and machine sound effects in WAV and OGG for RPG Maker, Godot, Unity, GameMaker or Unreal.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -9374,7 +9382,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## 3D model packs
 
-Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 80 products.
+Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 81 products.
 
 ### After Dark: 14 Animated PSX College Campus Horror Characters
 
@@ -9488,11 +9496,11 @@ Want the whole set? Courtyard is 14 low poly PS1-style residents of a 1990s post
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Crimson Court + The Hunt: 28 PSX Vampires and Hunters
+### Crimson Court + The Hunt + Gaslight: 42 PSX Characters
 
 Store: https://csaf.itch.io/crimson-court-psx-vampires · Our page: https://csassetfactory.com/3d-models/crimson-court-psx-vampires/ · Paid · Engines: Blender
 
-Crimson Court and The Hunt are 28 low poly PS1-style characters for Godot 4, Unity and Unreal, rigged and animated. Two packs, one price: the vampire court of a gaslit Victorian city, and the monster hunters who stalk it.
+Crimson Court, The Hunt and Gaslight are 42 low poly PS1-style characters for Godot 4, Unity and Unreal, rigged and animated.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -9976,6 +9984,14 @@ Low poly PlayStation 1 style weapons with AI painted textures, every one ready t
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
+### Gaslight - 14 PSX Victorian Townsfolk
+
+Part of the Library "Crimson Court + The Hunt + Gaslight: 42 PSX Characters", not sold on a store page of its own · Library store page: https://csaf.itch.io/crimson-court-psx-vampires · Library page here: https://csassetfactory.com/3d-models/crimson-court-psx-vampires/ · Our page: https://csassetfactory.com/3d-models/p3-gaslight-14-psx-victorian-townsfolk/ · Paid (the Library's store page)
+
+Core Systems Asset Factory - low-poly PlayStation-era 3D character pack.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
 ### Grimsnout: 14 Animated PSX Orcs, Goblins and Brutes
 
 Part of the Library "PSX Character Library: 47 Low Poly Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-character-library · Library page here: https://csassetfactory.com/3d-models/psx-character-library/ · Our page: https://csassetfactory.com/3d-models/grimsnout-psx-orcs-goblins/ · Paid (the Library's store page)
@@ -10008,9 +10024,9 @@ Core Systems Asset Factory - low-poly PlayStation-era 3D character pack.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
-### The Hunt - 14 PSX Monster Hunters
+### Crimson Court + The Hunt: 28 PSX Vampires and Hunters
 
-Part of the Library "Crimson Court + The Hunt: 28 PSX Vampires and Hunters", not sold on a store page of its own · Library store page: https://csaf.itch.io/crimson-court-psx-vampires · Library page here: https://csassetfactory.com/3d-models/crimson-court-psx-vampires/ · Our page: https://csassetfactory.com/3d-models/p3-the-hunt-14-psx-monster-hunters/ · Paid (the Library's store page)
+Part of the Library "Crimson Court + The Hunt + Gaslight: 42 PSX Characters", not sold on a store page of its own · Library store page: https://csaf.itch.io/crimson-court-psx-vampires · Library page here: https://csassetfactory.com/3d-models/crimson-court-psx-vampires/ · Our page: https://csassetfactory.com/3d-models/p3-the-hunt-14-psx-monster-hunters/ · Paid (the Library's store page)
 
 Core Systems Asset Factory - low-poly PlayStation-era 3D character pack.
 
