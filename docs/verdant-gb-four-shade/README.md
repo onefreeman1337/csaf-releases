@@ -4,7 +4,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 
 **Product:** Verdant GB — Game Boy Tileset: Overworld, Town and Dungeon in 4 Shades, GB Studio Ready [16x16]  
-**Engine:** PixelLab API (REST, from Node) — grid-aligned tile sheets + autotiles  
+**Engine:** Any 2D engine (PNG tile sheets)  
 **Store page:** https://csaf.itch.io/verdant-gb  
 **Docs published:** 2026-11-05
 

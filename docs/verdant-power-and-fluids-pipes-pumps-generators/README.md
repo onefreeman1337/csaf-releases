@@ -4,7 +4,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 
 **Product:** Verdant Power and Fluids: Pipes and Pumps Tileset [16x16]  
-**Engine:** PixelLab API (REST, from Node) — grid-aligned tile sheets + autotiles  
+**Engine:** Any 2D engine (PNG tile sheets)  
 **Store page:** https://csaf.itch.io/verdant-power-and-fluids  
 **Docs published:** 2026-12-08
 

@@ -4,7 +4,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 
 **Product:** Reels for Godot 4: 48 Slot Machines Drawn in Code, With Checked Pay Tables and a Result for Every Spin  
-**Engine:** Godot 4.7.2 addon packs (Tools/godot, GDScript + .gdshader, 2D-first): Line A1 VFX and shader packs of 40+ runtime-computed presets with exported parameters, compiling under BOTH Forward+ and Compatibility; Line A2 ports of CSAF's SOLD RPG Maker winners (sigil-core, wrack, jigsaw); Line B Chronicle's systems re-shipped with their designed look after the JRPG has played them (M1). PROVEN by Kernel/godot/gd_gate.js (headless import + --check-only parse + demo run, then every preset photographed WINDOWED under forward_plus and gl_compatibility against an empty-stage control, two visibility instruments, dedupe.js + a pixel-level pair check, raw-source, docs, no .godot cache; the agent then LOOKS). See Wings/Godot/CLAUDE.md.  
+**Engine:** Godot 4  
 **Docs published:** 2026-12-21
 
 

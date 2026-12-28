@@ -4,7 +4,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 
 **Product:** Aero Days - A Frutiger Aero Music Volume: Desktop Optimism, Aquatic Biosphere and Plaza Lounge Scores  
-**Engine:** MIDI composition from Node (deterministic, theory-checkable) + rendered OGG via a redistribution-cleared soundfont - engine-agnostic music packs. Renderer + soundfont licence gate is the wing's first architecture decision; see Wings/Music/CLAUDE.md 3.  
+**Engine:** Any engine (audio files)  
 **Docs published:** 2026-11-16
 
 

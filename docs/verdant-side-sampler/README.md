@@ -4,7 +4,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 
 **Product:** Verdant Side Sampler: 214 Free Platformer Tiles [16x16]  
-**Engine:** PixelLab API (REST, from Node) — grid-aligned tile sheets + autotiles  
+**Engine:** Any 2D engine (PNG tile sheets)  
 **Docs published:** 2026-10-30
 
 

@@ -4,7 +4,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 
 **Product:** Brinemark: Pirate Crew, Crown Navy and Smugglers  
-**Engine:** PixelLab API (REST, from Node) — engine-agnostic PNG/sheet output  
+**Engine:** Any 2D engine (PNG sprites and sheets)  
 **Docs published:** 2026-11-02
 
 

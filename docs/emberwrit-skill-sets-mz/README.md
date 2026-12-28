@@ -4,7 +4,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 
 **Product:** Emberwrit Skill Sets for RPG Maker MZ: 40 pixel battle skills, each an animation sheet + its own sound effect + an icon, ready for the Animations tab  
-**Engine:** PixelLab API (REST, from Node) — engine-agnostic PNG/sheet output  
+**Engine:** Any 2D engine (PNG sprites and sheets)  
 **Store page:** https://csaf.itch.io/sprite-library  
 **Docs published:** 2026-12-04
 

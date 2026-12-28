@@ -4,7 +4,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 
 **Product:** Hellas: Greek Myth Sound Effects in Three Packs (The Gods, The Heroes, The Labyrinth and Its Monsters)  
-**Engine:** Procedural audio synthesis from Node (ZzFX-class oscillators/noise + layered DSP, deterministic, licence-clean - NO third-party samples) rendered to WAV + OGG via ffmpeg - engine-agnostic sound-effect packs. Inherits the music wing’s cannot-hear discipline and signal gates; see Wings/SoundFX/CLAUDE.md.  
+**Engine:** Any engine (WAV and OGG)  
 **Docs published:** 2026-12-04
 
 

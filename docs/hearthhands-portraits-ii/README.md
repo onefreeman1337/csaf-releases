@@ -4,7 +4,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 
 **Product:** Hearthhands Portraits II: 236 Dialogue Faces for RPG Maker  
-**Engine:** PixelLab API (REST, from Node) — engine-agnostic PNG/sheet output  
+**Engine:** Any 2D engine (PNG sprites and sheets)  
 **Store page:** https://csaf.itch.io/sprite-library  
 **Docs published:** 2026-12-05
 

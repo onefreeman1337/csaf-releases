@@ -4,7 +4,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 
 **Product:** Summit Line: A Climbing Game Score, Ten Climbs in a Low, a High and a Summit Version  
-**Engine:** MIDI composition from Node (deterministic, theory-checkable) + rendered OGG via a redistribution-cleared soundfont - engine-agnostic music packs. Renderer + soundfont licence gate is the wing's first architecture decision; see Wings/Music/CLAUDE.md 3.  
+**Engine:** Any engine (audio files)  
 **Store page:** https://csaf.itch.io/summit-line  
 **Docs published:** 2026-12-15
 

@@ -4,7 +4,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 
 **Product:** Verdant Rail Yard: Track, Wagons and Loading Tileset [16x16]  
-**Engine:** PixelLab API (REST, from Node) — grid-aligned tile sheets + autotiles  
+**Engine:** Any 2D engine (PNG tile sheets)  
 **Store page:** https://csaf.itch.io/verdant-rail-yard  
 **Docs published:** 2026-12-05
 
