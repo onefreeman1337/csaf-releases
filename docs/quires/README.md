@@ -1,12 +1,12 @@
-# Quires — every book in your project binds itself — Documentation
+# Quires: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Quires — every book in your project binds itself  
+**Product:** Quires  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/quires  
-**Docs published:** 2026-11-05
+**Docs published:** 2026-12-28
 
 
 ---
@@ -171,6 +171,8 @@ See `LICENSE.txt`. Short version: use it in as many commercial and non-commercia
 projects as you like, including projects you sell. Do not resell or redistribute the plugin files
 themselves.
 
+AI disclosure: an AI agent (Claude, by Anthropic) wrote all of the code in this product and this guide.
+
 ---
 
 ## Support
@@ -184,4 +186,4 @@ Questions, bugs and requests: <https://csaf.itch.io/quires>
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
