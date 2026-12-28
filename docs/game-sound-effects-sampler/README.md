@@ -1,9 +1,9 @@
-# Free Sound Effects Pack: 472 Game SFX in WAV and OGG for Godot, Unity and RPG Maker: Documentation
+# Free Sound Effects Pack: 474 Game SFX in WAV and OGG for Godot, Unity and RPG Maker: Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Free Sound Effects Pack: 472 Game SFX in WAV and OGG for Godot, Unity and RPG Maker  
+**Product:** Free Sound Effects Pack: 474 Game SFX in WAV and OGG for Godot, Unity and RPG Maker  
 **Engine:** Any engine (WAV and OGG)  
 **Store page:** https://csaf.itch.io/game-sound-effects-sampler  
 **Docs published:** 2026-12-28
@@ -11,9 +11,9 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 ---
 
-# Free Sound Effects Pack: 474 Game SFX in WAV and OGG for Godot, Unity and RPG Maker
+# Free Sound Effects Pack: 498 Game SFX in WAV and OGG for Godot, Unity and RPG Maker
 
-**474 free game sound effects from the 222 packs in the CSAF Sound Library: 30 everyday sounds in
+**498 free game sound effects from the 234 packs in the CSAF Sound Library: 30 everyday sounds in
 `00_start_here/`, named for what they are for, and two more from every pack. Every file is the same file as one in the paid pack
 it comes from, byte for byte.**
 
@@ -24,16 +24,16 @@ in the time it takes to copy one folder.
 **Licence, in one line:** free to use in commercial games and any other finished production, no credit required, as many
 projects as you like; the one thing you may not do is redistribute the sounds as sounds. Full terms: `LICENSE.txt`.
 
-**Credit line, if you want one (optional):** Sound effects: "Free Sound Effects Pack: 474 Game SFX in WAV and OGG for Godot, Unity and RPG Maker" by Core Systems Asset Factory.
+**Credit line, if you want one (optional):** Sound effects: "Free Sound Effects Pack: 498 Game SFX in WAV and OGG for Godot, Unity and RPG Maker" by Core Systems Asset Factory.
 Short form: SFX: CSAF Sound Sampler by Core Systems Asset Factory
 
 ---
 
 ## What this is
 
-A free sampler of the **CSAF Sound Library** (https://csaf.itch.io/sound-library): one page holding every CSAF sound effects pack, 222
-packs and 31,023 sounds in one download, and every new pack joins it on launch day. This download gives you
-474 of those sounds (0.3% to 5.9% of each pack) so you can drop them into your game and hear what each pack
+A free sampler of the **CSAF Sound Library** (https://csaf.itch.io/sound-library): one page holding every CSAF sound effects pack, 234
+packs and 33,058 sounds in one download, and every new pack joins it on launch day. This download gives you
+498 of those sounds (0.3% to 5.9% of each pack) so you can drop them into your game and hear what each pack
 sounds like before you buy anything. When a new pack joins the Library, its two sounds join this sampler too.
 
 Nothing is watermarked, shortened or lowered in quality. `sampler_proof.json` lists every file with its sha256, the pack
@@ -109,7 +109,7 @@ By a rule, not by taste, so nobody picked the most impressive file:
 2. **The second** comes from that pack's own demo cut, the small free subset made for its page: the one-shot of 0.25 to 4 seconds whose brightness is furthest from
    the first one. So the two show the pack's range rather than two of the same thing. One pack (Blip — Dialogue Voices for Text-Advance) has no one-shot of 0.25 to 4 seconds in its own demo cut, so its second sound is the most contrasting one-shot of up to 4 seconds there. One pack (Sanctum: Church and Cathedral Sound Effects) has no one-shot of 4 seconds or less in its own demo cut, so its second sound is the most contrasting one-shot there, whatever its length.
 
-Every sound in this download is a one-shot (the start here folder too), so nothing loops. The Library holds 2,906 seamless loops (ambience
+Every sound in this download is a one-shot (the start here folder too), so nothing loops. The Library holds 3,069 seamless loops (ambience
 beds, machines, weather) with sample-accurate loop points; none of them are in this sampler.
 
 ## Folders and formats
@@ -137,8 +137,8 @@ PCM and every `.ogg` is standard Ogg Vorbis, the two formats Unity, GameMaker, R
 ## Measured, not judged
 
 Nobody at CSAF can tell you these sound good; what we can tell you is what was measured. The signal gate re-measured every
-.wav in this folder: 4274 checks passed, 0 failed (no clipping, no silence, no abrupt starts or ends,
-lengths in range). The middle 80% of the 474 files sit inside **1.16 dB** of each other in loudness, so
+.wav in this folder: 4988 checks passed, 0 failed (no clipping, no silence, no abrupt starts or ends,
+lengths in range). The middle 80% of the 498 files sit inside **1.18 dB** of each other in loudness, so
 sounds from different packs sit at about the same level in your mix.
 
 ## Every pack, by folder
@@ -174,7 +174,7 @@ Folder `rpg-maker-mz-drop-ins/`: 5 packs, 10 sounds here, 791 in the Library.
 
 ### Fantasy, magic, combat and creatures
 
-Folder `fantasy-and-combat/`: 23 packs, 46 sounds here, 3,206 in the Library.
+Folder `fantasy-and-combat/`: 24 packs, 48 sounds here, 3,329 in the Library.
 
 - **Akatsuki — Anime / JRPG Sound Suite**: `summon_glyph` (1.79 s), `shishi_odoshi` (1.32 s). 112 sounds in the full pack.
 - **Alembic — The Alchemist's Workbench**: `stopper_in_01` (1.16 s), `reaction_success_01` (1.24 s). 114 sounds in the full pack.
@@ -197,15 +197,18 @@ Folder `fantasy-and-combat/`: 23 packs, 46 sounds here, 3,206 in the Library.
 - **Sky and Sea: Prehistoric Reptile Voices and Sound Effects**: `fishlizard_attack_01` (0.49 s), `sealizard_alert_01` (1.07 s). 105 sounds in the full pack.
 - **Silverbough: Elven City and Wood Elf Sound Effects**: `seed_planted_01` (1.37 s), `leafsteel_on_leather_01` (0.58 s). 138 sounds in the full pack.
 - **Sixfold — Elemental Casting Chains**: `aether_impact_heavy` (1.70 s), `terra_impact_01` (0.74 s). 108 sounds in the full pack.
+- **Spellhall: Wizard Academy Sound Effects**: `floating_candles_lit_together_02` (1.51 s), `moving_stairs_start` (3.07 s). 123 sounds in the full pack.
 - **Steel and Bone — Medieval Combat Impacts**: `sword_on_leather_01` (0.53 s), `fist_on_plate_01` (0.50 s). 144 sounds in the full pack.
 - **Whelp to Elder: Monster Voices at Three Sizes**: `treant_whelp_attack_01` (0.48 s), `serpent_elder_alert_01` (1.31 s). 360 sounds in the full pack.
 
 ### Cultures, eras and settings
 
-Folder `cultures-and-eras/`: 28 packs, 56 sounds here, 3,769 in the Library.
+Folder `cultures-and-eras/`: 30 packs, 60 sounds here, 4,073 in the Library.
 
+- **Devaloka: Indian Myth Sound Effects**: `flowers_scattered_01` (1.23 s), `great_bell_struck_01` (3.71 s). 153 sounds in the full pack.
 - **Duat: Ancient Egypt Sound Effects**: `ui_confirm` (0.70 s), `sun_disc_release` (1.50 s). 137 sounds in the full pack.
-- **Escapement — Clockwork, Brass and the Machine Room**: `anvil_strike` (2.00 s), `spring_release_01` (0.70 s). 109 sounds in the full pack.
+- **Escapement — Clockwork, Brass and the Machine Room**: `cog_turn` (0.41 s), `winddown` (3.20 s). 109 sounds in the full pack.
+- **Flintmark: Stone Age Tribe Sound Effects**: `sling_stone_hits_tree_trunk` (0.37 s), `spear_hits_earth_bank` (1.25 s). 151 sounds in the full pack.
 - **Hellas Gods: Thunderbolt, Sea, Underworld, Temple and Divine Power Sound Effects**: `blessing_glow_02` (1.50 s), `wrath_spark` (1.59 s). 107 sounds in the full pack.
 - **Hellas Heroes: Bronze Age Sword, Spear, Shield, Chariot and Arena Sound Effects**: `javelin_throw_01` (0.66 s), `arena_gate_01` (2.80 s). 112 sounds in the full pack.
 - **Hellas Labyrinth: Minotaur, Gorgon, Hydra, Harpy and Maze Trap Sound Effects**: `minotaur_stomp_02` (0.61 s), `rage_snort` (0.47 s). 111 sounds in the full pack.
@@ -235,9 +238,10 @@ Folder `cultures-and-eras/`: 28 packs, 56 sounds here, 3,769 in the Library.
 
 ### Sci-fi, machines and industry
 
-Folder `sci-fi-and-machines/`: 16 packs, 32 sounds here, 2,054 in the Library.
+Folder `sci-fi-and-machines/`: 17 packs, 34 sounds here, 2,227 in the Library.
 
 - **Aerostat: Airship and Zeppelin Sound Effects**: `long_descent_begins` (3.30 s), `envelope_in_a_light_gust_01` (1.47 s). 244 sounds in the full pack.
+- **Body Shop: Car Paint, Dent Repair, Detailing Sound Effects**: `spray_gun_cleaned_in_solvent_01` (1.42 s), `steam_cleaner_burst_01` (0.98 s). 173 sounds in the full pack.
 - **Exclusion — The Irradiated Zone**: `kick_hits_fence` (1.14 s), `pipe_hits_drum` (1.90 s). 103 sounds in the full pack.
 - **Exclusion II Anomalies: Anomaly Field, Detector and Artifact Sound Effects**: `bolt_taken_02` (0.67 s), `gravity_edge_01` (1.58 s). 103 sounds in the full pack.
 - **Exclusion II Emission: Emission Storm, Siren and Shelter Sound Effects**: `siren_motor_stall_01` (2.50 s), `emission_first_warning_01` (2.91 s). 102 sounds in the full pack.
@@ -256,8 +260,9 @@ Folder `sci-fi-and-machines/`: 16 packs, 32 sounds here, 2,054 in the Library.
 
 ### Ships, sea and water
 
-Folder `sea-and-water/`: 6 packs, 12 sounds here, 783 in the Library.
+Folder `sea-and-water/`: 7 packs, 14 sounds here, 922 in the Library.
 
+- **Dockside: Container Port Sound Effects**: `bow_thruster_spins_up` (2.51 s), `empty_box_lands_on_the_ship_deck` (3.65 s). 139 sounds in the full pack.
 - **Leeward 02 — The Sea Fight**: `body_falls_on_deck_01` (0.89 s), `round_shot_strike_across` (1.51 s). 124 sounds in the full pack.
 - **Leeward 03 — Steam and Iron**: `shell_on_armour_03` (2.53 s), `gun_from_engine_room` (3.10 s). 128 sounds in the full pack.
 - **Leeward — Ships, Sea and Harbour**: `chain_link_01` (0.34 s), `hull_groan_01` (1.96 s). 165 sounds in the full pack.
@@ -310,7 +315,7 @@ Folder `movement-and-foley/`: 13 packs, 26 sounds here, 2,499 in the Library.
 
 ### Game genre kits
 
-Folder `game-genre-kits/`: 86 packs, 172 sounds here, 11,146 in the Library.
+Folder `game-genre-kits/`: 91 packs, 182 sounds here, 12,151 in the Library.
 
 - **Barrage: Shmup and Bullet Hell Sound Effects**: `enemy_missile_02` (0.56 s), `powerup_level_1` (0.29 s). 138 sounds in the full pack.
 - **Big Top Circus: Circus Act and Big Top Sound Effects**: `slide_whistle_up_01` (1.01 s), `drumroll_short` (0.85 s). 121 sounds in the full pack.
@@ -318,17 +323,20 @@ Folder `game-genre-kits/`: 86 packs, 172 sounds here, 11,146 in the Library.
 - **Big Top Rides: Amusement Park Ride Sound Effects**: `track_slow` (1.66 s), `ride_carousel_running_01` (3.20 s). 105 sounds in the full pack.
 - **Brawl Street — Beat 'em Up Sound Effects**: `knee_in_the_hold_02` (0.31 s), `wooden_barrel_hit` (0.32 s). 124 sounds in the full pack.
 - **Casebook: Detective and Investigation Sound Effects**: `deduction_locked_in` (1.19 s), `evidence_stain_found` (0.89 s). 124 sounds in the full pack.
+- **Cashout: Crash, Mines and Peg Drop Casino Sound Effects**: `keno_draw_start` (0.60 s), `mines_safe_reveal_rung01` (0.48 s). 199 sounds in the full pack.
 - **Cellblock — Prison Sound Effects**: `visit_time_buzzer` (1.03 s), `baton_on_door` (2.55 s). 127 sounds in the full pack.
 - **Chokepoint — Tower Defense Lane Command**: `upgrade_t2_03` (0.28 s), `breach_t5_02` (1.48 s). 132 sounds in the full pack.
 - **Concourse — Airport Terminal Sound Effects**: `bag_pulled_off_the_belt_01` (1.23 s), `case_rolled_on_carpet_hurry` (1.42 s). 132 sounds in the full pack.
 - **Descent: The Roguelike Run and Meta Loop**: `rarity_t2_02` (1.04 s), `threat_t5_01` (2.30 s). 119 sounds in the full pack.
 - **Dogfight — Propeller Plane Air Combat Sound Effects**: `rotary_blip_switch` (3.56 s), `bomb_impact_close` (3.26 s). 138 sounds in the full pack.
 - **Dojo: Martial Arts Training and Tournament Sound Effects**: `dojo_door_slides_open` (1.45 s), `makiwara_fist_full` (0.67 s). 159 sounds in the full pack.
+- **Exhibit Hall: Museum Sound Effects**: `kiosk_screen_tap_03` (0.35 s), `turnstile_refuse_buzz` (0.75 s). 176 sounds in the full pack.
 - **Footlights: Stage Theatre and Opera House Sound Effects**: `heels_on_the_boards_04` (0.60 s), `thunder_sheet_gentle_01` (1.50 s). 312 sounds in the full pack.
 - **Forecourt — Gas Station and Car Wash Sound Effects**: `selector_dial_click_02` (0.26 s), `pump_motor_start` (1.30 s). 138 sounds in the full pack.
 - **Payroll: Staff and Contracts Sound Effects for Management Sims**: `reassign` (0.46 s), `clock_in_01` (0.50 s). 119 sounds in the full pack.
 - **Ticker: Reports and Market Sound Effects for Management Sims**: `wire_in_02` (0.87 s), `price_up_t1` (0.31 s). 120 sounds in the full pack.
 - **Zoning: City Builder Sound Effects for Zoning, Utilities and Permits**: `develop_com_l3` (1.62 s), `permit_request` (0.45 s). 118 sounds in the full pack.
+- **Galleria: Shopping Mall and Dead Mall Sound Effects**: `pigeons_burst_from_the_atrium_02` (1.78 s), `escalator_starts` (3.20 s). 118 sounds in the full pack.
 - **Grindline: 149 Skateboard Sound Effects**: `land_curb` (0.30 s), `land_clean_01` (0.31 s). 149 sounds in the full pack.
 - **Haymaker: Fighting Game Sound Effects**: `throw_whiff` (0.28 s), `hitstop_critical` (0.32 s). 134 sounds in the full pack.
 - **Holeshot: Motocross and Motorbike Racing Sound Effects**: `whip_01` (0.70 s), `motocross_bike_throttle_on_01` (1.36 s). 206 sounds in the full pack.
@@ -338,6 +346,7 @@ Folder `game-genre-kits/`: 86 packs, 172 sounds here, 11,146 in the Library.
 - **Horde Arsenal: Auto Weapon and Evolution Sound Effects for Survivors Like Games**: `barrier_absorb_01` (0.59 s), `power_lv1` (0.33 s). 108 sounds in the full pack.
 - **Horde Loot: Gem, Chest, Coin, Card and Level Up Sound Effects for Survivors Like Games**: `upgrade_buy_03` (0.49 s), `chest_spin_land_01` (0.37 s). 106 sounds in the full pack.
 - **Horde Swarm: Survivors Like Enemy Hits, Deaths, Bosses and the Horde Closing In**: `enemy_spawn_03` (0.51 s), `swarm_few` (1.75 s). 112 sounds in the full pack.
+- **Hot Drop: Battle Royale and Extraction Sound Effects**: `steel_bin_opened` (1.00 s), `players_left_two` (0.60 s). 151 sounds in the full pack.
 - **Kickoff: Ball Sports Sound Effects**: `aww_02` (1.98 s), `whistle_long_01` (1.43 s). 103 sounds in the full pack.
 - **Longhaul — Survival, Gathering and the Camp at Night**: `pot_on_coals_02` (0.75 s), `whetstone_sharpen_01` (1.44 s). 103 sounds in the full pack.
 - **Lucky Draw: 150 Scratch, Prize Wheel, Lottery and Bingo SFX**: `card_pick_up_01` (0.36 s), `symbol_match_1` (0.43 s). 150 sounds in the full pack.
@@ -357,7 +366,7 @@ Folder `game-genre-kits/`: 86 packs, 172 sounds here, 11,146 in the Library.
 - **Cast Iron: Mechanical One Armed Bandit Sound Effects**: `reel_catch_01` (0.44 s), `lever_pull_01` (0.83 s). 103 sounds in the full pack.
 - **Three Stop: Pachislot Sound Effects**: `near_miss_02` (0.42 s), `coin_insert_01` (0.36 s). 103 sounds in the full pack.
 - **Video Reels: Video Slot Sound Effects with Feature Games**: `bill_feed` (0.97 s), `lockin_land_01` (0.25 s). 114 sounds in the full pack.
-- **Reelhouse: Slot Machine Sound Effects**: `scatter_land_01` (0.97 s), `reel_start_01` (0.41 s). 126 sounds in the full pack.
+- **Reelhouse: Slot Machine Sound Effects**: `dragon_king_land` (0.72 s), `reel_start_01` (0.41 s). 245 sounds in the full pack.
 - **The Dice: Craps and Dice Table Sound Effects**: `chips_pay_1` (0.59 s), `stick_rake_01` (0.65 s). 117 sounds in the full pack.
 - **The Felt: Casino Chips and Dealer Sound Effects**: `toke_drop_01` (0.32 s), `payout_run_1` (0.36 s). 105 sounds in the full pack.
 - **The Wheel: Roulette Sound Effects**: `ball_settle_02` (0.74 s), `rotor_push_1` (0.90 s). 105 sounds in the full pack.
@@ -367,13 +376,14 @@ Folder `game-genre-kits/`: 86 packs, 172 sounds here, 11,146 in the Library.
 - **Reticle Retro: Hit Feedback Sound Effects for a Nineties Arena Shooter**: `kill_confirm_01` (0.31 s), `headshot_kill_01` (0.38 s). 118 sounds in the full pack.
 - **Reticle Tactical: Hit Feedback Sound Effects for a Modern Military Shooter**: `weapon_swap_02` (0.26 s), `headshot_kill_01` (0.35 s). 117 sounds in the full pack.
 - **Reticle Toon: Hit Feedback Sound Effects for a Cartoon Party Shooter**: `paint_splat_01` (0.25 s), `headshot_kill_01` (0.36 s). 118 sounds in the full pack.
+- **Ringout: Platform Fighter Sound Effects**: `menu_pick_confirm` (0.31 s), `launch_rung_1_nudge` (0.27 s). 152 sounds in the full pack.
 - **Ringside — Boxing and Cage Fighting Sound Effects**: `glove_uppercut_to_the_head_lightweight` (0.67 s), `water_bag_cross` (0.72 s). 140 sounds in the full pack.
 - **Shelf Life Checkout: Scanner, Register and Receipt Sound Effects**: `register_total_key_01` (0.32 s), `lanelight_on` (0.80 s). 106 sounds in the full pack.
 - **Shelf Life Shop Floor: Doors, Carts and Freezer Sound Effects**: `cart_hit_wall_gentle_01` (0.69 s), `security_alarm_01` (2.00 s). 110 sounds in the full pack.
 - **Shelf Life Stockroom: Delivery, Boxes and Restock Sound Effects**: `product_jar_drop_01` (1.02 s), `baler_start` (1.63 s). 108 sounds in the full pack.
 - **Shuffle and Tell — the Deckbuilder Card Table**: `curse_t2_01` (0.33 s), `reveal_t1_01` (0.38 s). 198 sounds in the full pack.
 - **Slipline: Sports Betting App Sound Effects**: `notification_ping_high` (0.36 s), `touchdown_alert_01` (2.09 s). 151 sounds in the full pack.
-- **Item Box: Kart Racer Sound Effects**: `balloon_left_two` (0.47 s), `drift_hop_01` (0.37 s). 205 sounds in the full pack.
+- **Item Box: Kart Racer Sound Effects**: `boomerang_throw_01` (0.30 s), `drift_hop_01` (0.37 s). 295 sounds in the full pack.
 - **Maglev: Anti Gravity Racer Sound Effects**: `missile_hit` (1.38 s), `countdown_beep` (0.25 s). 124 sounds in the full pack.
 - **Wake: Powerboat and Jet Ski Racing Sound Effects**: `dunk_02` (1.28 s), `offshore_start` (1.99 s). 106 sounds in the full pack.
 - **Stratagem Command Deck: Modern and Sci Fi Tactics Battle Sound Effects**: `dodge_01` (0.28 s), `critical_hit_01` (0.46 s). 184 sounds in the full pack.
@@ -407,10 +417,11 @@ Folder `trailers-and-cinematics/`: 1 pack, 2 sounds here, 136 in the Library.
 
 ### Cozy and casual
 
-Folder `cozy/`: 11 packs, 22 sounds here, 1,489 in the Library.
+Folder `cozy/`: 13 packs, 26 sounds here, 1,780 in the Library.
 
 - **Bonbon: 185 Candy World Sound Effects**: `gummy_bite_02` (0.26 s), `gummy_bounce_01` (0.72 s). 185 sounds in the full pack.
 - **Cul-de-sac: Suburban Yard and Street Sound Effects**: `rake_across_grass_03` (0.81 s), `screen_door_slap_gentle` (0.41 s). 168 sounds in the full pack.
+- **Deck Oven: Pizzeria and Pizza Delivery Sound Effects**: `bake_timer_set_02` (0.49 s), `pie_out_crust_charred` (1.35 s). 145 sounds in the full pack.
 - **Field Days: Cozy Bug, Forage and Fossil Sound Effects**: `new_size_record` (1.07 s), `into_the_basket_berries` (0.46 s). 135 sounds in the full pack.
 - **Hearthlight 02: Cozy Kitchen, From Pantry to Plate**: `rice_prep_01` (0.94 s), `egg_add` (1.00 s). 126 sounds in the full pack.
 - **Hearthlight 03: Pet Care, From Greeting to Sleep**: `water_bowl_fill` (1.77 s), `purr_contentment_1` (1.06 s). 126 sounds in the full pack.
@@ -419,6 +430,7 @@ Folder `cozy/`: 11 packs, 22 sounds here, 1,489 in the Library.
 - **Spotless: Cozy Housework Sound Effects**: `bucket_fill_half` (2.04 s), `shine_small` (0.43 s). 113 sounds in the full pack.
 - **Stitchwork: Sewing, Knitting, Spinning and Weaving Sound Effects**: `crochet_hook_01` (0.28 s), `fabric_fold_01` (0.48 s). 130 sounds in the full pack.
 - **Makeover — Home Renovation Sim Sound Effects**: `wallpaper_scrape_03` (1.06 s), `wallpaper_strip_tear_01` (1.45 s). 163 sounds in the full pack.
+- **Short Order: Fast Food Line and Drive-Thru Sound Effects**: `speaker_post_squawk_and_static_02` (0.73 s), `burger_smashed_flat_with_the_press_01` (0.75 s). 146 sounds in the full pack.
 - **Sweep — Metal Detecting and Treasure Hunting Sound Effects**: `target_nickel_deep` (0.41 s), `target_iron_shallow` (0.78 s). 119 sounds in the full pack.
 
 ### UI and menu sounds
