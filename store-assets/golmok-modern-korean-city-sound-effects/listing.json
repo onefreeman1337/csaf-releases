@@ -1,0 +1,77 @@
+{
+  "title": "Golmok: Modern Korean City Sound Effects",
+  "slug": "golmok-modern-korean-city-sound-effects",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/golmok-modern-korean-city-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "shortText": "Korean city SFX: PC bang, karaoke, bus. Bottles by fill, rain in layers. 162 sounds.",
+  "tags": [
+    "sound-effects",
+    "commercial-use",
+    "royalty-free",
+    "korean",
+    "city",
+    "urban",
+    "rain",
+    "ambience",
+    "slice-of-life",
+    "game-assets"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 449,
+  "door": {
+    "library": "sound-library",
+    "verdict": "DOOR"
+  },
+  "siblings": [
+    {
+      "id": "sfx-top-shelf-bar-cocktail-and-nightclub-sound-effects",
+      "key": "Top Shelf",
+      "name": "Top Shelf",
+      "what": "a bar: the cocktail station, beer taps and bottles, glasses, the bar stools and a nightclub door",
+      "url": "https://csaf.itch.io/top-shelf-bar-cocktail-and-nightclub-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-galleria-shopping-mall-and-dead-mall-sound-effects-escalators-and-the-travelator-from-start-to-stop-the-fountain-roller-grilles-and-store-gates-the-security-tag-gate-the-food-court-wordless-pa-chimes-the-coin-ride-and-the-photo-booth-and-every-sound-again-in-the-mall-that-closed-100-sounds",
+      "key": "Galleria",
+      "name": "Galleria",
+      "what": "a shopping mall and the same mall closed: escalators, the fountain, roller grilles and store gates, the tag gate, the food court and wordless chimes",
+      "url": "https://csaf.itch.io/galleria-shopping-mall-sound-effects",
+      "lib": null
+    },
+    {
+      "id": "sfx-short-order-fast-food-line-and-drive-thru-sound-effects",
+      "key": "Short Order",
+      "name": "Short Order",
+      "what": "a fast food shift: the fryer, the griddle, the drinks station, the pass, the order tones and the drive-thru window",
+      "url": "https://csaf.itch.io/short-order-fast-food-and-drive-thru-sound-effects",
+      "lib": null
+    }
+  ],
+  "siblingsCompared": 3,
+  "html": "<p>Golmok is 162 royalty free sound effects for a modern Korean city at night, for Godot, Unity, GameMaker or any engine. Commercial use, no credit required. A PC bang is a gaming cafe; golmok is a side street. Golmok is not in the Library below yet; it joins at the Library's next update.</p>\n<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one.</p>\n<p><a href=\"{{IMG:shot_2_five_moments_in_order.png}}\"><img src=\"{{IMG:shot_2_five_moments_in_order.png}}\" alt=\"Five scenes of four files each: the PC bang from seat time paid to time running out; karaoke from a song keyed in to a perfect score; the bus from the card tapped to pulling away hard; the tent bar from a stool sat on to glasses clinked; and home from slippers off to the bedding rolled out, every waveform drawn from the shipped files\"></a></p>\n<h3>The PC bang and the karaoke room</h3>\n<p>A mechanical keyboard typed calm, fast and frantic, the mouse, the seat time kiosk, cup noodles and the PC on and off. In the karaoke room: the door, the keypad, the tambourine, feedback as it builds, the score counter and the disco light.</p>\n<p><a href=\"{{IMG:shot_3_bottles_and_keyboard.png}}\"><img src=\"{{IMG:shot_3_bottles_and_keyboard.png}}\" alt=\"A green bottle set down full, half and empty, each emptier bottle brighter, and a mechanical keyboard typed calm, fast and frantic, each burst longer, every waveform drawn from the shipped files\"></a></p>\n<h3>The bus and the street</h3>\n<p>A transit card accepted and refused, the stop bell, the doors, the bus idling and pulling away gently, normally or hard. The crosswalk, a delivery scooter from start to stop, and shop shutters.</p>\n<p><a href=\"{{IMG:shot_4_three_sets_by_length.png}}\"><img src=\"{{IMG:shot_4_three_sets_by_length.png}}\" alt=\"The microphone feedback by build, the score counter by score and the bus pulling away by effort, each rung longer than the last, every waveform drawn from the shipped files\"></a></p>\n<h3>The tent bar and the apartment</h3>\n<p>Plastic stools, a green bottle opened and set down full, half or empty, shots poured and clinked. At home: floor heating, the rice cooker, the kimchi fridge, the washer, slippers and the bedding.</p>\n<h3>The alley and the rain</h3>\n<p>The alley at night has two rain layers that stack over it, each sum measured clean, and four more beds.</p>\n<p><a href=\"{{IMG:shot_5_start_hold_and_stop.png}}\"><img src=\"{{IMG:shot_5_start_hold_and_stop.png}}\" alt=\"Four systems and the rain: the PC, the disco light, the delivery scooter and the balcony washer each start, hold on a loop and stop; the dry alley and its two rain layers summed one tier at a time, every waveform drawn from the shipped files\"></a></p>\n<p>13 files loop seamlessly and 124 are takes to play at random. No voices, no music, and no tone copies a real city's signal.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. Use them in any game or video you sell. You may not:</p>\n<ul><li>resell or give away the sounds as sounds</li><li>post the files for download (audio inside your exported game is fine)</li><li>claim you made them, or register them for content ID</li><li>mint them as NFTs</li></ul>\n<p>Ask us first for a soundboard or sound browser app whose users play the sounds themselves.</p>\n<p>Synthesised in code AI tools wrote: no samples, recordings, generative audio or speech. Every figure here is measured, not judged by ear. This text, the cover and the charts are AI generated.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/golmok-modern-korean-city-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 15 of the 162 sounds.</p>\n<h3>Already own one of our packs?</h3>\n<p>Golmok leaves out the cocktail shaker of Top Shelf, the escalator of Galleria and the fryer of Short Order. We compared 23 pairs of files that do the same job with <a href=\"https://csaf.itch.io/top-shelf-bar-cocktail-and-nightclub-sound-effects\">Top Shelf</a> (bar and nightclub), <a href=\"https://csaf.itch.io/galleria-shopping-mall-sound-effects\">Galleria</a> (shopping mall) and <a href=\"https://csaf.itch.io/short-order-fast-food-and-drive-thru-sound-effects\">Short Order</a> (fast food line): each differs by at least 9% in brightness or 18% in length.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_five_moments_in_order.png",
+    "shot_3_bottles_and_keyboard.png",
+    "shot_4_three_sets_by_length.png",
+    "shot_5_start_hold_and_stop.png"
+  ],
+  "builtFrom": {
+    "sounds": 162,
+    "loops": 13,
+    "demo": 15,
+    "checks": 1644,
+    "roles": 23,
+    "ladders": 5,
+    "systems": 4
+  }
+}
