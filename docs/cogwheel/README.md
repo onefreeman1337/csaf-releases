@@ -1,12 +1,12 @@
-# Cogwheel: Push Blocks and Light Beams for RPG Maker MZ — Documentation
+# Cogwheel (Zelda-style dungeon object toolkit): Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Cogwheel: Push Blocks and Light Beams for RPG Maker MZ  
+**Product:** Cogwheel (Zelda-style dungeon object toolkit)  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/cogwheel  
-**Docs published:** 2026-11-05
+**Docs published:** 2026-12-28
 
 
 ---
@@ -309,9 +309,13 @@ Questions, bugs and compatibility reports are welcome on the itch.io project pag
 
 *Cogwheel is made by CSAF — Core Systems Asset Factory.*
 
+## AI disclosure
+
+An AI agent (Claude, by Anthropic) wrote all of the code in this product and this guide.
+
 
 ---
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
