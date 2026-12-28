@@ -1,12 +1,12 @@
-# Patina — Documentation
+# Patina: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
 **Product:** Patina  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/mz-plugin-library  
-**Docs published:** 2026-12-16
+**Docs published:** 2026-12-28
 
 
 ---
@@ -204,6 +204,10 @@ to that table. Everything is commented and nothing is minified.
 
 © Core Systems Asset Factory. See `LICENSE.txt`.
 
+## AI disclosure
+
+An AI agent (Claude, by Anthropic) wrote all of the code in this product and this guide.
+
 More packs, guides and free tools: https://csassetfactory.com/
 
 
@@ -211,4 +215,4 @@ More packs, guides and free tools: https://csassetfactory.com/
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
