@@ -1,12 +1,12 @@
-# Specie — Your Realm Strikes Its Own Money, for RPG Maker MZ — Documentation
+# Specie: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Specie — Your Realm Strikes Its Own Money, for RPG Maker MZ  
+**Product:** Specie  
 **Engine:** RPG Maker MZ  
-**Store page:** https://csaf.itch.io/specie  
-**Docs published:** 2026-11-05
+**Store page:** https://csaf.itch.io/mz-plugin-library  
+**Docs published:** 2026-12-28
 
 
 ---
@@ -134,8 +134,8 @@ one:
 - `Scene_Map.prototype.updateScene` — by **saved-original prototype extension, calling through in
   every case**, only to watch for the optional open key.
 
-Nothing is replaced and nothing is clobbered, so Specie co-exists with other plugins that patch the
-same seam, including large suites.
+Nothing is replaced and nothing is clobbered, so another plugin that patches the same seam keeps
+its own code running. Specie has not been run together with the large plugin suites.
 
 **It never writes your gold.** It calls `$gameParty.gold()` and draws what that number is made of.
 Breaking a total into pieces is a display step: value is conserved exactly, and the remainder below
@@ -165,9 +165,13 @@ rather than reshuffling the drawer.
 
 Copyright © 2026 Core Systems Asset Factory. See `LICENSE.txt`.
 
+## AI disclosure
+
+An AI agent (Claude, by Anthropic) wrote all of the code in this product and this guide.
+
 
 ---
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
