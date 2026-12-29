@@ -4,7 +4,8 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 
 **Product:** WW2 Village Interiors HD - 120+ Modular PBR Pieces on a 2 m Grid, Opening Doors, Shutters and Hatches, Intact and Shelled  
-**Engine:** Any 3D engine (GLB, FBX and OBJ)  
+**Engine:** Godot 4, Unity and Unreal (glTF and FBX)  
+**Store page:** https://csaf.itch.io/ww2-village-interiors-hd  
 **Docs published:** 2026-12-29
 
 
