@@ -5,6 +5,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** Deck Oven After Hours: Animatronic Pizzeria Horror Sound Effects  
 **Engine:** Any engine (WAV and OGG)  
+**Store page:** https://csaf.itch.io/deck-oven-pizzeria-and-pizza-delivery-sound-effects  
 **Docs published:** 2026-12-29
 
 
