@@ -30,7 +30,7 @@
 <p class="ai"><strong>AI disclosure</strong>, as the store page states it: AI Assisted, Code, Graphics</p>
 <section id="documentation" class="doc"><h2>Documentation</h2>
 <p class="meta">From the Readme that ships in the download: Jigsaw for RPG Maker MZ and MV.</p>
-<p><strong>Version 1.0.</strong></p>
+<p><strong>Version 1.0.1.</strong></p>
 <p><strong>Any picture in your game becomes a jigsaw puzzle the player puts together on a drawn table.</strong> A CG, a parallax, a portrait, a screenshot of a map: name it, and Jigsaw cuts it. Every cut is generated: each edge is a knob-and-socket curve shared by the two pieces it separates, the corners are jittered so no grid lines show, and no two seeds cut the same puzzle. Each piece is bevelled, lit from the upper left and shadowed, and lifts higher while the player carries it.</p>
 <p>The table has a felt mat in a wooden rim, the frame with a faint ghost of the picture to work from, and a plaque that keeps the count, the time and the moves. Hold Q for the box lid. When the last piece goes in, the finished picture rises from the frame to the middle of the table and the result plaque comes up beneath it. The time, the moves and a solved switch go back into your variables.</p>
 <p>It draws everything itself. The only image it needs is your picture.</p>
@@ -41,7 +41,7 @@
 <p><strong>The demo picture.</strong> <code>img/pictures/jigsaw_demo.png</code> (1024 x 687, a painted harbour town) is included so you can try a puzzle straight away: copy it into your project's <code>img/pictures</code> folder and use <code>jigsaw_demo</code> as the picture. You may use it in your game.</p>
 <p><strong>In RPG Maker MV 1.6:</strong> also copy <code>CSAF_MVBridge.js</code> and put it <strong>at the top of the list</strong>, above the three Jigsaw files. It supplies the few parts of MZ's scripting these files use and MV lacks, changes no window of yours or of any other plugin, and does nothing at all in MZ (you can leave it out there).</p>
 <h3>The plugin command: Start a jigsaw</h3>
-<div class="tw"><table><thead><tr><th>Argument</th><th>Default</th><th>Meaning</th></tr></thead><tbody><tr><td>Picture</td><td>(none)</td><td>Any file in <code>img/pictures</code>. Required: with no picture the command does nothing and says so in the console.</td></tr><tr><td>About how many pieces</td><td>24</td><td>4 to 256. The cutter picks the near-square grid closest to this for your picture's shape, so the real count can differ a little (100 on the demo picture is 12 x 8 = 96 pieces). A side has at most 16 pieces, so a very wide or very tall picture gets fewer: a 2400 x 200 panorama is 16 x 2 = 32 at most.</td></tr><tr><td>Seed</td><td>blank</td><td>Blank = a new cut every time. Any number or word cuts the same puzzle every time.</td></tr></tbody></table></div>
+<div class="tw"><table><thead><tr><th>Argument</th><th>Default</th><th>Meaning</th></tr></thead><tbody><tr><td>Picture</td><td>(none)</td><td>Any file in <code>img/pictures</code>. Required: with no picture the command does nothing and says so in the console. A name that is not in <code>img/pictures</code> opens no puzzle either: the console names the missing picture and the event carries on.</td></tr><tr><td>About how many pieces</td><td>24</td><td>4 to 256. The cutter picks the near-square grid closest to this for your picture's shape, so the real count can differ a little (100 on the demo picture is 12 x 8 = 96 pieces). A side has at most 16 pieces, so a very wide or very tall picture gets fewer: a 2400 x 200 panorama is 16 x 2 = 32 at most.</td></tr><tr><td>Seed</td><td>blank</td><td>Blank = a new cut every time. Any number or word cuts the same puzzle every time.</td></tr></tbody></table></div>
 <p>The event waits while the puzzle is on screen. Everything is written before the event continues, so the next command can read the result (for example a Conditional Branch on the solved switch).</p>
 <h4>In RPG Maker MV: the command as one line</h4>
 <p>MV has no command list, so the puzzle is a Plugin Command line:</p>
@@ -66,6 +66,9 @@ Jigsaw start picture=&quot;Castle at Night&quot; pieces=48</code></pre>
 <p>Made by Core Systems Asset Factory, <a href="https://csaf.itch.io/" rel="noopener">https://csaf.itch.io</a></p>
 <h3>AI disclosure</h3>
 <p>An AI agent (Claude, by Anthropic) wrote all of the code in this product and this guide.</p>
+<h3>Changes</h3>
+<ul><li>1.0.1: a picture name that is not in <code>img/pictures</code> no longer stops the game on the engine's &quot;Failed to load&quot; screen. No puzzle opens, the console names the picture, and the event carries on.</li></ul>
+<p>More packs, guides and free tools: <a href="https://csassetfactory.com/" rel="noopener">https://csassetfactory.com/</a></p>
 <p class="meta">The full Readme ships in the download.</p></section>
 <p class="meta">Need something we do not make yet? <a href="https://csaf.itch.io/request-desk" rel="noopener">Post it on the Request Desk</a>. A request is a lead, not a promise.</p>
 </article>

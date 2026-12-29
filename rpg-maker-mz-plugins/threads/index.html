@@ -67,6 +67,7 @@ Threads openGallery
 Threads setJumpPoint id=ch2_gate
 Threads resetPath</code></pre>
 <p>A misspelt command name is reported in the console.</p>
+<p><strong>Fixed in 1.1.2:</strong> an id that names no node, a word such as <code>constructor</code> included, in <strong>Reach Node</strong> or <strong>Reach Ending</strong> is ignored like any other unknown id. Before, that word stopped a released game on the error screen. A node may not be named <code>constructor</code>, <code>prototype</code> or <code>__proto__</code>; the console says so when the game starts and the node is left out.</p>
 <h4>Branch jump, and the one thing to remember</h4>
 <p>The chart can only return a player to a decision <strong>if you stored a snapshot there</strong>. Call <strong>Set Jump Point</strong> immediately before the choice, with the same id as the decision node. Decisions with a snapshot show an open lock on the chart; those without simply cannot be returned to.</p>
 <p>Snapshots use save slots starting at <strong>900</strong> by default, deliberately far above the player's own files. Change <strong>Jump Save Slot Base</strong> if that clashes with something.</p>
@@ -110,6 +111,7 @@ CSAF.Threads.currentPath()            // array of node ids, in order</code></pre
 <p>Copyright (c) 2026 Core Systems Asset Factory. All rights reserved.</p>
 <h3>AI disclosure</h3>
 <p>An AI agent (Claude, by Anthropic) wrote all of the code in this product and this guide.</p>
+<p>More packs, guides and free tools: <a href="https://csassetfactory.com/" rel="noopener">https://csassetfactory.com/</a></p>
 <p class="meta">The full Readme ships in the download.</p></section>
 <p class="meta">Need something we do not make yet? <a href="https://csaf.itch.io/request-desk" rel="noopener">Post it on the Request Desk</a>. A request is a lead, not a promise.</p>
 </article>

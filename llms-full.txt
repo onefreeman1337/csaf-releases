@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1248 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1249 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-28T19:39:46.608Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-29T07:18:29.669Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -14,7 +14,7 @@ A free MCP server that lets an AI coding assistant search this catalogue by word
 
 ## Tilesets
 
-Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 137 products.
+Tileset packs for 2D games. Tile size, layout and engine importers are stated on each store page. 138 products.
 
 ### Free 16x16 Platformer Tileset: Verdant Side Sampler
 
@@ -544,11 +544,11 @@ Want the whole set? Verdant Iso Town is 156 isometric pixel art tiles on a 64x32
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One
+### Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One
 
 Store: https://csaf.itch.io/verdant-library · Our page: https://csassetfactory.com/tilesets/verdant-library/ · Paid · Engines: Unity, Tiled, Godot
 
-Verdant Library is every paid Verdant tileset in one download: 124 packs and 82,003 tiles for RPG Maker MZ, Tiled and Godot 4. Commercial use permitted, no attribution required; you may not resell the tiles as a tile pack.
+Verdant Library is every paid Verdant tileset in one download: 125 packs and 82,971 tiles for RPG Maker MZ, Tiled and Godot 4. Commercial use permitted, no attribution required; you may not resell the tiles as a tile pack.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -650,7 +650,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ### Verdant for RPG Maker U2U: Overworld, Dungeon, Interior and Coast Tileset Volume
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/ts-u2u-verdant-p2d-volume/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/ts-u2u-verdant-p2d-volume/ · Paid (the Library's store page)
 
 Four Verdant biomes in one download, as tileset folders in RPG Maker U2U's own format:
 
@@ -666,7 +666,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 65 — Alien Planet Tileset for RPG Maker MZ, Tiled, Godot & Unity: Sludge Marsh, Craters & Xeno Jungle [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-65-alien-worlds/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-65-alien-worlds/ · Paid (the Library's store page)
 
 296 tiles at 16x16, in one palette of 41 colours, locked.
 
@@ -674,7 +674,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 60 — Arcane Academy: Library Tileset, Bookcases, Alchemy Hall & Observatory, RPG Maker, Godot [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-60-arcane-academy/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-60-arcane-academy/ · Paid (the Library's store page)
 
 382 tiles at 16x16, in one palette of 97 colours, locked.
 
@@ -682,7 +682,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 74 — Dungeon Charts: Parchment Dungeon Map Tileset, Autotiled Rooms, Caves, Doors, Stairs & Symbols [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-74-dungeon-charts/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-74-dungeon-charts/ · Paid (the Library's store page)
 
 760 tiles at 16x16, in two palettes of 32 colours, locked (21 in paper, 17 in blue).
 
@@ -690,7 +690,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Battlebacks: 40 Pixel Battle Backgrounds, 10 Biomes x 4 Times of Day, RPG Maker MZ, 1280x720 & VX Ace
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-battlebacks/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-battlebacks/ · Paid (the Library's store page)
 
 40 battle backgrounds: 10 biomes, each at 4 times of day (Dawn, Day, Dusk, Night).
 
@@ -698,7 +698,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 50 — Bloom & Blight Tileset for RPG Maker MZ, Tiled, Godot & Unity: Flower Forest & Blighted Wood [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-50-bloom-and-blight/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-50-bloom-and-blight/ · Paid (the Library's store page)
 
 431 tiles at 16x16, in one palette of 65 colours, locked. 329 of them — 76% — are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
@@ -706,7 +706,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 66 Bounds: Connecting Fence Tileset with Gates on Every Side [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-66-bounds/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-66-bounds/ · Paid (the Library's store page)
 
 Fences that paint in one stroke in Godot and Tiled.
 
@@ -722,7 +722,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 69 — Caverns: Cave Tileset with Underground Lake, Limestone & Cave Mouths for RPG Maker MZ & Godot [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-69-caverns/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-69-caverns/ · Paid (the Library's store page)
 
 675 tiles at 16x16, in one palette of 68 colours, locked.
 
@@ -730,7 +730,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant — Crossings: the ground-to-ground transitions the core packs lack (dirt meets sand, stone meets water, snow meets dirt) [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-39-crossings/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-39-crossings/ · Paid (the Library's store page)
 
 592 tiles at 16x16, in one palette of 29 colours, locked. 564 of them — 95% — are transitions, because the transitions are the whole point of this pack.
 
@@ -738,7 +738,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 28 — Deep Forest
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-28-deep-forest/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-28-deep-forest/ · Paid (the Library's store page)
 
 554 tiles at 16x16, in one palette of 84 colours, locked. 376 of them (68%) are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
@@ -746,7 +746,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 52 — Delves: Dungeon Tileset for RPG Maker MZ, Tiled, Godot & Unity [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-52-delves/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-52-delves/ · Paid (the Library's store page)
 
 493 tiles at 16x16, in one palette of 81 colours, locked. 8 animations, 8 frames each.
 
@@ -754,7 +754,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 48 — Digital World
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-48-digital-world/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-48-digital-world/ · Paid (the Library's store page)
 
 389 tiles at 16x16, in one palette of 62 colours, locked.
 
@@ -762,7 +762,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 72 — Domes: Arabian City Tileset with Domes, Minarets, Covered Bazaar & Palace Court [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-72-domes/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-72-domes/ · Paid (the Library's store page)
 
 535 tiles at 16x16, in one palette of 81 colours, locked.
 
@@ -770,7 +770,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant — elemental dungeon
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-27-elemental-dungeon/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-27-elemental-dungeon/ · Paid (the Library's store page)
 
 864 tiles at 16x16, in one palette of 74 colours, locked. 611 of them — 71% — are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
@@ -778,7 +778,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Front: WW1 Trenches & WW2 Military Tileset [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-front-ww1-trenches-ww2-field-base-and-bombed-town/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-front-ww1-trenches-ww2-field-base-and-bombed-town/ · Paid (the Library's store page)
 
 Verdant Front: WW1 Trenches & WW2 Military Tileset is a 16x16 pixel art tileset for RPG Maker MZ, Tiled and Godot 4, in three settings: a First World War trench front of 1916, a Second World War field base and airfield of 1943, and a bombed town of 1944 whose buildings stand whole, holed and gutted.
 
@@ -786,7 +786,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 59 — Frost Ruins: Snowy Ruins Tileset, Verdant 23 Ruins Under Snow, Frozen Cistern, Tile for Tile [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-59-frost-ruins/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-59-frost-ruins/ · Paid (the Library's store page)
 
 698 tiles at 16x16, in one palette of 45 colours, locked.
 
@@ -794,7 +794,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant — fungal hollows
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-33-fungal-hollows/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-33-fungal-hollows/ · Paid (the Library's store page)
 
 527 tiles at 16x16, in one palette of 71 colours, locked. 376 of them (71%) are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
@@ -802,7 +802,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 49 — Hallowfield Halloween Tileset for RPG Maker MZ, Tiled, Godot & Unity: Pumpkins & Jack-o'-Lanterns [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-49-hallowfield/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-49-hallowfield/ · Paid (the Library's store page)
 
 313 tiles at 16x16, in one palette of 67 colours, locked.
 
@@ -810,7 +810,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Hex 02 — Volcanic, Jungle & Wetland Hex Tileset for Godot & Tiled: Lava, Swamp & Autumn Woods [32x32]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-hex-02-volcanic-jungle-wetland/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-hex-02-volcanic-jungle-wetland/ · Paid (the Library's store page)
 
 This pack is for Godot 4 and Tiled. RPG Maker MZ cannot draw hex maps at all, so there is no RPG Maker importer in this download. Everything else in the Verdant series ships an MZ sheet; this one cannot.
 
@@ -818,7 +818,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Hex 01: Hex Terrain [32x32 hex]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-hex-01-hex-terrain/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-hex-01-hex-terrain/ · Paid (the Library's store page)
 
 This pack is for Godot 4 and Tiled. RPG Maker MZ cannot draw hex maps at all, so there is no RPG Maker importer in this download. Everything else in the Verdant series ships an MZ sheet; this one cannot.
 
@@ -826,15 +826,23 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 63 — Ice Palace: a Castle Made of Ice, Frozen Moat, Crystal Spires & Ice Throne [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-63-ice-palace/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-63-ice-palace/ · Paid (the Library's store page)
 
 A castle built of ice at 16x16: glassy ice wall walks with a battlement, glacial ice towers, ice-plate roofs, a frozen moat of black ice, a trodden ward and a snowfield, crowned with crystal spires and furnished with ice: a throne, knights, a frozen fountain, braziers of cold cyan fire, royal...
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
+### Verdant Imperial Capital: Chinese Palace Tileset [16x16]
+
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-imperial-capital-chinese-palace-courts-city-gates-and-courtyard-lanes/ · Paid (the Library's store page)
+
+Verdant Imperial Capital: Chinese Palace Tileset is a 16x16 pixel art tileset for RPG Maker MZ, Tiled and Godot 4: an imperial Chinese capital, with a walled palace court and its throne hall, the battlemented city wall and its gate tower, brick hutong lanes with courtyard houses, shophouses and...
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
 ### Verdant Iso Halls: Smithy, Chapel and Great Hall Tileset
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-interiors-smithy-chapel-great-hall/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-interiors-smithy-chapel-great-hall/ · Paid (the Library's store page)
 
 This pack is for Godot 4 and Tiled. RPG Maker MZ cannot draw isometric maps, so there is no RPG Maker importer in this download, and there is no Unity or GameMaker importer either.
 
@@ -842,7 +850,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Iso 01: 240 Isometric Tiles for Godot and Tiled
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-01-meadow-river-highland/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-01-meadow-river-highland/ · Paid (the Library's store page)
 
 This pack is for Godot 4 and Tiled. RPG Maker MZ cannot draw isometric maps, so there is no RPG Maker importer in this download, and there is no Unity or GameMaker importer either.
 
@@ -850,7 +858,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Iso Rooms: Tavern, Cottage and Bookshop Tileset
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-rooms-tavern-cottage-bookshop/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-rooms-tavern-cottage-bookshop/ · Paid (the Library's store page)
 
 This pack is for Godot 4 and Tiled. RPG Maker MZ cannot draw isometric maps, so there is no RPG Maker importer in this download, and there is no Unity or GameMaker importer either.
 
@@ -858,7 +866,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Iso Vaults: Cellar, Crypt and Jail
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-vaults-cellar-crypt-jail/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-iso-vaults-cellar-crypt-jail/ · Paid (the Library's store page)
 
 This pack is for Godot 4 and Tiled. RPG Maker MZ cannot draw isometric maps, so there is no RPG Maker importer in this download, and there is no Unity or GameMaker importer either.
 
@@ -866,7 +874,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Japanese Interiors: Feudal Japan Tileset [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-japanese-interiors-tatami-dojo-tea-room-bathhouse-and-castle-hall/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-japanese-interiors-tatami-dojo-tea-room-bathhouse-and-castle-hall/ · Paid (the Library's store page)
 
 678 tiles at 16x16, in one palette of 118 colours, locked.
 
@@ -874,7 +882,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 57 — Keep: Castle Interior Tileset for RPG Maker MZ, Tiled, Godot & Unity, Hall, Kitchens, Barracks [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-57-keep/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-57-keep/ · Paid (the Library's store page)
 
 326 tiles at 16x16, in one palette of 81 colours, locked.
 
@@ -882,7 +890,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 42 — Market
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-42-market/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-42-market/ · Paid (the Library's store page)
 
 444 tiles at 16x16, in one palette of 92 colours, locked.
 
@@ -890,7 +898,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 56 — Mechanisms: Dungeon Puzzle Tileset, Switches, Plates, Spike Traps, Push Blocks, Breakable Walls [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-56-mechanisms/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-56-mechanisms/ · Paid (the Library's store page)
 
 185 tiles at 16x16, in one palette of 46 colours, locked.
 
@@ -898,7 +906,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 47 — Museum
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-47-museum/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-47-museum/ · Paid (the Library's store page)
 
 354 tiles at 16x16, in one palette of 112 colours, locked.
 
@@ -906,7 +914,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 45 — Walls & Roofs
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-45-walls-roofs/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-45-walls-roofs/ · Paid (the Library's store page)
 
 2024 tiles at 16x16, in one palette of 145 colours, locked.
 
@@ -914,7 +922,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant — neon district
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-34-neon-district/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-34-neon-district/ · Paid (the Library's store page)
 
 365 tiles at 16x16, in one palette of 70 colours, locked. 235 of them (64%) are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
@@ -922,7 +930,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Openables — 34 Doors, Chests, Gates & Hatches That Open: RPG Maker MZ Event Sheets, Tiled & Godot [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-openables/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-openables/ · Paid (the Library's store page)
 
 34 openable objects from the Verdant series, each in 4 states: closed, opening, opening, open. 136 tiles at 16x16, every pixel inside one locked palette of 72 colours.
 
@@ -930,7 +938,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 15 — Palace Tileset for RPG Maker MZ, Tiled & Godot: Throne Hall, State Rooms & Gilded Court [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-15-palace/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-15-palace/ · Paid (the Library's store page)
 
 546 tile files · 16x16 · 69 colours, locked · commercial use permitted.
 
@@ -938,7 +946,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 51 — Pyramid Tombs: Egyptian Dungeon Tileset for RPG Maker MZ, Tiled, Godot & Unity [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-51-pyramid-tombs/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-51-pyramid-tombs/ · Paid (the Library's store page)
 
 516 tiles at 16x16, in one palette of 52 colours, locked. 13 animations, 8 frames each.
 
@@ -946,7 +954,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 30 — Rail Terminus
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-30-rail-terminus/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-30-rail-terminus/ · Paid (the Library's store page)
 
 541 tiles at 16x16, in one palette of 95 colours, locked. 329 of them (61%) are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
@@ -954,7 +962,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 64 — Royal Gardens: Formal Garden Tileset, Hedge Maze, Parterre, Topiary & Glasshouse [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-64-royal-gardens/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-64-royal-gardens/ · Paid (the Library's store page)
 
 A formal palace garden at 16x16: raked gravel walks, a clipped box hedge for mazes, parterre beds, a lily canal, a herbaceous border, topiary, statuary, a balustraded terrace, a gazebo and a glasshouse.
 
@@ -962,7 +970,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 67 — Scarp Slopes: Diagonal Cliffs, Cliff Stairs & Ramps for Verdant 12 Scarp [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-67-scarp-slopes/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-67-scarp-slopes/ · Paid (the Library's store page)
 
 This is an add-on for Verdant 12 Scarp. Every piece here joins one of Scarp's seven autotile sets; the straight edges, corners and fills around it are Scarp's own tiles, which this download does not include.
 
@@ -970,7 +978,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Side Depths: Infernal Halls, Desert Tomb & Crypt, a Side-View Platformer Tileset [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-side-depths/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-side-depths/ · Paid (the Library's store page)
 
 A side-view platformer tileset for Godot 4 (a ready TileSet with collision, one-way platforms and a terrain brush, plus three sample scenes) and Tiled (tilesets with collision shapes and terrain sets, plus three sample maps).
 
@@ -978,7 +986,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Side Village: Market Street, Walk-In Homes & Farm, a Side-View Platformer Tileset [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-side-village/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-side-village/ · Paid (the Library's store page)
 
 A side-view platformer tileset for Godot 4 (a ready TileSet with collision, one-way platforms and a terrain brush, plus three sample scenes) and Tiled (tilesets with collision shapes and terrain sets, plus three sample maps).
 
@@ -986,7 +994,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 75 — Springs: Hot Springs Tileset, Travertine Terraces, Geyser, Mud Pots & Open-Air Bath [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-75-springs/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-75-springs/ · Paid (the Library's store page)
 
 1,137 tiles at 16x16, in one palette of 86 colours, locked.
 
@@ -994,7 +1002,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 68 — Storeys: Stairs, Stairwells, Banisters, Ladders & Cellars for Verdant 07 Interiors [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-68-storeys/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-68-storeys/ · Paid (the Library's store page)
 
 This is an add-on for Verdant 07 Interiors. The stairwell openings are cut into Verdant 07's plank and flagstone floors, the objects stand on its floor variants, and the sample map uses its walls, floors and furniture.
 
@@ -1002,7 +1010,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 70 — Sweetlands: Candy Tileset with Chocolate River & Frosted Peaks for RPG Maker MZ & Godot [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-70-sweetlands/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-70-sweetlands/ · Paid (the Library's store page)
 
 A candy world in three biomes for top-down games, at 16x16: a mint sugar-grass meadow under gumdrop trees, a chocolate river that flows, and frosted peaks of lavender icing with amethyst rock-candy crags.
 
@@ -1018,7 +1026,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 62 — Tamer Routes: Tall Grass, Ledges, Route Town & Cave for Monster-Tamer RPGs [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-62-tamer-routes/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-62-tamer-routes/ · Paid (the Library's store page)
 
 490 tiles at 16x16, in one palette of 55 colours, locked.
 
@@ -1026,7 +1034,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 73 — Tavern: Taproom & Inn Tileset, a Bar Counter That Turns Any Corner, Booths & Bard Stage [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-73-tavern/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-73-tavern/ · Paid (the Library's store page)
 
 428 tiles at 16x16, in one palette of 98 colours, locked.
 
@@ -1034,7 +1042,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 44 — Aftermath
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-44-aftermath/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-44-aftermath/ · Paid (the Library's store page)
 
 510 tiles at 16x16, in one palette of 65 colours, locked.
 
@@ -1042,7 +1050,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 43 — Snowbound
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-43-snowbound/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-43-snowbound/ · Paid (the Library's store page)
 
 510 tiles at 16x16, in one palette of 78 colours, locked.
 
@@ -1050,7 +1058,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Showground — Sports Grounds, Playhouse and Aquarium Tilesets [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-showground/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-showground/ · Paid (the Library's store page)
 
 Verdant Showground — Sports Grounds, Playhouse and Aquarium Tilesets is a 16x16 pixel art tileset volume for RPG Maker MZ, Tiled, Godot 4 and Unity: three town venues in one download, the Sports Grounds, the Playhouse and the Big Top and the Aquarium.
 
@@ -1058,7 +1066,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant Wonders — the Poison Fen, the Sky Isles and the Great Tree [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-wonders/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-wonders/ · Paid (the Library's store page)
 
 Verdant Wonders — the Poison Fen, the Sky Isles and the Great Tree is a 16x16 pixel art tileset volume for RPG Maker MZ, Tiled, Godot 4 and Unity: three fantasy landmarks in one download, the Poison Fen, the Sky Isles and the Great Tree.
 
@@ -1066,7 +1074,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 53 — Works: Factory Automation Tileset, Animated Conveyor Belts, Inserter Arms, Machines & Ore Fields [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-53-works/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-53-works/ · Paid (the Library's store page)
 
 2,490 tiles at 16x16, in one palette of 74 colours, locked. 242 animations, 8 frames each.
 
@@ -1074,7 +1082,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 43 Snowbound — Yuletide: Christmas Tileset with Wreaths, Gifts & String Lights for RPG Maker & Tiled [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-43-snowbound-yuletide/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-43-snowbound-yuletide/ · Paid (the Library's store page)
 
 226 tiles at 16x16, in one palette of 102 colours, locked.
 
@@ -1082,7 +1090,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 29 — Crystal Hollows
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-29-crystal-hollows/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-29-crystal-hollows/ · Paid (the Library's store page)
 
 498 tiles at 16x16, in one palette of 79 colours, locked. 329 of them (66%) are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
@@ -1090,7 +1098,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant GB — Game Boy Tileset: Overworld, Town and Dungeon in 4 Shades, GB Studio Ready [16x16]
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-gb/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-gb/ · Paid (the Library's store page)
 
 Verdant GB — Game Boy Tileset: Overworld, Town and Dungeon in 4 Shades, GB Studio Ready is a 16x16 Game Boy style tileset volume in the four GB Studio shades (#071821 #306850 #86c06c #e0f8cf), for GB Studio, Tiled, Godot 4, RPG Maker MZ and Unity: three environments in one download, the...
 
@@ -1098,7 +1106,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 36 — Mediterranean Coast
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-36-mediterranean-coast/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-36-mediterranean-coast/ · Paid (the Library's store page)
 
 347 tiles at 16x16, in one palette of 81 colours, locked. 235 of them (68%) are transitions, because the transitions are the part that takes the time and the part most packs leave out.
 
@@ -1106,7 +1114,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Verdant 46 — Orc Warband
 
-Part of the Library "Verdant Library: All 124 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-46-orc-warband/ · Paid (the Library's store page)
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-46-orc-warband/ · Paid (the Library's store page)
 
 509 tiles at 16x16, in one palette of 78 colours, locked.
 
@@ -1572,7 +1580,7 @@ Two original pixel fonts drawn as a pair for horror games. Sallow is the dialogu
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One
+### Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One
 
 Store: https://csaf.itch.io/sprite-library · Our page: https://csassetfactory.com/sprite-packs/sprite-library/ · Paid
 
@@ -1612,11 +1620,11 @@ Want the whole set? Tidewell 02: Net and Jar is 120 animated pixel art insects a
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Tidewell: 48 Animated Fish and Water Creature Sprites
+### Tidewell: 90 Fishing Game Sprites, Fish, Junk, Treasure
 
 Store: https://csaf.itch.io/tidewell · Our page: https://csassetfactory.com/sprite-packs/tidewell/ · Paid
 
-Want the whole set? Tidewell is 48 animated pixel-art fish and water creatures at 64x64 for Godot, GameMaker, Unity or any 2D engine, each with a swim loop and a catch animation.
+Want the whole set? Tidewell is 90 animated pixel-art sprites for a fishing game at 64x64, for Godot, GameMaker, Unity or any 2D engine: 48 fish and water creatures, 36 junk and treasure catches and 6 top-down fish shadows.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1686,7 +1694,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ### Brinemark: Pirate Crew, Crown Navy and Smugglers
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/brinemark-pirate-crew-navy-smugglers/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/brinemark-pirate-crew-navy-smugglers/ · Paid (the Library's store page)
 
 Thirteen top-down sea-faring characters, combat-complete: idle, walk, attack, hurt and death in four directions.
 
@@ -1694,7 +1702,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Cloud & Rail 01: The Sky
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/cloud-and-rail-01-the-sky/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/cloud-and-rail-01-the-sky/ · Paid (the Library's store page)
 
 12 fantasy airships, balloons and flying machines in four directions, each with a moving loop and its own ground shadow.
 
@@ -1702,7 +1710,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Cloud & Rail 02: The World Map
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/cloud-and-rail-02-the-world-map/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/cloud-and-rail-02-the-world-map/ · Paid (the Library's store page)
 
 24 world map vehicles for RPG Maker MZ on 48 px cells: the 12 Cloud & Rail airships and balloons and the 12 Cart & Keel boats and ships, four directions and three frames each.
 
@@ -1710,7 +1718,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Cloud & Rail 03: Mine and Rail
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/cloud-and-rail-03-mine-and-rail/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/cloud-and-rail-03-mine-and-rail/ · Paid (the Library's store page)
 
 8 rail vehicles in four directions with a moving loop: mine carts, a handcar, a steam engine and three wagons.
 
@@ -1718,7 +1726,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Draught & Saddle 01: The Team
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/draught-saddle-01-the-team/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/draught-saddle-01-the-team/ · Paid (the Library's store page)
 
 Three harnessed draught animals for Cart & Keel: two draught horses and a long-horned ox, each with idle, walk and a head-low straining pull, four directions, 200x200 and 100x100.
 
@@ -1726,7 +1734,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Draught & Saddle 02: Donkeys and Mules
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/draught-saddle-02-donkeys-and-mules/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/draught-saddle-02-donkeys-and-mules/ · Paid (the Library's store page)
 
 Four long-eared working animals for Cart & Keel: two donkeys and two mules, harnessed or under a pack saddle, each with idle, walk and a head-low straining pull, four directions, 200x200 and 100x100.
 
@@ -1734,7 +1742,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Draught & Saddle 03: Hitched
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/draught-saddle-03-hitched/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/draught-saddle-03-hitched/ · Paid (the Library's store page)
 
 Eleven Cart & Keel road vehicles hitched to their animals, wagon and team as one sprite: idle and a hauling loop in four directions, 320x320 and 160x160.
 
@@ -1742,7 +1750,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Farmstead 01 Actions - the Byre and Barn cast lies down, sleeps, grazes and runs, four directions (144x144 & 72x72)
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/farmstead-01-actions-rest-graze-and-run/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/farmstead-01-actions-rest-graze-and-run/ · Paid (the Library's store page)
 
 The Farmstead 01 livestock lie down, fall asleep, graze and run, in four directions, on pack 01's own palette and cell.
 
@@ -1750,7 +1758,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Farmstead 02 — Coop and Paddock: poultry, draught and pack stock with a GRAZE/EAT state (144x144 & 72x72)
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/farmstead-02-coop-and-paddock/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/farmstead-02-coop-and-paddock/ · Paid (the Library's store page)
 
 Poultry, draught and pack stock with a real GRAZE state, on the Farmstead palette, in four directions.
 
@@ -1758,7 +1766,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Farmstead 03: Spring Young
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/farmstead-03-spring-young/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/farmstead-03-spring-young/ · Paid (the Library's store page)
 
 The farmyard's young at true scale beside the Farmstead adults, on the Farmstead palette, in four directions.
 
@@ -1766,7 +1774,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Pixel Font Pairs Vol. 1: Kettle & Clover, Signal & Static, Brine & Chart
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/font-vol-cozy-scifi-sea-pixel-font-pairs/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/font-vol-cozy-scifi-sea-pixel-font-pairs/ · Paid (the Library's store page)
 
 Six original 1x pixel fonts in three pairs, each pair a dialogue face and a display face drawn for one kind of game, by Core Systems Asset Factory. Version 1.0.0.
 
@@ -1774,7 +1782,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Greenskin Muster — a whole goblinoid faction in one unbroken style
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/greenskin-01-the-muster/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/greenskin-01-the-muster/ · Paid (the Library's store page)
 
 A whole goblinoid warband in one unbroken style, and every species drawn at its true size beside the others.
 
@@ -1782,7 +1790,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Hearthhands 02 — Market and Craft
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/hearthhands-02-market-and-craft/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/hearthhands-02-market-and-craft/ · Paid (the Library's store page)
 
 Ten more tradesfolk from the same village, on the same palette. Idle and walk in four directions, and the job they are named for in three.
 
@@ -1790,7 +1798,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Hearthhands 03 — Watch and Ward: the town guard, watch captain, butcher, bouncer and militia with STRIKE and HURT, plus the crier, mayor, beggar, gravedigger and rat-catcher (200x200 & 100x100)
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/hearthhands-03-watch-and-ward/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/hearthhands-03-watch-and-ward/ · Paid (the Library's store page)
 
 The town guard, the watch and the rest of the town, on the same palette. The armed ones strike and flinch.
 
@@ -1798,7 +1806,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Hearthhands 04: Hearth and Kin
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/hearthhands-04-hearth-and-kin/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/hearthhands-04-hearth-and-kin/ · Paid (the Library's store page)
 
 The village at home: children, grandparents and the household. Idle and walk in four directions, and a small move each.
 
@@ -1806,7 +1814,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Hearthhands Hallowtide — the village in All Hallows' Eve costume: scarecrow, witch, sheet-ghost, pumpkin-head and more, four directions with a JOB loop (200x200 & 100x100)
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/hearthhands-hallowtide/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/hearthhands-hallowtide/ · Paid (the Library's store page)
 
 The village on All Hallows' Eve, in homemade costume. Idle and walk in four directions, and a costume move.
 
@@ -1814,7 +1822,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Hearthhands Side: Town, Keep and Road
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/hearthhands-side-town-keep-road/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/hearthhands-side-town-keep-road/ · Paid (the Library's store page)
 
 Twenty-nine medieval townsfolk drawn for a side camera. Every one idles, walks and works; four fighters attack, flinch and fall.
 
@@ -1822,7 +1830,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Kithfell Companions: 16 Animal Battlers for RPG Maker MZ
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/kithfell-companions-mz-battlers/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/kithfell-companions-mz-battlers/ · Paid (the Library's store page)
 
 The 16 Kithfell animals as RPG Maker MZ side-view party members: all 18 battle motions, ready for img/sv_actors. 16 sheets at 720×480 and 16 more at 1440×960, 800 frames per grid.
 
@@ -1830,13 +1838,13 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Mill and Dairy
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/mill-and-dairy/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/mill-and-dairy/ · Paid (the Library's store page)
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
 ### Mourncrest 05: Grave Goods — 45 graveyard object sprites, 64x64 & 128x128
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/mourncrest-05-grave-goods/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/mourncrest-05-grave-goods/ · Paid (the Library's store page)
 
 45 graveyard props on one shared scale, every pixel proven inside a 70-colour palette.
 
@@ -1844,7 +1852,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Mourncrest Portraits [128x128 + 64x64]
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/mourncrest-portraits/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/mourncrest-portraits/ · Paid (the Library's store page)
 
 44 dialogue portraits for all 22 Mourncrest characters, each drawn from the character's own sprite, on the series' 70-colour palette.
 
@@ -1852,7 +1860,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Mourncrest Reforged: The Pale Choir, Barrow Beasts and Iron Wardens
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/mourncrest-reforged-choir-beasts-wardens/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/mourncrest-reforged-choir-beasts-wardens/ · Paid (the Library's store page)
 
 Eleven top-down gothic characters, combat-complete: idle, walk, strike, hurt and death in four directions.
 
@@ -1860,7 +1868,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Sigilcast 01: Ember School
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/sigilcast-01-ember-school/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/sigilcast-01-ember-school/ · Paid (the Library's store page)
 
 47 fire ability and spell icons at 64 and 32 pixels, every pixel inside one 32-colour palette, with a named index.
 
@@ -1868,7 +1876,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Skyfoundling — flying fauna with a separate ground-shadow layer
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/skyfoundling-01-flying-fauna/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/skyfoundling-01-flying-fauna/ · Paid (the Library's store page)
 
 Ten birds and flying insects on one palette. A looping wing-flap in four directions and a separate ground shadow for every frame.
 
@@ -1876,7 +1884,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Dogtag Faces: 24 WW2 Soldier Dialogue Portraits, Allied and Axis, Five Expressions Each, With Talk Frames (128x128 and 64x64, Commercial Game Licence)
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/dogtag-faces/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/dogtag-faces/ · Paid (the Library's store page)
 
 144 Second World War dialogue portraits for RPG Maker MZ, Ren'Py, Godot, Unity, GameMaker or any engine: 24 characters in two 1944 kits, US Army and German Army, each in five expressions (neutral, determined, angry, afraid, wounded) plus a talk frame, at 128x128 and 64x64, in colour and in a...
 
@@ -1884,7 +1892,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Fernback: 8 Dinosaurs, Top-Down in Four Directions, Each With Idle, Walk and an Eat Loop (144 px and 72 px)
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/fernback/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/fernback/ · Paid (the Library's store page)
 
 Eight dinosaurs on one warm jungle palette, top-down in four directions: idle, a 6-frame walk and one eat loop each, at 144 and 72.
 
@@ -1892,7 +1900,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Sawdust Ring: 10 Circus Performers and Fairground Hands at Work, Each With Idle, Walk and an Act Loop (Top-Down, Four Directions)
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/sawdust-ring/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/sawdust-ring/ · Paid (the Library's store page)
 
 A travelling circus on show day: the ringmaster, the strongman, the acrobat and the tightrope walker in the ring, the clown, the fire-eater and the magician in the sideshow, and the fortune teller, the candy-floss seller and the barker on the midway.
 
@@ -1900,7 +1908,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Siege Train - Medieval Siege Engine and War Wagon Sprites in Four Directions: Artillery, Assault Engines and the Baggage Train
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/siege-train/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/siege-train/ · Paid (the Library's store page)
 
 6 medieval siege engines in four directions, each with a still, a rolling loop and a firing one-shot.
 
@@ -1908,7 +1916,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Home Crowd Players - Side-View Pixel Soccer, Basketball and American Football Sprites in Three Sets, With Team Colours, Officials and the Pitch, Court and Field
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/home-crowd-players/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/home-crowd-players/ · Paid (the Library's store page)
 
 Two soccer teams, a goalkeeper and a referee drawn for a side camera: run, pass, kick, slide, fall, celebrate, hurt, defeat, header, dive, catch, walk, whistle, point and card, at one scale on one ground line.
 
@@ -1916,7 +1924,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Matchday - Side-View Pixel Sports Players Volume: Volleyball, Baseball and Ice Hockey, Animated With Team Colours, Officials, Courts and a Row-by-Row Reference Sheet
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/matchday/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/matchday/ · Paid (the Library's store page)
 
 Two volleyball teams and a referee drawn for a side camera: run, spike, block, bump, celebrate, hurt, defeat, set and dig, at one scale on one ground line.
 
@@ -1924,7 +1932,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Tamewild - Monster-Taming Creatures With Overworld Walkers: 45 Original Creatures in 15 Evolution Lines, Four-Direction Walk and Idle, Matched Battle Front and Back, Party Icons
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/tamewild/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/tamewild/ · Paid (the Library's store page)
 
 Fifteen original monster-taming creatures in five three-stage evolution lines from the meadow and the wood: a four-direction overworld walk for followers and wild encounters, a matched battle FRONT and BACK, and a party icon.
 
@@ -1932,7 +1940,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Wildpark: 12 Zoo and Safari Animals, Top-Down in Four Directions, Each With Idle, Walk and an Enclosure Loop (144 px and 72 px)
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildpark/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildpark/ · Paid (the Library's store page)
 
 Twelve zoo and safari animals on one warm savanna palette, top-down in four directions: idle, a 6-frame walk and one enclosure loop each, at 144 and 72.
 
@@ -1940,7 +1948,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Sparkfall 01 - Status Auras: 48 looping pixel buff, debuff and status effects, drop-in for RPG Maker MZ state overlays, Godot 4 and GameMaker
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/sparkfall-01-status-auras/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/sparkfall-01-status-auras/ · Paid (the Library's store page)
 
 48 looping pixel-art status effects (25 ailments and 23 buffs) for 2D games, at 96x96 and 48x48, on transparent ground. Each is an 8-frame loop at 7.5 frames per second.
 
@@ -1948,7 +1956,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Sparkfall 02 - Game Feel VFX: 60 pixel pickups, coin bursts, sparkles, dust puffs, dash trails, hit flashes, level-ups and spawn poofs, with Godot 4 scenes
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/sparkfall-02-game-feel/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/sparkfall-02-game-feel/ · Paid (the Library's store page)
 
 60 pixel-art game-feel effects for 2D games, at 64x64 and 32x32 on a transparent ground: movement dust and trails, hits and impacts, pickups, pop-up marks and level-ups, and ambient environment loops.
 
@@ -1956,7 +1964,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Wildmark 03: The Far Kin
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-03-the-far-kin/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-03-the-far-kin/ · Paid (the Library's store page)
 
 Four adventurers of other folk. Four directions each. A standing pose and a six-frame walk cycle in every direction. Two grid sizes.
 
@@ -1964,7 +1972,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Wildmark 04: Dragonkin
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-04-dragonkin/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-04-dragonkin/ · Paid (the Library's store page)
 
 Six dragonborn adventurers. Four directions each. A standing pose and a six-frame walk cycle in every direction. Two grid sizes.
 
@@ -1972,7 +1980,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Wildmark Actions 02 — Strike, Cast, Hurt, Death for the Second Rank, in FOUR facings, plus the missing north for the first party (128x128 & 64x64)
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-actions-02/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-actions-02/ · Paid (the Library's store page)
 
 Combat states for the whole Wildmark company, in every facing. 68 new animation cycles, 388 frames per grid, at 64×64 and 128×128. It is built to drop onto sprites you already own:
 
@@ -1980,7 +1988,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Wildmark Actions 03 — Everyday Verbs: pick up, interact, knocked down and get up for the Wildmark 01 party in FOUR facings (128x128 & 64x64)
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-actions-03/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-actions-03/ · Paid (the Library's store page)
 
 Pick up, interact, knocked down and get up for the Wildmark 01 party, in all four facings. 64 new animation cycles, 384 frames per grid, at 128×128 and 64×64.
 
@@ -1988,7 +1996,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Wildmark Actions 04: Roll and Guard
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-actions-04/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-actions-04/ · Paid (the Library's store page)
 
 A dodge roll and an unarmed block for the Wildmark 01 party, in all four facings. 64 new animation cycles, 432 frames per grid, at 128×128 and 64×64.
 
@@ -1996,7 +2004,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Woods and Quarry
 
-Part of the Library "Sprite Library: 90 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/woods-and-quarry/ · Paid (the Library's store page)
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/woods-and-quarry/ · Paid (the Library's store page)
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
@@ -2956,11 +2964,11 @@ Slipstream is 525 royalty free arcade racing sound effects in 3 packs for Godot,
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One
+### Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One
 
 Store: https://csaf.itch.io/sound-library · Our page: https://csassetfactory.com/sound-effects/sound-library/ · Paid · free browser demo on the page
 
-CSAF Sound Library is 33,058 royalty free sound effects in 234 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG. Get it here.
+CSAF Sound Library is 33,220 royalty free sound effects in 235 packs for Godot, Unity, GameMaker, RPG Maker and any engine that plays WAV or OGG. Get it here.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3110,7 +3118,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ### Alembic — The Alchemist's Workbench
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/alembic-alchemy-workbench/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/alembic-alchemy-workbench/ · Paid · free browser demo on the page (the Library's store page)
 
 114 sounds for potion making as a place: glassware, liquids poured by viscosity into three vessels, a brew at four heats, grinding by ingredient, the burner, reactions that succeed and fail, the bench, and three workshops as stackable beds.
 
@@ -3118,7 +3126,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Dwell — Long-Form Place Beds
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/ambient-place-beds-premium/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/ambient-place-beds-premium/ · Paid · free browser demo on the page (the Library's store page)
 
 72 sounds · 12 places · 36 seamless loops. 44.1 kHz / 16-bit mono ·.wav +.ogg · beds 30 s, layers 20 s
 
@@ -3126,7 +3134,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Blip 04: Dialogue Voices, a Village Cast
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/blip-04-dialogue-voices-village-cast/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/blip-04-dialogue-voices-village-cast/ · Paid · free browser demo on the page (the Library's store page)
 
 104 dialogue sounds. 13 new speakers for village, farming, cozy and town casts, each a different synthesis method, none of them a voice from Blip 01, 02 or 03.
 
@@ -3134,7 +3142,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Harness: Cloth, Armour and Gear Movement Sound Effects
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/harness-cloth-armour-gear-movement-sfx/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/harness-cloth-armour-gear-movement-sfx/ · Paid · free browser demo on the page (the Library's store page)
 
 152 sounds for what a character's clothes, armour and kit do when the character moves: six garments (cloth, heavy cloak, leather, mail, plate, adventurer's kit) at four gaits, walk loops, six body moves, putting on and taking off, handling, and idle loops.
 
@@ -3142,7 +3150,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Shatterworks: Breakable and Destruction Sound Effects
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/shatterworks-breakable-destruction-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/shatterworks-breakable-destruction-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 110 breakable sound effects: 10 materials, and every one ships the same 6 stages, from the strain before it gives to the debris coming to rest.
 
@@ -3150,7 +3158,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Shuffle and Tell — the Deckbuilder Card Table
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/shuffle-and-tell-deckbuilder-sfx/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/shuffle-and-tell-deckbuilder-sfx/ · Paid · free browser demo on the page (the Library's store page)
 
 198 sounds for deckbuilders and card battlers. Draw, play, discard, shuffle, energy, chips, relics, potions, curses and the table they all happen on. Every file is.wav and.ogg, mono, 44.1 kHz, 16-bit.
 
@@ -3166,7 +3174,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Portcullis — Dungeon Mechanisms: Doors, Chests, Levers, Traps
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/portcullis-dungeon-mechanisms/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/portcullis-dungeon-mechanisms/ · Paid · free browser demo on the page (the Library's store page)
 
 123 sounds · 24 mechanisms · 22 seam-proven loops · WAV + OGG · royalty-free for commercial use
 
@@ -3174,7 +3182,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Dread: Horror Sound Effects
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/dread-horror-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/dread-horror-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 101 sounds of fear that your game can turn up.
 
@@ -3182,7 +3190,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Pithead: The Working Mine Sound Effects
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/pithead-working-mine-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/pithead-working-mine-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 108 sounds from one working mine: pick strikes ranked by rock hardness, the minecart, the winch and the cave-in as whole lifecycles, footsteps on four grounds in three rooms, fuses and blasts heard from each room, cave water and three room beds.
 
@@ -3190,7 +3198,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Steel and Bone — Medieval Combat Impacts
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/steel-and-bone-medieval-combat-impacts/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/steel-and-bone-medieval-combat-impacts/ · Paid · free browser demo on the page (the Library's store page)
 
 144 sounds. 8 strikers × 6 receivers = 48 material pairs. One acoustic identity.
 
@@ -3198,7 +3206,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Threshold: Metroidvania Ability Gate Sound Effects
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/threshold-metroidvania-ability-gate-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/threshold-metroidvania-ability-gate-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 104 metroidvania sound effects: 8 ability gates, and every one ships the same 5 stages, from the barrier waiting to the barrier gone, with the ability that opens it.
 
@@ -3206,7 +3214,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Tumbler: Puzzle Feedback Sound Effects
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/tumbler-puzzle-feedback-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/tumbler-puzzle-feedback-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 101 puzzle sound effects: 8 piece materials, and every one ships the same 6 answers, from picked up to taken back.
 
@@ -3214,7 +3222,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Backward — Reversed, Wrong and Uncanny Cues
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/backward-reversed-and-uncanny-cues/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/backward-reversed-and-uncanny-cues/ · Paid · free browser demo on the page (the Library's store page)
 
 141 sounds across 12 slots, every one wrong in exactly one named way.
 
@@ -3222,7 +3230,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Descent: Roguelike Run and Meta Loop Sound Effects
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/descent-roguelike-run-and-meta-loop-sfx/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/descent-roguelike-run-and-meta-loop-sfx/ · Paid · free browser demo on the page (the Library's store page)
 
 119 sounds for the part of a roguelike that no dungeon pack covers: the run itself.
 
@@ -3230,7 +3238,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Bonbon: 185 Candy World Sound Effects
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/bonbon-candy-world-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/bonbon-candy-world-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 185 candy world sound effects in WAV and OGG for any game engine: 8 candies that each answer the same 5 actions (collect, land on, bounce, bite and break), a bubble you can blow and pop at 5 sizes, a jawbreaker and a sugar glass bridge cracking in stages, a 6 step collect streak, sweets poured...
 
@@ -3238,7 +3246,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Brass and Pressure: Steampunk Combat Sound Effects
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/brass-and-pressure-steampunk-combat-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/brass-and-pressure-steampunk-combat-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 129 sound effects for steampunk battles: five steam and air guns in every state, six gadget weapons, three clockwork foes that audibly wind down as they lose health, brass armour, a battle interface and four battle beds, in one brass, iron and steam sound.
 
@@ -3246,7 +3254,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Casebook: Detective and Investigation Sound Effects
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/casebook-detective-investigation-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/casebook-detective-investigation-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 124 sound effects for detective, mystery and investigation games: examine, evidence by kind, the corkboard, the deduction, the interrogation and the accusation, in one paper, brass and rain sound.
 
@@ -3254,7 +3262,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Whelp to Elder: Monster Voices at Three Sizes
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/whelp-to-elder-monster-voice-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/whelp-to-elder-monster-voice-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 360 monster voice sound effects in WAV and OGG: 12 creatures, each at 3 sizes (whelp, adult, elder), and every creature size ships the same 6 states: idle, alert, attack, hurt, death, special.
 
@@ -3262,7 +3270,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Grindline: 149 Skateboard Sound Effects
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/grindline-skateboard-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/grindline-skateboard-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 149 skateboard sound effects in WAV and OGG for any game engine: pushing off, the board rolling on 6 surfaces at 3 speeds as seamless loops, the ollie pop as a 5 step strength ladder, kickflips, heelflips and shove its, landings as a 5 step drop height ladder from a curb to a big gap, grinds on...
 
@@ -3270,7 +3278,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Overdub II: RPG Maker MZ Default Event Sounds and Background Loops
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/overdub-ii-rpg-maker-mz-event-sounds-and-bgs/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/overdub-ii-rpg-maker-mz-event-sounds-and-bgs/ · Paid · free browser demo on the page (the Library's store page)
 
 The 208 default sound effects Overdub left playing, and all 29 default background loops, voiced again in Overdub's identity under the same file names.
 
@@ -3278,7 +3286,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Skald: Norse and Viking Sound Effects
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/sfx-skald-norse-viking-suite/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/sfx-skald-norse-viking-suite/ · Paid · free browser demo on the page (the Library's store page)
 
 125 sound effects for a Norse or viking game: the shield wall (raise, lock, brace, push, break, reform), 10 war horn signals, eight runes cast in three phases each, seidr staffs and bone charms, the raid (a barred door battered in, thatch catching fire, a pitch torch thrown, the keel grounding...
 
@@ -3286,7 +3294,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Tilt: 184 Pinball and Pachinko Sound Effects
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/tilt-pinball-and-pachinko-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/tilt-pinball-and-pachinko-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 184 pinball and pachinko sound effects in WAV and OGG for any game engine: both flippers firing, held and dropping, pop bumpers in three voices, slingshots, drop targets and their bank reset, the spinner, the plunger by pull strength, the ball rolling on wood, plastic and steel wire at three...
 
@@ -3294,7 +3302,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Trail, Ranch and Fort: Western Sound Effects
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/trail-ranch-and-fort-western-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/trail-ranch-and-fort-western-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 117 western sound effects in WAV and OGG for any game engine, from the frontier outside the town: the ranch and the cattle drive (a small and a big herd at a walk, trot, lope and stampede, a river crossing, the corral, roping, branding, fencing and the chuck wagon), the gold rush placer camp...
 
@@ -3302,7 +3310,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Undertow: Fishing Horror Sound Effects
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/undertow-fishing-horror-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/undertow-fishing-horror-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 112 fishing horror sound effects in WAV and OGG for any game engine.
 
@@ -3310,7 +3318,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Sixfold — Elemental Casting Chains
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/sixfold-elemental-casting-chains/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/sixfold-elemental-casting-chains/ · Paid · free browser demo on the page (the Library's store page)
 
 108 sound effects. 6 elements. One 12-stage casting chain, shipped complete for every single one.
 
@@ -3318,7 +3326,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Unseen: Stealth Sound Effects
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/unseen-stealth-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/unseen-stealth-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 103 sounds for a stealth game: the detection ladder (tension that stacks as suspicion rises, a filling meter, escalations and their matched de-escalations), distractions, takedowns, moving quietly, hiding, lockpicking, cameras, laser grids and alarms, light and shadow, guards, infiltration and...
 
@@ -3326,7 +3334,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Chokepoint — Tower Defense Lane Command
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/chokepoint-tower-defense-lane-command/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/chokepoint-tower-defense-lane-command/ · Paid · free browser demo on the page (the Library's store page)
 
 132 sounds. 8 escalation ladders. 4 seamless loops. One acoustic identity.
 
@@ -3334,7 +3342,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Sounding: Underwater and Deep Sea Sound Effects
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/sounding-underwater-deep-sea-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/sounding-underwater-deep-sea-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 102 sounds for a dive your game can take deeper.
 
@@ -3342,7 +3350,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Upheaval: Natural Disaster Sound Effects, Layered and Rampable
 
-Part of the Library "Sound Library: All 234 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/upheaval-natural-disaster-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
+Part of the Library "Sound Library: All 235 Royalty Free Game Sound Effects Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sound-library · Library page here: https://csassetfactory.com/sound-effects/sound-library/ · Our page: https://csassetfactory.com/sound-effects/upheaval-natural-disaster-sound-effects/ · Paid · free browser demo on the page (the Library's store page)
 
 104 sounds for eight natural disasters: earthquake, eruption, lava flow, avalanche, landslide, tornado, flash flood and meteor storm. Each ships four loop layers that stack by intensity, six accents, and a warning, an onset and a passing.
 
@@ -3500,7 +3508,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/halftime · Our page: https://csassetfactory.com/game-music/halftime/ · Paid
 
-Want the whole set? Halftime is 48 royalty free music tracks for retro 90s console sports games in Godot, Unity, GameMaker or RPG Maker. It holds 42 full pieces and 6 stingers, each as OGG and editable MIDI, for one season of ten sports.
+One tune per sport that speeds up when the clock runs down: switch from the match to the final minutes version mid song without a restart. 48 retro console sports tracks, OGG and editable MIDI, for ten sports.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -5240,7 +5248,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 Part of the Library "MZ Plugin Library: 201 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/barrow/ · Paid (the Library's store page)
 
-For RPG Maker MZ. Version 1.0.0 · Core Systems Asset Factory · <https://csaf.itch.io>
+For RPG Maker MZ. Version 1.0.1 · Core Systems Asset Factory · <https://csaf.itch.io>
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
 
@@ -7192,7 +7200,7 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 
 Store: https://csaf.itch.io/anatomist · Our page: https://csassetfactory.com/games/anatomist/ · Paid · free browser demo on the page
 
-Play it on your Android phone: join the test. ANATOMIST is in a closed test on Google Play, free and without ads.
+Play it on your Android phone: join the test. ANATOMIST is in a closed test on Google Play, free and without ads. It takes two steps and about two minutes: https://csassetfactory.com/android/ Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -7288,7 +7296,7 @@ AI disclosure: AI Assisted, Code, Graphics, Text Code, design and all text writt
 
 Store: https://csaf.itch.io/glasswright · Our page: https://csassetfactory.com/games/glasswright/ · Paid · free browser demo on the page
 
-GLASSWRIGHT is a stained glass workshop management game for Windows with a free browser demo: 12 commissions, one season and a shop you can lose. Each patron brings a brief, a budget and a deadline.
+Want the whole set? The Games Library holds the CSAF paid games on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -7788,7 +7796,7 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 
 Store: https://csaf.itch.io/charge-barge · Our page: https://csassetfactory.com/free-browser-games/charge-barge/ · Free
 
-Drive a storm-powered ironclad up an insane hostile coastline. Everything in this game is charge: the run, the money, the miracles, the ram.
+Drive a storm-powered ironclad up an insane hostile coastline. Everything in this game is charge: the run, the money, the miracles, the ram. From the same studio: the Games Library holds the CSAF paid games on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -7948,7 +7956,7 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 
 Store: https://csaf.itch.io/moonproof · Our page: https://csassetfactory.com/free-browser-games/moonproof/ · Free
 
-Fit the wards before the full moon. Hold the night. Seal the town. MOONPROOF is a free incremental for your browser about the small firm that werewolf-proofs a village.
+Fit the wards before the full moon. Hold the night. Seal the town. From the same studio: the Games Library holds the CSAF paid games on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -7972,7 +7980,7 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 
 Store: https://csaf.itch.io/out-of-sorts · Our page: https://csassetfactory.com/free-browser-games/out-of-sorts/ · Free
 
-A typing roguelite set in a letterpress print shop. Words crawl down the galley towards your composing stick. Type one and you set it, and the trouble it was carrying goes away.
+A typing roguelite set in a letterpress print shop. From the same studio: the Games Library holds the CSAF paid games on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -8012,7 +8020,7 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 
 Store: https://csaf.itch.io/promptbox · Our page: https://csassetfactory.com/free-browser-games/promptbox/ · Free
 
-PROMPTBOX is a free three-minute time-loop mystery for the browser: five of an opera company, nine rooms backstage, and a casebook that survives every reset.
+From the same studio: the Games Library holds the CSAF paid games on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -8100,7 +8108,7 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 
 Store: https://csaf.itch.io/spoilheap · Our page: https://csassetfactory.com/free-browser-games/spoilheap/ · Free
 
-From the same studio: THE KEPT YEAR, a pixel art JRPG in development. Follow it now and the free demo reaches you first. Digging it destroys it. Your notes are all that is left.
+From the same studio: the Games Library holds the CSAF paid games on one page, plus every new one. From the same studio: THE KEPT YEAR, a pixel art JRPG in development.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -8172,7 +8180,7 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 
 Store: https://csaf.itch.io/tempo-drift · Our page: https://csassetfactory.com/free-browser-games/tempo-drift/ · Free
 
-TEMPO DRIFT is a free browser rhythm racer with 6 roads and 6 songs, where the road is the beat. Every dash on the lane lines is one beat, and it lights up as you cross it.
+TEMPO DRIFT is a free browser rhythm racer with 6 roads and 6 songs, where the road is the beat. From the same studio: the Games Library holds the CSAF paid games on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -8408,7 +8416,7 @@ AI disclosure: AI Assisted, Code, Graphics, Sounds, Text
 
 Store: https://csaf.itch.io/tally-01-numbers-and-letters-voice-pack · Our page: https://csassetfactory.com/voice-packs/tally-01-numbers-and-letters-voice-pack/ · Paid · free browser demo on the page
 
-Every number from zero to one hundred, the alphabet and the words a learning game needs, in one voice 269 spoken lines by one invented announcer on one built in voice, in eleven word sets: every number to one hundred, round numbers, ordinals, the alphabet, colors, shapes, the calendar, maths...
+Every number from zero to one hundred, the alphabet and the words a learning game needs, in one voice Want the whole set? The Voice Library holds the CSAF packs on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics, Sounds, Text
 
@@ -8596,7 +8604,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/ui-glyphs-pixel-game-icons · Our page: https://csassetfactory.com/ui-kits/ui-glyphs-pixel-game-icons/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-Want the whole set? Already own it? A rating on this page helps the next developer decide. Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
+1,758 pixel game icons in four packs, with files for Godot 4, RPG Maker MZ, Unity, Unreal, GameMaker and Ren'Py. Prompt Keys: 120 keyboard, mouse and gamepad prompts, each with a pressed frame.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -9840,7 +9848,7 @@ Want the whole set? PSX Casino is 42 rigged low poly characters for Godot 4, Uni
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Character Library: 47 Low Poly Packs + Every New One
+### PSX Character Library: 48 Low Poly Packs + Every New One
 
 Store: https://csaf.itch.io/psx-character-library · Our page: https://csassetfactory.com/3d-models/psx-character-library/ · Paid · Engines: Blender
 
@@ -9848,11 +9856,11 @@ Every new pack is added here on its launch day, free for everyone who owns the L
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Characters Sampler: 47 Free 3D Low Poly Characters
+### PSX Characters Sampler: 48 Free 3D Low Poly Characters
 
 Store: https://csaf.itch.io/psx-characters-sampler · Our page: https://csassetfactory.com/3d-models/psx-characters-sampler/ · Free · pay what you want · Engines: Blender
 
-47 free low poly characters in the PS1 style, rigged and animated, one from every pack in the PSX Character Library. Want them all? Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
+48 free low poly characters in the PS1 style, rigged and animated, one from every pack in the PSX Character Library. Want them all? Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -10010,7 +10018,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Grimsnout: 14 Animated PSX Orcs, Goblins and Brutes
 
-Part of the Library "PSX Character Library: 47 Low Poly Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-character-library · Library page here: https://csassetfactory.com/3d-models/psx-character-library/ · Our page: https://csassetfactory.com/3d-models/grimsnout-psx-orcs-goblins/ · Paid (the Library's store page)
+Part of the Library "PSX Character Library: 48 Low Poly Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-character-library · Library page here: https://csassetfactory.com/3d-models/psx-character-library/ · Our page: https://csassetfactory.com/3d-models/grimsnout-psx-orcs-goblins/ · Paid (the Library's store page)
 
 Core Systems Asset Factory - low-poly PlayStation-era 3D character pack.
 
@@ -10026,7 +10034,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ### Outpost: 14 Animated PSX Sci-Fi Marines and Crew
 
-Part of the Library "PSX Character Library: 47 Low Poly Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-character-library · Library page here: https://csassetfactory.com/3d-models/psx-character-library/ · Our page: https://csassetfactory.com/3d-models/outpost-psx-sci-fi-marines/ · Paid (the Library's store page)
+Part of the Library "PSX Character Library: 48 Low Poly Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-character-library · Library page here: https://csassetfactory.com/3d-models/psx-character-library/ · Our page: https://csassetfactory.com/3d-models/outpost-psx-sci-fi-marines/ · Paid (the Library's store page)
 
 Core Systems Asset Factory - low-poly PlayStation-era 3D character pack.
 

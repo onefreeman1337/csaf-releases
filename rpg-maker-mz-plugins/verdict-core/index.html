@@ -30,7 +30,7 @@
 <p class="ai"><strong>AI disclosure</strong>, as the store page states it: AI Assisted, Code, Graphics</p>
 <section id="documentation" class="doc"><h2>Documentation</h2>
 <p class="meta">From the Readme that ships in the download: Verdict Core — the part where the player has to be right.</p>
-<p><strong>RPG Maker MZ and RPG Maker MV · v1.2.1</strong></p>
+<p><strong>RPG Maker MZ and RPG Maker MV · v1.2.2</strong></p>
 <p>Keep your clue system. This is the layer that decides whether the evidence the player just presented actually contradicts the thing they presented it against.</p>
 <p>Every clue plugin for MZ tracks <em>what the player has found</em>. None of them resolves an exhibit against a claim. Verdict Core does, and it answers with three results rather than two:</p>
 <ul><li><strong>CONTRADICTION</strong> — the right exhibit, aimed at the right line. The statement breaks, and what the break reveals goes on the record as a fact.</li><li><strong>CLOSE</strong> — the right exhibit, aimed at the <strong>wrong line</strong>. This is the result nothing else models. The game says the evidence matters <em>here</em>, just not against <em>this</em> claim, and points at the statement that would have worked. By default it costs nothing.</li><li><strong>WRONG</strong> — unrelated evidence. Costs credibility. Run out and the case collapses.</li></ul>
@@ -84,6 +84,7 @@ VerdictCore readTestimonyBroken switchId=4 testimonyId=t_maid
 VerdictCore readBreakCount variableId=6</code></pre>
 <p>The keys are the same names the MZ dropdowns use: <code>exhibitId</code>, <code>factId</code>, <code>testimonyId</code>, <code>deductionId</code>, <code>value</code>, <code>variableId</code>, <code>switchId</code>. <code>openCaseFile</code>, <code>openCaseBoard</code> and <code>revokeExhibit exhibitId=...</code> follow the same pattern.</p>
 <p><strong>If an id in a command is wrong</strong> (a typo, or an exhibit you have since deleted), a playtest stops with an error that names it, so you see it on the spot. In a released game the same mistake is written to the console and the event carries on, so a player never sees an error screen because of it.</p>
+<p><strong>Changes in v1.2.2:</strong> an id that is not an id at all (a broken string, or a word such as <code>constructor</code>) in <code>startTestimony</code> or <code>openDeduction</code> used to reach the error screen in a released game. It is now refused with a console line that names it, like every other wrong id, and the case only ever matches its own ids.</p>
 <h3>Saving</h3>
 <p>Saves are versioned and lossless, and they carry <strong>ids only — never your case text</strong>. That matters in practice: edit a statement's wording after a player has saved and their save still loads, because nothing about the wording was ever written into it. Content you <em>delete</em> is dropped from the save on load rather than refusing to load at all.</p>
 <h3>Compatibility</h3>
@@ -92,10 +93,11 @@ VerdictCore readBreakCount variableId=6</code></pre>
 <p>Set <strong>motion</strong> to <code>false</code> in <code>VerdictCaseFile</code> for instant, non-animated transitions. Every other visual decision is a colour or font parameter on the same plugin: <code>paperLight</code>, <code>paperDark</code>, <code>ink</code>, <code>inkFaded</code>, <code>sealRed</code>, <code>proofGreen</code>, <code>corkColour</code>, <code>displayFont</code>, <code>typewriterFont</code>.</p>
 <p>Removing <code>VerdictCaseFile.js</code> entirely leaves the rules working and the four scenes unavailable.</p>
 <h3>Support</h3>
-<p>Raw, uncompressed, commented JavaScript — 4,639 lines across three files. Read it, change it, ship it in a commercial game. Licence in <code>LICENSE.txt</code>.</p>
+<p>Raw, uncompressed, commented JavaScript — 4,659 lines across three files. Read it, change it, ship it in a commercial game. Licence in <code>LICENSE.txt</code>.</p>
 <p><strong>More RPG Maker MZ systems from CSAF:</strong> <a href="https://csaf.itch.io/chronicle-core" rel="noopener">Chronicle Core</a> · <a href="https://csaf.itch.io/bazaar-core" rel="noopener">Bazaar Core</a> · <a href="https://csaf.itch.io/chimera-core" rel="noopener">Chimera Core</a> · <a href="https://csaf.itch.io/chimera-field" rel="noopener">Chimera Field</a> · <a href="https://csaf.itch.io/chimera-battle" rel="noopener">Chimera Battle</a></p>
 <h3>AI disclosure</h3>
 <p>An AI agent (Claude, by Anthropic) wrote all of the code in this product and this guide.</p>
+<p>More packs, guides and free tools: <a href="https://csassetfactory.com/" rel="noopener">https://csassetfactory.com/</a></p>
 <p class="meta">The full Readme ships in the download.</p></section>
 <p class="meta">Need something we do not make yet? <a href="https://csaf.itch.io/request-desk" rel="noopener">Post it on the Request Desk</a>. A request is a lead, not a promise.</p>
 </article>
