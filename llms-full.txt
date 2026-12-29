@@ -2,7 +2,7 @@
 
 > Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1249 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-29T07:18:29.669Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-29T08:09:19.979Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -320,14 +320,6 @@ Want the whole set? Verdant 54 is a 633 tile 16x16 tropical tileset for RPG Make
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Verdant 55: Wild West Frontier Tileset [16x16]
-
-Store: https://csaf.itch.io/verdant-55-frontier · Our page: https://csassetfactory.com/tilesets/verdant-55-frontier/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
-
-Verdant 55 is a Wild West tileset at 16x16 for RPG Maker MZ, Tiled, Godot 4 and Unity: 344 tiles in one 67 colour palette. It covers a boomtown, open prairie and a red rock canyon.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Verdant 61: Bridge, Ford and Stepping Stone Tileset [16x16]
 
 Store: https://csaf.itch.io/verdant-61-spans · Our page: https://csassetfactory.com/tilesets/verdant-61-spans/ · Paid · Engines: Unity, RPG Maker, Tiled, Godot
@@ -501,6 +493,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/verdant-hd-02-farmstead · Our page: https://csassetfactory.com/tilesets/verdant-hd-02-farmstead/ · Paid · Engines: Tiled, Godot
 
 Verdant HD 02 is 490 32x32 farm tiles for Godot 4, Tiled and any engine that takes your own tile size: pasture, hedgerow, plough, corn, stubble, yard and pond.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Verdant Imperial Capital: Chinese Palace Tileset [16x16]
+
+Store: https://csaf.itch.io/verdant-imperial-capital · Our page: https://csassetfactory.com/tilesets/verdant-imperial-capital/ · Paid · Engines: RPG Maker, Tiled, Godot
+
+Verdant Imperial Capital is a 16x16 Chinese palace and city tileset for RPG Maker MZ, Tiled and Godot 4: a throne hall on white marble, the vermilion palace wall and its gate, the brick city wall with its gate tower, a jade moat and garden ponds that move, and courtyard lanes with a lantern market.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -784,6 +784,14 @@ Verdant Front: WW1 Trenches & WW2 Military Tileset is a 16x16 pixel art tileset 
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
+### Verdant 55 — Frontier Wild West Tileset for RPG Maker MZ, Tiled, Godot & Unity: Boomtown, Prairie, Canyon [16x16]
+
+Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-55-frontier/ · Paid (the Library's store page)
+
+344 tiles at 16x16, in one palette of 67 colours, locked.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
 ### Verdant 59 — Frost Ruins: Snowy Ruins Tileset, Verdant 23 Ruins Under Snow, Frozen Cistern, Tile for Tile [16x16]
 
 Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-59-frost-ruins/ · Paid (the Library's store page)
@@ -829,14 +837,6 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-63-ice-palace/ · Paid (the Library's store page)
 
 A castle built of ice at 16x16: glassy ice wall walks with a battlement, glacial ice towers, ice-plate roofs, a frozen moat of black ice, a trodden ward and a snowfield, crowned with crystal spires and furnished with ice: a throne, knights, a frozen fountain, braziers of cold cyan fire, royal...
-
-AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
-
-### Verdant Imperial Capital: Chinese Palace Tileset [16x16]
-
-Part of the Library "Verdant Library: All 125 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-imperial-capital-chinese-palace-courts-city-gates-and-courtyard-lanes/ · Paid (the Library's store page)
-
-Verdant Imperial Capital: Chinese Palace Tileset is a 16x16 pixel art tileset for RPG Maker MZ, Tiled and Godot 4: an imperial Chinese capital, with a walled palace court and its throne hall, the battlemented city wall and its gate tower, brick hutong lanes with courtyard houses, shophouses and...
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
