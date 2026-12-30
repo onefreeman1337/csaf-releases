@@ -1,28 +1,49 @@
-# Tidewater: 48 2D Water Shaders for Godot 4 — Documentation
+# Tidewater: 60 2D Water Shaders for Godot 4: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Tidewater: 48 2D Water Shaders for Godot 4  
+**Product:** Tidewater: 60 2D Water Shaders for Godot 4  
 **Engine:** Godot 4  
-**Docs published:** 2026-11-03
+**Docs published:** 2026-12-30
 
 
 ---
 
-# Tidewater - 48 2D Water Shaders for Godot 4
+# Tidewater - 60 2D Water Shaders for Godot 4
 
-48 water presets for 2D games, every one computed while the game runs: top-down lakes, seas, rivers, swamps and lava
-whose depth and surf follow the outline YOU draw; side-on pools for platformers that bend what is behind them, mirror
-what is above them and ripple where things land in them; waterfalls, cascades, drips and fountains; and full-screen
-underwater filters that can fade in by themselves as your camera goes below the surface. Nothing is a frame sheet or a
-painted texture: each preset is a canvas_item shader plus a small node that drives it, and every colour is a parameter.
+60 water presets for 2D games, every one computed while the game runs: top-down lakes, seas, rivers, swamps and lava
+whose depth and surf follow the outline YOU draw; isometric water on the 2:1 diamond grid that fills the water tiles you
+paint; side-on pools for platformers that bend what is behind them, mirror what is above them and ripple where things
+land in them; waterfalls, cascades, drips and fountains; and full-screen underwater filters that can fade in by
+themselves as your camera goes below the surface. Nothing is a frame sheet or a painted texture: each preset is a
+canvas_item shader plus a small node that drives it, and every colour is a parameter.
 
 - **Godot version:** built and tested on **Godot 4.7.2**, under **both renderers: Forward+ and Compatibility**
   (Compatibility is the one web exports use). Older 4.x versions were NOT run, so they are not claimed.
-- **What is in the box:** 48 preset scenes over four shaders (`surface`, `side`, `fall`, `dive`), a palette resource
-  per preset, four nodes (`TidewaterBody`, `TidewaterSide`, `TidewaterFall`, `TidewaterLayer`), the `TidewaterCatalog`
-  class, the `TidewaterPalette` resource and a demo.
+- **What is in the box:** 60 preset scenes over five shaders (`surface`, `iso`, `side`, `fall`, `dive`), a palette
+  resource per preset, five nodes (`TidewaterBody`, `TidewaterIso`, `TidewaterSide`, `TidewaterFall`, `TidewaterLayer`),
+  the `TidewaterCatalog` class, the `TidewaterPalette` resource and a demo.
+
+## New in 1.1.0
+
+- **Isometric water, 12 presets** (`TidewaterIso`): lake, sea, river, swamp, lava, hot spring, canal, ice edge, pixel
+  water, moat, toxic pool and night bay, drawn on the 2:1 diamond grid. Ripples, swell, lily pads and bubbles are laid on
+  the ground plane, so they are foreshortened the way your tiles are; depth and foam are measured on the ground, so a
+  lake's shore band is as deep toward the camera as across. A bank shadow sits under the back edges, and a lit front face
+  (the water seen from the side) hangs under the open front edges: masonry on the canal and moat, molten rock on the lava,
+  falling streaks on the river.
+- **The tile mask reads isometric and hexagonal layers.** Point `tile_mask` at an isometric or hexagonal TileMapLayer and
+  the water is baked where that layer draws its cells. In 1.0 the bake was framed from the used rectangle times the tile
+  size, which is only right for square tiles. This applies to `TidewaterBody` (the 12 top-down presets) and to
+  `TidewaterIso`.
+- The demo has two new pages: **5** an isometric TileMapLayer island, **6** a hexagonal one.
+- A preset scene run on its own (F6 in the editor) now centres itself on the window; in 1.0 it sat at the window's top-left
+  corner, mostly off screen. Inside your own scenes nothing moves: the preset stays where you put it.
+- Fixed: erasing every painted water cell (or emptying a TidewaterIso's `cells`, or giving a body fewer than three polygon
+  points) now clears the water. In 1.0.1 the last baked shape kept drawing until you painted again.
+- Nothing about the 48 earlier presets changed: their scenes and palettes are byte for byte the 1.0.1 files, and a square
+  TileMapLayer bakes exactly as before.
 
 ## Install
 
@@ -41,8 +62,14 @@ var lake := TidewaterCatalog.instantiate("lagoon") as TidewaterBody
 lake.polygon = PackedVector2Array([Vector2(0, 0), Vector2(420, -30), Vector2(460, 200), Vector2(30, 240)])
 add_child(lake)
 
-# ...or fill the water tiles you already painted (put them on their own TileMapLayer)
+# ...or fill the water tiles you already painted (put them on their own TileMapLayer; square, iso or hex)
 lake.tile_mask = $WaterTiles
+
+# isometric: a moat that fills the water cells of an isometric TileMapLayer
+var moat := TidewaterCatalog.instantiate("iso_moat") as TidewaterIso
+moat.tile_mask = $IsoWaterTiles       # tile_shape = isometric
+moat.ground = $IsoGroundTiles         # optional: no front face where land stands in front of the water
+add_child(moat)
 
 # side-on: a pool the player can splash
 var pool := TidewaterCatalog.instantiate("clear_pool") as TidewaterSide
@@ -63,11 +90,12 @@ dive.surface = pool
 add_child(dive)
 ```
 
-### The four nodes
+### The five nodes
 
 | node (extends) | what it draws | members |
 | --- | --- | --- |
-| `TidewaterBody` (`Polygon2D`) | top-down water inside its polygon, or inside the used cells of `tile_mask` | exports `palette`, `speed_scale`, `intensity`, `pattern_scale`, `foam_width`, `depth`, `flow`, `tile_mask`, `mask_check_interval`, `bake_texel`, `preview_time`; the inspector button **Bake shoreline**; `bake()`, `shore_distance(local_point)`, `is_water(local_point)`, `seek(seconds)`, `play()`, `seek_preview()`, static `default_shape(half, points, wobble)`; signal `baked` |
+| `TidewaterBody` (`Polygon2D`) | top-down water inside its polygon, or inside the used cells of `tile_mask` (square, isometric or hexagonal) | exports `palette`, `speed_scale`, `intensity`, `pattern_scale`, `foam_width`, `depth`, `flow`, `tile_mask`, `mask_check_interval`, `bake_texel`, `preview_time`; the inspector button **Bake shoreline**; `bake()`, `shore_distance(local_point)`, `is_water(local_point)`, `seek(seconds)`, `play()`, `seek_preview()`, static `default_shape(half, points, wobble)`; signal `baked` |
+| `TidewaterIso` (`TidewaterBody`) | isometric water on the 2:1 diamond grid: its own `cells`, or the used cells of an isometric `tile_mask`; a bank shadow under the back edges and a front face under the open front edges | everything `TidewaterBody` has, plus exports `cell_size` (64 x 32), `cells` (diamond-down grid coordinates), `centered`, `face_height`, `bank_height`, `ground`; `cell_center(cell)`, `cell_at(local_point)`, static `default_cells(radius)`. `shore_distance()` is in ground pixels (a pixel down the screen counts as two) |
 | `TidewaterSide` (`Node2D`) | side-on water: `size` below its origin, waves and effects in `headroom` above it | exports `palette`, `size`, `headroom`, `speed_scale`, `intensity`, `pattern_scale`, `wave_height`, `wave_length`, `wave_speed`, `refraction`, `reflection`, `reflection_depth`, `clarity`, `stiffness`, `damping`, `spread`, `preview_time`, `preview_splash`; `splash(global_x, strength)`, `get_surface_y(global_x)`, `is_underwater(global_point)`, `calm()`, `seek(seconds)`, `play()`, `seek_preview()`; signal `splashed(global_x, strength)` |
 | `TidewaterFall` (`Node2D`) | falling water centred on its origin, `size` wide and tall, with the splash, pool and mist past its foot | exports `palette`, `size`, `fall_speed`, `basin`, `speed_scale`, `intensity`, `pattern_scale`, `preview_time`; `get_draw_rect()`, `seek(seconds)`, `play()`, `seek_preview()` |
 | `TidewaterLayer` (`Node2D` + `CanvasLayer`) | a full-screen filter over everything on lower canvas layers | exports `palette`, `amount`, `speed_scale`, `intensity`, `pattern_scale`, `wobble`, `layer`, `surface`, `blend_px`, `preview_time`; `fade_in(seconds)`, `fade_out(seconds)`, `seek(seconds)`, `play()`, `seek_preview()`; signal `faded_out` |
@@ -88,6 +116,7 @@ pixels, for pixel art), and `tw_time` (driven by the node). Plus, per shader:
 | shader | extra parameters |
 | --- | --- |
 | `surface` | `foam_width`, `depth_px`, `flow`, `opacity`; `shore_sdf`, `sdf_origin`, `sdf_size`, `sdf_reach` (baked by the node) |
+| `iso` | the `surface` set, plus `face_px` and `bank_px` (pushed by the node from `face_height` and `bank_height`); `flow` is a GROUND direction: (1, 1) runs down-right along the grid |
 | `side` | `size`, `headroom`, `wave_height`, `wave_length`, `wave_speed`, `refraction`, `reflection`, `reflection_depth`, `clarity`, `springs`, `spring_count` |
 | `fall` | `size`, `fall_speed`, `basin` |
 | `dive` | `amount`, `wobble`, `view_size` |
@@ -95,12 +124,15 @@ pixels, for pixel art), and `tw_time` (driven by the node). Plus, per shader:
 The node pushes its exports into these every frame it changes them, so set the export on the node rather than the
 shader parameter when the node has one.
 
-## The 48 presets
+## The 60 presets
 
 Ids, by family (scene: `res://addons/tidewater/presets/<family>/<id>.tscn`):
 
 - **surface** (top-down, `TidewaterBody`): `lake`, `open_sea`, `lagoon`, `river`, `sewer`, `lava`, `swamp`, `frozen_pond`,
   `pixel_sea`, `moonlit_bay`, `toxic_pool`, `hot_spring`.
+- **iso** (isometric, `TidewaterIso`): `iso_lake`, `iso_sea`, `iso_river`, `iso_swamp`, `iso_lava`, `iso_hot_spring`,
+  `iso_canal`, `iso_ice_edge`, `iso_pixel_water`, `iso_moat`, `iso_toxic_pool`, `iso_night_bay`. Each ships with its own
+  pool of cells (its shape is part of the preview); set `tile_mask` and it fills your layer instead.
 - **side** (side-on, `TidewaterSide`): `clear_pool`, `ocean_swell`, `murky_canal`, `lava_flow`, `mirror_lake`, `acid_vat`,
   `cave_water`, `mud_bog`, `pixel_water`, `arctic_water`, `sunset_sea`, `poison_marsh`.
 - **fall** (waterfalls and flows, `TidewaterFall`): `waterfall`, `thin_cascade`, `lavafall`, `sewer_outflow`,
@@ -116,6 +148,12 @@ Ids, by family (scene: `res://addons/tidewater/presets/<family>/<id>.tscn`):
   by default) and rebakes; in Godot 4.7 a TileMapLayer's `changed` signal does not fire for cell edits, so the body
   watches the cells themselves. Call `bake()` for an immediate rebake, or press **Bake shoreline** in the inspector. `bake_texel` sets the field's resolution (4 px by default; the
   field is capped at 256 x 256 samples).
+- **Isometric and hexagonal tiles.** Any `TidewaterBody` or `TidewaterIso` with a `tile_mask` asks the layer itself
+  where each used cell is drawn (`map_to_local` and `local_to_map`), so isometric (any layout) and hexagonal layers bake
+  where their cells are. `TidewaterIso` is the one to use on an isometric map: it measures depth on the ground plane and
+  draws the bank shadow and the front face. With no height data the front face hangs under every bottom edge of the
+  water (the water drawn as a slab, as the presets show it); set `ground` to your land layer and the face is drawn only
+  where nothing stands in front of the water, such as the edge of an island or a cliff.
 - **Side-on water and the filters read the screen.** Put a `TidewaterSide` AFTER the scenery it should refract and
   reflect (later in the scene tree, or a higher `z_index`). A `TidewaterLayer` sits on its own `CanvasLayer` (layer 4 by
   default, under a UI on layer 5 or above) and carries a `BackBufferCopy`, so it sees everything drawn below it,
@@ -128,15 +166,16 @@ Ids, by family (scene: `res://addons/tidewater/presets/<family>/<id>.tscn`):
   viewport wherever it is.
 - **`get_surface_y()`** returns the swell plus splash ripples, not the shader's fine noise ripple (a pixel or so), which is
   close enough to float a crate or a boat.
-- **Pixel art:** `pixel_sea`, `pixel_water` and `pixel_fall` ship with `pixel_size` 4. Any other preset takes `pixel_size`
-  too.
+- **Pixel art:** `pixel_sea`, `pixel_water` and `pixel_fall` ship with `pixel_size` 4, `iso_pixel_water` with 2. Any
+  other preset takes `pixel_size` too.
 - **Animation:** every node animates on its own; `seek(seconds)` freezes it on a moment (for screenshots) and `play()`
   resumes. `speed_scale` slows or speeds it.
 
 ## Demo controls
 
-Left / Right preset · 1-4 family (top-down, side-on, falls, underwater) · on the side-on page: click or Space to splash,
-V to dive the camera through the surface and back.
+Left / Right preset · 1-4 family (top-down, side-on, falls, underwater) · 5 the isometric presets on an isometric
+TileMapLayer island · 6 the top-down presets on a hexagonal TileMapLayer island · on the side-on page: click or Space to
+splash, V to dive the camera through the surface and back.
 
 ## Licence and AI disclosure
 
@@ -151,4 +190,4 @@ Core Systems Asset Factory
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
