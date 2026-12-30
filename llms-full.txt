@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1261 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1263 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-30T06:11:24.946Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-30T11:34:03.068Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -2244,11 +2244,11 @@ Dockside is 139 royalty free sound effects for a container port, from the quay c
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Dogfight: 138 Propeller Plane Air Combat Sound Effects
+### Dogfight: 252 Propeller Plane Air Combat Sound Effects
 
 Store: https://csaf.itch.io/dogfight-propeller-plane-air-combat-sound-effects · Our page: https://csassetfactory.com/sound-effects/dogfight-propeller-plane-air-combat-sound-effects/ · Paid
 
-Want the whole set? Dogfight is 138 royalty free propeller plane combat sound effects for Godot, Unity, GameMaker, RPG Maker and any engine, with 29 seamless loops.
+Want the whole set? The Sound Library holds the CSAF sound effects packs on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2964,11 +2964,11 @@ Want the whole set? Slipline is 151 royalty free sound effects for sports bettin
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Slipstream: 525 Arcade Racing Sound Effects
+### Slipstream: 630 Arcade Racing Sound Effects
 
 Store: https://csaf.itch.io/slipstream-arcade-racing-sound-effects · Our page: https://csassetfactory.com/sound-effects/slipstream-arcade-racing-sound-effects/ · Paid
 
-Slipstream is 525 royalty free arcade racing sound effects in 3 packs for Godot, Unity, GameMaker and any engine that plays WAV or OGG.
+Slipstream is 630 royalty free arcade racing sound effects in 3 packs for Godot, Unity, GameMaker and any engine that plays WAV or OGG.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4242,7 +4242,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## RPG Maker MZ plugins
 
-Plugins for RPG Maker MZ, shipped as readable JavaScript source. 225 products.
+Plugins for RPG Maker MZ, shipped as readable JavaScript source. 226 products.
 
 ### After Dark: 3 Horror Scenes for RPG Maker MZ
 
@@ -4275,6 +4275,14 @@ Store: https://csaf.itch.io/aperture-core · Our page: https://csassetfactory.co
 Aperture Core is a 3 plugin photo mode for RPG Maker MZ: the player frames a shot, racks focus and presses the shutter, and the engine scores the print.
 
 AI disclosure: AI Assisted, Code, Graphics
+
+### Apparition: Ghost Hunting Investigation for RPG Maker MZ
+
+Store: https://csaf.itch.io/mz-apparition · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-apparition/ · Paid · Engines: RPG Maker
+
+Apparition turns any RPG Maker MZ map into a ghost hunt. A ghost of one of 12 types hides in one room.
+
+AI disclosure: AI Assisted, Code, Graphics, Text
 
 ### Arcade Nights: 3 Arcade Minigames for RPG Maker MZ
 
@@ -7588,14 +7596,6 @@ From the same studio: THE KEPT YEAR, a pixel art JRPG in development. Follow it 
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
-### WINTERING: a survival game for Windows with a free browser demo
-
-Store: https://csaf.itch.io/wintering · Our page: https://csassetfactory.com/games/wintering/ · Paid · free browser demo on the page
-
-Want the whole set? WINTERING is a short top-down survival action game for Windows, with a free demo you can play in your browser on this page: the first three days of the winter.
-
-AI disclosure: AI Assisted, Code, Graphics, Text
-
 ### WISPCATCHER: a Game Boy logic puzzle, free demo in your browser
 
 Store: https://csaf.itch.io/wispcatcher · Our page: https://csassetfactory.com/games/wispcatcher/ · Paid · free browser demo on the page
@@ -7753,6 +7753,14 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "CSAF Games Library: All 49 Paid Games, Plus Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/games-library · Library page here: https://csassetfactory.com/games/games-library/ · Our page: https://csassetfactory.com/games/bonefold/ · Paid (the Library's store page)
 
 A necromancer action game by Core Systems Asset Factory. Whatever you kill gets up as exactly what it was, keeps its fight, and carries its kind's one gift into the world.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
+
+### WINTERING
+
+Part of the Library "CSAF Games Library: All 49 Paid Games, Plus Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/games-library · Library page here: https://csassetfactory.com/games/games-library/ · Our page: https://csassetfactory.com/games/wintering/ · Paid (the Library's store page)
+
+A compact top-down survival action game for one player. You are a trapper with one winter to survive on a taiga: keep warm, keep fed and keep a light going, fight what the dark sends at you, and keep a field journal.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
 
@@ -9494,7 +9502,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## 3D model packs
 
-Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 82 products.
+Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 83 products.
 
 ### After Dark: 14 Animated PSX College Campus Horror Characters
 
@@ -9701,6 +9709,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/free-psx-textures · Our page: https://csassetfactory.com/3d-models/free-psx-textures/ · Free · pay what you want · Engines: Blender
 
 Want the whole set? Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Gearlock: 40 PSX Steampunk Weapons + FPS Arms
+
+Store: https://csaf.itch.io/gearlock-psx-steampunk-weapons-fps-arms · Our page: https://csassetfactory.com/3d-models/gearlock-psx-steampunk-weapons-fps-arms/ · Paid · Engines: Blender
+
+Gearlock is 40 low poly PS1-style steampunk weapons and instruments for Godot 4, Unity and Unreal, with rigged first-person arms and 50 clips.
 
 AI disclosure: AI Assisted, Code, Graphics
 
