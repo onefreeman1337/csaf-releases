@@ -1,17 +1,17 @@
-# Storied Systems — Documentation
+# Storied Systems: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
 **Product:** Storied Systems  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/mz-storied-systems  
-**Docs published:** 2026-11-16
+**Docs published:** 2026-12-30
 
 
 ---
 
-# Storied Systems v1.0.0 for RPG Maker MZ
+# Storied Systems v1.1.0 for RPG Maker MZ
 
 By Core Systems Asset Factory (https://csaf.itch.io).
 
@@ -20,7 +20,7 @@ files. Use one part, any two, or all four: each part works alone, and all four w
 
 | Part | What it does in your game | Files |
 | --- | --- | --- |
-| **Foresight** | Every enemy shows the move it has already chosen, drawn on a forecast plate: the kind of move, its element, the damage it will do to the party member it picked, the states it inflicts. A party member's attack that meets a telegraphed attack **clashes** with it. | `Foresight.js`, `ForesightCore.js`, `ForesightDraw.js` |
+| **Foresight** | Every enemy shows the move it has already chosen, drawn on a forecast plate: the kind of move, its element, the damage it will do to the party member it picked, the states it inflicts. A party member's attack that meets a telegraphed attack **clashes** with it. New in 1.1.0: a big move can be **charged**, with a countdown and a chain of drawn locks the party breaks to weaken it. | `Foresight.js`, `ForesightCore.js`, `ForesightDraw.js` |
 | **Aside** | Optional party skits. A paper tab offers a short scene; the player chooses to watch it, staged with your own face graphics over the map painted down. Party chat, and a skit log in the menu. | `Aside.js`, `AsideCore.js`, `AsideDraw.js` |
 | **Papercut** | Your own character sheets and battlers re-struck as paper cutouts: a die-cut edge from each sprite's silhouette, a card back seen mid-turn, a lifted shadow, 20 paper stocks. Characters flip to turn. | `Papercut.js`, `PapercutCore.js` |
 | **Delve** | Slay the Spire style run maps. Every run draws a branching chart, in ink and wash, through your own battles, events, shops and rest sites, with reward drafts and an act boss. | `Delve.js`, `DelveCore.js`, `DelveDraw.js` |
@@ -69,22 +69,28 @@ Measured in the engine with all 11 files ON, in a blank RPG Maker MZ project on 
 
 ## Versions
 
-Foresight 1.0.1, Aside 1.0.0, Papercut 1.0.0, Delve 1.0.0. Foresight 1.0.1 keeps a plate pushed against
-the top of the screen by a tall battler fully on screen; the volume's own test found it, with Papercut's
-cut prints on (see `Guides/Foresight.md`, Changes).
+Foresight 1.1.0, Aside 1.0.0, Papercut 1.0.0, Delve 1.0.0.
+
+- **Storied Systems 1.1.0:** Foresight 1.1.0 adds locks on charged moves: tag a skill
+  `<Foresight: charge 2>` and the enemy winds it up for two turns behind a chain of locks, each a kind of hit
+  your party can deal; every matching hit breaks one and lowers the damage, and breaking them all breaks the
+  move. Projects that tag nothing play as before. See `Guides/Foresight.md`, "Locks on charged moves".
+- **Storied Systems 1.0.0** shipped Foresight 1.0.1, which keeps a plate pushed against the top of the
+  screen by a tall battler fully on screen; the volume's own test found it, with Papercut's cut prints on.
 
 ## Already own the MZ Plugin Library?
 
-All four parts are also inside the MZ Plugin Library (https://csaf.itch.io/mz-plugin-library), byte for byte
-the same files. If you own the Library, you already have Storied Systems.
+All four parts are also inside the MZ Plugin Library (https://csaf.itch.io/mz-plugin-library). If you own the
+Library, you already have Storied Systems. The Library carries each part at the version its own page names;
+Foresight 1.1.0 (locks on charged moves) ships here first and joins the Library at its next refresh.
 
 ## Licence
 
-See `LICENSE.txt`. Every line of code was written with AI assistance.
+See `LICENSE.txt`. An AI agent (Claude, by Anthropic) wrote all of the code in this product and its guides.
 
 
 ---
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
