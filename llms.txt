@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF)
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1265 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1266 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Each product page gives the product title, its line, the engines it is made for, the opening of its public description, its tags, its AI disclosure exactly as the store page states it, whether it is free or paid, and one link to its itch.io page. 821 product pages also carry documentation taken from the Readme that ships in the download: setup, parameters and what is in the pack. 426 of the product pages are for products that are not sold on a store page of their own: each is inside a Library, says which, and links that Library's store page instead.
+Each product page gives the product title, its line, the engines it is made for, the opening of its public description, its tags, its AI disclosure exactly as the store page states it, whether it is free or paid, and one link to its itch.io page. 821 product pages also carry documentation taken from the Readme that ships in the download: setup, parameters and what is in the pack. 427 of the product pages are for products that are not sold on a store page of their own: each is inside a Library, says which, and links that Library's store page instead.
 
 ## Libraries: a whole line on one store page
 
@@ -19,9 +19,9 @@ Each product page gives the product title, its line, the engines it is made for,
 - [Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One](https://csassetfactory.com/sprite-packs/sprite-library/): one itch.io page that holds the pixel art sprite packs of that set and each new one that joins it. Store page: https://csaf.itch.io/sprite-library
 - [Wildmark Library: 10 Fantasy Hero Sprite Packs + New Ones](https://csassetfactory.com/sprite-packs/wildmark-collection/): one itch.io page that holds the pixel art sprite packs of that set and each new one that joins it. Store page: https://csaf.itch.io/wildmark-collection
 - [Blip Library: 13 Dialogue Sound Effects Packs, Plus New Ones](https://csassetfactory.com/sound-effects/blip-library/): one itch.io page that holds the sound effect packs of that set and each new one that joins it. Store page: https://csaf.itch.io/blip-library
-- [Sound Library: All 240 Royalty Free Game Sound Effects Packs + Every New One](https://csassetfactory.com/sound-effects/sound-library/): one itch.io page that holds the sound effect packs of that set and each new one that joins it. Store page: https://csaf.itch.io/sound-library
+- [Sound Library: All 241 Royalty Free Game Sound Effects Packs + Every New One](https://csassetfactory.com/sound-effects/sound-library/): one itch.io page that holds the sound effect packs of that set and each new one that joins it. Store page: https://csaf.itch.io/sound-library
 - [Music Library: 95 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One](https://csassetfactory.com/game-music/music-library/): one itch.io page that holds the game music packs of that set and each new one that joins it. Store page: https://csaf.itch.io/music-library
-- [MZ Plugin Library: 204 RPG Maker MZ Plugins + Every New One](https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/): one itch.io page that holds the RPG Maker MZ plugins of that set and each new one that joins it. Store page: https://csaf.itch.io/mz-plugin-library
+- [MZ Plugin Library: 205 RPG Maker MZ Plugins + Every New One](https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/): one itch.io page that holds the RPG Maker MZ plugins of that set and each new one that joins it. Store page: https://csaf.itch.io/mz-plugin-library
 - [GameMaker Library: 88 GML Assets, Plus Every New One](https://csassetfactory.com/gamemaker-assets/gamemaker-library/): one itch.io page that holds the GameMaker assets of that set and each new one that joins it. Store page: https://csaf.itch.io/gamemaker-library
 - [CSAF Game Boy Library: 13 Original ROMs, Plus Every New One](https://csassetfactory.com/games/game-boy-library/): one itch.io page that holds the games of that set and each new one that joins it. Store page: https://csaf.itch.io/game-boy-library
 - [CSAF Games Library: All 49 Paid Games, Plus Every New One](https://csassetfactory.com/games/games-library/): one itch.io page that holds the games of that set and each new one that joins it. Store page: https://csaf.itch.io/games-library
@@ -42,12 +42,12 @@ Each product page gives the product title, its line, the engines it is made for,
 - [Unity editor tools](https://csassetfactory.com/unity-editor-tools/): 39 products. Editor tools for Unity 6.
 - [Unreal Engine 5 plugins](https://csassetfactory.com/unreal-engine-plugins/): 42 products. Editor plugins for Unreal Engine 5.
 - [Games](https://csassetfactory.com/games/): 65 products. Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page.
-- [Free browser games](https://csassetfactory.com/free-browser-games/): 69 products. Free games that play in the browser.
+- [Free browser games](https://csassetfactory.com/free-browser-games/): 70 products. Free games that play in the browser.
 - [Voice packs](https://csassetfactory.com/voice-packs/): 21 products. Spoken line packs for games, voiced with AI text to speech. Each pack has a free sampler; line counts and formats are stated on each store page.
 - [UI kits](https://csassetfactory.com/ui-kits/): 65 products. Game UI and GUI kits built from one theme: widgets with every state, nine-slice panels and exports for Godot, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py. Widget counts and formats are stated on each store page.
 - [Godot 4 addons](https://csassetfactory.com/godot-addons/): 55 products. Addon packs for Godot 4: 2D VFX and shader presets, procedural systems and themed game kits, shipped as readable GDScript and shader source with a demo scene. Preset counts and renderer support are stated on each store page.
 - [3D model packs](https://csassetfactory.com/3d-models/): 83 products. Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page.
-- [Free game assets and games](https://csassetfactory.com/free-game-assets-and-games/): 131 free entries from every line on one page.
+- [Free game assets and games](https://csassetfactory.com/free-game-assets-and-games/): 132 free entries from every line on one page.
 
 ## Guides
 
@@ -116,7 +116,7 @@ Each product page gives the product title, its line, the engines it is made for,
 - [Platformer game assets](https://csassetfactory.com/platformer-game-assets/): 16 products in 7 kinds (6 tilesets, 3 sound effects, 2 sprites, 2 browser games, 1 music, 1 RPG Maker plugins, 1 games).
 - [Top down game assets](https://csassetfactory.com/top-down-game-assets/): 139 products in 6 kinds (65 tilesets, 56 sprites, 6 games, 5 RPG Maker plugins, 5 browser games, 2 Godot addons).
 - [Visual novel assets](https://csassetfactory.com/visual-novel-assets/): 35 products in 5 kinds (24 UI kits, 5 sound effects, 3 music, 2 sprites, 1 voice packs).
-- [Cozy game assets](https://csassetfactory.com/cozy-game-assets/): 43 products in 9 kinds (13 browser games, 12 sound effects, 5 music, 5 games, 2 sprites, 2 RPG Maker plugins, 2 voice packs, 1 UI kits, 1 3D models).
+- [Cozy game assets](https://csassetfactory.com/cozy-game-assets/): 44 products in 9 kinds (14 browser games, 12 sound effects, 5 music, 5 games, 2 sprites, 2 RPG Maker plugins, 2 voice packs, 1 UI kits, 1 3D models).
 - [Farming game assets](https://csassetfactory.com/farming-game-assets/): 34 products in 10 kinds (9 browser games, 7 sprites, 5 tilesets, 3 music, 3 games, 2 sound effects, 2 RPG Maker plugins, 1 GameMaker assets, 1 Unity tools, 1 UI kits).
 - [Halloween game assets](https://csassetfactory.com/halloween-game-assets/): 24 products in 7 kinds (9 sprites, 6 browser games, 3 tilesets, 3 music, 1 sound effects, 1 RPG Maker plugins, 1 voice packs).
 - [Monster game assets](https://csassetfactory.com/monster-game-assets/): 48 products in 12 kinds (15 sprites, 10 sound effects, 10 RPG Maker plugins, 2 tilesets, 2 GameMaker assets, 2 browser games, 2 3D models, 1 music, 1 Unity tools, 1 games, 1 UI kits, 1 Godot addons).
@@ -132,9 +132,9 @@ Each product page gives the product title, its line, the engines it is made for,
 
 ## Free browser games by genre
 
-- [Free browser idle games](https://csassetfactory.com/free-browser-idle-games/): 36 free games that play in the browser.
-- [Free browser incremental games](https://csassetfactory.com/free-browser-incremental-games/): 44 free games that play in the browser.
-- [Free browser management games](https://csassetfactory.com/free-browser-management-games/): 43 free games that play in the browser.
+- [Free browser idle games](https://csassetfactory.com/free-browser-idle-games/): 37 free games that play in the browser.
+- [Free browser incremental games](https://csassetfactory.com/free-browser-incremental-games/): 45 free games that play in the browser.
+- [Free browser management games](https://csassetfactory.com/free-browser-management-games/): 44 free games that play in the browser.
 - [Free browser horror games](https://csassetfactory.com/free-browser-horror-games/): 4 free games that play in the browser.
 
 ## Website templates
