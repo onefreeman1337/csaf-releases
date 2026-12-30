@@ -1,17 +1,16 @@
-# Cartography - A Journey Map Drawn as the Player Travels, Exportable PNG, for Godot 4: Documentation
+# Cartography: 48 Journey Map Styles and Found Treasure Maps for Godot 4: Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Cartography - A Journey Map Drawn as the Player Travels, Exportable PNG, for Godot 4  
+**Product:** Cartography: 48 Journey Map Styles and Found Treasure Maps for Godot 4  
 **Engine:** Godot 4  
-**Store page:** https://csaf.itch.io/cartography-godot  
-**Docs published:** 2026-12-29
+**Docs published:** 2026-12-30
 
 
 ---
 
-# Cartography - Journey Maps Drawn as the Player Travels, for Godot 4
+# Cartography - Journey Maps Drawn as the Player Travels, and the Maps They Find, for Godot 4
 
 A map that draws itself while your player explores, in 48 styles. A recorder follows the player and remembers every cell
 they have seen (and what it was: grass, forest, hills, snow, sand, shallows, deep water, walls, floors), the road they
@@ -19,6 +18,11 @@ walked and the places they found. A map Control turns that into a finished sheet
 coasts and a compass rose, a sea chart with soundings and rhumb lines, a dungeon plan on graph paper, a star chart, a
 blueprint, a pixel overworld. The unexplored part stays blank paper (or fog, or cloud) with a ragged edge that moves as
 they walk. One call exports it as a PNG your players can keep.
+
+And the maps they find (new in 1.3.0): an old sheet of a place they have not walked yet, with an X and the dotted path to it,
+torn into pieces that join on the sheet as each one is picked up, burned at the edge, water-stained, folded, sealed in wax,
+a corner lost, the ink faded until they hold it to a lamp. It is drawn in the same 48 styles as their journey, and once
+they reach a place it names, its path and X are laid over their own map. 48 found-map presets, one per style.
 
 Nothing is a painted map. The paper, coastlines, hatching, washes, contour lines, depth bands, mountains, trees, waves,
 compass roses, frames, title cartouches, scale bars and the lettering are all drawn by code from the journey, every frame
@@ -28,9 +32,11 @@ the map changes. Every colour and every choice is a parameter of a `CartographyS
   (Compatibility is the one web exports use). Older 4.x versions were NOT run, so they are not claimed.
 - **What is in the box:** 48 styles (`styles/<family>/<id>.tres`) with a preview scene each
   (`presets/<family>/<id>.tscn`; run one alone with F6 and it centres itself and fills the window), in four families
-  of twelve; eight classes (`CartographyJourney`, `CartographyRecorder`,
-  `CartographyMap`, `CartographyStyle`, `CartographyLettering`, `CartographyDraw`, `CartographySample`, and the
-  `Cartography` catalogue); two shaders; a demo with an island and a dungeon to explore.
+  of twelve; 48 found maps (`presets/found/<family>/found_<id>.tscn`, one per style, each a sample region torn and
+  aged its own way; F6 fills the window and a faded map's lamp follows the mouse); ten classes (`CartographyJourney`,
+  `CartographyRecorder`, `CartographyMap`, `CartographyStyle`, `CartographyLettering`, `CartographyDraw`,
+  `CartographySample`, `CartographyFoundMap`, `CartographyFoundSheet`, and the `Cartography` catalogue); four shaders;
+  a demo with an island and a dungeon to explore.
 
 ## Install
 
@@ -86,9 +92,10 @@ player's stamps, notes and lines, format `cartography/2`; a journey saved by 1.0
 
 **CartographyMap properties:** `journey`, `style`, `view`, `fixed_rect`, `follow_cells`, `show_route`, `show_places`,
 `show_title`, `refresh_interval`, `scale_units` (the word under the scale bar), `show_marks`, `pan_zoom`, `zoom`,
-`max_zoom`, `pan`, `joypad_device`, `tool`, `stamp_kind`, `stamp_note`. Methods: `refresh()`,
+`max_zoom`, `pan`, `joypad_device`, `tool`, `stamp_kind`, `stamp_note`, `found_maps`, `show_found`. Methods: `refresh()`,
 `render_image(size)` and `export_png(path, size)` (both awaited), `cell_to_local()`, `world_to_local()`,
-`local_to_cell()`, `local_to_world()`, `zoom_at()`, `pan_by()`, `reset_view()`, `erase_at()`.
+`local_to_cell()`, `local_to_world()`, `zoom_at()`, `pan_by()`, `reset_view()`, `erase_at()`, `found_overlays()`,
+`busy_rects()` (the ground the title, compass, scale bar and names take, in the map's pixels).
 
 **CartographyRecorder properties:** `journey`, `target` (defaults to the parent), `tile_layer`, `reveal_radius`,
 `route_step`, `kind_data_layer` (default `map_kind`), `empty_kind`, `recording`, `terrain_callable`. Methods:
@@ -154,6 +161,155 @@ gamepad's right stick pans and its triggers zoom (`joypad_device`, -1 for none).
 `view_changed(zoom, pan)`. The frame, the title, the compass and the scale bar stay where they are while the map moves under
 them. The scale bar measures again at every zoom. The view is held over what has been explored (or `fixed_rect`).
 `export_png()` while zoomed exports that view, with the furniture where the player sees it.
+
+## Found maps (1.3.0)
+
+A `CartographyFoundMap` is a map the player finds: its own small journey (the cells it shows and the places it names), an X,
+the dotted path to the X, a note, how many pieces it is torn into and which of them the player holds, and how old it looks.
+A `CartographyFoundSheet` draws it in any style: the map is drawn by the same renderer as the player's journey, then torn,
+aged and inked on top. A `CartographyMap` lays its path and X over the player's own map once the two share a place.
+
+```gdscript
+# 1. Make the map (or take a ready one: Cartography.found("found_pirate_chart") returns a private copy).
+var fm := CartographyFoundMap.new()
+fm.journey.cell_size = 16.0                       # the same cell size as the player's journey
+fm.title = "The Drowned Captain's Hoard"
+fm.reveal_region(Vector2i(122, 30), Vector2i(24, 16), rec.kind_at)   # cells, half-sizes, Callable(Vector2i) -> Kind
+fm.add_landmark("The Sunken Bell", bell_pos, CartographyJourney.Place.SHRINE)  # world px; name it as in your world
+fm.x_position = hoard_pos                         # world px
+fm.path = PackedVector2Array([bell_pos, rock_pos, hoard_pos])
+fm.note = "Under the bell's shadow"               # cut to 40 characters
+fm.pieces = 4                                     # 1 (whole) to 9
+fm.found = 0                                      # bit i = piece i held; nothing yet
+fm.scorch = 0.6; fm.stain = 0.3; fm.folds = 2; fm.seal = true; fm.torn_corner = 3; fm.faded = 0.8
+
+# 2. Pick up pieces as the player finds them (signals: piece_found(index), completed).
+fm.find_piece(2)                 # false if held already or out of range
+var i := fm.find_next_piece()    # the lowest missing piece, -1 when all are held
+
+# 3. Show it: a sheet in your UI, or a full-screen reading view.
+var sheet := CartographyFoundSheet.new()
+sheet.found_map = fm
+sheet.style = Cartography.style("pirate_chart")
+sheet.size = Vector2(720, 470)
+add_child(sheet)
+var view := CartographyFoundSheet.open(self, fm, Cartography.style("pirate_chart"))   # ESC, right click or a click off it closes
+
+# 4. Lay its path and X over the player's map.
+map.found_maps = [fm]
+```
+
+**Pieces.** A sheet is torn into `pieces` (1 to 9) along jagged, slanting tears that neighbours share point for point, so
+the pieces join exactly. Pieces the player does not hold are drawn as a faint ghost of the paper with a dashed edge
+(`show_missing = false` hides them). A piece picked up while the sheet is on screen slides and turns into place over
+`join_time` seconds (`animate_joins`), then the sheet emits `piece_joined(index)`. An open tear shows the paper's lighter
+core; once its neighbour is back only a trace of it and a dark seam remain. The path and the X are drawn only on pieces in
+hand; the note only where its whole box lies on them.
+
+**The finish** (all `CartographyFoundMap` properties, seeded by `seed`): `scorch` (0..1) chars the sheet's own border,
+never a tear (the tears came after the fire); `stain` (0..1) adds water stains with tide rings; `folds` (0..4) folds the
+sheet in halves, thirds and quarters, with creases, a soft shadow and worn spots where folds cross; `seal` presses a wax
+seal in the style's hand with `seal_sign` (a `CartographyJourney.Stamp`) struck into it, placed clear of the X, its note,
+the path, the title, the compass, the scale bar and every name, and never moving as pieces join; `torn_corner` (-1 none,
+0 to 3) tears a corner away; `faded` (0..1) fades the X, the path and the note.
+
+**The lamp.** With `lamp = true` the sheet is dim except a warm pool of light where faded ink reads again. It stands over the
+X and its note (`lamp_position` (-1, -1)), or over the piece in hand nearest the X while the X's piece is missing, or wherever
+you put it; `lamp_radius` (0 = 30% of the shorter side, or more so the X and the whole note are lit, up to half of it);
+`lamp_follows_mouse` (while the mouse is over the sheet; off it the lamp goes back home). It lights only the pieces in hand.
+The reading view turns it on for a faded map and puts it on the mouse.
+
+**Where the note goes.** Beside the X, clear of its ink: right, left, above or below, whichever covers the least of the
+title, compass, scale bar and names, stays on drawn ground and inside the frame, and lies wholly on pieces in hand (until
+then it is not drawn). Region and place names on a found map are set clear of the X.
+
+**On the player's map.** `map.found_maps` takes any number of found maps. Each is laid over the journey (its path dotted in
+the style's mark ink, the X stamped in the style's hand, both on a paper band so they read over terrain) when the player
+holds `overlay_pieces` of its pieces (0 = all) and the two share a place: a landmark named like one of the journey's places
+(any case), or the player has revealed the cell of a landmark or of the X. `found_overlays()` lists the ones drawn now;
+`show_found = false` hides them; `export_png()` keeps them.
+
+**Saving.** `fm.to_dict()` is JSON-safe (format `cartography-found/1`: the journey, the X, path, note, pieces held and the
+finish); `fm.from_dict(d)` reads it back. A found map is also a Resource (`ResourceSaver.save`).
+
+**CartographyFoundMap:** `title`, `journey`, `x_position`, `show_x`, `path`, `note`, `pieces`, `found`, `scorch`,
+`stain`, `folds`, `seal`, `seal_sign`, `torn_corner`, `faded`, `seed`, `overlay_pieces`. Methods: `reveal_region()`,
+`reveal_rect()`, `add_landmark()`, `add_area()`, `has_piece()`, `find_piece()`, `find_next_piece()`, `find_all()`,
+`found_count()`, `is_complete()`, `shares_place_with()`, `overlay_ready()`, `to_dict()`, `from_dict()`.
+
+**CartographyFoundSheet:** `found_map`, `style`, `lamp`, `lamp_position`, `lamp_radius`, `lamp_follows_mouse`,
+`show_missing`, `animate_joins`, `join_time`, `scale_units`. Methods: `refresh()`, static `open(parent, found_map, style,
+units)` (returns the sheet, or null with a warning when given no parent or no map). Signals: `piece_joined(index)`,
+`closed`.
+
+**The catalogue.** `Cartography.found_ids()`, `Cartography.found_info(id)` (the row), `Cartography.found(id)` (a new map
+with that row's region, tear and finish), `Cartography.found_for_style(style_id)`, `Cartography.found_preview_path(id)`
+(its preset scene).
+
+## The 48 found maps
+
+Each found-map preset is one region of a sample world, drawn in one style, torn and aged by one of twelve recipes. Change
+any of it on the copy `Cartography.found(id)` returns.
+
+### Survey (12 found maps)
+
+- `found_explorers_parchment`: *The Bell-Ringer's Hoard* in `explorers_parchment`; 4 pieces, 4 held, scorched, stained, 2 folds
+- `found_royal_atlas`: *Cragspire Cache* in `royal_atlas`; 6 pieces, 4 held, stained, 3 folds, a wax seal, a corner torn away
+- `found_field_notebook`: *The Wrecker's Purse* in `field_notebook`; 3 pieces, 2 held, scorched, 1 fold, a corner torn away, faded ink under a lamp
+- `found_woodcut`: *The Greenwold Gold* in `woodcut`; 9 pieces, 8 held, scorched, stained, 4 folds, a wax seal
+- `found_sepia_engraving`: *Greywatch Silver* in `sepia_engraving`; one whole sheet, scorched, stained, 2 folds, a wax seal, a corner torn away
+- `found_topographic`: *The Lantern Bride's Dowry* in `topographic`; 5 pieces, 4 held, stained, a corner torn away, faded ink under a lamp
+- `found_watercolour_journal`: *Thornfield Tithe* in `watercolour_journal`; 2 pieces, 1 held, scorched, stained, 1 fold, a wax seal
+- `found_treasure_map`: *The Barrow-King's Crown* in `treasure_map`; 8 pieces, 8 held, scorched, stained, 4 folds, a corner torn away
+- `found_pilgrims_way`: *The Bell-Ringer's Hoard* in `pilgrims_way`; 4 pieces, 3 held, scorched, 2 folds, faded ink under a lamp
+- `found_charcoal_rubbing`: *Cragspire Cache* in `charcoal_rubbing`; 7 pieces, 6 held, scorched, stained, 3 folds, a wax seal, a corner torn away
+- `found_hasty_copy`: *The Wrecker's Purse* in `hasty_copy`; 6 pieces, 6 held, scorched, stained, a wax seal, a corner torn away
+- `found_relief_atlas`: *The Greenwold Gold* in `relief_atlas`; 2 pieces, 2 held, stained, 2 folds, a wax seal, faded ink under a lamp
+
+### Sea charts (12 found maps)
+
+- `found_admiralty_chart`: *Greywatch Silver* in `admiralty_chart`; 9 pieces, 8 held, scorched, stained, 4 folds, a wax seal
+- `found_portolan`: *The Lantern Bride's Dowry* in `portolan`; one whole sheet, scorched, stained, 2 folds, a wax seal, a corner torn away
+- `found_pirate_chart`: *Thornfield Tithe* in `pirate_chart`; 5 pieces, 4 held, stained, a corner torn away, faded ink under a lamp
+- `found_night_navigator`: *The Barrow-King's Crown* in `night_navigator`; 2 pieces, 1 held, scorched, stained, 1 fold, a wax seal
+- `found_whalers_log`: *The Bell-Ringer's Hoard* in `whalers_log`; 8 pieces, 8 held, scorched, stained, 4 folds, a corner torn away
+- `found_coastal_pilot`: *Cragspire Cache* in `coastal_pilot`; 4 pieces, 3 held, scorched, 2 folds, faded ink under a lamp
+- `found_arctic_chart`: *The Wrecker's Purse* in `arctic_chart`; 7 pieces, 6 held, scorched, stained, 3 folds, a wax seal, a corner torn away
+- `found_tropic_isles`: *The Greenwold Gold* in `tropic_isles`; 6 pieces, 6 held, scorched, stained, a wax seal, a corner torn away
+- `found_storm_chart`: *Greywatch Silver* in `storm_chart`; 2 pieces, 2 held, stained, 2 folds, a wax seal, faded ink under a lamp
+- `found_bathymetric`: *The Lantern Bride's Dowry* in `bathymetric`; 4 pieces, 4 held, scorched, stained, 2 folds
+- `found_merchant_ledger`: *Thornfield Tithe* in `merchant_ledger`; 6 pieces, 4 held, stained, 3 folds, a wax seal, a corner torn away
+- `found_ghost_sea`: *The Barrow-King's Crown* in `ghost_sea`; 3 pieces, 2 held, scorched, 1 fold, a corner torn away, faded ink under a lamp
+
+### Dungeon plans (12 found maps)
+
+- `found_graph_paper`: *The Warden's Tithe* in `graph_paper`; 2 pieces, 1 held, scorched, stained, 1 fold, a wax seal
+- `found_blueprint`: *The Drowned Chest* in `blueprint`; 8 pieces, 8 held, scorched, stained, 4 folds, a corner torn away
+- `found_cave_survey`: *The Cook's Coin* in `cave_survey`; 4 pieces, 3 held, scorched, 2 folds, faded ink under a lamp
+- `found_castle_plan`: *Ash Relic* in `castle_plan`; 7 pieces, 6 held, scorched, stained, 3 folds, a wax seal, a corner torn away
+- `found_mine_survey`: *The Gaoler's Key* in `mine_survey`; 6 pieces, 6 held, scorched, stained, a wax seal, a corner torn away
+- `found_crypt`: *Below the Stair* in `crypt`; 2 pieces, 2 held, stained, 2 folds, a wax seal, faded ink under a lamp
+- `found_sewer_plan`: *The Warden's Tithe* in `sewer_plan`; 4 pieces, 4 held, scorched, stained, 2 folds
+- `found_arcane_vault`: *The Drowned Chest* in `arcane_vault`; 6 pieces, 4 held, stained, 3 folds, a wax seal, a corner torn away
+- `found_ruin_rubbing`: *The Cook's Coin* in `ruin_rubbing`; 3 pieces, 2 held, scorched, 1 fold, a corner torn away, faded ink under a lamp
+- `found_lava_depths`: *Ash Relic* in `lava_depths`; 9 pieces, 8 held, scorched, stained, 4 folds, a wax seal
+- `found_ice_cavern`: *The Gaoler's Key* in `ice_cavern`; one whole sheet, scorched, stained, 2 folds, a wax seal, a corner torn away
+- `found_pixel_dungeon`: *Below the Stair* in `pixel_dungeon`; 5 pieces, 4 held, stained, a corner torn away, faded ink under a lamp
+
+### Arcane and modern (12 found maps)
+
+- `found_star_chart`: *The Bell-Ringer's Hoard* in `star_chart`; 7 pieces, 6 held, scorched, stained, 3 folds, a wax seal, a corner torn away
+- `found_holo_scan`: *Cragspire Cache* in `holo_scan`; 6 pieces, 6 held, scorched, stained, a wax seal, a corner torn away
+- `found_terminal_green`: *The Wrecker's Purse* in `terminal_green`; 2 pieces, 2 held, stained, 2 folds, a wax seal, faded ink under a lamp
+- `found_neon_grid`: *The Greenwold Gold* in `neon_grid`; 4 pieces, 4 held, scorched, stained, 2 folds
+- `found_dreamscape`: *Greywatch Silver* in `dreamscape`; 6 pieces, 4 held, stained, 3 folds, a wax seal, a corner torn away
+- `found_infernal`: *The Lantern Bride's Dowry* in `infernal`; 3 pieces, 2 held, scorched, 1 fold, a corner torn away, faded ink under a lamp
+- `found_fae_glade`: *Thornfield Tithe* in `fae_glade`; 9 pieces, 8 held, scorched, stained, 4 folds, a wax seal
+- `found_pixel_overworld`: *The Barrow-King's Crown* in `pixel_overworld`; one whole sheet, scorched, stained, 2 folds, a wax seal, a corner torn away
+- `found_crayon`: *The Bell-Ringer's Hoard* in `crayon`; 5 pieces, 4 held, stained, a corner torn away, faded ink under a lamp
+- `found_stained_glass`: *Cragspire Cache* in `stained_glass`; 2 pieces, 1 held, scorched, stained, 1 fold, a wax seal
+- `found_recon`: *The Wrecker's Purse* in `recon`; 8 pieces, 8 held, scorched, stained, 4 folds, a corner torn away
+- `found_cyber_wire`: *The Greenwold Gold* in `cyber_wire`; 4 pieces, 3 held, scorched, 2 folds, faded ink under a lamp
 
 ## Performance
 
@@ -350,8 +506,22 @@ Open `godot/` as a project and press Play. An explorer walks the island and the 
 **Tab:** island / dungeon · **W A S D:** walk the explorer yourself · **Space:** pause · **R:** set out again ·
 **E:** export the map as a PNG (the path is shown on screen) · **M:** the marking tool (look and pan, stamp, draw a
 line, erase; then click or drag on the map) · **Q:** the next stamp · **N:** the note it carries · **C:** clear the marks ·
-**mouse wheel / right drag:** zoom and pan · **Z:** the whole map again. Each sample journey starts with 12 of the
-player's stamps, two notes and one drawn line.
+**mouse wheel / right drag:** zoom and pan · **Z:** the whole map again · **F:** read the found map of the style on screen
+(its reading view; F again or Esc puts it away) · **P:** pick up its next piece (watch it join while the sheet is open) ·
+**L:** the lamp on or off while it is open. Each sample journey starts with 12 of the player's stamps, two notes
+and one drawn line, and each style comes with its found map, one piece in hand; when every piece is held and the walk has
+reached a place it names, its path and X appear on the map.
+
+## Version 1.3.0
+
+- Found maps: `CartographyFoundMap` and `CartographyFoundSheet` (above). Sheets torn into 1 to 9 pieces that join as they
+  are picked up, scorched, stained, folded, sealed, a corner lost, faded ink under a lamp, drawn in every style; a full-screen
+  reading view; the path and X laid over the player's map once the two share a place.
+- 48 found-map presets (`presets/found/`), one per style; `Cartography.found_ids()`, `found_info()`, `found()`,
+  `found_for_style()`.
+- `CartographyMap`: `found_maps`, `show_found`, `found_overlays()`, `busy_rects()`. Nothing else changed in how a
+  journey map draws.
+- The demo: F, P and L (above).
 
 ## Version 1.2.0
 
@@ -382,7 +552,8 @@ player's stamps, two notes and one drawn line.
 
 ## Renderers
 
-Every style was rendered and photographed under Forward+ and Compatibility with zero shader or script errors. The
+Every style and every found map was rendered and photographed under Forward+ and Compatibility with zero shader or
+script errors. The
 optional finishes (`finish_mode` pixelate, scanlines, glow) read the screen texture, which both renderers support.
 
 ## Licence and AI
