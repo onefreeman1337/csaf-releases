@@ -1,0 +1,45 @@
+{
+ "version": "1.3.0",
+ "title": "Slipstream: 630 Arcade Racing Sound Effects",
+ "short_text": "Kart, anti gravity and boat racing sound effects with tracks and cups: 630 WAV and OGG.",
+ "description": "<p>Slipstream is 630 royalty free arcade racing sound effects in 3 packs for Godot, Unity, GameMaker and any engine that plays WAV or OGG.</p>\n<p><img src=\"https://img.itch.zone/aW1hZ2UvNTUxNDg2MC8zNTQwODI0MS5naWY=/original/DG1zXU.gif\" alt=\"The three packs: Item Box, Maglev and Wake, then each pack's plates drawn from its own files\"></p>\n<p>Also inside the <a href=\"https://csaf.itch.io/sound-library\">CSAF Sound Library</a>: every sound effects pack from the studio in one download, plus every new one.</p>\n<h3>Item Box: the kart racer (295 sounds)</h3>\n<p>The game layer of a toy kart racer: item boxes and the roulette, eight items from use to impact (peel, shell, homing shell, oil slick, rocket, shield, spike trap, lightning bolt), boost tiers, drift sparks, a coin streak, hit reactions, three toy engines and six horns.</p>\n<p>Version 1.1 added battle mode (79 sounds) and version 1.2 the track and the cup (90 sounds): balloons and score ladders, terrain loops in a 4 by 3 grid, a cannon, a wall ride, an underwater section, track hazards, the grand prix and the kart garage.</p>\n<p><img src=\"https://img.itch.zone/aW1hZ2UvNTUxNDg2MC8zNDc4ODUzOC5wbmc=/original/ke1GeV.png\" alt=\"Item Box track and cup plate drawn from the pack's own files\"></p>\n<h3>Maglev: the anti gravity racer (171 sounds)</h3>\n<p>A craft on a magnetic track: three hover drives with five seamless speed loops each; boost pads, airbrakes, a shield hit ladder, a recharge lane, a 3 by 2 wall grid, pickups, four weapons and race cues.</p>\n<p>New in version 1.3: the track and the league (47 sounds): a gravity flip panel, two pipes heard from inside, a shock barrier, a laser gate, a track door, league points by place and three trophies.</p>\n<p><img src=\"https://img.itch.zone/aW1hZ2UvNTUxNDg2MC8zNTQwODMwNi5wbmc=/original/eHX36Z.png\" alt=\"Maglev track and league plate drawn from the pack's own files\"></p>\n<h3>Wake: powerboats and jet skis (164 sounds)</h3>\n<p>Racing on open water: four craft from an outboard runabout to a turbine hydroplane, start to flat out in seamless load loops; a 4 by 2 hull slap grid, spray, carves, jumps, landings, capsizes, race horns and water beds.</p>\n<p>New in version 1.3: the course and the league (58 sounds): rapids by grade, a waterfall, bridges and tunnels, shallows and sandbars, weed and debris, a refuel dock, league points by place and three brass trophies.</p>\n<p><img src=\"https://img.itch.zone/aW1hZ2UvNTUxNDg2MC8zNTQwODMzNy5wbmc=/original/iDGwa%2B.png\" alt=\"Wake course and league plate drawn from the pack's own files\"></p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 138 seamless loops with loop points in both formats, import notes for Godot, Unity, Unreal, GameMaker, RPG Maker and the web. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; the code and the cover were made with AI tools. There are no voices, no crowd and no music.</p>\n<h3>Try it free</h3>\n<p>The free demo is a small cut, 61 of the 630 sounds, one from each of 59 of the 77 groups across the three packs (10 of them new in version 1.3), the same files as the full download.</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>\n",
+ "tags": "sound-effects,racing,kart,arcade,futuristic,boat,asset-pack,royalty-free,wav,ogg",
+ "cover_image_id": 35408557,
+ "positions": {
+  "34624840": 7,
+  "34624875": 9,
+  "34788538": 3,
+  "35408241": 0,
+  "35408306": 1,
+  "35408337": 2,
+  "35408359": 4,
+  "35408375": 5,
+  "35408395": 6,
+  "35408415": 8,
+  "35408444": 10,
+  "35408462": 11,
+  "35408484": 12,
+  "35408519": 13,
+  "35408537": 14
+ },
+ "uploadLabels": {
+  "21077457": "Slipstream SFX v1.3.0 (630 sounds: Item Box, Maglev, Wake, WAV + OGG)"
+ },
+ "order": [
+  "gif_1_slipstream.gif",
+  "maglev_track_and_league.png",
+  "wake_track_and_league.png",
+  "kart_track_and_cup.png",
+  "maglev_track_every_sound.png",
+  "wake_track_every_sound.png",
+  "kart_track_every_sound.png",
+  "kart_battle_mode.png",
+  "kart_battle_every_sound.png",
+  "kart_ladders_and_lifecycles.png",
+  "kart_every_sound.png",
+  "maglev_every_sound.png",
+  "maglev_drives_ladders_and_walls.png",
+  "wake_every_sound.png",
+  "wake_craft_slaps_and_ladders.png"
+ ]
+}
