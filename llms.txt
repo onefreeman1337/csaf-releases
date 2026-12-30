@@ -2,7 +2,7 @@
 
 > Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1269 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Each product page gives the product title, its line, the engines it is made for, the opening of its public description, its tags, its AI disclosure exactly as the store page states it, whether it is free or paid, and one link to its itch.io page. 822 product pages also carry documentation taken from the Readme that ships in the download: setup, parameters and what is in the pack. 429 of the product pages are for products that are not sold on a store page of their own: each is inside a Library, says which, and links that Library's store page instead.
+Each product page gives the product title, its line, the engines it is made for, the opening of its public description, its tags, its AI disclosure exactly as the store page states it, whether it is free or paid, and one link to its itch.io page. 821 product pages also carry documentation taken from the Readme that ships in the download: setup, parameters and what is in the pack. 430 of the product pages are for products that are not sold on a store page of their own: each is inside a Library, says which, and links that Library's store page instead.
 
 ## Libraries: a whole line on one store page
 
@@ -69,8 +69,8 @@ Each product page gives the product title, its line, the engines it is made for,
 
 ## Catalogue by engine
 
-- [Godot 4 tilesets](https://csassetfactory.com/godot-4-tilesets/): 76 tileset packs for Godot 4.
-- [Tiled tilesets](https://csassetfactory.com/tiled-tilesets/): 76 tileset packs for Tiled.
+- [Godot 4 tilesets](https://csassetfactory.com/godot-4-tilesets/): 75 tileset packs for Godot 4.
+- [Tiled tilesets](https://csassetfactory.com/tiled-tilesets/): 75 tileset packs for Tiled.
 - [RPG Maker MZ tilesets](https://csassetfactory.com/rpg-maker-mz-tilesets/): 63 tileset packs for RPG Maker MZ.
 - [Unity tilesets](https://csassetfactory.com/unity-tilesets/): 36 tileset packs for Unity.
 - [GameMaker tilesets](https://csassetfactory.com/gamemaker-tilesets/): 19 tileset packs for GameMaker.
@@ -114,7 +114,7 @@ Each product page gives the product title, its line, the engines it is made for,
 - [PS1 style game assets](https://csassetfactory.com/ps1-style-game-assets/): 91 products in 6 kinds (80 3D models, 6 music, 2 sound effects, 1 games, 1 UI kits, 1 Godot addons).
 - [16x16 pixel art](https://csassetfactory.com/16x16-pixel-art/): 113 products in 2 kinds (112 tilesets, 1 UI kits).
 - [Platformer game assets](https://csassetfactory.com/platformer-game-assets/): 17 products in 7 kinds (7 tilesets, 3 sound effects, 2 sprites, 2 browser games, 1 music, 1 RPG Maker plugins, 1 games).
-- [Top down game assets](https://csassetfactory.com/top-down-game-assets/): 139 products in 6 kinds (65 tilesets, 56 sprites, 6 games, 5 RPG Maker plugins, 5 browser games, 2 Godot addons).
+- [Top down game assets](https://csassetfactory.com/top-down-game-assets/): 138 products in 6 kinds (64 tilesets, 56 sprites, 6 games, 5 RPG Maker plugins, 5 browser games, 2 Godot addons).
 - [Visual novel assets](https://csassetfactory.com/visual-novel-assets/): 35 products in 5 kinds (24 UI kits, 5 sound effects, 3 music, 2 sprites, 1 voice packs).
 - [Cozy game assets](https://csassetfactory.com/cozy-game-assets/): 44 products in 9 kinds (14 browser games, 12 sound effects, 5 music, 5 games, 2 sprites, 2 RPG Maker plugins, 2 voice packs, 1 UI kits, 1 3D models).
 - [Farming game assets](https://csassetfactory.com/farming-game-assets/): 34 products in 10 kinds (9 browser games, 7 sprites, 5 tilesets, 3 music, 3 games, 2 sound effects, 2 RPG Maker plugins, 1 GameMaker assets, 1 Unity tools, 1 UI kits).

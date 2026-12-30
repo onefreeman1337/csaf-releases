@@ -2,7 +2,7 @@
 
 > Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1269 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-30T18:15:50.379Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-30T18:20:22.741Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -472,14 +472,6 @@ Verdant Harvestables is a 16x16 props pack for RPG Maker MZ, Tiled and Godot 4: 
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Verdant HD 01: Highland Tileset, 8 Autotile Sets [32x32]
-
-Store: https://csaf.itch.io/verdant-hd-01-highland · Our page: https://csassetfactory.com/tilesets/verdant-hd-01-highland/ · Paid · Engines: Tiled, Godot
-
-Want the whole set? Verdant HD 01 is 497 32x32 highland tiles for Godot 4, Tiled and any engine that takes your own tile size: meadow, scarp, crag, moor and tarn at two heights.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Verdant HD 02 — Farmstead Tileset for RPGs: Pasture, Plough, Corn & Hedgerow [32x32]
 
 Store: https://csaf.itch.io/verdant-hd-02-farmstead · Our page: https://csassetfactory.com/tilesets/verdant-hd-02-farmstead/ · Paid · Engines: Tiled, Godot
@@ -837,6 +829,14 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "Verdant Library: All 127 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-49-hallowfield/ · Paid (the Library's store page)
 
 313 tiles at 16x16, in one palette of 67 colours, locked.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
+### Verdant HD 01 — Highland Tileset for RPGs: Meadow, Scarp, Crag & Tarn [32x32]
+
+Part of the Library "Verdant Library: All 127 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-hd-01-highland/ · Paid (the Library's store page)
+
+497 tiles at 32x32. 8 complete 47-mask autotile sets, 26 objects, animated water and a burning fire pit — and the feature this series has never shipped before: **terrain that reads as being at two different heights.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
