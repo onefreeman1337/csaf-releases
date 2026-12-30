@@ -1,12 +1,12 @@
-# Cenote: Jungle Temple UI Kit, Three Mesoamerican Themes — Documentation
+# Cenote: Jungle Temple UI Kit, Three Mesoamerican Themes: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
 **Product:** Cenote: Jungle Temple UI Kit, Three Mesoamerican Themes  
 **Engine:** Godot 4, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py  
 **Store page:** https://csaf.itch.io/cenote-jungle-temple-ui-kit  
-**Docs published:** 2026-12-05
+**Docs published:** 2026-12-30
 
 
 ---
@@ -42,8 +42,10 @@ and its own LICENSE.txt (the same licence as the one here).
   rest restyles itself. Anything you fetched from a theme yourself (an icon from `theme.get_icon(...)`, the maize gauge's
   textures) you fetch again; the demo shows how (its `_apply()` function).
 - **Unity:** the sprite names are the same in all three themes (`panel_window__normal.png` in each), so a sprite set or
-  `.uss` swap points the same widget at another theme. (Files for Unity; not run in Unity at this stage.)
-- **GameMaker, Unreal, RPG Maker MZ, Ren'Py:** the same file names in every theme folder; swap the folder. (Files for these engines.)
+  `.uss` swap points the same widget at another theme. (Files for Unity; see each theme's Readme for what was run.)
+- **Ren'Py 8.6:** every theme's `renpy/` set uses the same file names: copy another theme's `game/gui/` images over yours and paste
+  its two value files the same way. Each theme was installed into a new Ren'Py 8.6.2 project and run (see each theme's Readme).
+- **GameMaker, Unreal, RPG Maker MZ:** the same file names in every theme folder; swap the folder. (Files for these engines.)
 
 ## From the same studio, for the same world
 
@@ -59,4 +61,4 @@ See LICENSE.txt. The art is AI-generated (code written by an AI drew every pixel
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
