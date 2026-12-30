@@ -1,0 +1,55 @@
+{
+  "title": "Hanyang: Joseon Korea Sound Effects",
+  "route": "join",
+  "familyPage": "golmok",
+  "familyPart": 3,
+  "slug": "golmok-modern-korean-city-sound-effects",
+  "channel": "hanyang",
+  "demoChannel": "hanyang-demo",
+  "uploadName": "Hanyang (pack 3): 149 sounds, WAV and OGG",
+  "demoName": "Hanyang free demo: 13 sounds",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/hanyang-joseon-korea-sound-effects/README.md",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "pagePriceUSD": 12.99,
+  "shortText": "Three Korean SFX packs, 474 sounds: a modern city, horror, and the Joseon palace, market and war.",
+  "tags": [
+    "sound-effects",
+    "commercial-use",
+    "royalty-free",
+    "korean",
+    "city",
+    "urban",
+    "rain",
+    "ambience",
+    "slice-of-life",
+    "game-assets"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "words": 300,
+  "firstParagraph": "<p>This page holds three Korean packs, 474 royalty free sound effects for Godot, Unity or any engine: Golmok (162 sounds, a modern city at night), Gwishin (163 sounds and 16 anomaly twins, Korean horror) and Hanyang (149 sounds, the palace, market and war of Joseon Korea). Buying the page gets all three downloads. Commercial use, no credit required.</p>",
+  "html": "<h2>Pack 3: Hanyang</h2>\n<p><a href=\"{{IMG:shot_2_five_moments_in_order.png}}\"><img src=\"{{IMG:shot_2_five_moments_in_order.png}}\" alt=\"Five scenes of four files each: a petition at the palace gate, market day, the curfew, the rocket arrow cart and the turtle ship, every waveform drawn from the shipped files\"></a></p>\n<p>149 sound effects for Joseon Korea. The palace court, 48 sounds: the petition drum at the gate struck softly, firmly and hard (each harder stroke brighter), robes in a bow, a brush on hanji (mulberry paper), the royal seal, the water clock, the horn bow, and an arrow striking the wooden target near, at the middle mark and far (each farther strike darker).</p>\n<p>The market town, 46 sounds: an ox cart from set rolling to halted, a rice sack dropped small, half and full (each fuller sack darker), a steelyard balance, brass coins poured a few, a handful and the whole string (each pour longer), the curfew bell and the night watch's clappers.</p>\n<p>The Joseon war, 49 sounds: the hwando (the Joseon sword) drawn and sheathed, lamellar armour, a spear, the bronze cannon, the hwacha (a rocket arrow cart) from fuse to volley, volleys of ten arrows, half the rack and the full rack (each volley longer), and the turtle ship from oars out to broadside and ram. Five lifecycles start, loop and stop. Three battle loops stack as the fight nears, each sum measured to wrap cleanly.</p>\n<p>11 files loop and 110 are takes to play at random. No human voice, no music.</p>\n<p>Its own download on this page, with a free demo of 13 sounds: 149 mono WAV files with OGG copies, loop points in both. Synthesised in code that AI tools wrote, with no samples, recordings, generative audio or speech; this text, the cover and the charts are AI generated. File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/hanyang-joseon-korea-sound-effects/README.md\">documentation on GitHub</a>. We compared 51 pairs of files that do the same job with the other two packs here and with <a href=\"https://csaf.itch.io/jianghu-wuxia-xianxia-sound-effects\">Jianghu</a> and <a href=\"https://csaf.itch.io/sengoku-shinobi-samurai-sound-effects\">Sengoku</a>: each differs by at least 9% in brightness or 18% in length.</p>",
+  "imagePlaceholders": [
+    "shot_2_five_moments_in_order.png"
+  ],
+  "builtFrom": {
+    "sounds": 149,
+    "pack1Sounds": 162,
+    "pack2Sounds": 163,
+    "pack2Twins": 16,
+    "loops": 11,
+    "demo": 13,
+    "checks": 1512,
+    "roles": 51,
+    "ladders": 5,
+    "systems": 5
+  }
+}
