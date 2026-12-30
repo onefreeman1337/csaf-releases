@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1271 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1272 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-30T20:05:43.329Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-30T23:10:54.645Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -2600,7 +2600,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/kickoff-ball-sports-sound-effects · Our page: https://csassetfactory.com/sound-effects/kickoff-ball-sports-sound-effects/ · Paid
 
-Want the whole set? Kickoff is 103 ball sports sound effects in WAV and OGG for Unity, Godot or any engine: four ladders your game can raise, plus a free demo.
+Kickoff is 103 ball sports sound effects in WAV and OGG for Unity, Godot or any engine: four ladders your game can raise, plus a free demo. Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2664,7 +2664,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/lucky-draw-scratch-card-and-lottery-sound-effects · Our page: https://csassetfactory.com/sound-effects/lucky-draw-scratch-card-and-lottery-sound-effects/ · Paid
 
-Want the whole set? Lucky Draw is 150 scratch card, prize wheel, lottery and bingo sound effects for Unity, Unreal, Godot, GameMaker and any game engine.
+Want the whole set? The Sound Library holds the CSAF sound effects packs on one page, plus every new one. Lucky Draw is 150 scratch card, prize wheel, lottery and bingo sound effects for Unity, Unreal, Godot, GameMaker and any game engine.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -5074,7 +5074,7 @@ Store: https://csaf.itch.io/mz-storied-systems · Our page: https://csassetfacto
 
 Also inside the MZ Plugin Library: every CSAF MZ plugin in one download, and every new one joins it.
 
-AI disclosure: AI Assisted, Code, Graphics
+AI disclosure: AI Assisted, Code, Graphics, Text
 
 ### Stricken: 43 Map State Looks for RPG Maker MZ
 
@@ -7322,7 +7322,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ## Games
 
-Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 66 products.
+Games for desktop and the browser. Where a game is paid, a free browser demo is usually on the same page. 67 products.
 
 ### ANATOMIST II: GRAFT, a Game Boy roguelike, free demo in your browser
 
@@ -7545,6 +7545,14 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 Store: https://csaf.itch.io/rose-engine · Our page: https://csassetfactory.com/games/rose-engine/ · Paid · free browser demo on the page
 
 ROSE ENGINE is a Game Boy arcade survival game with endless play: you stay alive inside a rose curve while the lathe cuts it around you. Six dials are free in your browser.
+
+AI disclosure: AI Assisted, Code, Graphics, Text
+
+### SELFWAKE
+
+Store: https://csaf.itch.io/selfwake · Our page: https://csassetfactory.com/games/selfwake/ · Free
+
+From the same studio: the Games Library holds every CSAF paid game on one page, plus every new one. SELFWAKE is a free browser game made inside the 48-hour window of Slapjam #4 (theme "10 Seconds", 29 to 31 December 2026).
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -8242,7 +8250,7 @@ AI disclosure: AI Assisted, Code, Graphics, Text
 
 Store: https://csaf.itch.io/sidings · Our page: https://csassetfactory.com/free-browser-games/sidings/ · Free
 
-From the same studio: THE KEPT YEAR, a pixel art JRPG in development. Follow it now and the free demo reaches you first.
+SIDINGS is a free browser signalling sim of one winter railway: 5 places, 4 block sections, 7 tiers of signalling to buy, and one train allowed per section.
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
@@ -10022,11 +10030,11 @@ Every new pack is added here on its launch day, free for everyone who owns the L
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Characters Sampler: 48 Free 3D Low Poly Characters
+### PSX Characters Sampler: 49 Free 3D Low Poly Characters
 
 Store: https://csaf.itch.io/psx-characters-sampler · Our page: https://csassetfactory.com/3d-models/psx-characters-sampler/ · Free · pay what you want · Engines: Blender
 
-48 free low poly characters in the PS1 style, rigged and animated, one from every pack in the PSX Character Library. Want them all? Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
+49 free low poly characters in the PS1 style, rigged and animated, one from every pack in the PSX Character Library. Want them all? Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
 
 AI disclosure: AI Assisted, Code, Graphics
 
