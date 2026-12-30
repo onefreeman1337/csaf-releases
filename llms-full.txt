@@ -2,7 +2,7 @@
 
 > Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1269 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-30T17:30:00.508Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-30T18:15:50.379Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -608,6 +608,14 @@ Want the whole set? Verdant Side East is a 16x16 side-view platformer tileset fo
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Verdant Side Underground: Mine, Cave & River Tileset [16x16]
+
+Store: https://csaf.itch.io/verdant-side-underground · Our page: https://csassetfactory.com/tilesets/verdant-side-underground/ · Paid · Engines: Tiled, Godot
+
+Verdant Side Underground is a 16x16 side-view platformer tileset for Godot 4 and Tiled: 804 tiles of timbered mine, crystal caverns and underground river.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Verdant Side: Greenwood, Keep, Undercroft Platformer Tiles
 
 Store: https://csaf.itch.io/verdant-side · Our page: https://csassetfactory.com/tilesets/verdant-side/ · Paid · Engines: Tiled, Godot
@@ -1011,14 +1019,6 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 ### Verdant Side Depths: Infernal Halls, Desert Tomb & Crypt, a Side-View Platformer Tileset [16x16]
 
 Part of the Library "Verdant Library: All 127 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-side-depths/ · Paid (the Library's store page)
-
-A side-view platformer tileset for Godot 4 (a ready TileSet with collision, one-way platforms and a terrain brush, plus three sample scenes) and Tiled (tilesets with collision shapes and terrain sets, plus three sample maps).
-
-AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
-
-### Verdant Side Underground: Mine, Cave & River Tileset [16x16]
-
-Part of the Library "Verdant Library: All 127 Pixel Art Tileset Packs (16x16 Top Down RPG and More) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/verdant-library · Library page here: https://csassetfactory.com/tilesets/verdant-library/ · Our page: https://csassetfactory.com/tilesets/verdant-side-underground-mine-crystal-river/ · Paid (the Library's store page)
 
 A side-view platformer tileset for Godot 4 (a ready TileSet with collision, one-way platforms and a terrain brush, plus three sample scenes) and Tiled (tilesets with collision shapes and terrain sets, plus three sample maps).
 
@@ -8794,7 +8794,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/skjold-norse-viking-ui-kit · Our page: https://csassetfactory.com/ui-kits/skjold-norse-viking-ui-kit/ · Paid · Engines: Ren'Py, Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-Want the whole set? Skjold is a Norse UI kit for Godot 4 and five more engines: 89 widgets in 165 states, in three Viking themes, pixel and HD.
+Want the whole set? Skjold is a Norse UI kit for Godot 4 and five more engines: 89 widgets in 165 states, in three Viking themes, pixel and HD. It works in Ren'Py 8.6: each theme's gui set was run in a new Ren'Py 8.6.2 project.
 
 AI disclosure: AI Assisted, Code, Graphics
 
