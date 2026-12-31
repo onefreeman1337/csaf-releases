@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1273 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1274 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2026-12-31T00:02:21.376Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2026-12-31T05:34:16.368Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -1468,11 +1468,11 @@ Lantern and Tallow is 2 original pixel fonts for JRPG screens, for Godot and any
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Lay Figure: 4 Base Body Sprites, 40 Animations, 8 Directions
+### Lay Figure: 4 Base Body Sprites, 8 Directions + Side View
 
 Store: https://csaf.itch.io/lay-figure-8-direction-character-bases · Our page: https://csassetfactory.com/sprite-packs/lay-figure-8-direction-character-bases/ · Paid
 
-Want the whole set? Lay Figure is 4 adult base bodies as pixel sprite sheets for Godot 4 or any engine: 40 animations in 8 facings, top down and isometric, 128 and 64 px.
+Lay Figure is 4 adult base body sprites for Godot 4 or any engine: 40 animations in 8 facings top down and isometric, plus a side view, at 128 and 64 px.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2026,7 +2026,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## Sound effect packs
 
-Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 175 products.
+Sound effect packs for games, synthesised procedurally. File formats and counts are stated on each store page. 176 products.
 
 ### Aerostat: 244 Airship and Zeppelin Sound Effects
 
@@ -2120,7 +2120,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/body-shop-car-paint-dent-repair-detailing-sound-effects · Our page: https://csassetfactory.com/sound-effects/body-shop-car-paint-dent-repair-detailing-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-This page holds two packs, 311 royalty free sound effects for Godot, Unity, GameMaker or any engine: Body Shop (173 sounds, car paint, dent repair and detailing) and Body Shop Salvage (138 sounds, a scrapyard with its tow truck, magnet crane and crusher).
+This page holds three packs, 478 royalty free sound effects for Godot, Unity or any engine: Body Shop (173 sounds, car paint and dent repair), Body Shop Salvage (138 sounds, a scrapyard and its tow truck) and Body Shop Showroom (167 sounds, a car dealership and its auction lane).
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2168,7 +2168,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/clamber-parkour-sound-effects · Our page: https://csassetfactory.com/sound-effects/clamber-parkour-sound-effects/ · Paid
 
-Want the whole set? Clamber Parkour is 322 royalty free parkour sound effects for Godot, Unity, GameMaker and any engine, in 3 packs at three body weights.
+Want the whole set? The Sound Library holds the CSAF sound effects packs on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2216,7 +2216,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/cryptlight · Our page: https://csassetfactory.com/sound-effects/cryptlight/ · Paid
 
-Want the whole set? Cryptlight is 457 royalty free PSX style sound effects for dark fantasy games in Godot, Unity, GameMaker and any engine, in three packs.
+Want the whole set? The Sound Library holds the CSAF sound effects packs on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2272,7 +2272,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/duat-ancient-egypt-sound-effects · Our page: https://csassetfactory.com/sound-effects/duat-ancient-egypt-sound-effects/ · Paid
 
-Want the whole set?
+Want the whole set? The Sound Library holds the CSAF sound effects packs on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2352,7 +2352,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/footlights-stage-theatre-and-opera-house-sound-effects · Our page: https://csassetfactory.com/sound-effects/footlights-stage-theatre-and-opera-house-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-Want the whole set? Footlights is 312 royalty free sound effects for games set in a theatre, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required.
+Want the whole set? The Sound Library holds the CSAF sound effects packs on one page, plus every new one. Footlights is 312 royalty free sound effects for games set in a theatre, for Godot, Unity, GameMaker, RPG Maker and any engine.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2384,7 +2384,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/free-monster-sound-effects-sampler · Our page: https://csassetfactory.com/sound-effects/free-monster-sound-effects-sampler/ · Free · pay what you want
 
-Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
+From the same studio: the Sound Library holds the CSAF sound effects packs on one page, plus every new one. Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2400,7 +2400,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/free-rpg-maker-mz-sound-effects-sampler · Our page: https://csassetfactory.com/sound-effects/free-rpg-maker-mz-sound-effects-sampler/ · Free · pay what you want
 
-Free RPG Maker MZ sound effects: 40 royalty free default sound replacements under the stock file names, in WAV and OGG for Godot, Unity and any engine.
+From the same studio: the Sound Library holds the CSAF sound effects packs on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2456,7 +2456,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/haulage-vehicle-motor-machine-sfx · Our page: https://csassetfactory.com/sound-effects/haulage-vehicle-motor-machine-sfx/ · Paid
 
-Want the whole set? Haulage is 150 engine, vehicle and machine sound effects for Unity, Godot, GameMaker, Unreal and the web, and every motor ships a load ladder.
+Want the whole set? The Sound Library holds the CSAF sound effects packs on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2520,7 +2520,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/holeshot-motocross-and-motorbike-racing-sound-effects · Our page: https://csassetfactory.com/sound-effects/holeshot-motocross-and-motorbike-racing-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-Want the whole set? Holeshot is 206 royalty free sound effects for motocross, superbike and trials games, for Godot, Unity, GameMaker, RPG Maker and any engine.
+Want the whole set? The Sound Library holds the CSAF sound effects packs on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2584,7 +2584,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/joss-chinese-folk-horror-sound-effects · Our page: https://csassetfactory.com/sound-effects/joss-chinese-folk-horror-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-Want the whole set? Joss is 233 royalty free sound effects for Chinese folk horror games, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required.
+Want the whole set? The Sound Library holds the CSAF sound effects packs on one page, plus every new one. Joss is 233 royalty free sound effects for Chinese folk horror games, for Godot, Unity, GameMaker, RPG Maker and any engine.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2592,7 +2592,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/keystone-golem-and-living-statue-sound-effects · Our page: https://csassetfactory.com/sound-effects/keystone-golem-and-living-statue-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-Want the whole set? Keystone is 266 royalty free sound effects for golems and living statues, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required.
+Want the whole set? The Sound Library holds the CSAF sound effects packs on one page, plus every new one. Keystone is 266 royalty free sound effects for golems and living statues, for Godot, Unity, GameMaker, RPG Maker and any engine.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2608,7 +2608,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/leeward-00-free-ships-and-sea-sound-effects-sampler · Our page: https://csassetfactory.com/sound-effects/leeward-00-free-ships-and-sea-sound-effects-sampler/ · Free · pay what you want
 
-Leeward 00 is 40 free ship, naval battle and steamship sound effects in WAV and OGG for Godot, Unity, GameMaker and any engine.
+From the same studio: the Sound Library holds the CSAF sound effects packs on one page, plus every new one. Leeward 00 is 40 free ship, naval battle and steamship sound effects in WAV and OGG for Godot, Unity, GameMaker and any engine.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2664,7 +2664,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/lucky-draw-scratch-card-and-lottery-sound-effects · Our page: https://csassetfactory.com/sound-effects/lucky-draw-scratch-card-and-lottery-sound-effects/ · Paid
 
-Want the whole set? The Sound Library holds the CSAF sound effects packs on one page, plus every new one. Lucky Draw is 150 scratch card, prize wheel, lottery and bingo sound effects for Unity, Unreal, Godot, GameMaker and any game engine.
+Lucky Draw is 150 scratch card, prize wheel, lottery and bingo sound effects for Unity, Unreal, Godot, GameMaker and any game engine. Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2704,7 +2704,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/matchday-volleyball-baseball-ice-hockey-sound-effects · Our page: https://csassetfactory.com/sound-effects/matchday-volleyball-baseball-ice-hockey-sound-effects/ · Paid
 
-Want the whole set? Matchday is 367 royalty free sound effects for volleyball, baseball and ice hockey games in Godot, Unity, GameMaker and any engine, in 3 packs.
+Want the whole set? The Sound Library holds the CSAF sound effects packs on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2864,7 +2864,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/roma-ancient-rome-sound-effects · Our page: https://csassetfactory.com/sound-effects/roma-ancient-rome-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-Want the whole set? Roma is 281 royalty free sound effects for games set in ancient Rome, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required.
+Want the whole set? The Sound Library holds the CSAF sound effects packs on one page, plus every new one. Roma is 281 royalty free sound effects for games set in ancient Rome, for Godot, Unity, GameMaker, RPG Maker and any engine.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2888,7 +2888,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/sengoku-shinobi-samurai-sound-effects · Our page: https://csassetfactory.com/sound-effects/sengoku-shinobi-samurai-sound-effects/ · Paid
 
-Want the whole set? Feudal Japan, from one palette 106 sound effects for a game set in feudal Japan: the menus, the katana, the shinobi's kit, the castle, the shrine and the war camp, all struck, slid and rung from the same few materials.
+Want the whole set? The Sound Library holds the CSAF sound effects packs on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2912,7 +2912,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/sfx-maker · Our page: https://csassetfactory.com/sound-effects/sfx-maker/ · Free
 
-SFX Maker is a free sound effect generator that runs in your browser: 6 families, 24 types, and every sound you make downloads as a WAV for any game engine.
+From the same studio: the Sound Library holds the CSAF sound effects packs on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3040,7 +3040,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/tally-clicker-feedback · Our page: https://csassetfactory.com/sound-effects/tally-clicker-feedback/ · Free · pay what you want
 
-Want the whole set? Tally is 137 clicker and idle sound effects for Unity, Godot, GameMaker, RPG Maker and web games: 13 ladders that climb with your multiplier.
+Want the whole set? The Sound Library holds the CSAF sound effects packs on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3112,7 +3112,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/turnout-firefighting-sound-effects · Our page: https://csassetfactory.com/sound-effects/turnout-firefighting-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-Want the whole set? Turnout is 289 royalty free sound effects for firefighting games, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required.
+Want the whole set? The Sound Library holds the CSAF sound effects packs on one page, plus every new one. Turnout is 289 royalty free sound effects for firefighting games, for Godot, Unity, GameMaker, RPG Maker and any engine.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3120,7 +3120,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/wade-liquid-and-submerged-movement · Our page: https://csassetfactory.com/sound-effects/wade-liquid-and-submerged-movement/ · Paid
 
-Want the whole set? Wade is 135 water sound effects for Unity, Godot, RPG Maker and GameMaker, with every movement sound authored at 5 depths. Royalty free for commercial games, with a free demo.
+Want the whole set? The Sound Library holds the CSAF sound effects packs on one page, plus every new one. Wade is 135 water sound effects for Unity, Godot, RPG Maker and GameMaker, with every movement sound authored at 5 depths.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3257,6 +3257,14 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "Body Shop: Car Paint, Dent Repair, Detailing Sound Effects", not sold on a store page of its own · Library store page: https://csaf.itch.io/body-shop-car-paint-dent-repair-detailing-sound-effects · Library page here: https://csassetfactory.com/sound-effects/body-shop-car-paint-dent-repair-detailing-sound-effects/ · Our page: https://csassetfactory.com/sound-effects/sfx-body-shop-salvage-scrapyard-car-crusher-tow-truck-and-parts-pulling-sound-effects/ · Paid (the Library's store page)
 
 138 sound effects for a scrapyard and the tow truck that brings the wrecks in, in one palette: the tow truck (its cab door, the amber beacon, the winch cable, the hook and the chain on the axle, the winch started, hauling and stopped, the wreck dragged onto the flatbed, the flatbed tilted and...
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
+### Body Shop Showroom: Car Dealership Sound Effects
+
+Part of the Library "Body Shop: Car Paint, Dent Repair, Detailing Sound Effects", not sold on a store page of its own · Library store page: https://csaf.itch.io/body-shop-car-paint-dent-repair-detailing-sound-effects · Library page here: https://csassetfactory.com/sound-effects/body-shop-car-paint-dent-repair-detailing-sound-effects/ · Our page: https://csassetfactory.com/sound-effects/sfx-body-shop-showroom-car-dealership-test-drive-and-car-auction-sound-effects/ · Paid (the Library's store page)
+
+167 sound effects for a car showroom, its test drives, its sales desk and the auction lane it sends cars through, in one palette: the showroom (the glass entrance door, the automatic doors, the spotlights, the turntable started, turning and stopped, and jogged one, two and four notches, the...
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
