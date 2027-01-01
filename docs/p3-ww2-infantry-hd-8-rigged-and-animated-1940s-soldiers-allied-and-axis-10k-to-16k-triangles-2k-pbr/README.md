@@ -33,7 +33,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 | German Rifleman | `de_rifleman` | flared skirt helmet | 15522 | 7760 |
 | German Machine Gunner | `de_mg` | flared skirt helmet | 15334 | 7666 |
 
-Each uniform is a generic period design painted for this pack. Kit tells the roles apart (a map case, a binoculars case, a holster, a drum magazine pouch), never rank badges or national markings.
+Each uniform is a generic period design painted for this pack. Kit tells the roles apart (a map case, a binoculars case, a holster, a drum magazine pouch), never rank badges or national markings. No weapons are included: the hands are empty fists, and the pistol clips aim an empty hand; the matching guns are sold separately as WW2 Small Arms HD (https://csaf.itch.io/ww2-small-arms-hd).
 
 ## The skeleton and the clips
 
