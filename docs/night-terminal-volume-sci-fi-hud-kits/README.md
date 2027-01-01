@@ -1,12 +1,12 @@
-# Night Terminal Volume: 3 Sci-Fi HUD UI Kits for 6 Engines — Documentation
+# Night Terminal Volume: 3 Sci-Fi HUD Kits - Night Terminal, Starship Bridge and Mech Cockpit (Pixel + HD, Godot, Unity, Unreal, GameMaker, MZ, Ren'Py): Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Night Terminal Volume: 3 Sci-Fi HUD UI Kits for 6 Engines  
+**Product:** Night Terminal Volume: 3 Sci-Fi HUD Kits - Night Terminal, Starship Bridge and Mech Cockpit (Pixel + HD, Godot, Unity, Unreal, GameMaker, MZ, Ren'Py)  
 **Engine:** Godot 4, Unity, Unreal, GameMaker, RPG Maker MZ and Ren'Py  
 **Store page:** https://csaf.itch.io/night-terminal-volume-sci-fi-hud-kits  
-**Docs published:** 2026-12-04
+**Docs published:** 2027-01-01
 
 
 ---
@@ -60,17 +60,18 @@ Each kit folder is complete on its own: copy one kit into your game, or two, or 
 - **Unreal Engine 5**: Draw As Box margins in `unreal/brush_margins.csv`: `NightTerminal/unreal/brush_margins.csv`, `StarshipBridge/unreal/brush_margins.csv`, `MechCockpit/unreal/brush_margins.csv`.
 - **GameMaker**: nine-slice values in `gamemaker/nineslice.json`: `NightTerminal/gamemaker/nineslice.json`, `StarshipBridge/gamemaker/nineslice.json`, `MechCockpit/gamemaker/nineslice.json`.
 - **RPG Maker MZ**: copy `rpgmaker_mz/img/system/Window.png` over your project's `img/system/Window.png` (no plugin): `NightTerminal/rpgmaker_mz/img/system/Window.png`, `StarshipBridge/rpgmaker_mz/img/system/Window.png`, `MechCockpit/rpgmaker_mz/img/system/Window.png`.
-- **Ren'Py**: copy `renpy/game/gui/` over your `game/gui/` and paste the lines of `renpy/gui_values.rpy.txt` over the same lines of `gui.rpy`: `NightTerminal/renpy/`, `StarshipBridge/renpy/`, `MechCockpit/renpy/`.
+- **Ren'Py** (made for a new Ren'Py 8.6 project): copy `renpy/game/gui/` (desktop and `phone/`) over your `game/gui/`, paste the lines of `renpy/gui_values.rpy.txt` over the same lines of `gui.rpy` and add the lines of `renpy/gui_add.rpy.txt` once at its end (`KEPT.txt` names the images left as the engine's own): `NightTerminal/renpy/`, `StarshipBridge/renpy/`, `MechCockpit/renpy/`. Each kit's set was installed into a new Ren'Py 8.6.2 project and run (see "What was run").
 
 ## What was run, and in which engine
 
 The files for every engine are generated from each kit's atlas and checked against it. They were RUN in these engines:
 
 - **Godot 4.7.2**: each kit's own demo project in its godot/ folder was imported into a fresh folder and run windowed, every themed control resolved to that kit's textures, 0 errors, the screenshot looked at (Night Terminal 2026-10-17; Starship Bridge and Mech Cockpit 2026-12-01). Night Terminal's pixel theme was also assigned in a blank Godot project to a Button, a ProgressBar (HpBar) and a PanelContainer (DialogueBox).
-- **RPG Maker MZ**: all three kits: a blank MZ project loaded each kit's img/system/Window.png pixel for pixel, its 32 text colours, and a message window with a name box paused on it; the drawn frame corners equal the shipped frame (7 of 7 checks per kit; a run without the skin installed goes red on the windowskin, colour and corner checks; Night Terminal 2026-10-17, all three again 2026-12-01 on these same files).
+- **RPG Maker MZ**: all three kits: a blank MZ project loaded each kit's img/system/Window.png pixel for pixel, its 32 text colours, and a message window with a name box paused on it; the drawn frame corners equal the shipped frame (7 of 7 checks per kit; a run without the skin installed goes red on the windowskin, colour and corner checks; Night Terminal 2026-10-17, all three again 2026-12-01, and all three again on the 1.1.0 files 2027-01-01).
 - **Unity 6000.5.7f1**: Night Terminal only (2026-10-17): a blank Unity 6 project imported its pixel and HD sprites with their .meta files and both .uss stylesheets, read back the 9-slice border, filter, pixels per unit and size of every sprite and rendered sliced uGUI Images (21 of 21 checks). Starship Bridge and Mech Cockpit ship the same kind of files for Unity, not run in Unity by us.
+- **Ren'Py 8.6.2**: for each of the 3 kits (Night Terminal, Starship Bridge, Mech Cockpit), one at a time, a new 1920x1080 project was made with the SDK's own generate_gui (80 gui images, desktop and phone); that theme's renpy/game/gui/ was copied in, gui_values.rpy.txt pasted over gui.rpy and gui_add.rpy.txt added at its end, exactly as the notes say: 101 images in place byte for byte, 76 of the 80 template images replaced, 38 value lines applied and 2 to 4 lines added, lint and compile clean; then the game was run windowed in desktop and phone layout and photographed on ten screens each (main menu, preferences, narration, a named line, a choice, save, load, history, a confirm, the NVL page): 0 of the 60 screenshots show the template's teal, the NVL lines and names read at 15.3:1 or better on the NVL page, the quick menu labels over that page pass the same measure (idle and hover 4.5:1, selected and insensitive 3:1), and every one was looked at (13 of 13 checks per theme). Run 2027-01-01.
 
-Unity, Unreal, GameMaker and Ren'Py: the files are provided for these engines and checked for consistency with each kit's `atlas.json`
+Unity, Unreal and GameMaker: the files are provided for these engines and checked for consistency with each kit's `atlas.json`
 (same regions, same 9-slice margins); where a line above does not name an engine for a kit, that engine was not run by us for that
 kit, so treat the kit's notes as the documented way to import them.
 
@@ -79,4 +80,4 @@ kit, so treat the kit's notes as the documented way to import them.
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
