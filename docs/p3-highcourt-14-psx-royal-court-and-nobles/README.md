@@ -1,30 +1,30 @@
-# Highcourt - 14 PSX Royal Court and Nobles — Documentation
+# Highcourt - 22 PSX Royal Court and Nobles: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Highcourt - 14 PSX Royal Court and Nobles  
+**Product:** Highcourt - 22 PSX Royal Court and Nobles  
 **Engine:** Any 3D engine (GLB, FBX and OBJ)  
-**Store page:** https://csaf.itch.io/ironvale-psx-fantasy-adventurers  
-**Docs published:** 2026-11-21
+**Store page:** https://csaf.itch.io/highcourt-psx-royal-court  
+**Docs published:** 2027-01-01
 
 
 ---
 
-# Highcourt - 14 PSX Royal Court and Nobles
+# Highcourt - 22 PSX Royal Court and Nobles
 
 Core Systems Asset Factory - low-poly PlayStation-era 3D character pack.
 
-**14 characters x 3 palette skins = 42 entities · 45 animation clips + a reference T-pose on every character · one 256 x 256 px texture per skin · 1495-1499 triangles per character.**
+**22 characters x 3 palette skins = 66 entities · 45 animation clips + a reference T-pose on every character · one 256 x 256 px texture per skin · 1492-1546 triangles per character.**
 
-Theme: a medieval royal court: the king, the queen, the prince and the princess, the chancellor, a royal guard, the jester, the court mage, the steward, a lady in waiting, a foreign ambassador, the bishop, the spymaster and the herald, for PlayStation era medieval and fantasy RPGs, castle levels and intrigue games.
+Theme: a medieval royal court: the king, the queen, the prince and the princess, the queen mother, a duke and a duchess, the king's ward, the chancellor, the royal champion, a royal guard, the jester, the court mage, the steward, the master of the hunt, the royal physician, the royal treasurer, a lady in waiting, a foreign ambassador, the bishop, the spymaster and the herald, for PlayStation era medieval and fantasy RPGs, castle levels and intrigue games.
 
 ## Characters
 
 | name | folder | triangles | skins | clips |
 | --- | --- | --- | --- | --- |
-| King | `hc_king` | 1498 | 3 | 46 |
-| Queen | `hc_queen` | 1497 | 3 | 46 |
+| King | `hc_king` | 1546 | 3 | 46 |
+| Queen | `hc_queen` | 1545 | 3 | 46 |
 | Prince | `hc_prince` | 1498 | 3 | 46 |
 | Princess | `hc_princess` | 1496 | 3 | 46 |
 | Chancellor | `hc_chancellor` | 1495 | 3 | 46 |
@@ -37,6 +37,14 @@ Theme: a medieval royal court: the king, the queen, the prince and the princess,
 | Bishop | `hc_bishop` | 1496 | 3 | 46 |
 | Spymaster | `hc_spymaster` | 1497 | 3 | 46 |
 | Herald | `hc_herald` | 1497 | 3 | 46 |
+| Queen mother | `hc_queen_mother` | 1497 | 3 | 46 |
+| Duke | `hc_duke` | 1496 | 3 | 46 |
+| Duchess | `hc_duchess` | 1495 | 3 | 46 |
+| King's ward | `hc_kings_ward` | 1528 | 3 | 46 |
+| Royal champion | `hc_royal_champion` | 1497 | 3 | 46 |
+| Master of the hunt | `hc_master_of_the_hunt` | 1497 | 3 | 46 |
+| Royal physician | `hc_royal_physician` | 1492 | 3 | 46 |
+| Royal treasurer | `hc_royal_treasurer` | 1498 | 3 | 46 |
 
 ## What is in each character's folder (`models/<id>/`)
 
@@ -62,15 +70,24 @@ The rig is the open (CC0) Quaternius Universal humanoid skeleton (53 bones, Rigi
 
 ## Scale and style
 
-Characters stand 1.76-1.88 m tall (King 1.88 m, Queen 1.83 m, Prince 1.85 m, Princess 1.77 m, Chancellor 1.79 m, Royal guard 1.87 m, Jester 1.76 m, Court mage 1.81 m, Steward 1.83 m, Lady in waiting 1.79 m, Ambassador 1.87 m, Bishop 1.83 m, Spymaster 1.77 m, Herald 1.83 m); the scale sits on the armature object, so the clips scale with it, Z-up in Blender / Y-up in glTF. The look is the mid-1990s console era: low triangle counts, hand-painted 256 px textures, no normal maps. Use nearest filtering and the PSX shader for the full effect (vertex snapping, affine texture warp, dithering, fog - every parameter is a slider).
+Characters stand 1.76-1.88 m tall (King 1.88 m, Queen 1.83 m, Prince 1.85 m, Princess 1.77 m, Chancellor 1.79 m, Royal guard 1.87 m, Jester 1.76 m, Court mage 1.81 m, Steward 1.83 m, Lady in waiting 1.79 m, Ambassador 1.87 m, Bishop 1.83 m, Spymaster 1.77 m, Herald 1.83 m, Queen mother 1.77 m, Duke 1.85 m, Duchess 1.81 m, King's ward 1.77 m, Royal champion 1.88 m, Master of the hunt 1.87 m, Royal physician 1.79 m, Royal treasurer 1.81 m); the scale sits on the armature object, so the clips scale with it, Z-up in Blender / Y-up in glTF. The look is the mid-1990s console era: low triangle counts, AI-painted 256 px textures, no normal maps. Use nearest filtering and the PSX shader for the full effect (vertex snapping, affine texture warp, dithering, fog - every parameter is a slider).
 
 ## Licence
 
 See LICENSE.txt: use in any number of commercial and non-commercial projects, no attribution required; no resale or redistribution of the files as assets. Every character here is AI-generated (see HOW THIS WAS MADE in LICENSE.txt).
+
+## Changes
+
+- v1.2.0 (2027-01-01): eight new characters join the court, 22 in all: the Queen mother, the Duke, the Duchess, the King's ward, the Royal champion, the Master of the hunt, the Royal physician and the Royal treasurer, each with three skins and every clip. The first fourteen characters are unchanged.
+- v1.1.2 (2026-12-15): the crowns of the King and the Queen now have an inside wall. Before, the band had only an outer side, so in Godot the far half of it was missing and the points at the back stood on nothing. Each model gained 48 triangles; the body, the textures, the skeleton and the clips are unchanged, and so is every other character.
+- v1.1.1 (2026-12-11): the PSX shader (`shaders/godot_psx.gdshader`) now reduces colour in display space in every Godot renderer. The earlier version did it in linear light under Forward+ and Mobile, which turned every texel darker than about 19 % grey black and pushed orange towards red; Compatibility looked right before and looks the same now. The models, textures and clips are unchanged.
+
+More packs, guides and free tools: https://csassetfactory.com/
+Credit is appreciated, never required: "Assets: Core Systems Asset Factory, csassetfactory.com"
 
 
 ---
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
