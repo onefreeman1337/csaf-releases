@@ -1,10 +1,10 @@
-# WW2 Infantry HD - 8 Rigged and Animated 1940s Soldiers, Allied and Axis, 10k to 16k Triangles, 2K PBR: Documentation
+# WW2 Infantry HD: 8 Rigged and Animated 2K PBR Soldiers: Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** WW2 Infantry HD - 8 Rigged and Animated 1940s Soldiers, Allied and Axis, 10k to 16k Triangles, 2K PBR  
-**Engine:** Any 3D engine (GLB, FBX and OBJ)  
+**Product:** WW2 Infantry HD: 8 Rigged and Animated 2K PBR Soldiers  
+**Engine:** Godot 4, Unity, Unreal and any glTF 2.0 or FBX engine (glTF + FBX per soldier)  
 **Docs published:** 2027-01-01
 
 
