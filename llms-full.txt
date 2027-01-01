@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1283 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1284 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2027-01-01T21:33:18.700Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2027-01-01T23:51:11.840Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -2670,7 +2670,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/leeward-00-free-ships-and-sea-sound-effects-sampler · Our page: https://csassetfactory.com/sound-effects/leeward-00-free-ships-and-sea-sound-effects-sampler/ · Free · pay what you want
 
-From the same studio: the Sound Library holds the CSAF sound effects packs on one page, plus every new one. Leeward 00 is 40 free ship, naval battle and steamship sound effects in WAV and OGG for Godot, Unity, GameMaker and any engine.
+Leeward 00 is 40 free ship, naval battle and steamship sound effects in WAV and OGG for Godot, Unity, GameMaker and any engine. From the same studio: the Sound Library holds the CSAF sound effects packs on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3066,11 +3066,11 @@ Spirit Beasts is 530 royalty free xianxia beast sound effects in 3 packs for God
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Squall: Weather Systems, Layered and Rampable Sound Effects
+### Squall: 194 Weather and Rain Sound Effects
 
 Store: https://csaf.itch.io/squall-weather-systems · Our page: https://csassetfactory.com/sound-effects/squall-weather-systems/ · Paid
 
-Want the whole set? Squall is 104 weather sound effects in WAV and OGG for RPG Maker, Godot, Unity, GameMaker or Unreal: 8 systems of layers you mix. Royalty free, with a free demo.
+Squall is 194 weather and rain sound effects in WAV and OGG for Godot, Unity, GameMaker, Unreal and RPG Maker, royalty free, with a free demo. Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -9884,7 +9884,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## 3D model packs
 
-Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 86 products.
+Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 87 products.
 
 ### After Dark: 14 Animated PSX College Campus Horror Characters
 
@@ -10366,11 +10366,11 @@ Want the whole set? PSX Dark Americana bundles our three PS1-style horror packs,
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### PSX Weapons and Worlds Library: 20 Packs + Every New One
+### PSX Weapons and Worlds Library: 21 Packs + Every New One
 
 Store: https://csaf.itch.io/psx-weapons-and-worlds-library · Our page: https://csassetfactory.com/3d-models/psx-weapons-and-worlds-library/ · Paid · Engines: Blender
 
-Every CSAF PSX weapon, tool, prop, creature and texture pack in one download: 20 packs of low poly models for Godot, Unity and Unreal.
+Every CSAF PSX weapon, tool, prop, creature and texture pack in one download: 21 packs of low poly models for Godot, Unity and Unreal.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -10470,6 +10470,14 @@ Want the whole set? The Crew is 14 low poly PS1-style characters who came to rob
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### The Empty Hook: 40 PSX Slasher Weapons + FPS Arms
+
+Store: https://csaf.itch.io/the-empty-hook-psx-slasher-weapons-fps-arms · Our page: https://csassetfactory.com/3d-models/the-empty-hook-psx-slasher-weapons-fps-arms/ · Paid · Engines: Blender, Godot
+
+The Empty Hook is 40 low poly PS1-style slasher weapons for Godot 4, Unity and Unreal, each in 3 states, with rigged first-person arms.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### The House: 14 Animated PSX Casino Staff Characters
 
 Store: https://csaf.itch.io/the-house-psx-casino-staff · Our page: https://csassetfactory.com/3d-models/the-house-psx-casino-staff/ · Paid · Engines: Blender
@@ -10520,7 +10528,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 ### Bladewright: 44 PSX Medieval Weapons + FPS Hands
 
-Part of the Library "PSX Weapons and Worlds Library: 20 Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-weapons-and-worlds-library · Library page here: https://csassetfactory.com/3d-models/psx-weapons-and-worlds-library/ · Our page: https://csassetfactory.com/3d-models/bladewright-psx-medieval-weapons-fps-hands/ · Paid (the Library's store page)
+Part of the Library "PSX Weapons and Worlds Library: 21 Packs + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/psx-weapons-and-worlds-library · Library page here: https://csassetfactory.com/3d-models/psx-weapons-and-worlds-library/ · Our page: https://csassetfactory.com/3d-models/bladewright-psx-medieval-weapons-fps-hands/ · Paid (the Library's store page)
 
 Low poly PlayStation 1 style weapons with AI painted textures, every one ready to drop into a character's hand, plus a rigged pair of first-person arms that hold them.
 
