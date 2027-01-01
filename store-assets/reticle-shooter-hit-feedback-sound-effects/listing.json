@@ -1,15 +1,15 @@
 {
-  "title": "Reticle: 485 Shooter Hit Feedback Sound Effects",
+  "title": "Reticle: 654 Shooter Hit Feedback Sound Effects",
   "priceUSD": 14.99,
   "priceTier": "premium",
-  "shortText": "485 shooter hit feedback sound effects in four looks: hit markers, kill confirms, pings.",
+  "shortText": "654 shooter hit feedback sound effects in five looks: hit markers, kill confirms, pings.",
   "tags": [
     "sound-effects",
     "fps",
     "shooter",
     "user-interface",
     "retro",
-    "cartoon",
+    "horror",
     "military",
     "boomer-shooter",
     "asset-pack",
@@ -24,21 +24,22 @@
     "sounds": "no",
     "textAndDialog": "no"
   },
-  "words": 433,
-  "html": "<p>Reticle is 485 royalty free shooter hit feedback sound effects in 4 kits for Godot, Unity, Unreal, GameMaker and any engine that plays WAV or OGG.</p>\n<p><img src=\"{{IMG:gif_1_reticle.gif}}\" alt=\"The four kits, Tactical, Retro, Toon and Neon, then each kit's plates drawn from its own files\"></p>\n<p>Also inside the <a href=\"https://csaf.itch.io/sound-library\">CSAF Sound Library</a>: every sound effects pack from the studio in one download, plus every new one.</p>\n<p>Reticle is the feedback layer that plays on top of your weapons: the hit marker, the kill confirm, the warning when health is critical, the ping a teammate sees. Every kit voices the same 111 core files under the same names, so you wire your events once and swap one folder to restyle every shared cue. Each kit is a complete pack in its own folder with its own Readme, cue sheet, licence and proof.</p>\n<p><img src=\"{{IMG:volume_one_name_every_look.png}}\" alt=\"The same file names drawn from each of the four kits\"></p>\n<h3>Tactical: a modern military shooter (117 sounds)</h3>\n<p>Dry struck steel hit markers on a 4 by 2 grid of target and round weight (head, armour, body, scenery), ceramic plate kill confirms, armour breaks and plates, a field radio keyed on and off, gear settling on a vest, and 7 game state sets including critical health, downed and revive, a capture point and the magazine.</p>\n<p><img src=\"{{IMG:tactical_every_sound.png}}\" alt=\"Tactical plate drawn from the kit's own files\"></p>\n<h3>Retro: a nineties arena shooter (118 sounds)</h3>\n<p>The same events reduced to a few bits: crunchy pulse wave hit markers, chunky kill confirms, multi kill and damage ladders, bodies bursting into chunks, a hidden area found and a keycard picked up.</p>\n<p><img src=\"{{IMG:retro_hit_grid_and_ladders.png}}\" alt=\"Retro plate drawn from the kit's own files\"></p>\n<h3>Toon: a cartoon party shooter (118 sounds)</h3>\n<p>Rubbery pops for hits, boings for damage, round bloops for confirms, paint splats, confetti pops and rubber ricochets for paint, water and party shooters.</p>\n<p><img src=\"{{IMG:toon_game_states.png}}\" alt=\"Toon plate drawn from the kit's own files\"></p>\n<h3>Neon: a sci fi hero shooter (132 sounds)</h3>\n<p>Clean energy tones for every shared event, plus a hero layer: an ability ready, used and on cooldown, an ultimate meter that fills in four steps, the ultimate ready and used, an overshield going up and breaking, and a teleport arrival.</p>\n<p><img src=\"{{IMG:neon_game_states.png}}\" alt=\"Neon game states drawn from the kit's own files\"></p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 16 seamless loops with loop points in both formats, import notes for Godot, Unity, Unreal, GameMaker and the web. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; the code and the cover were made with AI tools. There are no gunshots here and nothing is a voice or a tune.</p>\n<h3>Try it free</h3>\n<p>The free demo holds the same eight events from every kit, so you can hear one file name in four looks, plus sounds from each kit's own group.</p>\n<p>Made by Core Systems Asset Factory. More packs, guides and free tools: https://csassetfactory.com/</p>",
+  "words": 446,
+  "html": "<p>Reticle is 654 royalty free shooter hit feedback sound effects in 5 kits for Godot, Unity, Unreal, GameMaker and any engine that plays WAV or OGG.</p>\n<p><img src=\"{{IMG:gif_1_reticle.gif}}\" alt=\"The five kits, Tactical, Retro, Toon, Neon and Outbreak, then each kit's plates drawn from its own files\"></p>\n<p>Also inside the <a href=\"https://csaf.itch.io/sound-library\">CSAF Sound Library</a>: every sound effects pack from the studio in one download, plus every new one.</p>\n<p>Reticle is the feedback layer on top of your weapons: the hit marker, the kill confirm, the critical health warning, the ping a teammate sees. Every kit voices the same 111 core files under the same names, so you wire your events once and swap one folder. Each kit is a complete pack with its own Readme, cue sheet, licence and proof.</p>\n<p><img src=\"{{IMG:volume_one_name_every_look.png}}\" alt=\"The 111 shared core file names drawn from each of the five kits\"></p>\n<h3>Tactical: a modern military shooter (117 sounds)</h3>\n<p>Dry struck steel hit markers on a 4 by 2 grid of target and round weight, ceramic plate kill confirms, armour breaks, a field radio keyed on and off, gear settling on a vest, and 7 game state sets such as critical health, downed and revive.</p>\n<p><img src=\"{{IMG:tactical_every_sound.png}}\" alt=\"Tactical plate drawn from the kit's own files\"></p>\n<h3>Retro: a nineties arena shooter (118 sounds)</h3>\n<p>The same events reduced to a few bits: crunchy pulse wave hit markers, chunky kill confirms, multi kill and damage ladders, bodies bursting into chunks, a hidden area found and a keycard picked up.</p>\n<p><img src=\"{{IMG:retro_hit_grid_and_ladders.png}}\" alt=\"Retro plate drawn from the kit's own files\"></p>\n<h3>Toon: a cartoon party shooter (118 sounds)</h3>\n<p>Rubbery pops for hits, boings for damage, round bloops for confirms, paint splats, confetti pops and rubber ricochets.</p>\n<p><img src=\"{{IMG:toon_game_states.png}}\" alt=\"Toon plate drawn from the kit's own files\"></p>\n<h3>Neon: a sci fi hero shooter (132 sounds)</h3>\n<p>Clean energy tones for every shared event, plus a hero layer: an ability ready, used and on cooldown, an ultimate meter that fills in four steps and fires, an overshield going up and breaking, and a teleport arrival.</p>\n<p><img src=\"{{IMG:neon_game_states.png}}\" alt=\"Neon game states drawn from the kit's own files\"></p>\n<h3>Outbreak: a horror and zombie shooter (169 sounds)</h3>\n<p>Damp knocks for hits and the dull ring of a rusted pipe for confirms, plus a survival layer: a grab, a struggle to break free in four steps and a bite, an infection that spreads in four steps and its cure, a flashlight that flickers, dies and takes a fresh battery, drawers, lockers and bodies searched, field heals and horror pickups.</p>\n<p><img src=\"{{IMG:outbreak_hit_grid_and_ladders.png}}\" alt=\"Outbreak hit grid and survival ladders drawn from the kit's own files\"></p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz WAV and OGG, 20 seamless loops with loop points in both formats, engine import notes. Royalty free for commercial games, no credit required; do not resell the sounds as a pack. Every sound is synthesised in code, with no samples, recordings or generative audio model; the code and the cover were made with AI tools. No gunshots, voices or tunes.</p>\n<h3>Try it free</h3>\n<p>The free demo holds the same eight events from all five kits, plus a few of each kit's own sounds.</p>\n<p>Made by Core Systems Asset Factory. More packs, guides and free tools: https://csassetfactory.com/</p>",
   "imagePlaceholders": [
     "gif_1_reticle.gif",
     "volume_one_name_every_look.png",
     "tactical_every_sound.png",
     "retro_hit_grid_and_ladders.png",
     "toon_game_states.png",
-    "neon_game_states.png"
+    "neon_game_states.png",
+    "outbreak_hit_grid_and_ladders.png"
   ],
   "builtFrom": {
-    "kits": 4,
-    "sounds": 485,
-    "loops": 16,
-    "checks": 4910,
+    "kits": 5,
+    "sounds": 654,
+    "loops": 20,
+    "checks": 6615,
     "per": [
       {
         "dir": "Tactical",
@@ -67,6 +68,13 @@
         "sounds": 132,
         "loops": 4,
         "title": "Reticle Neon: Hit Feedback Sound Effects for a Sci Fi Hero Shooter"
+      },
+      {
+        "dir": "Outbreak",
+        "short": "Outbreak",
+        "sounds": 169,
+        "loops": 4,
+        "title": "Reticle Outbreak: Hit Feedback Sound Effects for a Horror and Zombie Shooter"
       }
     ]
   }
