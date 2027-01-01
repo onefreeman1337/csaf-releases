@@ -1,9 +1,9 @@
-# WW2 Small Arms HD - 25 Game-Ready 1940s Guns, 2K PBR, 130+ Working Parts and an Action Clip Set per Gun: Documentation
+# WW2 Small Arms HD: 25 Animated 2K PBR Guns: Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** WW2 Small Arms HD - 25 Game-Ready 1940s Guns, 2K PBR, 130+ Working Parts and an Action Clip Set per Gun  
+**Product:** WW2 Small Arms HD: 25 Animated 2K PBR Guns  
 **Engine:** Any 3D engine (GLB, FBX and OBJ)  
 **Docs published:** 2027-01-01
 
