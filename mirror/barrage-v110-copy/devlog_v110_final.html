@@ -1,0 +1,17 @@
+<p>Barrage 1.1.0 is up: three new soul rules for RPG Maker MZ dodge battles, free for everyone who owns Barrage. The download on this page is the new version.</p>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTExNDkzOS8zNTY0OTI0My5naWY=/original/mtb12b.gif" alt="The three soul rules in the arena: shooter, gravity and shield"></p>
+<h2>The three rules</h2>
+<ul>
+<li><strong>Gravity:</strong> the soul falls to the floor. Up jumps (hold it to jump higher), Down drops through a ledge. Its attacks send shots along the floor and at ledge height, with two ledges to stand on (three from tier 2).</li>
+<li><strong>Shield:</strong> the soul holds the centre and the arrow keys turn a shield to the side each spear comes from. Spears come at least 9 frames apart and each one is on screen at least 24 frames before it arrives.</li>
+<li><strong>Shooter:</strong> bolts fire upward on their own, one every 6 frames, and break the shots in the way. Caged shots take a bolt and keep coming, so you still dodge those.</li>
+</ul>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTExNDkzOS8zNTY0OTI1MC5wbmc=/original/ChFhFp.png" alt="Three arenas side by side, gravity, shield and shooter, each with its hint and key"></p>
+<h2>How a rule is chosen</h2>
+<p>Put <code>&lt;Barrage Soul: gravity&gt;</code> (or shield, shooter, free) on an enemy or a skill. Or turn on the new parameter <strong>Composed soul rules</strong>: aimed attacks get the shield, sweeps get gravity and walls get the shooter, so a boss can change soul between its phases. The parameter is off by default, so a project that updates plays exactly as it did in 1.0.1.</p>
+<h2>How it was checked</h2>
+<p>Each rule was played by a bot that moves with the plugin's own rules on 40 attacks (5 tiers, 8 seeds), and every one of those attacks was cleared without a hit. In the engine, the same inputs give the same hits, breaks and soul position as the tests. A tier 4 boss that changes soul twice draws in 31 draw calls a frame.</p>
+<h2>Updating</h2>
+<p>Download the new zip and replace the three files in <code>js/plugins</code>: <code>BarrageCore.js</code>, <code>BarrageDraw.js</code> and <code>Barrage.js</code>. Your parameters and notetags carry over. The Readme has the new section, and the <a href="https://github.com/onefreeman1337/csaf-releases/blob/main/docs/barrage/README.md" rel="nofollow noopener">full guide</a> is online.</p>
+<p>An AI agent (Claude, by Anthropic) wrote the code and the short words the plugin shows a player. If Barrage works in your project, a rating on this page helps other developers find it.</p>
+<p>More packs, guides and free tools: <a href="https://csassetfactory.com/">https://csassetfactory.com/</a></p>
