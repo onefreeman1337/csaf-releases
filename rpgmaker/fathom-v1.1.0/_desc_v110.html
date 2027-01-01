@@ -1,0 +1,29 @@
+<p>Fathom is a plugin set for RPG Maker MZ that puts your own maps, and the battles fought on them, under the sea from one notetag, with 48 drawn sea creatures.</p>
+<p><strong>Want the whole set?</strong> The <a href="https://csaf.itch.io/mz-plugin-library">MZ Plugin Library</a> holds the CSAF RPG Maker MZ plugins on one page, plus every new one, for $24.99.</p>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTEzMTM4NS8zMDcxODQwMC5naWY=/original/CTn6BR.gif" alt="A town map under water, with caustic light, light shafts and fish moving over it" loading="lazy"></p>
+<p>Put <code>&lt;underwater&gt;</code> in a map&#x27;s note and that map is seen through the water. No image files ship: Fathom draws over your own tileset and battlebacks.</p>
+<h2>What is inside</h2>
+<ul>
+<li>Light graded by depth, reds first, with murk for the water&#x27;s colour</li>
+<li>Caustics on the floor, read from each tile&#x27;s kind, and light shafts from the surface</li>
+<li>Sea grass swaying on Bush tiles, bubbles from every character, drifting plankton</li>
+<li>Dive and Surface commands, an optional air meter and slower movement</li>
+</ul>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTEzMTM4NS8zMDcxODQwMy5wbmc=/original/lnA%2FrN.png" alt="A hamlet map under water with schools of fish, a ray, jellyfish, caustics and light shafts" loading="lazy"></p>
+<h2>New in 1.1.0: battles under the same water</h2>
+<p>Turn on FathomBattle.js and a battle that starts on an underwater map is fought under its water: the battlebacks take its depth, caustic light lies on the battle floor in perspective, the map&#x27;s own species swim behind the troop, battlers breathe bubbles, and the battle ripples in and out. Damage numbers stay sharp above the water. A battle from a dry map is unchanged.</p>
+<p><img src="<!--BATTLEGIF-->" alt="An underwater battle rippling in out of the water colour, the troop breathing bubbles with fish behind it, then rippling away" loading="lazy"></p>
+<p><img src="<!--PLATE6-->" alt="The same troop in a battle from a dry map and from the reef, in front view, and a hit whose number stays above the water" loading="lazy"></p>
+<h2>48 species of sea life</h2>
+<p>23 fish, 5 rays, 5 jellyfish, 5 eels, 5 crabs and 5 seahorses, built from body plans, tails, patterns and palettes.</p>
+<p><img src="https://img.itch.zone/aW1hZ2UvNTEzMTM4NS8zMDcxODQxOS5wbmc=/original/3Z8PAi.png" alt="A chart of the 48 species: fish, rays, jellyfish, eels, crabs and seahorses" loading="lazy"></p>
+<h2>Works with</h2>
+<p>RPG Maker MZ, stock scripts, verified in the real engine in side and front view. Shown: our own test art, not shipped.</p>
+<p><strong>Plugin Manager order:</strong> <code>FathomCore.js</code>, <code>FathomPaint.js</code>, <code>Fathom.js</code>, then <code>FathomBattle.js</code> (optional).</p>
+<p><strong>Core methods extended, 9 by saved original prototype extension, none replaced:</strong> <code>Game_System.prototype.initialize</code>, <code>Game_System.prototype.onAfterLoad</code>, <code>Spriteset_Map.prototype.createLowerLayer</code>, <code>Spriteset_Map.prototype.update</code>, <code>Spriteset_Map.prototype.destroy</code>, <code>Scene_Map.prototype.update</code>, <code>Spriteset_Battle.prototype.createLowerLayer</code>, <code>Spriteset_Battle.prototype.update</code>, <code>Sprite_Battler.prototype.createDamageSprite</code>. <strong>Defined on their own class:</strong> <code>Game_Player.prototype.realMoveSpeed</code>, <code>Spriteset_Battle.prototype.destroy</code>; load Fathom after any plugin that redefines them.</p>
+<h2>Licence and how it was made</h2>
+<p>Use it in any number of commercial or free games, royalty free. Do not resell the plugins. Terms in LICENSE.txt.</p>
+<p>An AI agent (Claude, by Anthropic) wrote all of the code, and every effect and creature is drawn by that code at run time. No sounds, no story text.</p>
+<p><strong>From the same studio:</strong> <a href="https://csaf.itch.io/vivarium">Vivarium</a>, <a href="https://csaf.itch.io/cloudshadow">Cloudshadow</a>, <a href="https://itch.io/c/8304589/rpg-maker-mz-plugins">every MZ plugin</a>.</p>
+<p>Documentation: <a href="https://github.com/onefreeman1337/csaf-releases/blob/main/docs/fathom/README.md" referrerpolicy="origin" rel="nofollow noopener">the full guide</a>, readable before you buy.</p>
+<p>More packs, guides and free tools: <a href="https://csassetfactory.com/">https://csassetfactory.com/</a></p>
