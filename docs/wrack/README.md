@@ -1,23 +1,26 @@
-# Wrack - Burned, Ruined, Overgrown and Abandoned Towns From Your Own Tileset (RPG Maker MZ) — Documentation
+# Wrack: Burned, Ruined and Flooded Towns for RPG Maker MZ: Documentation
 
-_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product — no purchase required to read it._
+_Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Wrack - Burned, Ruined, Overgrown and Abandoned Towns From Your Own Tileset (RPG Maker MZ)  
+**Product:** Wrack: Burned, Ruined and Flooded Towns for RPG Maker MZ  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/wrack  
-**Docs published:** 2026-11-05
+**Docs published:** 2027-01-01
 
 
 ---
 
 # Wrack — Burned, Ruined, Overgrown and Abandoned Towns From Your Own Tileset
 
-**For RPG Maker MZ.** Version 1.0.0 · Core Systems Asset Factory
+**For RPG Maker MZ.** Version 1.1.0 · Core Systems Asset Factory
+
+**New in 1.1.0: `flooded`**, the town standing in your own water, each building mirrored in it, and
+**four set pieces** that play a change on screen: `quake`, `bombard`, `rise` and `creep`.
 
 Every story with a war, a dragon or a time skip needs the same town twice: before and after. Wrack
 makes the after from the before. When a map loads, it reads the tileset images your project already
-uses and derives four states from those pixels. Then it switches the whole map, a region, or a single
+uses and derives five states from those pixels. Then it switches the whole map, a region, or a single
 building into one of them, and can play the change on screen.
 
 Your map file is never touched. Events, cutscenes and passability stay exactly as you made them.
@@ -25,7 +28,7 @@ No image files ship with Wrack, and nothing is drawn by hand: every changed tile
 
 ---
 
-## The four states
+## The five states
 
 | State | What happens to your town |
 | --- | --- |
@@ -33,6 +36,7 @@ No image files ship with Wrack, and nothing is drawn by hand: every changed tile
 | `ruined` | Roofs fall in: a dark void down into the house, grey weathered rafters still standing where they have not come down, heaps of the fallen roof inside, the house's own roof colour left in a torn frame, and rubble cut from the building's own wall stone heaped against the walls. Walls break down to jagged courses and crack. Boards are stove in, windows are smashed to jagged shards, lamps go dark, and the grass dries out in straw-coloured patches. |
 | `overgrown` | Ivy climbs every wall face from the ground. Moss fills the roof grooves and saplings root in the roofs. Grass creeps over paths and paving in drifts, and lily pads cover the water. Everything green is painted in your tileset's own greens. |
 | `abandoned` | Colour fades under dust. Roof tiles slip, and windows are boarded up. Damp stains run down the walls, weeds grow at every door, grit settles on paths and paving, the lawns brown in patches, and lamps go cold. |
+| `flooded` | *(1.1.0)* The whole town stands in one body of water, and the water is yours: its colours are read from your own water tiles and clouded with silt. Every kind of ground goes under the same water, so the old streets and lawns show through only as a faint pattern. Hedges stand up out of it. Every wall has a waterline at its foot and a pale high-water mark above it. Objects standing in the flood have their feet under the waterline; flowers and pebbles go under. Roofs go dark with rain and everything standing up looks overcast and wet. Over all of it, drawn across tile borders, the water's surface moves: broad patches of sky and deeper water drift on it and ripples run. Each building is mirrored in the flood at its foot, as many of its rows as the water in front of it is deep (up to three), and so are trees, crates, lamps and the other objects standing in the water, all drawn from the same tiles the map shows; each reflection fades row by row with distance from the waterline and wobbles with the ripples. |
 
 Winter and snow are not a state.
 
@@ -63,7 +67,7 @@ Write these in **Map Properties → Note**:
 | `<Wrack region 5: ruined>` | Every cell painted with region 5 starts in that state. Repeat the tag for more regions. |
 | `<Wrack preload: overgrown>` | Derive this state while the map loads too, so a later switch to it is instant. Separate several with commas. |
 
-The state names are `burned`, `ruined`, `overgrown` and `abandoned`.
+The state names are `burned`, `ruined`, `overgrown`, `abandoned` and `flooded`.
 
 ---
 
@@ -71,7 +75,7 @@ The state names are `burned`, `ruined`, `overgrown` and `abandoned`.
 
 | Command | What it does |
 | --- | --- |
-| **Set State** | Target `map`, `region` (a region id) or `rect` (x, y, width, height in tiles). State: one of the four, or `none` to restore that target. Transition: `none`, `fire`, `years` or `fade`, with a duration in frames. With **Wait for completion** on, the event pauses until the change has finished playing. |
+| **Set State** | Target `map`, `region` (a region id) or `rect` (x, y, width, height in tiles). State: one of the five, or `none` to restore that target. Transition: `none`, `fire`, `years`, `fade`, or one of the set pieces `quake`, `bombard`, `rise`, `creep`, with a duration in frames. **Shake strength** (0 to 9, default 5) and an optional **Sound effect** from `audio/se` are used by the set pieces. With **Wait for completion** on, the event pauses until the change has finished playing. |
 | **Restore the map** | Removes everything Set State wrote on this map. |
 | **Preload States** | Derive states now, for example during a fade, so a later Set State is instant. |
 
@@ -84,6 +88,37 @@ The transitions:
 - `years`: the change creeps in through ragged patches that grow across tile borders, edged in
   pixel steps, until the whole target has changed.
 - `fade`: the whole change cross-fades at once.
+
+### Set pieces (1.1.0)
+
+Each set piece was made for one state but works with any of them.
+
+- `quake` (made for `ruined`): the map shakes and the buildings cave in one at a time, each from the
+  roof down, with a dust cloud in the building's own wall colour and chips of its own stone thrown
+  out. The rubble spills into the street from every fallen building, with a dark crack running
+  ahead of it through the ground and dust settling behind.
+- `bombard` (made for `burned` or `ruined`): shells land all over the target in no fixed order. Each
+  one blows a crater open with a flash, chips in the colours of the ground it struck and a smoke
+  puff, and the map kicks. Then the burn creeps out of the craters, embers at its edge, until they
+  join. A big map gets the same number of shells on every screen as a small one.
+- `rise` (made for `flooded`): the water climbs out of your own water tiles, the nearest ground first,
+  with a pale waterline at its edge that stops at walls and roofs. Each building takes its wet look
+  all at once, just after the water reaches the street at its foot. The reflections form as the
+  water settles. On a map with no water tile it rises from the bottom edge.
+- `creep` (made for `overgrown`): grass and ivy advance from the grass on the map's edges in a ragged
+  front, slower over buildings, and saplings push up through about a third of the roofs as it
+  passes. On a map with no grass at its edge it comes in from every edge.
+
+**Shake** moves the map and the characters on it only: pictures, message windows and menus stay
+still. Only `quake` and `bombard` shake. **Sound effect** plays the file you pick on each fall and
+each shell (at most one every 8 frames, the pitch varied a little, panned to where it lands on
+screen), and once at the start of `rise` and `creep`. Wrack ships no sounds; leave it empty for
+silence. Falls and shells off the screen add no dust, sound or shake.
+
+When a set piece has to choose a fallback (no water for `rise`, no grass for `creep`, no building in
+the target for `quake`), it says so in the browser console. An instant Set State ends a set piece
+that is still playing. In a browser without WebGL filters a set piece still plays, tile by tile in
+the same order, without the dust and debris.
 
 Only the cells that change take part in a transition: everything else on the map stays live, water
 still moving, while the change plays.
@@ -117,9 +152,10 @@ over the whole map.
 Wrack.set('map', 'burned');
 Wrack.set('region', 'ruined', { regionId: 5, transition: 'years', duration: 180 });
 Wrack.set('rect', 'burned', { x: 4, y: 3, width: 5, height: 4 });
+Wrack.set('map', 'ruined', { transition: 'quake', duration: 240, shake: 6, se: 'Earth3' });
 Wrack.set('map', 'none');           // restore the whole map
 Wrack.clear();                      // remove everything set on this map
-Wrack.stateAt(x, y);                // 'burned' | 'ruined' | 'overgrown' | 'abandoned' | null
+Wrack.stateAt(x, y);                // 'burned' | 'ruined' | 'overgrown' | 'abandoned' | 'flooded' | null
 Wrack.isBusy();                     // true while deriving or mid-transition
 ```
 
@@ -174,6 +210,9 @@ stones and its woods. Char, ash, embers and smoke use their own colours.
 - **A tileset served from another website without CORS** cannot be read by any plugin. Wrack leaves
   it intact and says so in the console.
 - **Tile size** must be even. MZ assembles autotiles from half-tiles; 48×48 is the default.
+- **A set piece lays itself out when it starts.** On a screen-sized map that is too quick to notice;
+  on a 200×200 map it measured about 0.15 s (in Node on our test machine), so start a set piece on a
+  huge map behind a fade or a line of text.
 
 ### What Wrack changes in the engine
 
@@ -186,21 +225,40 @@ Every change wraps the original method and calls it. Nothing is replaced.
   `Tilemap.prototype.updateTransform`: on a map Wrack runs on,
   the objects on tile layers 3 and 4 (barrels, fences, crates) are drawn on a layer of their own
   just above the ground, so Wrack's changes can lie between the ground and the objects. Measured
-  in the engine: the picture is pixel for pixel the same with this on and off.
+  in the engine: the picture is pixel for pixel the same with this on and off. Since 1.1.0 the same
+  two hooks also repaint the flood's reflections, on layers that are hidden and never drawn unless
+  some cell on the map shows `flooded`.
 - `Spriteset_Map.prototype.loadTileset`, `update` and `destroy`: attach, run and remove Wrack's
   layer for the map.
 - `Scene_Map.prototype.isReady`: wait for a starting state to be derived.
 - `Game_Switches.prototype.onChange`: re-read switch bindings.
 - `Game_Interpreter.prototype.updateWaitMode`: the **Wait for completion** option.
 
+The set pieces add no engine hook: their shake moves the map's own base sprite
+(`Spriteset_Map._baseSprite`) and puts it back at 0,0 when the set piece ends or is interrupted,
+and their sound goes through `AudioManager.playSe`.
+
 Its record is saved in `$gameSystem._wrack`, with a schema version.
+
+---
+
+## Version history
+
+- **1.1.0**: the `flooded` state (above), in the Set State and switch-binding lists and the
+  Preload States command; the four set pieces `quake`, `bombard`, `rise` and `creep`, with the
+  Shake strength and Sound effect arguments (a Set State saved by 1.0.0 plays with shake 5 and no
+  sound). An unknown transition name falls back to the 1.0.0 behaviour and says so in the console.
+  The four 1.0.0 states derive to exactly the same tiles as before (checked
+  byte for byte against 1.0.0 over five test tilesets), so a town you already made looks the same
+  after you update. A 1.0.0 save loads unchanged: the record stores state names, not numbers.
+- **1.0.0**: burned, ruined, overgrown and abandoned; fire, years and fade transitions.
 
 ---
 
 ## AI disclosure
 
-The code was written with AI assistance. Wrack's output is graphics, derived from your own tileset
-by that code. No sounds and no authored narrative text ship with it.
+An AI agent (Claude, by Anthropic) wrote all of the code. Wrack's output is graphics, derived from
+your own tileset by that code. No sounds and no authored narrative text ship with it.
 
 ## Licence
 
@@ -209,9 +267,13 @@ royalties. Do not resell or redistribute the plugin files.
 
 Core Systems Asset Factory · https://csaf.itch.io
 
+Credit is appreciated, never required: "Assets: Core Systems Asset Factory, csassetfactory.com"
+
+More packs, guides and free tools: https://csassetfactory.com/
+
 
 ---
 
 ## Support
 
-Questions or a problem with this product? Open an issue on the release repository and we will answer.
+Questions, a problem with this product, or a licence question? Ask in a comment on its store page, or open an issue on the release repository, and we will answer.
