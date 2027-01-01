@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1278 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1280 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2027-01-01T10:48:43.704Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2027-01-01T17:00:13.186Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -1166,7 +1166,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## Sprite packs
 
-Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 112 products.
+Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 113 products.
 
 ### 6 Free RPG Maker Character Sprites: Hearthhands Sampler
 
@@ -1640,6 +1640,14 @@ Want the whole set? Ten present day townsfolk sprites for a modern top down game
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Streetlight Working City: Eight City Worker Sprites
+
+Store: https://csaf.itch.io/streetlight-the-working-city · Our page: https://csassetfactory.com/sprite-packs/streetlight-the-working-city/ · Paid
+
+Streetlight: The Working City is 8 modern city worker sprites for RPG Maker MZ, Godot 4 or any engine, each with idle, walk and a job loop in four directions.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Teahouse Lane 01: 10 East Asian NPC Sprites at Work
 
 Store: https://csaf.itch.io/teahouse-lane-01-townsfolk-at-work · Our page: https://csassetfactory.com/sprite-packs/teahouse-lane-01-townsfolk-at-work/ · Paid
@@ -1744,11 +1752,11 @@ Thirteen top-down sea-faring characters, combat-complete: idle, walk, attack, hu
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
-### Cloud & Rail 01: The Sky; Twelve fantasy airships, balloons and flying machines in four directions with a still
+### Cloud & Rail 01: The Sky; 12 fantasy airship, hot air balloon and flying machine sprites in four directions, with ground shadows
 
 Part of the Library "Sprite Library: 92 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/cloud-and-rail-01-the-sky/ · Paid (the Library's store page)
 
-Twelve fantasy airships, balloons and flying machines in four directions with a still.
+12 fantasy airship, hot air balloon and flying machine sprites in four directions, with ground shadows.
 
 12 fantasy airships, balloons and flying machines in four directions, each with a moving loop and its own ground shadow.
 
@@ -1770,11 +1778,11 @@ Part of the Library "Sprite Library: 92 Pixel Art Sprite Packs (Characters, Mons
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
-### Draught & Saddle 01: The Team; Two heavy draught horses and a long-horned ox for Cart & Keel: idle, walk and a head-low straining pull
+### Draught & Saddle 01: The Team; Harnessed draught horse and ox sprites with idle, walk and pull, for the Cart and Keel wagons
 
 Part of the Library "Sprite Library: 92 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/draught-saddle-01-the-team/ · Paid (the Library's store page)
 
-Two heavy draught horses and a long-horned ox for Cart & Keel: idle, walk and a head-low straining pull.
+Harnessed draught horse and ox sprites with idle, walk and pull, for the Cart and Keel wagons.
 
 Three harnessed draught animals for Cart & Keel: two draught horses and a long-horned ox, each with idle, walk and a head-low straining pull, four directions, 200x200 and 100x100.
 
@@ -1788,11 +1796,11 @@ Four long-eared working animals for Cart & Keel: two donkeys and two mules, harn
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
-### Draught & Saddle 03: Hitched; Eleven Cart & Keel road vehicles hitched to their animals, wagon and team as one sprite
+### Draught & Saddle 03: Hitched; Eleven wagons hitched to their horses, oxen, mules or donkeys as one sprite, idle and hauling
 
 Part of the Library "Sprite Library: 92 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/draught-saddle-03-hitched/ · Paid (the Library's store page)
 
-Eleven Cart & Keel road vehicles hitched to their animals, wagon and team as one sprite.
+Eleven wagons hitched to their horses, oxen, mules or donkeys as one sprite, idle and hauling.
 
 Eleven Cart & Keel road vehicles hitched to their animals, wagon and team as one sprite: idle and a hauling loop in four directions, 320x320 and 160x160.
 
@@ -1814,11 +1822,11 @@ Poultry, draught and pack stock with a real GRAZE state, on the Farmstead palett
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
-### Farmstead 03: Spring Young; Spring Young: calf, lamb, piglet, kid, foal, chicks, ducklings and goslings at true scale beside
+### Farmstead 03: Spring Young; Baby farm animal sprites: calf, foal, kid, lamb, piglet, gosling, duckling and chick
 
 Part of the Library "Sprite Library: 92 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/farmstead-03-spring-young/ · Paid (the Library's store page)
 
-Spring Young: calf, lamb, piglet, kid, foal, chicks, ducklings and goslings at true scale beside.
+Baby farm animal sprites: calf, foal, kid, lamb, piglet, gosling, duckling and chick.
 
 The farmyard's young at true scale beside the Farmstead adults, on the Farmstead palette, in four directions.
 
@@ -1904,11 +1912,11 @@ Part of the Library "Sprite Library: 92 Pixel Art Sprite Packs (Characters, Mons
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
-### Mourncrest Portraits [128x128 + 64x64]: Dialogue busts for every character in packs 01-04
+### Mourncrest Portraits [128x128 + 64x64]: 44 dialogue portraits, calm and furious, for all 22 Mourncrest undead, cultists, beasts and knights
 
 Part of the Library "Sprite Library: 92 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/mourncrest-portraits/ · Paid (the Library's store page)
 
-Dialogue busts for every character in packs 01-04.
+44 dialogue portraits, calm and furious, for all 22 Mourncrest undead, cultists, beasts and knights.
 
 44 dialogue portraits for all 22 Mourncrest characters, each drawn from the character's own sprite, on the series' 70-colour palette.
 
@@ -1930,11 +1938,11 @@ Nine top-down cyberpunk enemies, combat-complete: idle, walk, attack, hurt and d
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
-### Sigilcast 01: Ember School; A numbered series of ability and spell icons on one declared palette, shipping a named index
+### Sigilcast 01: Ember School; 47 fire spell and ability icons at 64 and 32 pixels, with a named index
 
 Part of the Library "Sprite Library: 92 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/sigilcast-01-ember-school/ · Paid (the Library's store page)
 
-A numbered series of ability and spell icons on one declared palette, shipping a named index.
+47 fire spell and ability icons at 64 and 32 pixels, with a named index.
 
 47 fire ability and spell icons at 64 and 32 pixels, every pixel inside one 32-colour palette, with a named index.
 
@@ -2036,11 +2044,11 @@ Four adventurers of other folk. Four directions each. A standing pose and a six-
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
-### Wildmark 04: Dragonkin; Six scaled dragonborn adventurers, knight, spearman, archer, warden, sorcerer and priest
+### Wildmark 04: Dragonkin; Six dragonborn hero sprites: knight, brawler, archer, warden, sorcerer and priest, idle and walk
 
 Part of the Library "Sprite Library: 92 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/wildmark-04-dragonkin/ · Paid (the Library's store page)
 
-Six scaled dragonborn adventurers, knight, spearman, archer, warden, sorcerer and priest.
+Six dragonborn hero sprites: knight, brawler, archer, warden, sorcerer and priest, idle and walk.
 
 Six dragonborn adventurers. Four directions each. A standing pose and a six-frame walk cycle in every direction. Two grid sizes.
 
@@ -2190,7 +2198,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/cashout-crash-mines-casino-game-sound-effects · Our page: https://csassetfactory.com/sound-effects/cashout-crash-mines-casino-game-sound-effects/ · Paid · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-Cashout is 199 royalty free sound effects for crash, mines, peg drop and six more instant casino games, for Godot, Unity, GameMaker and any engine. Commercial use, no credit required.
+199 casino game sounds: a whole crash round, mines, peg drop, dice, hilo, keno and bets, with loops in WAV and OGG for any engine.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2262,7 +2270,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/creature-vocal-forge-monster-voice-sound-effects · Our page: https://csassetfactory.com/sound-effects/creature-vocal-forge-monster-voice-sound-effects/ · Paid
 
-Want the whole set? Creature Vocal Forge is 120 monster voice sound effects, 12 creatures with 6 states each, in WAV and OGG for RPG Maker, Godot, Unity or Unreal.
+Creature Vocal Forge is 180 monster voice sound effects, 12 creatures with 11 states each, in WAV and OGG for RPG Maker, Godot, Unity or Unreal. Free demo.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2518,7 +2526,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/haymaker-fighting-game-sound-effects · Our page: https://csassetfactory.com/sound-effects/haymaker-fighting-game-sound-effects/ · Paid
 
-Want the whole set?
+Want the whole set? The Sound Library holds the CSAF sound effects packs on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2626,11 +2634,11 @@ Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Jianghu: Wuxia and Xianxia Sound Effects
+### Jianghu: 246 Wuxia and Xianxia Sound Effects
 
 Store: https://csaf.itch.io/jianghu-wuxia-xianxia-sound-effects · Our page: https://csassetfactory.com/sound-effects/jianghu-wuxia-xianxia-sound-effects/ · Paid
 
-Want the whole set? The Sound Library holds the CSAF sound effects packs on one page, plus every new one.
+Jianghu is 246 wuxia and xianxia sound effects in WAV and OGG for Godot, Unity, GameMaker, Unreal and RPG Maker, royalty free, with a free demo. Want the whole set?
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -2682,11 +2690,11 @@ Want the whole set? Leeward 03 is 128 royalty free steamship and ironclad sound 
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Leeward: Ships, Sea and Harbour Sound Effects
+### Leeward: 292 Ship, Harbour and Shipyard Sound Effects
 
 Store: https://csaf.itch.io/leeward-ships-sea-and-harbour · Our page: https://csassetfactory.com/sound-effects/leeward-ships-sea-and-harbour/ · Paid
 
-Want the whole set? Leeward is 165 ship, sea and harbour sound effects in WAV and OGG for RPG Maker, Godot, Unity, GameMaker or Unreal. Royalty free, with a free demo.
+Leeward is 292 ship, sea, harbour and shipyard sound effects in WAV and OGG for RPG Maker, Godot, Unity, GameMaker or Unreal, royalty free, with a free demo.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -3686,11 +3694,11 @@ Want the whole set? Jackpot Floor is 50 royalty free music tracks for casino, sl
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Jade Mountains - A Wuxia Game Music Pack - 44 Tracks
+### Jade Mountains: 44 Wuxia Music Tracks with Stems
 
 Store: https://csaf.itch.io/jade-mountains · Our page: https://csassetfactory.com/game-music/jade-mountains/ · Paid · free browser demo on the page
 
-Want the whole set? Jade Mountains is a 44 track wuxia music pack for RPG Maker MZ, Godot, Unity and GameMaker, with editable MIDI and seamless loops.
+Jade Mountains is 44 royalty free wuxia music tracks with editable MIDI, seamless loops and four stems per loop, for RPG Maker MZ, Godot, Unity and GameMaker.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -4134,11 +4142,11 @@ This is an album, not a bag. 47 tracks across 23 slot kinds, written in one musi
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
-### Horror Manor — PSX; Intersection of horror (21% of packs) and retro (15%)
+### Horror Manor — PSX; PS1 style survival horror music: manor foyer, library, nursery, cellar, attic, chase, safe room, 42 tracks
 
 Part of the Library "Music Library: 95 Royalty Free Game Music Albums (Loops, OGG + MIDI) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/music-library · Library page here: https://csassetfactory.com/game-music/music-library/ · Our page: https://csassetfactory.com/game-music/horror-manor/ · Paid · free browser demo on the page (the Library's store page)
 
-Intersection of horror (21% of packs) and retro (15%).
+PS1 style survival horror music: manor foyer, library, nursery, cellar, attic, chase, safe room, 42 tracks.
 
 This is an album, not a bag. 42 tracks across 18 slots, written in one musical language from one family of 6 themes written in code.
 
@@ -4338,7 +4346,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## RPG Maker MZ plugins
 
-Plugins for RPG Maker MZ, shipped as readable JavaScript source. 228 products.
+Plugins for RPG Maker MZ, shipped as readable JavaScript source. 229 products.
 
 ### After Dark: 3 Horror Scenes for RPG Maker MZ
 
@@ -5372,19 +5380,19 @@ Want the whole set? Warband is an auto battler for RPG Maker MZ, played with the
 
 AI disclosure: AI Assisted, Code, Graphics, Text
 
-### Warhost - Army Battles for RPG Maker MV & MZ: Drawn Soldiers, Generated Banners, Formations
-
-Store: https://csaf.itch.io/warhost · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/warhost/ · Paid · Engines: RPG Maker
-
-Want the whole set? Warhost is an army battle plugin for RPG Maker MZ and MV: up to 240 drawn figures a side, 4 formations and 5 painted fields, with no image files to import.
-
-AI disclosure: AI Assisted, Code, Graphics
-
 ### Warhost Campaign: 3 Army War Scene Plugins for RPG Maker MZ
 
 Store: https://csaf.itch.io/mz-warhost-campaign · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-warhost-campaign/ · Paid · Engines: RPG Maker
 
 Also inside the MZ Plugin Library: every CSAF MZ plugin in one download, and every new one joins it.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### Warhost: Army Battles with 9 Troop Kinds for RPG Maker MZ
+
+Store: https://csaf.itch.io/warhost · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/warhost/ · Paid · Engines: RPG Maker
+
+Warhost is an army battle plugin for RPG Maker MZ and MV: up to 240 drawn figures a side, 9 troop kinds including your own monsters, and 8 painted fields.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -5671,6 +5679,16 @@ Cutscene reactions for RPG Maker MZ, drawn from your own walking sprites.
 A walking sprite in MZ can walk and stand. It cannot nod, shrug or put its head in its hands, so a cutscene has to say it in words or with a balloon icon.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
+
+### Changeling Beastfolk: ADDS TO Changeling: 48 full animal heads in 8 families
+
+Part of the Library "Changeling: Horns, Ears, Tails and Wings for RPG Maker MZ", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-changeling · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-changeling/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/mz-changeling-beastfolk/ · Paid (the Library's store page)
+
+ADDS TO Changeling: 48 full animal heads in 8 families.
+
+Animal heads drawn onto your own character sprites, and the werewolf turn. Write <beastfolk: wolf> in an actor's note and the hero walks the map with a wolf's head.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
 ### Cinderfall Depths: 3 volcanic looks for your own MZ caves and dungeons: crusted lava, basalt, obsidian, lit by flame
 
@@ -8842,7 +8860,7 @@ AI disclosure: AI Assisted, Code, Graphics, Sounds, Text
 
 Store: https://csaf.itch.io/sweet-talk-01-casual-game-praise-announcer-voice-pack · Our page: https://csassetfactory.com/voice-packs/sweet-talk-01-casual-game-praise-announcer-voice-pack/ · Paid · free browser demo on the page
 
-Praise, combos and level flow for your casual game, in one voice 147 spoken lines by one invented announcer on one built in voice, covering the whole loop of a casual, puzzle, match 3 or idle game: a five tier praise ladder, combo counts from two to ten, level start and end, moves and time...
+Praise, combos and level flow for your casual game, in one voice Want the whole set? The Voice Library holds the CSAF packs on one page, plus every new one.
 
 AI disclosure: AI Assisted, Code, Graphics, Sounds, Text
 
