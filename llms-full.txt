@@ -1,8 +1,8 @@
 # Core Systems Asset Factory (CSAF) catalogue
 
-> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1275 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
+> Core Systems Asset Factory (CSAF) is a game development studio. It sells game assets, engine tools and games: tilesets, sprite packs, sound effect packs, game music, voice packs, UI kits, RPG Maker MZ plugins, GameMaker assets, Godot 4 addons, Unity and Unreal Engine editor tools, and games for desktop and the browser. Every product is made with AI and its listing says so. The store is https://csaf.itch.io/ and this site is the studio's own catalogue of 1277 products: one plain page per product, each linking to its store page, or, for a product inside a Library, to that Library's store page. Store prices are not printed here; they are on the store pages.
 
-Generated from the live store pages, last read 2027-01-01T01:23:15.101Z. Site: https://csassetfactory.com/
+Generated from the live store pages, last read 2027-01-01T03:39:19.939Z. Site: https://csassetfactory.com/
 
 ## Search this catalogue from an AI assistant
 
@@ -1166,7 +1166,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## Sprite packs
 
-Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 111 products.
+Pixel art sprite packs: characters, creatures, objects and effects. Sizes, directions and animations are stated on each store page. 112 products.
 
 ### 6 Free RPG Maker Character Sprites: Hearthhands Sampler
 
@@ -1496,6 +1496,14 @@ Lantern and Tallow is 2 original pixel fonts for JRPG screens, for Godot and any
 
 AI disclosure: AI Assisted, Code, Graphics
 
+### Lay Figure Beasts: 8 Creature Base Sprites, 8 Directions
+
+Store: https://csaf.itch.io/lay-figure-beasts-8-direction-creature-bases · Our page: https://csassetfactory.com/sprite-packs/lay-figure-beasts-8-direction-creature-bases/ · Paid
+
+Lay Figure Beasts: 8 pixel art creature base bodies for Godot 4 or any engine, 10 animations each in 8 facings, top down and isometric, at 128 and 64 px.
+
+AI disclosure: AI Assisted, Code, Graphics
+
 ### Lay Figure: 4 Base Body Sprites, 8 Directions + Side View
 
 Store: https://csaf.itch.io/lay-figure-8-direction-character-bases · Our page: https://csassetfactory.com/sprite-packs/lay-figure-8-direction-character-bases/ · Paid
@@ -1565,14 +1573,6 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/neonward-01-street-cast · Our page: https://csassetfactory.com/sprite-packs/neonward-01-street-cast/ · Paid
 
 Want the whole set? Neonward 01 is 9 cyberpunk street sprites at 128 and 64 px with idle and a 6 frame walk, plus RPG Maker MZ and Godot 4 files. Royalty free.
-
-AI disclosure: AI Assisted, Code, Graphics
-
-### Neonward: Gangs, Corp Security and Machines, Cyberpunk Sprites (160x160 & 80x80)
-
-Store: https://csaf.itch.io/neonward-gangs-corp-security-machines · Our page: https://csassetfactory.com/sprite-packs/neonward-gangs-corp-security-machines/ · Paid
-
-Want the whole set? Nine top-down cyberpunk pixel art enemies for Godot 4, RPG Maker MZ or any engine that reads PNG sprite sheets.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -1919,6 +1919,14 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/mourncrest-reforged-choir-beasts-wardens/ · Paid (the Library's store page)
 
 Eleven top-down gothic characters, combat-complete: idle, walk, strike, hurt and death in four directions.
+
+AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
+
+### Neonward: Gangs, Corp Security and Machines
+
+Part of the Library "Sprite Library: 91 Pixel Art Sprite Packs (Characters, Monsters, VFX) + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/sprite-library · Library page here: https://csassetfactory.com/sprite-packs/sprite-library/ · Our page: https://csassetfactory.com/sprite-packs/neonward-gangs-corp-security-machines/ · Paid (the Library's store page)
+
+Nine top-down cyberpunk enemies, combat-complete: idle, walk, attack, hurt and death in four directions.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics
 
@@ -4668,11 +4676,11 @@ Want the whole set? Facet is an RPG Maker MZ plugin that draws every gem, ore an
 
 AI disclosure: AI Assisted, Code, Graphics
 
-### Fathom - Underwater Maps for RPG Maker MZ: Caustics, Light Shafts, Kelp, Sea Life and a Dive
+### Fathom: Underwater Maps and Battles for RPG Maker MZ
 
 Store: https://csaf.itch.io/fathom · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/fathom/ · Paid · Engines: RPG Maker
 
-Want the whole set? Fathom is a plugin for RPG Maker MZ that puts your own maps under the sea from one notetag, with caustics, light shafts and 48 drawn sea creatures.
+Fathom is a plugin set for RPG Maker MZ that puts your own maps, and the battles fought on them, under the sea from one notetag, with 48 drawn sea creatures.
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -5404,11 +5412,11 @@ A hot-metal forging minigame that plugs into your crafting. The player works a g
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
 
-### Barrow: Every death the game records carves its own marker in a memorial ground the player can walk
+### Barrow: A memorial ground where every recorded death carves its own marker, with an epitaph and weathering
 
 Part of the Library "MZ Plugin Library: 207 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/barrow/ · Paid (the Library's store page)
 
-Every death the game records carves its own marker in a memorial ground the player can walk.
+A memorial ground where every recorded death carves its own marker, with an epitaph and weathering.
 
 Your game already produces deaths. Barrow does not add a death mechanic and does not compete with the free permadeath plugins — keep whichever one you use.
 
@@ -5484,11 +5492,11 @@ The ground burns, freezes, floods and conducts, and every tile remembers.
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
 
-### Elytra: Every insect your game can catch draws its own body
+### Elytra: Insect collection where every species draws its own body at runtime from its own data
 
 Part of the Library "MZ Plugin Library: 207 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/elytra/ · Paid (the Library's store page)
 
-Every insect your game can catch draws its own body.
+Insect collection where every species draws its own body at runtime from its own data.
 
 Your bestiary has beetles in it, or your collection quest does, or your alchemy list does. Elytra draws them.
 
@@ -5624,11 +5632,11 @@ A side-scrolling beat 'em up scene inside your game. Your party walks right alon
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
 
-### Broadside: Naval battles between your ships on a sea the plugin draws: close the range, time the broadside to the roll
+### Broadside: Ship-to-ship naval battle scene on a drawn sea: manoeuvre, choose your shot and time the broadside
 
 Part of the Library "MZ Plugin Library: 207 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/broadside/ · Paid (the Library's store page)
 
-Naval battles between your ships on a sea the plugin draws: close the range, time the broadside to the roll.
+Ship-to-ship naval battle scene on a drawn sea: manoeuvre, choose your shot and time the broadside.
 
 Ship-to-ship battles for your game. Two sailing ships fight broadside-on, the way an age-of-sail painting shows a duel: your ship rolls on the swell in the foreground, the enemy lies beyond her across a painted sea under a painted sky.
 
@@ -6186,11 +6194,11 @@ Generated pachinko and plinko boards. The player slides a launcher along the rai
 
 AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphics, Text
 
-### Rebuttal: Danganronpa-style Nonstop Debates for RPG Maker MZ: statements fly as kinetic type composed from their own
+### Rebuttal: Nonstop debate class trials: statements fly as kinetic type and the player shoots the lie with evidence
 
 Part of the Library "MZ Plugin Library: 207 RPG Maker MZ Plugins + Every New One", not sold on a store page of its own · Library store page: https://csaf.itch.io/mz-plugin-library · Library page here: https://csassetfactory.com/rpg-maker-mz-plugins/mz-plugin-library/ · Our page: https://csassetfactory.com/rpg-maker-mz-plugins/rebuttal/ · Paid (the Library's store page)
 
-Danganronpa-style Nonstop Debates for RPG Maker MZ: statements fly as kinetic type composed from their own.
+Nonstop debate class trials: statements fly as kinetic type and the player shoots the lie with evidence.
 
 Class-trial debates, inside your game. The cast sits in a ring. One after another they make their statements, and every statement flies across the stage as big moving type.
 
@@ -8966,7 +8974,7 @@ AI disclosure: AI Assisted, Code, Graphics
 
 Store: https://csaf.itch.io/ui-kit-sampler-12-free-pixel-ui-themes · Our page: https://csassetfactory.com/ui-kits/ui-kit-sampler-12-free-pixel-ui-themes/ · Free · pay what you want · Engines: Unity, Unreal Engine, GameMaker, RPG Maker, Godot
 
-A free pixel UI kit for Godot 4, RPG Maker MZ, Unity, Unreal and GameMaker: 60 pixel art game UI themes from 40 of our paid UI kits. Follow the studio and add this to a collection: itch tells followers about every new pack and every sale.
+A free pixel UI kit for Godot 4, RPG Maker MZ, Unity, Unreal and GameMaker: 60 pixel art game UI themes from 40 of our paid UI kits. Want every kit?
 
 AI disclosure: AI Assisted, Code, Graphics
 
@@ -9832,7 +9840,7 @@ AI disclosure, as the Library's store page states it: AI Assisted, Code, Graphic
 
 ## 3D model packs
 
-Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 84 products.
+Low-poly PlayStation-era 3D character packs: rigged, animated, with 256 px painted textures, three palette skins per character, GLB, FBX, OBJ and Blender files and a PSX shader for Godot 4. Character and clip counts are stated on each store page. 85 products.
 
 ### After Dark: 14 Animated PSX College Campus Horror Characters
 
@@ -10439,6 +10447,14 @@ AI disclosure: AI Assisted, Code, Graphics
 Store: https://csaf.itch.io/wulin-psx-wuxia-weapons-fps-arms · Our page: https://csassetfactory.com/3d-models/wulin-psx-wuxia-weapons-fps-arms/ · Paid · Engines: Blender
 
 Wulin is 40 low poly PS1-style wuxia martial arts weapons for Godot 4, Unity and Unreal, plus rigged first-person arms in 3 sleeves with 40 animation clips.
+
+AI disclosure: AI Assisted, Code, Graphics
+
+### WW2 Small Arms HD: 25 Animated 2K PBR Guns
+
+Store: https://csaf.itch.io/ww2-small-arms-hd · Our page: https://csassetfactory.com/3d-models/ww2-small-arms-hd/ · Paid · Engines: Blender, Godot
+
+WW2 Small Arms HD is 25 game-ready 1940s guns for Godot 4, Unity and Unreal, with 2K PBR textures and working parts.
 
 AI disclosure: AI Assisted, Code, Graphics
 
