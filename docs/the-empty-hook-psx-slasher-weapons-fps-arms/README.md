@@ -5,6 +5,7 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 
 **Product:** The Empty Hook: 40 PSX Slasher Weapons + FPS Arms  
 **Engine:** Any 3D engine (GLB, FBX and OBJ)  
+**Store page:** https://csaf.itch.io/the-empty-hook-psx-slasher-weapons-fps-arms  
 **Docs published:** 2027-01-01
 
 
