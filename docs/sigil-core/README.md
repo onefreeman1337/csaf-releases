@@ -1,12 +1,12 @@
-# Sigil Core: Documentation
+# Sigil Core: Magic Circle Generator for RPG Maker MZ & MV: Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Sigil Core  
+**Product:** Sigil Core: Magic Circle Generator for RPG Maker MZ & MV  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/sigil-core  
-**Docs published:** 2026-12-27
+**Docs published:** 2027-01-02
 
 
 ---
@@ -26,16 +26,18 @@ random at run time.
 
 ## Install
 
-1. Copy the three files from `js/plugins/` into your project's `js/plugins/` folder.
+1. Copy the files from `js/plugins/` into your project's `js/plugins/` folder.
 2. Open the Plugin Manager and add them **in this order**:
 
    | # | Plugin | What it is |
    | --- | --- | --- |
    | 1 | `SigilCore` | The generator. Decides *what* a sigil is. Draws nothing. |
    | 2 | `SigilRender` | The renderer. Glow, inscription, rotation. |
-   | 3 | `SigilGrimoire` | The Grimoire scene. Optional — skip it if you only want in-battle art. |
+   | 3 | `SigilGrimoire` | The Grimoire scene. Optional. |
+   | 4 | `SigilBattle` | Cast seals in battle (new in 1.2.0). Optional. |
 
-   Order matters: `SigilRender` and `SigilGrimoire` both declare `SigilCore` as their base.
+   Order matters: `SigilRender`, `SigilGrimoire` and `SigilBattle` declare `SigilCore` as their base, and
+   `SigilBattle` also needs `SigilRender` above it. Use any of the optional two, both, or neither.
 
    **In RPG Maker MV 1.6:** also copy `CSAF_MVBridge.js` and put it **at the top of the list**, above
    `SigilCore`. It supplies the few parts of MZ's scripting these plugins use and MV lacks, changes no
@@ -50,6 +52,67 @@ random at run time.
 
 Make an event, add **Plugin Command → SigilGrimoire → Open the Grimoire**, leave Actor at 0, and
 talk to it. In MV, the event's Plugin Command line is `SigilGrimoire open` (or `SigilGrimoire open actorId=1`). Every skill your party knows is there, each with its own seal.
+
+With `SigilBattle` installed, start any battle and cast a spell: the seal draws itself on the floor
+and breaks into light as the spell's animation starts. In side view it lies under the caster; in
+front view (MZ's default) a party member's seal lies at the front of the field over their status
+column, and an enemy's lies under the enemy.
+
+---
+
+## Cast seals in battle (SigilBattle, new in 1.2.0)
+
+When an actor or an enemy uses a skill, **that skill's own seal** (the same figure the Grimoire shows)
+inscribes itself stroke by stroke on the floor under the caster, lies flat in perspective and turns,
+then breaks into light and rising sparks the moment the skill's animation plays.
+
+- **Every skill gets a different seal**, because the seal is derived from the skill (see the table
+  below). A Fire spell and an Ice spell cast by the same actor look nothing alike; an enemy casting
+  your hero's spell draws the same figure, sized to its own picture.
+- **It waits for the seal.** The skill's animation is held until the seal has finished drawing, capped
+  at **Longest hold** frames (36 by default, 0.6 seconds), so a skill's animation starts at most 0.6
+  seconds later than it would without the seal. Turn the hold off and the animation plays on time
+  while the seal breaks early.
+- **Attack and Guard draw nothing** by default, so ordinary turns stay quick. Turn either on with a
+  parameter, or tag a single skill.
+- **Side view and front view.** In side view the seal lies under the actor's battler. Front view (MZ's
+  default) draws no party sprites: the party stands where the camera is. So a party member's seal
+  lies at the front of the field over their column of the battle status window, drawn in front of
+  the enemies, and follows the window when it slides. Enemies get theirs underfoot, behind them, in
+  both views. MV lists the party in rows, so there the party's seals line up along the status
+  window's top edge in party order.
+
+| Parameter | Default | Notes |
+| --- | --- | --- |
+| **Seals for the party / Seals for enemies** | Show / Show | Turn either side off. |
+| **Seal on Attack / Seal on Guard** | No / No | Also draw a seal for the plain Attack or Guard skill. |
+| **Which skills** | Every skill | Or *Magical hit type only*, or *Only skills tagged* `<Sigil Seal: on>`. |
+| **Party seal size** | 132 | On-screen width in pixels. |
+| **Enemy seal smallest / largest** | 110 / 300 | An enemy's seal is sized to its picture, inside these bounds. |
+| **Floor tilt** | 38 | How flat the seal lies, as a percentage of its width. 100 faces the camera. |
+| **Inscription length** | 40 | Frames to draw the seal under the caster. |
+| **Hold the action for the seal** | Hold | Hold the animation until the seal is drawn. |
+| **Longest hold** | 36 | The most frames a hold may add to one action. 0 turns the hold off. |
+| **Break length** | 34 | Frames the seal takes to break into light. |
+| **Turn speed** | 28 | Degrees per second, from the first stroke until it breaks. The inner ring turns the other way. |
+| **Seal glow** | 170 | Bloom, as a percentage of SigilRender's Glow strength. A seal lying flat needs more. |
+| **Seal light** | Light | *Light* adds to the floor (dark and mid battlebacks). *Ink* paints it (very bright snow or desert). |
+| **Switch that turns seals off** | 0 | While this switch is ON no seal is drawn (a cutscene, a tutorial). |
+
+**Skill notes.** `<Sigil Seal: on>` draws that skill's seal even when **Which skills** or the Attack
+and Guard settings would skip it. `<Sigil Seal: off>` never draws it. **Seals for the party / enemies**,
+the off switch and the plugin command still win over a note.
+
+**Plugin command.** *SigilBattle → Cast seals on or off* turns seals on or off for the rest of the
+game, and the choice is saved with the game. In MV the line is `SigilBattle on` or `SigilBattle off`.
+
+**Script.** `SigilBattle.cast(battler, $dataSkills[id])` draws a seal now;
+`SigilBattle.land(battler)` breaks it into light. A seal nobody lands breaks by itself after four
+seconds of holding, so a forgotten `land` never leaves one on the floor.
+
+**Cost.** Six seals are pooled and reused, with eighteen spark sprites each; a seal repaints only while
+it is being inscribed and is a sprite transform after that. Leaving the battle frees every bitmap it
+made. Nothing is stored in your save except one on/off flag.
 
 ---
 
@@ -159,22 +222,33 @@ finished drawing.
 
 ## Compatibility
 
-- Patches nothing in MZ. Sigil Core adds new classes and reads `$dataSkills`; it does not extend or
-  replace any core method, so it cannot conflict with a battle system, a menu replacement or a
-  skill-tree plugin.
+- `SigilCore`, `SigilRender` and `SigilGrimoire` patch nothing in MZ. They add new classes and read
+  `$dataSkills`; they do not extend or replace any core method, so they cannot conflict with a battle
+  system, a menu replacement or a skill-tree plugin.
+- `SigilBattle` (optional) **extends** six engine methods and replaces none: each saves the original
+  and calls it. They are `BattleManager.startAction`, `BattleManager.endAction`,
+  `Window_BattleLog.prototype.startAction`, `Window_BattleLog.prototype.showAnimation`,
+  `Spriteset_Battle.prototype.createLowerLayer` and `Scene_Battle.prototype.terminate` (frees the
+  seal bitmaps as the battle ends). It adds one new method, `Window_BattleLog.prototype.csafSigilSealHold`.
+  Put it below your battle-system plugins. A seal is cast from `BattleManager.startAction` and the
+  hold lives in the battle log, so a battle system that replaces the battle log still shows seals,
+  without the hold; they break when the action ends.
 - **It does not restyle your game.** The Grimoire's windows are private classes. Shared classes
   like `Window_Gold` and `Window_Help` are untouched, because theming a shared prototype would mean
   installing this plugin silently restyled your entire project.
 - Runs in RPG Maker **MZ**, and in **MV 1.6** with `CSAF_MVBridge.js` at the top of the Plugin Manager
-  (see Install). Every parameter in this guide, the script calls and the Grimoire were run on both
-  engines from the shipped download.
+  (see Install). The shipped download was installed into a blank MZ project and a blank MV 1.6
+  project, loaded in alphabetical order (SigilBattle first), and the plugin commands, the skill
+  notes, the script calls, the off switch, the save and the Grimoire were run in real battles and
+  scenes on both engines. Parameter parsing is covered by the headless test suite.
 
 ## What this does NOT do
 
 Stated plainly, so nobody buys it for something it is not:
 
-- It does **not** replace MZ's battle animations. Sigils are sprites you can place; wiring one into
-  a specific animation frame is your event's job.
+- It does **not** replace MZ's battle animations. The cast seal plays *before and under* your
+  skill's own animation, which still plays as you set it, after a hold of at most **Longest hold**
+  frames (0.6 seconds by default; 0 turns the hold off).
 - It does **not** generate icons for the item or equipment database — skills only.
 - It does **not** export PNGs to disk. Sigils are generated at run time.
 - It is **not** a magic system. It changes how your spells look, not how they work.
@@ -199,8 +273,10 @@ revenue, modify it however you like. Do not resell or redistribute the plugin it
 
 ## AI disclosure
 
-The code in this plugin and the store artwork were produced with AI assistance. No audio and no
-in-game text or dialogue ship with this product.
+An AI agent (Claude, by Anthropic) wrote all of the code in this product; the store artwork is AI
+generated too. No audio and no in-game text or dialogue ship with this product.
+
+More packs, guides and free tools: https://csassetfactory.com/
 
 
 ---
