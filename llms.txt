@@ -129,6 +129,12 @@ Each product page gives the product title, its line, the engines it is made for,
 - [Japanese game assets](https://csassetfactory.com/japanese-game-assets/): 10 products in 5 kinds (4 tilesets, 2 music, 2 3D models, 1 sound effects, 1 UI kits).
 - [Racing game assets](https://csassetfactory.com/racing-game-assets/): 12 products in 7 kinds (5 sound effects, 2 music, 1 RPG Maker plugins, 1 GameMaker assets, 1 Unity tools, 1 games, 1 browser games).
 - [Survival game assets](https://csassetfactory.com/survival-game-assets/): 15 products in 5 kinds (7 sound effects, 3 games, 3 browser games, 1 RPG Maker plugins, 1 3D models).
+- [Fishing game assets](https://csassetfactory.com/fishing-game-assets/): 9 products in 8 kinds (2 sound effects, 1 sprites, 1 music, 1 RPG Maker plugins, 1 GameMaker assets, 1 browser games, 1 UI kits, 1 Godot addons).
+- [Tactics RPG assets](https://csassetfactory.com/tactics-rpg-assets/): 6 products in 6 kinds (1 tilesets, 1 sound effects, 1 music, 1 GameMaker assets, 1 games, 1 browser games).
+- [Idle and incremental game assets](https://csassetfactory.com/idle-and-incremental-game-assets/): 5 products in 3 kinds (2 music, 2 UI kits, 1 sound effects).
+- [Deckbuilder and card game assets](https://csassetfactory.com/deckbuilder-and-card-game-assets/): 5 products in 4 kinds (2 RPG Maker plugins, 1 sound effects, 1 UI kits, 1 Godot addons).
+- [Dating sim and phone interface assets](https://csassetfactory.com/dating-sim-and-phone-interface-assets/): 10 products in 3 kinds (7 UI kits, 2 music, 1 voice packs).
+- [Monster taming game assets](https://csassetfactory.com/monster-taming-game-assets/): 12 products in 7 kinds (4 RPG Maker plugins, 2 tilesets, 2 sprites, 1 sound effects, 1 music, 1 GameMaker assets, 1 UI kits).
 
 ## Free browser games by genre
 
