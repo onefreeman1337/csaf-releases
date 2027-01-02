@@ -28,10 +28,10 @@ _Core Systems Asset Factory (CSAF). This page is the free, public documentation 
 - 69 moving parts, each its own node with its origin on its hinge or slide line.
 - Every piece as glTF 2.0 (`models/<piece>.gltf` + `.bin`), all pieces sharing ONE texture folder (`models/textures/`), and as FBX (`fbx/<piece>.fbx`, the same textures by relative path). FBX has no slot for a packed occlusion, roughness and metal map, so each FBX links its base colour and normal maps only: plug the matching `_orm` map into your material yourself (the glTF files carry all three).
 - 42 texture sets at 2048 x 2048 (126 PNG files) and the same sets at 1024 x 1024 in `models/textures_1k/`.
-- 32 LOD1 meshes for the pieces over 3000 triangles (`models/lod/<piece>_lod1.gltf`, the same textures).
+- 33 LOD1 meshes for the pieces over 3000 triangles (`models/lod/<piece>_lod1.gltf`, the same textures).
 - `godot/demo_house.tscn`: the demo (cafe-bar, church nave, barn, parlour, kitchen, bedroom, cellar, field command post in a shelled room, shelled room, aftermath and extras, bare room).
 - `blender_source/ww2_village_interiors_hd.blend`: every piece laid out by group, textures linked by relative path.
-- Triangles per piece: 12 to 27804 (all pieces together 336643); the full list is below.
+- Triangles per piece: 12 to 27804 (all pieces together 338395); the full list is below.
 
 ## The grid
 
@@ -176,7 +176,7 @@ Open `blender_source/ww2_village_interiors_hd.blend`, or import any glTF or FBX.
 | `door_barn_loft` | 3696 (LOD1 1662) | 1.29 x 1.68 x 0.08 | `door_barn_loft_leaf_l`, `door_barn_loft_leaf_r` |
 | `door_cafe_glazed` | 3332 (LOD1 1499) | 1.04 x 2.17 x 0.36 | `door_cafe_glazed_leaf` |
 | `door_cellar_oak` | 3000 | 1.04 x 2.17 x 0.32 | `door_cellar_oak_leaf` |
-| `door_church_double` | 6278 (LOD1 2825) | 1.50 x 2.65 x 0.20 | `door_church_double_leaf_l`, `door_church_double_leaf_r` |
+| `door_church_double` | 6678 (LOD1 3005) | 1.50 x 2.65 x 0.20 | `door_church_double_leaf_l`, `door_church_double_leaf_r` |
 | `door_front_blue` | 3000 | 1.04 x 2.17 x 0.32 | `door_front_blue_leaf` |
 | `door_front_green` | 3000 | 1.04 x 2.17 x 0.32 | `door_front_green_leaf` |
 | `door_interior_blue` | 3380 (LOD1 1520) | 1.04 x 2.17 x 0.35 | `door_interior_blue_leaf` |
@@ -218,7 +218,7 @@ Open `blender_source/ww2_village_interiors_hd.blend`, or import any glTF or FBX.
 | `bottle_wine` | 296 | 0.07 x 0.31 x 0.07 |  |
 | `bricks_loose` | 1512 | 1.37 x 0.15 x 1.09 |  |
 | `bucket_wood` | 504 | 0.31 x 0.30 x 0.31 |  |
-| `cafe_chair` | 1904 | 0.42 x 0.91 x 0.42 |  |
+| `cafe_chair` | 1944 | 0.42 x 0.91 x 0.42 |  |
 | `cafe_table` | 860 | 0.60 x 0.73 x 0.60 |  |
 | `candle` | 424 | 0.18 x 0.20 x 0.14 |  |
 | `candlestick_altar` | 404 | 0.15 x 0.65 x 0.15 |  |
@@ -262,7 +262,7 @@ Open `blender_source/ww2_village_interiors_hd.blend`, or import any glTF or FBX.
 | `pew_broken` | 2304 | 2.02 x 1.03 x 0.61 |  |
 | `picture_frame` | 444 | 0.50 x 0.40 x 0.03 |  |
 | `planks_splintered` | 180 | 1.19 x 0.16 x 2.27 |  |
-| `pulpit` | 2772 | 2.15 x 2.05 x 1.01 |  |
+| `pulpit` | 4084 (LOD1 1837) | 2.15 x 2.05 x 1.01 |  |
 | `radio_set` | 492 | 0.50 x 0.38 x 0.29 |  |
 | `range_cast_iron` | 3160 (LOD1 1418) | 1.05 x 2.07 x 0.63 | `range_cast_iron_oven_door`, `range_cast_iron_firebox_door` |
 | `rubble_pile_a` | 16272 (LOD1 7320) | 1.71 x 0.68 x 1.36 |  |
@@ -292,7 +292,7 @@ Open `blender_source/ww2_village_interiors_hd.blend`, or import any glTF or FBX.
 | `wardrobe` | 1372 | 1.08 x 1.95 x 0.59 | `wardrobe_door_l`, `wardrobe_door_r` |
 | `wash_tub` | 656 | 0.66 x 0.30 x 0.63 |  |
 | `washstand` | 1452 | 0.80 x 1.08 x 0.45 |  |
-| `wheelbarrow` | 5840 (LOD1 2626) | 1.98 x 0.66 x 0.70 | `wheelbarrow_wheel` |
+| `wheelbarrow` | 5840 (LOD1 2626) | 1.98 x 0.66 x 0.70 | `wheelbarrow_wheel_front` |
 | `wine_rack` | 4320 (LOD1 1944) | 1.00 x 1.20 x 0.32 |  |
 
 ## Licence
