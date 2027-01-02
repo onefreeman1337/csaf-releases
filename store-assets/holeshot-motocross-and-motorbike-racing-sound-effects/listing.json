@@ -1,10 +1,10 @@
 {
-  "title": "Holeshot: 206 Motocross and Motorbike Racing Sound Effects",
+  "title": "Holeshot: 310 Motocross and Motorbike Racing Sound Effects",
   "slug": "holeshot-motocross-and-motorbike-racing-sound-effects",
   "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/holeshot-motocross-and-motorbike-racing-sound-effects/README.md",
   "priceUSD": 9.99,
   "priceTier": "default",
-  "shortText": "206 motorbike sounds: motocross, superbike and trials, jumps, dirt, wheelies and crashes.",
+  "shortText": "310 motorbike sounds: motocross, superbike, trials, a reacting crowd and the paddock.",
   "tags": [
     "sound-effects",
     "motocross",
@@ -26,7 +26,7 @@
     "sounds": "no",
     "textAndDialog": "no"
   },
-  "words": 447,
+  "words": 445,
   "door": {
     "library": "sound-library",
     "verdict": "DOOR"
@@ -61,21 +61,61 @@
         "Slipstream, the powerboat"
       ],
       "url": "https://csaf.itch.io/slipstream-arcade-racing-sound-effects"
+    },
+    {
+      "id": "sfx-vol-home-crowd-soccer-basketball-and-american-football-sound-effects",
+      "name": "Home Crowd",
+      "what": "sports crowds",
+      "keys": [
+        "Home Crowd, the football kit",
+        "Home Crowd, the basketball kit",
+        "Home Crowd, the soccer kit"
+      ],
+      "url": "https://csaf.itch.io/home-crowd-soccer-basketball-football-sound-effects"
+    },
+    {
+      "id": "sfx-vol-matchday-volleyball-baseball-and-ice-hockey-sound-effects",
+      "name": "Matchday",
+      "what": "more sports",
+      "keys": [
+        "Matchday, the ice hockey kit",
+        "Matchday, the volleyball kit"
+      ],
+      "url": "https://csaf.itch.io/matchday-volleyball-baseball-ice-hockey-sound-effects"
+    },
+    {
+      "id": "sfx-vol-teebox-golf-course-mini-golf-and-arcade-golf",
+      "name": "Teebox",
+      "what": "golf and its gallery",
+      "keys": [
+        "Teebox, the gallery kit"
+      ],
+      "url": "https://csaf.itch.io/teebox-golf-sound-effects"
+    },
+    {
+      "id": "sfx-forecourt-gas-station-and-car-wash-sound-effects",
+      "name": "Forecourt",
+      "what": "a gas station and car wash",
+      "keys": [
+        "Forecourt"
+      ],
+      "url": "https://csaf.itch.io/forecourt-gas-station-and-car-wash-sound-effects"
     }
   ],
-  "html": "<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one, for $24.99.</p>\n<p>Holeshot is 206 royalty free sound effects for motocross, superbike and trials games, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required. This page sells Holeshot on its own.</p>\n<p><a href=\"{{IMG:shot_2_three_bikes_side_by_side.png}}\"><img src=\"{{IMG:shot_2_three_bikes_side_by_side.png}}\" alt=\"Three bikes side by side: the raw firings of each engine at idle and thirteen moments on each, drawn from the shipped files\"></a></p>\n<h3>Three bikes that answer the throttle</h3>\n<p>A two stroke motocross bike, a four cylinder superbike and a single cylinder trials bike. Every one starts, loops at idle, low, mid and high, opens and shuts, shifts, blips, hits the limiter, passes slow and fast, and stops. Crossfade the four loops by revs. 36 of the other sounds, such as the wheelies and slides, already carry one of these engines; the Readme lists them.</p>\n<h3>Dirt, jumps and landings</h3>\n<p>Roost, brake slides and riding on loam, sand, mud and gravel. Whoops, berms, ruts and puddles. Jump faces at three speeds, whips, scrubs, air time, and landings from four heights, cased or perfect.</p>\n<p><a href=\"{{IMG:shot_3_four_kinds_of_dirt.png}}\"><img src=\"{{IMG:shot_3_four_kinds_of_dirt.png}}\" alt=\"Loam, sand, mud and gravel against roost, brake slide and riding, every waveform drawn from the shipped files\"></a></p>\n<h3>Tarmac and trials</h3>\n<p>A knee touching down and scraping at three lean angles, slipstreams, stoppies, wheelies held or gone over backwards, kerbs and the gravel trap. Trials hops, wheels set on rock, log and crate, balance found, held and lost.</p>\n<h3>The race around it</h3>\n<p>The start gate and lights, crashes and remounting, places gained and lost, a final lap bell, medals, combos and trials marks. Six place loops: stadium, forest, quarry, circuit, garage and rain.</p>\n<p>Twelve sets of sounds climb in order, such as small to huge landings. 35 files loop without a seam: engines two seconds, places eight.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. LICENSE.txt sets four limits: never sell or share the sounds as sounds, never post the files for download, no content ID, no NFTs. Synthesised in code that AI tools wrote, with no samples, recordings, generative audio, voices, crowd or music. This text and the cover illustration are AI generated. This is not an onboard engine library.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/holeshot-motocross-and-motorbike-racing-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 19 of the 206 sounds, unaltered: the motocross bike start to stop, the throttle opening on all three bikes, a whole wheelie, landings from small to huge, roost on loam and on gravel, and three race moments.</p>\n<h3>Already own one of our packs?</h3>\n<p>We made 109 comparisons with <a href=\"https://csaf.itch.io/pit-lane-racing-sound-effects\">Pit Lane</a> (circuit cars), <a href=\"https://csaf.itch.io/nightrun-street-racing-and-police-pursuit-sound-effects\">Nightrun</a> (street racing), <a href=\"https://csaf.itch.io/slipstream-arcade-racing-sound-effects\">Slipstream</a> (karts, anti gravity craft and boats) and <a href=\"https://csaf.itch.io/sound-library\">Grindline</a> (skateboarding, sold on our Library page): each pair measures apart in brightness or length (with a loop, brightness alone).</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "html": "<p>Holeshot is 310 royalty free sound effects for motocross, superbike and trials games, for Godot, Unity, GameMaker, RPG Maker and any engine. Commercial use, no credit required.</p>\n<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one.</p>\n<p><a href=\"{{IMG:shot_2_three_bikes_side_by_side.png}}\"><img src=\"{{IMG:shot_2_three_bikes_side_by_side.png}}\" alt=\"Three bikes side by side: the raw firings of each engine at idle and thirteen moments on each, drawn from the shipped files\"></a></p>\n<h3>Three bikes that answer the throttle</h3>\n<p>A two stroke motocross bike, a four cylinder superbike and a trials single. Each starts, loops at idle, low, mid and high, opens, shuts, shifts, blips, hits the limiter, passes and stops. 40 other sounds already carry an engine; the Readme lists them.</p>\n<h3>Dirt, tarmac and trials</h3>\n<p>Roost, brake slides and riding on loam, sand, mud and gravel; whoops, berms, ruts, puddles, jump faces at three speeds and landings from four heights. A knee down at three lean angles, slipstreams, wheelies and stoppies. Trials hops onto rock, log and crate, and balance found, held and lost.</p>\n<p><a href=\"{{IMG:shot_3_four_kinds_of_dirt.png}}\"><img src=\"{{IMG:shot_3_four_kinds_of_dirt.png}}\" alt=\"Loam, sand, mud and gravel against roost, brake slide and riding, every waveform drawn from the shipped files\"></a></p>\n<h3>The race around it</h3>\n<p>The gate and lights, crashes, remounts, places, the final lap bell, medals, combos, trials marks and six place loops.</p>\n<h3>Race day, new in 1.1.0</h3>\n<p>A crowd at a stadium bowl and at a hillside fence line reacts to the gate drop, the holeshot, a pass, big air, a crash and the final lap, each small, medium or big, with air horns, whistles and fans banging the fence. Then the paddock, a pressure washer taking a bike from caked mud to clean plastic, pyro, flame cannons, the podium and champagne. 104 new sounds in the same download; the 206 sounds of 1.0.0 are unchanged.</p>\n<p><a href=\"{{IMG:shot_7_a_crowd_that_reacts.png}}\"><img src=\"{{IMG:shot_7_a_crowd_that_reacts.png}}\" alt=\"The crowd at a stadium bowl and a hillside fence line reacting to six race moments at three sizes, drawn from the shipped files\"></a></p>\n<p>26 sets climb in order, such as small to huge landings; two fall on purpose. 42 files loop without a seam.</p>\n<h3>Formats and licence</h3>\n<p>16 bit 44.1 kHz mono WAV and OGG, loop points in both. LICENSE.txt sets four limits: never sell or share the sounds as sounds, never post the files for download, no content ID, no NFTs. Synthesised in code that AI tools wrote, with no samples, recordings, generative audio, speech or music; the crowd is built from wordless synthesised voices. This text and the cover illustration are AI generated. This is not an onboard engine library.</p>\n<p>File list and import notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/holeshot-motocross-and-motorbike-racing-sound-effects/README.md\">documentation on GitHub</a>.</p>\n<h3>Try it free</h3>\n<p>The free demo holds 29 of the 310 sounds, unaltered: a bike from start to stop, each bike's throttle opening, landings, the crowd at three sizes and both places, and the washer.</p>\n<h3>Already own one of our packs?</h3>\n<p>We made 135 comparisons with <a href=\"https://csaf.itch.io/pit-lane-racing-sound-effects\">Pit Lane</a>, <a href=\"https://csaf.itch.io/nightrun-street-racing-and-police-pursuit-sound-effects\">Nightrun</a>, <a href=\"https://csaf.itch.io/slipstream-arcade-racing-sound-effects\">Slipstream</a>, <a href=\"https://csaf.itch.io/sound-library\">Grindline</a>, <a href=\"https://csaf.itch.io/home-crowd-soccer-basketball-football-sound-effects\">Home Crowd</a>, <a href=\"https://csaf.itch.io/matchday-volleyball-baseball-ice-hockey-sound-effects\">Matchday</a>, <a href=\"https://csaf.itch.io/teebox-golf-sound-effects\">Teebox</a> and <a href=\"https://csaf.itch.io/forecourt-gas-station-and-car-wash-sound-effects\">Forecourt</a>: each pair measures apart.</p>\n<p>Made by Core Systems Asset Factory.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
   "imagePlaceholders": [
     "shot_2_three_bikes_side_by_side.png",
-    "shot_3_four_kinds_of_dirt.png"
+    "shot_3_four_kinds_of_dirt.png",
+    "shot_7_a_crowd_that_reacts.png"
   ],
   "builtFrom": {
-    "sounds": 206,
-    "loops": 35,
-    "demo": 19,
-    "checks": 1901,
-    "roles": 109,
-    "ladders": 12,
-    "systems": 8,
+    "sounds": 310,
+    "loops": 42,
+    "demo": 29,
+    "checks": 3154,
+    "roles": 135,
+    "ladders": 28,
+    "systems": 9,
     "bikes": 3
   }
 }
