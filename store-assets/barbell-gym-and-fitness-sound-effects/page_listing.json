@@ -1,0 +1,39 @@
+{
+  "wing": "soundfx",
+  "slug": "barbell-gym-and-fitness-sound-effects",
+  "title": "Barbell: 147 Gym and Fitness Sound Effects",
+  "shortText": "Gym and fitness SFX, 147 sounds: free weights, machines, cardio, lockers, a front desk.",
+  "priceUSD": 9.99,
+  "priceTier": "default",
+  "tags": [
+    "sound-effects",
+    "gym",
+    "fitness",
+    "sports",
+    "workout",
+    "simulation",
+    "audio",
+    "royalty-free",
+    "asset-pack",
+    "commercial-use"
+  ],
+  "classification": "assets",
+  "kind": "downloadable",
+  "aiDisclosure": {
+    "aiGenerated": true,
+    "code": "yes",
+    "graphics": "yes",
+    "sounds": "no",
+    "textAndDialog": "no"
+  },
+  "channel": "pack",
+  "demoChannel": "pack-demo",
+  "uploadName": "Barbell: 147 sounds, WAV and OGG",
+  "demoName": "Barbell free demo: 14 sounds",
+  "docsUrl": "https://github.com/onefreeman1337/csaf-releases/blob/main/docs/barbell-gym-and-fitness-sound-effects/README.md",
+  "html": "<p>147 royalty free gym and fitness sound effects for Godot, Unity or any engine. Inside: free weights, machines, cardio, reps and sets, the locker room, the front desk, break and repair, three beds and two stacking layers. WAV and OGG with loop points. Commercial use, no credit required. A free demo of 14 sounds is on this page. Barbell joins the Library below at its next update.</p>\n<p><strong>Want the whole set?</strong> The <a href=\"https://csaf.itch.io/sound-library\">Sound Library</a> holds the CSAF sound effects packs on one page, plus every new one.</p>\n<p><a href=\"{{IMG:shot_2_scenes_in_order.png}}\"><img src=\"{{IMG:shot_2_scenes_in_order.png}}\" alt=\"Five scenes of four files each: on the weights floor, at the leg press, on the treadmill, between sets and at the locker, every waveform drawn from the shipped files\"></a></p>\n<p>The free weights, 51: four plate sizes slid onto the bar, collars, the rack hooks, dumbbells, kettlebells, chalk, and a barbell dropped on rubber or on the wood platform with an empty bar, a light, a heavy and a max load (each longer).</p>\n<p><a href=\"{{IMG:shot_3_the_drops_by_load.png}}\"><img src=\"{{IMG:shot_3_the_drops_by_load.png}}\" alt=\"The barbell dropped on rubber and on the wood platform with an empty bar, a light, a heavy and a max load, each drop longer than the last, every waveform drawn from the shipped files\"></a></p>\n<p>The machines, 23: the cable stack lifted and lowered with one, three, six and ten plates pinned (each longer), the stack pin, the leg press sled, a seat pop pin, a pivot squeak and the bench.</p>\n<p>The cardio floor, 23: the treadmill started, running and stopped, at four paces, with its speed button; the rower at two stroke rates, the exercise bike at two cadences, the elliptical and the stair climber.</p>\n<p>Reps and sets, 8: the rep counter ticking one, three and six reps (each longer), the set complete chime, a personal best bell, the rest timer and a logged tap. The locker room, 25: lockers, locks, the shower, the hand dryer, the gym bag, a shaker bottle and flip flops on wet tiles.</p>\n<p>The front desk, 6: the card reader, an access denied buzz and the turnstile. Break and repair, 6: a cable snapping, a slipping belt and a bolt tightened. The beds, 5: three gym loops that stack, the locker room showers and the gym after hours.</p>\n<p>Three lifecycles start, loop and stop. 18 files loop and 104 are takes to play at random. No voices and no music.</p>\n<p>Mono WAV and OGG files with loop points, and the pack's own licence. Synthesised in code that AI tools wrote: no samples, recordings, generative audio or speech. Text and cover are AI generated. Notes: <a href=\"https://github.com/onefreeman1337/csaf-releases/blob/main/docs/barbell-gym-and-fitness-sound-effects/README.md\">documentation on GitHub</a>. Also from us: <a href=\"https://csaf.itch.io/ringside-boxing-and-cage-fighting-sound-effects\">Ringside</a>, <a href=\"https://csaf.itch.io/dojo-martial-arts-training-and-tournament-sound-effects\">Dojo</a> and <a href=\"https://csaf.itch.io/kickoff-ball-sports-sound-effects\">Kickoff</a>.</p>\n<h3>Formats and licence</h3>\n<p>Use them in any game or video you sell. You may not:</p>\n<ul><li>resell or give away the sounds as sounds</li><li>post the files for download (audio inside your exported game is fine)</li><li>claim you made them, or register them for content ID</li><li>mint them as NFTs</li></ul>\n<h3>Versions</h3>\n<p>1.0.0 (2027-01-02): first release.</p>\n<p>This page used to hold MILLWRIGHT, a game. MILLWRIGHT now lives in the <a href=\"https://csaf.itch.io/games-library\">Games Library</a>.</p>\n<p>More packs, guides and free tools: <a href=\"https://csassetfactory.com/\">https://csassetfactory.com/</a></p>",
+  "imagePlaceholders": [
+    "shot_2_scenes_in_order.png",
+    "shot_3_the_drops_by_load.png"
+  ]
+}
