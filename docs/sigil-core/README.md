@@ -1,9 +1,9 @@
-# Sigil Core: Magic Circle Generator for RPG Maker MZ & MV: Documentation
+# Sigil Core: Magic Circle Generator for RPG Maker MZ and MV: Documentation
 
 _Core Systems Asset Factory (CSAF). This page is the free, public documentation for this product, and no purchase is required to read it._
 
 
-**Product:** Sigil Core: Magic Circle Generator for RPG Maker MZ & MV  
+**Product:** Sigil Core: Magic Circle Generator for RPG Maker MZ and MV  
 **Engine:** RPG Maker MZ  
 **Store page:** https://csaf.itch.io/sigil-core  
 **Docs published:** 2027-01-02
