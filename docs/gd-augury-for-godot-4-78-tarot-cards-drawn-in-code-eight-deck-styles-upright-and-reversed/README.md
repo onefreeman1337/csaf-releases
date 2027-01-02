@@ -74,7 +74,7 @@ func _draw() -> void:
 
 One spread per arcana (Major Arcana, Chalices, Blades, Coins, Staves) and one slot per card. An empty slot shows the
 card's number; a recorded card turns into its slot and settles (0.45 s). A card drawn more than once carries its count on
-its corner; a card last drawn reversed sits reversed. The binding, pages, lettering and cards follow the album's style.
+its corner; a card last drawn reversed sits upside down in its slot. The binding, pages, lettering and cards follow the album's style.
 
 ```gdscript
 var album := AuguryAlbum.new()
